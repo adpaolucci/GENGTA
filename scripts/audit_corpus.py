@@ -378,9 +378,11 @@ def _suggest_cross_shard_links(corpus: dict[str, Any]) -> dict[str, Any]:
                 }
 
         if suggested_places or suggested_entities:
-            sp_list = sorted(suggested_places.values(), key=lambda x: (x["match_basis"] != "prose_mention", x["id"]), reverse=False)
             # Put exact place_names matches before prose mentions
-            sp_list.sort(key=lambda x: (0 if x["match_basis"].startswith("place_names_exact") else 1, x["id"]))
+            sp_list = sorted(
+                suggested_places.values(),
+                key=lambda x: (0 if x["match_basis"].startswith("place_names_exact") else 1, x["id"]),
+            )
             se_list = sorted(suggested_entities.values(), key=lambda x: x["id"])
             total_place_suggestions += len(sp_list)
             total_entity_suggestions += len(se_list)
@@ -578,6 +580,14 @@ def _print_human_report(report: dict[str, Any], show_suggestions: bool) -> None:
     for shard, b in sorted(report["source_tiers_by_shard"].items()):
         print(
             f"  {shard:<24} {b['total']:>5} {b['tier1_primary']:>4} {b['tier2_scholarly']:>4} "
+            f"{b['tier3_official']:>4} {b['tier4_reference']:>4} {b['tier1_tier2_pct']:>6.1f}%"
+        )
+
+    print("\n1b. Source-Tier Distribution by Historical Era (Unique Cited Sources):")
+    print(f"  {'Era':<24} {'Uniq':>5} {'T1':>4} {'T2':>4} {'T3':>4} {'T4':>4} {'T1+T2%':>7}")
+    for era, b in report["source_tiers_by_era"].items():
+        print(
+            f"  {era:<24} {b['unique_sources']:>5} {b['tier1_primary']:>4} {b['tier2_scholarly']:>4} "
             f"{b['tier3_official']:>4} {b['tier4_reference']:>4} {b['tier1_tier2_pct']:>6.1f}%"
         )
 

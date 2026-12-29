@@ -634,12 +634,13 @@ class TestSyntheticPipeline(unittest.TestCase):
             self.assertEqual(len(theme_docs), 1)
             self.assertIn("Hydrogeology Monograph", theme_docs[0]["title"])
 
-            # Verify generated JS parses & bundles cleanly with bun (when available)
+            # Verify generated JS parses, bundles cleanly, and BibTeX/Chicago/whole-phrase helpers behave correctly
             if shutil.which("bun"):
                 m = re.search(r"<script>(.*)</script>", content, re.S)
                 self.assertIsNotNone(m)
+                js_src = m.group(1)
                 js_path = out_html.parent / "verify_bundle.js"
-                js_path.write_text(m.group(1), encoding="utf-8")
+                js_path.write_text(js_src, encoding="utf-8")
                 res = subprocess.run(
                     ["bun", "build", str(js_path), "--outdir", str(out_html.parent / "bun_out")],
                     capture_output=True,
@@ -647,6 +648,52 @@ class TestSyntheticPipeline(unittest.TestCase):
                     check=False,
                 )
                 self.assertEqual(res.returncode, 0, f"bun build failed: {res.stdout}\n{res.stderr}")
+
+                # Execute extracted pure JS helpers (safeHref, bibEsc, bibVerbatim, formatBibTeX, formatChicago, containsWholePhrase)
+                helper_start = js_src.index("function safeHref(")
+                helper_end = js_src.index("async function copyOfflineText(")
+                cwp_start = js_src.index("function containsWholePhrase(")
+                cwp_end = js_src.index("function getLinkedEventsForEntity(")
+                test_js = (
+                    js_src[helper_start:helper_end]
+                    + "\n"
+                    + js_src[cwp_start:cwp_end]
+                    + r"""
+const assert = (cond, msg) => { if (!cond) throw new Error("FAIL: " + msg); };
+assert(bibEsc("A\\B $500 & 10% _ # ~ ^") === "A\\textbackslash{}B \\$500 \\& 10\\% \\_ \\# \\textasciitilde{} \\textasciicircum{}", "bibEsc single-pass");
+const bib = formatBibTeX({
+  id: "SRC-MD-015",
+  title: "Greenbelt $145M Plan & Review_2025",
+  authors: ["Province of Ontario"],
+  year: 2025,
+  publisher: "Ontario Ministry of Municipal Affairs",
+  source_type: "government_official",
+  identifier: "DOI:10.1000/greenbelt_2025",
+  url: "https://example.org/files/Greenbelt_en.pdf?a=1&b=2#sec"
+});
+assert(bib.includes("title = {{Greenbelt \\$145M Plan \\& Review\\_2025}}"), "BibTeX title escaping: " + bib);
+assert(bib.includes("url = {https://example.org/files/Greenbelt_en.pdf?a=1&b=2#sec}"), "BibTeX verbatim url: " + bib);
+assert(bib.includes("doi = {10.1000/greenbelt_2025}"), "BibTeX verbatim doi: " + bib);
+const chi = formatChicago({
+  title: "Why Toronto?",
+  authors: ["Jane Doe"],
+  year: 2024,
+  publisher: "Ontario History",
+  source_type: "peer_reviewed",
+  identifier: null,
+  url: null
+});
+assert(chi.includes('"Why Toronto?"') && !chi.includes("?."), "Chicago no double punctuation: " + chi);
+assert(containsWholePhrase("barries road led north to barrie town", "barrie") === true, "containsWholePhrase multi-occurrence");
+assert(containsWholePhrase("barries road only", "barrie") === false, "containsWholePhrase rejects non-boundary");
+console.log("JS_HELPERS_OK");
+"""
+                )
+                helper_path = out_html.parent / "test_helpers.js"
+                helper_path.write_text(test_js, encoding="utf-8")
+                hres = subprocess.run(["bun", "run", str(helper_path)], capture_output=True, text=True, check=False)
+                self.assertEqual(hres.returncode, 0, f"JS helper test failed: {hres.stdout}\n{hres.stderr}")
+                self.assertIn("JS_HELPERS_OK", hres.stdout)
 
     def test_audit_corpus_diagnostics_suggest_links_and_hygiene(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

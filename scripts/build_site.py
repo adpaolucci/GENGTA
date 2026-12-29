@@ -1314,10 +1314,12 @@ function formatChicago(s) {
   if (authors.length === 1) authorStr = authors[0];
   else if (authors.length === 2) authorStr = `${authors[0]} and ${authors[1]}`;
   else if (authors.length > 2) authorStr = `${authors.slice(0, -1).join(", ")}, and ${authors[authors.length - 1]}`;
-  if (!authorStr.endsWith(".")) authorStr += ".";
+  if (!/[.?!]$/.test(authorStr)) authorStr += ".";
 
   const isArticle = s.source_type === "peer_reviewed" || s.source_type === "news_contemporary";
-  const titleStr = isArticle ? `"${s.title}."` : `${s.title}.`;
+  const rawTitle = String(s.title || "").trim();
+  const endedTitle = /[.?!]$/.test(rawTitle) ? rawTitle : `${rawTitle}.`;
+  const titleStr = isArticle ? `"${endedTitle}"` : endedTitle;
   const pubParts = [s.publisher, String(s.year)].filter(Boolean).join(", ");
   const extras = [];
   if (s.identifier) extras.push(s.identifier);
@@ -1326,10 +1328,25 @@ function formatChicago(s) {
   return [authorStr, titleStr, pubParts ? pubParts + "." : "", extras.join(". ")].filter(Boolean).join(" ").trim();
 }
 
+const BIB_ESC_MAP = {
+  "\\": "\\textbackslash{}",
+  "{": "\\{",
+  "}": "\\}",
+  "$": "\\$",
+  "%": "\\%",
+  "&": "\\&",
+  "#": "\\#",
+  "_": "\\_",
+  "~": "\\textasciitilde{}",
+  "^": "\\textasciicircum{}"
+};
+
 function bibEsc(str) {
-  return String(str == null ? "" : str)
-    .replace(/\\/g, "\\textbackslash{}")
-    .replace(/([{}%&#_])/g, "\\$1");
+  return String(str == null ? "" : str).replace(/[\\{}$%&#_~^]/g, ch => BIB_ESC_MAP[ch]);
+}
+
+function bibVerbatim(str) {
+  return String(str == null ? "" : str).replace(/[{}]/g, ch => "\\" + ch);
 }
 
 function formatBibTeX(s) {
@@ -1353,13 +1370,13 @@ function formatBibTeX(s) {
   }
   if (s.identifier) {
     const ident = String(s.identifier).trim();
-    if (/^doi:/i.test(ident)) fields.push(`  doi = {${bibEsc(ident.replace(/^doi:\s*/i, ""))}}`);
-    else if (/^10\.\d{4,9}\//.test(ident)) fields.push(`  doi = {${bibEsc(ident)}}`);
-    else if (/^isbn/i.test(ident)) fields.push(`  isbn = {${bibEsc(ident.replace(/^isbn[-:\s]*/i, ""))}}`);
+    if (/^doi:/i.test(ident)) fields.push(`  doi = {${bibVerbatim(ident.replace(/^doi:\s*/i, ""))}}`);
+    else if (/^10\.\d{4,9}\//.test(ident)) fields.push(`  doi = {${bibVerbatim(ident)}}`);
+    else if (/^isbn/i.test(ident)) fields.push(`  isbn = {${bibVerbatim(ident.replace(/^isbn[-:\s]*/i, ""))}}`);
     else fields.push(`  note = {${bibEsc(ident)}}`);
   }
   const href = safeHref(s.url);
-  if (href) fields.push(`  url = {${bibEsc(href)}}`);
+  if (href) fields.push(`  url = {${bibVerbatim(href)}}`);
   return `@${entryType}{${key},\n${fields.join(",\n")}\n}`;
 }
 
@@ -1469,6 +1486,19 @@ function jumpToTimelineEvent(eventId) {
   if (target) target.scrollIntoView({ behavior: "smooth", block: "center" });
 }
 
+function containsWholePhrase(hay, needle) {
+  if (!needle) return false;
+  let pos = 0;
+  while (true) {
+    const idx = hay.indexOf(needle, pos);
+    if (idx === -1) return false;
+    const before = idx === 0 ? " " : hay[idx - 1];
+    const after = idx + needle.length >= hay.length ? " " : hay[idx + needle.length];
+    if (!/[a-z0-9]/.test(before) && !/[a-z0-9]/.test(after)) return true;
+    pos = idx + 1;
+  }
+}
+
 function getLinkedEventsForEntity(ent) {
   const baseName = norm(String(ent.name || "").replace(/\s*\([^)]*\)\s*/g, " ").trim());
   const fullName = norm(ent.name || "");
@@ -1479,13 +1509,7 @@ function getLinkedEventsForEntity(ent) {
     let isMention = false;
     if (!isDirect && cands.length) {
       const hay = norm(`${ev.title} ${ev.summary} ${ev.significance}`);
-      isMention = cands.some(c => {
-        const idx = hay.indexOf(c);
-        if (idx === -1) return false;
-        const before = idx === 0 ? " " : hay[idx - 1];
-        const after = idx + c.length >= hay.length ? " " : hay[idx + c.length];
-        return !/[a-z0-9]/.test(before) && !/[a-z0-9]/.test(after);
-      });
+      isMention = cands.some(c => containsWholePhrase(hay, c));
     }
     if (isDirect || isMention) {
       res.push({ ev, matchType: isDirect ? "Direct Link" : "Cross-Era Mention" });
@@ -1558,6 +1582,8 @@ function renderOverview() {
   const c = KB.manifest.counts;
   const themeDocs = KB.docs.filter(d => d.category === "themes");
   const coreDocs = KB.docs.filter(d => d.category !== "themes");
+  const coreWords = coreDocs.reduce((acc, d) => acc + Number(d.word_count || 0), 0);
+  const themeWords = themeDocs.reduce((acc, d) => acc + Number(d.word_count || 0), 0);
   const kpis = [
     { val: c.events, lbl: "Timeline Events", tab: "timeline" },
     { val: c.places, lbl: "Corridor Places", tab: "map" },
@@ -1567,8 +1593,8 @@ function renderOverview() {
     { val: c.demographics, lbl: "Census Data Points", tab: "demographics" },
     { val: c.disputes, lbl: "Disputes & Myths", tab: "disputes" },
     { val: c.sources, lbl: "Verified Sources", tab: "bibliography" },
-    { val: coreDocs.length, lbl: `Era & Gazetteer Docs (${fmtNum(c.doc_words)} words)`, tab: "chapters" },
-    { val: themeDocs.length, lbl: "Thematic Monographs", tab: "themes" }
+    { val: coreDocs.length, lbl: `Era & Gazetteer Docs (${fmtNum(coreWords)} words)`, tab: "chapters" },
+    { val: themeDocs.length, lbl: themeDocs.length ? `Thematic Monographs (${fmtNum(themeWords)} words)` : "Thematic Monographs", tab: "themes" }
   ];
   document.getElementById("kpi-grid").innerHTML = kpis.map(k => `
     <div class="kpi" data-jump="${k.tab}">

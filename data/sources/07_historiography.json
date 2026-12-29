@@ -1,0 +1,674 @@
+{
+  "schema_version": "1.0",
+  "shard": "07_historiography",
+  "records": [
+    {
+      "id": "SRC-HG-001",
+      "title": "Radiocarbon re-dating of contact-era Iroquoian history in northeastern North America",
+      "authors": [
+        "Sturt W. Manning",
+        "Jennifer Birch",
+        "Megan A. Conger",
+        "Michael W. Dee",
+        "Carol Griggs",
+        "Carla S. Hadden",
+        "Alan G. Hogg",
+        "Christopher Bronk Ramsey",
+        "Samantha Sanft",
+        "Peter Steier",
+        "Eva M. Wild"
+      ],
+      "year": 2018,
+      "publisher": "Science Advances (American Association for the Advancement of Science), Vol. 4, No. 12, eaav0280",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": "https://doi.org/10.1126/sciadv.aav0280",
+      "identifier": "doi:10.1126/sciadv.aav0280",
+      "notes": "Landmark AMS radiocarbon and Bayesian modelling study of 86 short-lived organic samples across the Draper, Spang, Mantle (Jean-Baptiste Lainé), and Warminster sites, shifting the West Duffins Creek ancestral Wendat sequence ~50-100 years later than legacy ceramic seriation."
+    },
+    {
+      "id": "SRC-HG-002",
+      "title": "Resolving Time among Non-Stratified Short-Duration Contexts on a Radiocarbon Plateau: Possibilities and Challenges from the AD 1480-1630 Example and Northeastern North America",
+      "authors": [
+        "Sturt W. Manning",
+        "Jennifer Birch",
+        "Megan A. Conger",
+        "Samantha Sanft"
+      ],
+      "year": 2020,
+      "publisher": "Radiocarbon (Cambridge University Press), Vol. 62, Issue 6, pp. 1785-1807",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": "https://doi.org/10.1017/RDC.2020.88",
+      "identifier": "doi:10.1017/RDC.2020.88",
+      "notes": "Methodological analysis of centennial ambiguities on the AD 1480-1630 radiocarbon calibration plateau and how short-lived samples, wiggle-matching, and Bayesian constraints resolve short-duration Iroquoian village sequences."
+    },
+    {
+      "id": "SRC-HG-003",
+      "title": "Refined Radiocarbon Chronologies for Northern Iroquoian Site Sequences: Implications for Coalescence, Conflict, and the Reception of European Goods",
+      "authors": [
+        "Jennifer Birch",
+        "Sturt W. Manning",
+        "Samantha Sanft",
+        "Megan Anne Conger"
+      ],
+      "year": 2021,
+      "publisher": "American Antiquity (Cambridge University Press), Vol. 86, No. 1, pp. 61-89",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": "https://doi.org/10.1017/aaq.2020.73",
+      "identifier": "doi:10.1017/aaq.2020.73",
+      "notes": "Synthesizes refined Bayesian AMS radiocarbon chronologies for Northern Iroquoian village sequences using IntCal20, further refining the Mantle (Jean-Baptiste Lainé) site 68.2% hpd range to c. 1599-1614 CE (building on Manning et al. 2018 IntCal13 c. 1596-1618 CE) and reassessing European metal reception and coalescence."
+    },
+    {
+      "id": "SRC-HG-004",
+      "title": "The Mantle Site: An Archaeological History of an Ancestral Wendat Community",
+      "authors": [
+        "Jennifer Birch",
+        "Ronald F. Williamson"
+      ],
+      "year": 2013,
+      "publisher": "AltaMira Press (Rowman & Littlefield)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-7591-2100-3",
+      "notes": "Comprehensive archaeological monograph on the coalescent ancestral Wendat Mantle (Jean-Baptiste Lainé) village in Whitchurch-Stouffville, reflecting the traditional pre-2018 ceramic-seriation chronology (~1500-1530 CE) subsequently revised by Bayesian AMS redating."
+    },
+    {
+      "id": "SRC-HG-005",
+      "title": "A Population History of the Huron-Petun, A.D. 500-1650",
+      "authors": [
+        "Gary Warrick"
+      ],
+      "year": 2008,
+      "publisher": "Cambridge University Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-521-44030-1",
+      "notes": "Archaeological demographic reconstruction of the Huron-Wendat and Petun (Tionontaté) populations using village areas, longhouse lengths, and hearth densities; argues for a stable ~30,000 plateau until 1634, rejecting 16th-century pandemic models, followed by ~60% mortality in 1634-1640."
+    },
+    {
+      "id": "SRC-HG-006",
+      "title": "The Children of Aataentsic: A History of the Huron People to 1660",
+      "authors": [
+        "Bruce G. Trigger"
+      ],
+      "year": 1976,
+      "publisher": "McGill-Queen's University Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-7735-0627-5",
+      "notes": "Foundational ethnohistory of the Wendat Confederacy combining Jesuit Relations and archaeology; estimates pre-epidemic Wendat population at 20,000-30,000 and analyzes the social, political, and military consequences of the 1634-1640 epidemics and 1649-1650 dispersal."
+    },
+    {
+      "id": "SRC-HG-007",
+      "title": "Huronia: A History and Geography of the Huron Indians, 1600-1650",
+      "authors": [
+        "Conrad E. Heidenreich"
+      ],
+      "year": 1971,
+      "publisher": "McClelland and Stewart",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-7710-4076-4",
+      "notes": "Historical-geographic study of Wendake (Huronia) deriving pre-1634 population estimates (~18,000-25,000, up to ~30,000 under broader counts) from contemporary Jesuit village and warrior tallies alongside agricultural carrying capacity."
+    },
+    {
+      "id": "SRC-HG-008",
+      "title": "An Iroquois frontier: the north shore of Lake Ontario during the late seventeenth century",
+      "authors": [
+        "Victor Konrad"
+      ],
+      "year": 1981,
+      "publisher": "Journal of Historical Geography, Vol. 7, Issue 2, pp. 129-144",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": "https://doi.org/10.1016/0305-7488(81)90116-X",
+      "identifier": "doi:10.1016/0305-7488(81)90116-X",
+      "notes": "Reassesses late 17th-century European cartography and chronicles to establish that the Haudenosaunee maintained an organized agricultural, trading, and diplomatic frontier (the Iroquois du Nord, c. 1665-1687) along the north shore of Lake Ontario, including Teiaiagon and Ganatsekwyagon."
+    },
+    {
+      "id": "SRC-HG-009",
+      "title": "Toronto During the French Régime: A History of the Toronto Region from Brûlé to Simcoe, 1615-1793 (2nd ed.)",
+      "authors": [
+        "Percy J. Robinson"
+      ],
+      "year": 1965,
+      "publisher": "University of Toronto Press (orig. ed. 1933)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-6042-6",
+      "notes": "Classic documentary synthesis of French-regime cartography and archival records covering Étienne Brûlé, the Carrying-Place Trail, Teiaiagon, Ganatsekwyagon, Fort Rouillé, and the shifting geographic application of the toponym 'Toronto'."
+    },
+    {
+      "id": "SRC-HG-010",
+      "title": "Bead Hill National Historic Site of Canada (Ganatsekwyagon) — Federal Heritage Designation Summary",
+      "authors": [
+        "Parks Canada",
+        "Historic Sites and Monuments Board of Canada"
+      ],
+      "year": 1991,
+      "publisher": "Parks Canada — Directory of Federal Heritage Designations",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "HSMBC Designation 1991 (Bead Hill NHS)",
+      "notes": "Documents the 1991 National Historic Site designation of the Bead Hill archaeological site in the Rouge River valley (identified with the 17th-century Seneca village of Ganatsekwyagon, c. 1665-1687), noting its singular intact preservation relative to heavily urbanized Baby Point (Teiaiagon)."
+    },
+    {
+      "id": "SRC-HG-011",
+      "title": "Words of the Huron",
+      "authors": [
+        "John L. Steckley"
+      ],
+      "year": 2007,
+      "publisher": "Wilfrid Laurier University Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-88920-516-1",
+      "notes": "Linguistic archaeology of 17th-century Huron-Wendat and Northern Iroquoian lexicons; informs scholarly clarification distinguishing Wendat toponyms from Mohawk Tkaronto ('where there are trees standing in the water') and refuting the 19th-century 'meeting place' folk etymology."
+    },
+    {
+      "id": "SRC-HG-012",
+      "title": "Toronto of Old (1873) and Toronto: Past and Present (1884)",
+      "authors": [
+        "Henry Scadding",
+        "John Charles Dent"
+      ],
+      "year": "1873; 1884",
+      "publisher": "Adam, Stevenson & Co. (1873); Hunter, Rose & Co. (1884) (Toronto)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Canadiana Historical Monographs (1873; 1884)",
+      "notes": "Nineteenth-century antiquarian histories of Toronto—Toronto of Old (Henry Scadding, Adam, Stevenson & Co., 1873) and Toronto: Past and Present (Henry Scadding and John Charles Dent, Hunter, Rose & Co., 1884)—that popularized the erroneous 'meeting place' translation of the name Toronto from misconstrued 17th-century missionary glosses."
+    },
+    {
+      "id": "SRC-HG-013",
+      "title": "Carte pour servir à l'éclaircissement du papier terrier de la Nouvelle-France (Tarontos Lac)",
+      "authors": [
+        "Jean-Baptiste-Louis Franquelin"
+      ],
+      "year": 1678,
+      "publisher": "Bibliothèque nationale de France (Cartes et Plans)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "BnF 1678 Franquelin Map (Tarontos Lac)",
+      "notes": "Primary 17th-century French manuscript map labeling modern Lake Simcoe as 'Tarontos Lac', providing decisive cartographic evidence that the toponym Tkaronto originated at the Lake Simcoe / Atherley Narrows fish weirs before migrating southward to Lake Ontario."
+    },
+    {
+      "id": "SRC-HG-014",
+      "title": "Mnjikaning Fish Weirs National Historic Site of Canada — Federal Heritage Designation",
+      "authors": [
+        "Parks Canada",
+        "Historic Sites and Monuments Board of Canada"
+      ],
+      "year": 1982,
+      "publisher": "Parks Canada — Directory of Federal Heritage Designations",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "HSMBC Designation 1982 (Mnjikaning Fish Weirs NHS)",
+      "notes": "Documents the millennia-old wooden stake fish weirs at Atherley Narrows (Mnjikaning, 'place of the fish fence') between Lake Simcoe and Lake Couchiching—the physical referent of Mohawk Tkaronto ('where there are trees standing in the water') and French Lac aux Claies."
+    },
+    {
+      "id": "SRC-HG-015",
+      "title": "Guinness World Records: 1999 Clarification and Removal of Yonge Street ('Longest Street in the World') Entry",
+      "authors": [
+        "Guinness World Records"
+      ],
+      "year": 1999,
+      "publisher": "Guinness World Records Ltd.",
+      "source_type": "reference_encyclopedia",
+      "tier": "tier4_reference",
+      "url": null,
+      "identifier": "Guinness World Records 1999 Revision",
+      "notes": "Documents the 1999 withdrawal of the decades-old 1,896 km 'longest street in the world' claim after recognizing that the figure erroneously conflated Yonge Street (56 km continuous to Holland Landing, or ~86 km including northern Barrie-area segments) with Ontario Highway 11 to Rainy River."
+    },
+    {
+      "id": "SRC-HG-016",
+      "title": "Provincial Highway Transfers (Municipal Downloading of Highway 11 South of Barrie / Yonge Street Corridor)",
+      "authors": [
+        "Ontario Ministry of Transportation"
+      ],
+      "year": 1998,
+      "publisher": "Government of Ontario",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "Ontario Highway Downloading Orders (1997-1998)",
+      "notes": "Administrative transfers separating municipal Yonge Street from provincial Highway 11, formally terminating the highway designation through Toronto and York Region and precipitating Guinness's 1999 correction."
+    },
+    {
+      "id": "SRC-HG-017",
+      "title": "The Works of Samuel de Champlain (6 vols., esp. Vol. 3: 1615-1618 and 1632 Voyages)",
+      "authors": [
+        "Samuel de Champlain",
+        "H. P. Biggar (ed.)",
+        "H. H. Langton (trans.)",
+        "W. F. Ganong (trans.)"
+      ],
+      "year": "1922-1936",
+      "publisher": "The Champlain Society (Toronto)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Champlain Society Works of Champlain (6 vols.)",
+      "notes": "Definitive bilingual critical edition of Champlain's 1619 and 1632 Voyages; primary contemporary textual witness for Champlain's 1615 visit to Wendake and the Atherley Narrows weirs, as well as the sparse, ambivalent primary record of Étienne Brûlé's 1615 southern mission."
+    },
+    {
+      "id": "SRC-HG-018",
+      "title": "The Correspondence of Lieut. Governor John Graves Simcoe (1793 Dispatches Renaming Lac aux Claies / Lake Taronto to Lake Simcoe)",
+      "authors": [
+        "John Graves Simcoe",
+        "E. A. Cruikshank (ed.)"
+      ],
+      "year": "1923-1931",
+      "publisher": "Ontario Historical Society (orig. archival dispatches 1793)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Simcoe Correspondence (1793)",
+      "notes": "Primary colonial correspondence documenting Lieutenant-Governor John Graves Simcoe's 1793 renaming of Lac aux Claies / Lake Taronto to Lake Simcoe in honour of his father, Captain John Simcoe, RN, illustrating British imperial toponymic overwriting."
+    },
+    {
+      "id": "SRC-HG-019",
+      "title": "Toronto Purchase Provisional Agreement ('Blank Deed', 23 September 1787) and Treaty No. 13 Confirmation Indenture (1 August 1805)",
+      "authors": [
+        "British Crown",
+        "Mississaugas of the Credit"
+      ],
+      "year": "1787-1805",
+      "publisher": "Library and Archives Canada (RG 10, Indian Affairs) / Crown-Indigenous Relations and Northern Affairs Canada",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Treaty No. 13 (1805); LAC RG 10",
+      "notes": "Primary legal instruments of the Toronto Purchase: the legally defective 1787 blank deed (omitting boundary descriptions, with chiefs' marks glued from separate paper slips) and the August 1, 1805 replacement indenture reciting 250,808-250,830 acres for 10 shillings and trade goods."
+    },
+    {
+      "id": "SRC-HG-020",
+      "title": "Mississaugas of the New Credit First Nation Inquiry: Toronto Purchase Claim",
+      "authors": [
+        "Indian Claims Commission (Canada)"
+      ],
+      "year": 2003,
+      "publisher": "Indian Claims Commission / Minister of Public Works and Government Services Canada",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "ICC Toronto Purchase Inquiry (2003)",
+      "notes": "Quasi-judicial inquiry examining the invalidity of the 1787 Toronto Purchase, boundary expansion and Toronto Islands exclusion controversies in the 1805 Treaty No. 13 survey, and Crown fiduciary breach, paving the way for federal acceptance of the specific claim."
+    },
+    {
+      "id": "SRC-HG-021",
+      "title": "Toronto Purchase and Brant Tract Specific Claim Settlement Agreement",
+      "authors": [
+        "Government of Canada",
+        "Mississaugas of the New Credit First Nation"
+      ],
+      "year": 2010,
+      "publisher": "Indian and Northern Affairs Canada / Mississaugas of the Credit First Nation",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "2010 Toronto Purchase Settlement ($145M)",
+      "notes": "Final $145 million specific claims settlement ratified in June-October 2010 resolving historical grievances arising from the 1787 blank deed, the 1805 Treaty No. 13 underpayment and boundary disputes (including the Toronto Islands), and the Brant Tract."
+    },
+    {
+      "id": "SRC-HG-022",
+      "title": "Indian Land Surrenders in Ontario, 1763-1867",
+      "authors": [
+        "Robert J. Surtees"
+      ],
+      "year": 1984,
+      "publisher": "Research Branch, Corporate Policy, Department of Indian and Northern Affairs Canada (Ottawa)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "INAC Treaties and Historical Research Centre (Feb. 1984)",
+      "notes": "Comprehensive federal historical-research report analyzing pre-Confederation Upper Canada land surrenders, including the missing deed and acoustic-boundary ambiguities of the 1787-1788 Johnson-Butler 'Gunshot Treaty', the Toronto Purchase, and the 1836 Bond Head surrenders."
+    },
+    {
+      "id": "SRC-HG-023",
+      "title": "Mississauga Portraits: Ojibwe Voices from Nineteenth-Century Canada",
+      "authors": [
+        "Donald B. Smith"
+      ],
+      "year": 2013,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-9427-8",
+      "notes": "Authoritative ethnohistorical study reconstructing Mississauga Anishinaabe leadership, territorial diplomacy, oral traditions, and treaty understandings across the north shore of Lake Ontario and the Credit River, countering Eurocentric colonial archival bias."
+    },
+    {
+      "id": "SRC-HG-024",
+      "title": "R. v. Howard, [1994] 2 S.C.R. 299",
+      "authors": [
+        "Supreme Court of Canada"
+      ],
+      "year": 1994,
+      "publisher": "Supreme Court Reports (Canada)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "[1994] 2 S.C.R. 299",
+      "notes": "Landmark Supreme Court of Canada decision holding that the text of the 1923 Williams Treaties extinguished the off-reserve fishing and hunting rights of the Hiawatha First Nation; decision became the focal point of historical critique and subsequent Alderville litigation."
+    },
+    {
+      "id": "SRC-HG-025",
+      "title": "Lament for a First Nation: The Williams Treaties of Southern Ontario",
+      "authors": [
+        "Peggy J. Blair"
+      ],
+      "year": 2008,
+      "publisher": "UBC Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-7748-1512-3",
+      "notes": "Detailed legal-historical critique of the 1923 Williams Commission process and the R. v. Howard (1994) ruling, demonstrating how rushed drafting, unilateral harvesting-extinguishment clauses, and flawed historical assumptions deprived seven Anishinaabe First Nations of ancestral rights."
+    },
+    {
+      "id": "SRC-HG-026",
+      "title": "Williams Treaties Settlement Agreement (Resolving Alderville Indian Band v. Canada, Federal Court T-195-92)",
+      "authors": [
+        "Government of Canada",
+        "Province of Ontario",
+        "Williams Treaties First Nations"
+      ],
+      "year": 2018,
+      "publisher": "Crown-Indigenous Relations and Northern Affairs Canada / Ontario Ministry of Indigenous Affairs",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Federal Court T-195-92; 2018 Settlement ($1.11B)",
+      "notes": "Historic $1.11 billion negotiated settlement ($666M federal, $444M provincial), reserve land-addition provisions, formal Crown apologies, and recognition of pre-existing treaty harvesting rights for Alderville, Beausoleil, Curve Lake, Georgina Island, Hiawatha, Rama, and Scugog Island First Nations."
+    },
+    {
+      "id": "SRC-HG-027",
+      "title": "Coldwater-Narrows Specific Claim Settlement Agreement (Regarding Treaty No. 48, 26 November 1836)",
+      "authors": [
+        "Government of Canada",
+        "Chippewa Tri-Council (Beausoleil, Georgina Island, Rama)",
+        "Chippewas of Nawash"
+      ],
+      "year": 2012,
+      "publisher": "Aboriginal Affairs and Northern Development Canada",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "2012 Coldwater-Narrows Settlement ($307M); Treaty No. 48 (1836)",
+      "notes": "Ratified $307 million specific claims settlement resolving Crown breach of fiduciary duty in Sir Francis Bond Head's coerced November 26, 1836 surrender of the ~10,673-acre Coldwater-Narrows Reserve established in 1830."
+    },
+    {
+      "id": "SRC-HG-028",
+      "title": "Berczy, William (Johann Albrecht Ulrich Moll)",
+      "authors": [
+        "Ronald J. Stagg"
+      ],
+      "year": 1983,
+      "publisher": "Dictionary of Canadian Biography, Vol. 5 (1801-1820), University of Toronto / Université Laval",
+      "source_type": "reference_encyclopedia",
+      "tier": "tier4_reference",
+      "url": null,
+      "identifier": "DCB Vol. 5",
+      "notes": "Authoritative scholarly biography detailing William Berczy's 1794 agreement with John Graves Simcoe to clear Yonge Street and settle 64,000 acres in Markham Township, the naturalization and settlement-duty barriers under Peter Russell, and the financial ruin of the German Company."
+    },
+    {
+      "id": "SRC-HG-029",
+      "title": "Upper Canada Land Books and Executive Council Orders-in-Council Relating to William Berczy and the Markham German Company Tract (1794-1798)",
+      "authors": [
+        "Executive Council of Upper Canada"
+      ],
+      "year": "1794-1798",
+      "publisher": "Library and Archives Canada (RG 1, L 1 / L 3) / Archives of Ontario",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "LAC RG 1 L 1 / L 3 (Upper Canada Land Books)",
+      "notes": "Primary administrative minutes and orders-in-council recording the 1794 conditional allocation of 64,000 acres in Markham to Berczy's German Company, the May 1796 forfeiture policy for unfulfilled township conditions, and Peter Russell's refusal to patent land to un-naturalized settlers."
+    },
+    {
+      "id": "SRC-HG-030",
+      "title": "History of Brulé's Discoveries and Explorations, 1610-1626",
+      "authors": [
+        "Consul Willshire Butterfield"
+      ],
+      "year": 1898,
+      "publisher": "Helman-Taylor Company / Western Reserve Historical Society (Cleveland)",
+      "source_type": "academic_monograph",
+      "tier": "tier4_reference",
+      "url": null,
+      "identifier": "Western Reserve Historical Society (1898)",
+      "notes": "Archetypal 19th-century romantic historiography that extrapolated sparse, ambiguous mentions in Champlain and Sagard into sweeping, unverified claims about Étienne Brûlé's routes and 'first discoveries'; cited as a primary example of Victorian myth-making."
+    },
+    {
+      "id": "SRC-HG-031",
+      "title": "Historic Fort York, 1793-1993",
+      "authors": [
+        "Carl Benn"
+      ],
+      "year": 1993,
+      "publisher": "Dundurn Press / Natural Heritage Books (Toronto)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-920474-79-2",
+      "notes": "Definitive military-historical analysis of Fort York and the April 27, 1813 Battle of York; concludes that Maj.-Gen. Sheaffe ordered standard tactical demolition of the Grand Magazine to deny munitions to advancing U.S. troops rather than an intentional antipersonnel mine, while contextualizing the subsequent 1814 retaliation against Washington."
+    },
+    {
+      "id": "SRC-HG-032",
+      "title": "Official Military Dispatches Regarding the Battle of York and the Destruction of the Grand Magazine (April-May 1813)",
+      "authors": [
+        "Roger Hale Sheaffe",
+        "Henry Dearborn",
+        "William Wood (ed.)"
+      ],
+      "year": "1813",
+      "publisher": "Select British Documents of the Canadian War of 1812 (Champlain Society, 1920-1928) / American State Papers: Military Affairs",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Battle of York Official Dispatches (April-May 1813)",
+      "notes": "Contemporaneous opposing military reports documenting the ~38 American fatalities (including Brig.-Gen. Zebulon Pike) and >200 wounded in the Grand Magazine blast, Dearborn's accusation of a deliberate trap, and Sheaffe's account of standard retreating demolition."
+    },
+    {
+      "id": "SRC-HG-033",
+      "title": "The Rebellion of 1837 in Upper Canada: A Collection of Documents",
+      "authors": [
+        "Colin Read",
+        "Ronald J. Stagg"
+      ],
+      "year": 1985,
+      "publisher": "The Champlain Society (Ontario Series, Vol. XII) & Carleton University Press",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "ISBN 978-0-88629-032-0",
+      "notes": "Monumental documentary collection and historiographical re-evaluation of the 1837 Upper Canadian Rebellion; empirically refutes both Tory mob stereotypes and romantic hagiography, analyzing Montgomery's Tavern, rebel demographics, mass clemency petitions, and the April 12, 1838 executions of Samuel Lount and Peter Matthews."
+    },
+    {
+      "id": "SRC-HG-034",
+      "title": "A Respectable Ditch: A History of the Trent-Severn Waterway, 1833-1920",
+      "authors": [
+        "James T. Angus"
+      ],
+      "year": 1988,
+      "publisher": "McGill-Queen's University Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "McGill-Queen's University Press (1988)",
+      "notes": "Scholarly history of the Trent-Severn Waterway analyzing the 1906-1912 Newmarket Branch ('Ghost Canal' / 'Mulock's Madness' / 'Aylesworth Ditch'), documenting both Liberal riding patronage under Sir William Mulock and Sir Allen Aylesworth and the fatal East Holland River summer water-supply deficit confirmed before Borden's 1912 cancellation."
+    },
+    {
+      "id": "SRC-HG-035",
+      "title": "Hurricane Hazel 50th and 60th Anniversary Historical Archive: Rainfall Hydrology, Raymore Drive, and Floodplain Regulation (October 15-16, 1954)",
+      "authors": [
+        "Toronto and Region Conservation Authority (TRCA)",
+        "Environment and Climate Change Canada"
+      ],
+      "year": 2014,
+      "publisher": "Toronto and Region Conservation Authority / Environment Canada",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "TRCA / Environment Canada Hurricane Hazel Archive",
+      "notes": "Official Canadian hydrological and disaster-management record documenting the 81 Ontario deaths (including 35 on Raymore Drive and 5 Kingsway-Lambton volunteer firefighters), saturated autumn antecedent soil conditions, >200 mm rainfall, 6-8 metre Humber River surges, and the resulting consolidation of the TRCA in 1957 and statutory floodplain zoning."
+    },
+    {
+      "id": "SRC-HG-036",
+      "title": "Hurricane Hazel (October 1954) — Meteorological Track and Multi-Jurisdictional Mortality Summary",
+      "authors": [
+        "National Oceanic and Atmospheric Administration (NOAA) / National Weather Service"
+      ],
+      "year": 2014,
+      "publisher": "United States Department of Commerce, National Weather Service",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "NWS Historical Hurricane Hazel Summary (1954)",
+      "notes": "Authoritative meteorological record distinguishing Hurricane Hazel's regional fatalities: 400-1,000 estimated deaths in Haiti (at least 469 officially recorded), 95 in the United States, and 81 in Ontario following extratropical transition."
+    },
+    {
+      "id": "SRC-HG-037",
+      "title": "Pickering Lands Expropriation (1972), Rouge National Urban Park Transfers (2015-2017), and Federal Cancellation of the Pickering Airport Project (27 January 2025)",
+      "authors": [
+        "Transport Canada",
+        "Parks Canada"
+      ],
+      "year": 2025,
+      "publisher": "Government of Canada",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "Transport Canada Pickering Lands Decision (Jan. 27, 2025)",
+      "notes": "Official federal record spanning the 1972 expropriation of ~18,600 acres of Class 1 farmland, the 1975 provincial withdrawal, the 2015-2017 transfer of >10,000 acres to Rouge National Urban Park, and the January 27, 2025 cancellation of the Pickering Airport project after 53 years of contestation."
+    },
+    {
+      "id": "SRC-HG-038",
+      "title": "Special Report on Changes to the Greenbelt",
+      "authors": [
+        "Office of the Auditor General of Ontario (Bonnie Lysyk)"
+      ],
+      "year": 2023,
+      "publisher": "Office of the Auditor General of Ontario (August 9, 2023)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "OAGO Special Report (August 9, 2023)",
+      "notes": "Independent legislative audit finding that the late-2022 removal of 15 sites (~7,400 acres) from Ontario's Greenbelt was unnecessary to meet the 1.5-million-home target, bypassed non-partisan planning criteria under direction of the Housing Minister's chief of staff, and conferred an estimated $8.28-$8.3 billion land-value windfall on select developers."
+    },
+    {
+      "id": "SRC-HG-039",
+      "title": "Report Re: The Honourable Steve Clark (30 August 2023) and Greenbelt Statute Law Amendment Act, 2023 (Bill 136)",
+      "authors": [
+        "Office of the Integrity Commissioner of Ontario (J. David Wake)",
+        "Legislative Assembly of Ontario"
+      ],
+      "year": 2023,
+      "publisher": "Government of Ontario (S.O. 2023, c. 22, Royal Assent December 6, 2023)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "S.O. 2023, c. 22; Integrity Commissioner Report (Aug. 30, 2023)",
+      "notes": "Primary ethics report finding violations of the Members' Integrity Act, 1994 through inadequate ministerial oversight of chief of staff Ryan Amato, paired with Bill 136 (S.O. 2023, c. 22) legally restoring the 7,400 acres to the Greenbelt and requiring future boundary changes to proceed by statute rather than regulation."
+    },
+    {
+      "id": "SRC-HG-040",
+      "title": "Ontario Heritage Act, 1974 (S.O. 1974, c. 122, proclaimed March 5, 1975; R.S.O. 1990, c. O.18) and Pre-1975 GTA Archaeological Loss Assessments",
+      "authors": [
+        "Legislative Assembly of Ontario",
+        "Canadian Archaeological Association"
+      ],
+      "year": 1975,
+      "publisher": "Government of Ontario / Canadian Archaeological Association",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "S.O. 1974, c. 122 / R.S.O. 1990, c. O.18",
+      "notes": "Foundational provincial heritage statute enacted after decades of unregulated post-war suburbanization in which archaeological assessments estimate over 5,000 GTA sites were destroyed between 1951 and 1971 alone; highlights the structural gulf between colonial property archives and Indigenous oral history."
+    },
+    {
+      "id": "SRC-HG-041",
+      "title": "Men of Colour: An Historical Account of the Black Settlement on Wilberforce Street and in Oro Township, Simcoe County, Ontario, 1819-1949",
+      "authors": [
+        "Gary E. French"
+      ],
+      "year": 1978,
+      "publisher": "Kaste Books (Stroud, Ontario)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-9690838-0-1",
+      "notes": "Pioneering archival and genealogical reconstruction of the government-planned 1819-1831 Black settlement along Wilberforce Street in Oro Township, correcting popular Underground Railroad conflations and documenting systemic omissions of Black landowners in 19th-century county atlases and pre-1830 local records."
+    },
+    {
+      "id": "SRC-HG-042",
+      "title": "Pre-Confederation Census Returns of Canada West (1842 Partial Schedules, Missing 1848 Census, and 1851/1852 Nominal Census Research Guides)",
+      "authors": [
+        "Library and Archives Canada"
+      ],
+      "year": "1842-1852",
+      "publisher": "Library and Archives Canada (Ottawa)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "LAC Reels C-1344-C-1345 (1842); 1851/1852 Census of Canada West",
+      "notes": "Primary federal archival finding aids documenting structural demographic gaps before Confederation: heads-of-household-only and incomplete returns in 1842, the near-total provincial loss of the 1848 census schedules, and sub-district gaps plus 1955 post-microfilming paper destruction of the 1851/1852 nominal census."
+    },
+    {
+      "id": "SRC-HG-043",
+      "title": "Assembling Victory: Defense Industries Limited, Ajax, 1941-1945",
+      "authors": [
+        "Lisa Tubb"
+      ],
+      "year": 2019,
+      "publisher": "Ontario History (Ontario Historical Society), Vol. 111, No. 1 (Spring 2019)",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "Ontario History Vol. 111, No. 1 (2019)",
+      "notes": "Peer-reviewed study of the Defence Industries Limited (DIL) Pickering Works in Ajax—the British Empire's largest shell-filling plant (>9,000 peak workers, >40 million shells)—recovering the under-documented wartime labour, chemical hazards, and social history of female munitions workers."
+    },
+    {
+      "id": "SRC-HG-044",
+      "title": "Bomb Girls: Trading Aprons for Ammo",
+      "authors": [
+        "Barbara Dickson"
+      ],
+      "year": 2015,
+      "publisher": "Dundurn Press (Toronto)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-4597-3116-5",
+      "notes": "Archival and oral-history study of the General Engineering Company (Canada) Limited (GECO) fuse-filling factory (Project No. 24, 346 acres) in Scarborough (1941-1945; over 21,000 employees, ~95% women, filling >256 million munitions with tetryl and other high explosives with zero fatal explosions), countering decades of wartime secrecy and post-war historiographical neglect of female industrial workers."
+    },
+    {
+      "id": "SRC-HG-045",
+      "title": "Oro African Methodist Episcopal Church National Historic Site of Canada — Federal Heritage Designation",
+      "authors": [
+        "Parks Canada",
+        "Historic Sites and Monuments Board of Canada"
+      ],
+      "year": 2000,
+      "publisher": "Parks Canada — Directory of Federal Heritage Designations",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "HSMBC Designation 2000 (Oro AME Church NHS)",
+      "notes": "Federal designation recognizing the 1846-1849 log Oro African Methodist Episcopal Church as one of Canada's oldest surviving Black churches and a vital material anchor for reconstructing the sparsely archived Wilberforce Street settlement in Simcoe County."
+    }
+  ]
+}

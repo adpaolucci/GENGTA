@@ -1,0 +1,1948 @@
+{
+  "schema_version": "1.0",
+  "shard": "04_upper_canada_1787_1849",
+  "records": [
+    {
+      "id": "EVT-UC-001",
+      "title": "Toronto Purchase Provisional Negotiations at the Carrying-Place (Bay of Quinte)",
+      "era": "upper_canada",
+      "date_start": "1787-09-23",
+      "date_end": null,
+      "date_display": "September 23, 1787",
+      "date_precision": "exact_day",
+      "sort_year": 1787.73,
+      "summary": "British Indian Department Superintendent Sir John Johnson met Mississauga leaders at the Bay of Quinte Carrying-Place to negotiate a surrender of lands around Toronto Harbour, producing a defective blank deed lacking metes-and-bounds descriptions and signatures.",
+      "significance": "Initiated British Crown assertions over the Toronto Harbour and Lower Humber/Don corridor while leaving unresolved territorial disputes that delayed surveys until confirmation in 1805 (Treaty 13) and persisted until the 2010 Specific Claims settlement.",
+      "themes": [
+        "treaties",
+        "indigenous",
+        "governance",
+        "settlement"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)",
+        "York Township"
+      ],
+      "place_ids": [
+        "PLC-ST-001",
+        "PLC-ST-017"
+      ],
+      "entity_ids": [
+        "ENT-UC-005"
+      ],
+      "confidence": "contested",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-016",
+        "SRC-UC-037"
+      ]
+    },
+    {
+      "id": "EVT-UC-002",
+      "title": "Creation of Nassau District and Alexander Aitken's Aborted Toronto Survey",
+      "era": "upper_canada",
+      "date_start": "1788-07-24",
+      "date_end": "1788-09",
+      "date_display": "July-September 1788",
+      "date_precision": "month",
+      "sort_year": 1788.56,
+      "summary": "Governor-in-Chief Lord Dorchester proclaimed four administrative districts in western Quebec—including Nassau District encompassing the future Toronto-Simcoe corridor—while Deputy Surveyor Alexander Aitken attempted to map the Toronto tract before halting amid Mississauga objections to undefined boundaries.",
+      "significance": "Established the precursor judicial jurisdiction to Upper Canada's Home District and exposed the legal invalidity of the 1787 blank deed before settlement began.",
+      "themes": [
+        "governance",
+        "treaties",
+        "settlement"
+      ],
+      "place_names": [
+        "Home District",
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-016",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-UC-005",
+        "ENT-UC-042"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-013",
+        "SRC-UC-036",
+        "SRC-UC-037"
+      ]
+    },
+    {
+      "id": "EVT-UC-003",
+      "title": "Passage of the Constitutional Act of 1791 Creating Upper Canada and Clergy Reserves",
+      "era": "upper_canada",
+      "date_start": "1791-06-10",
+      "date_end": "1791-12-26",
+      "date_display": "June 10, 1791 (in force December 26, 1791)",
+      "date_precision": "exact_day",
+      "sort_year": 1791.44,
+      "summary": "The British Parliament enacted 31 Geo. III, c. 31, dividing the Province of Quebec into Upper Canada and Lower Canada, instituting an appointed Executive and Legislative Council alongside an elected Legislative Assembly, and reserving one-seventh of all granted public lands as Clergy Reserves for the support of a 'Protestant clergy.'",
+      "significance": "Created the constitutional structure of Upper Canada and embedded both the executive-legislative power imbalance and the Clergy Reserves checkerboard that shaped corridor land tenure and political conflict for half a century.",
+      "themes": [
+        "governance",
+        "settlement",
+        "agriculture"
+      ],
+      "place_names": [
+        "Home District"
+      ],
+      "place_ids": [
+        "PLC-ST-016"
+      ],
+      "entity_ids": [
+        "ENT-UC-001",
+        "ENT-UC-029"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-001",
+        "SRC-UC-016",
+        "SRC-UC-017"
+      ]
+    },
+    {
+      "id": "EVT-UC-004",
+      "title": "Augustus Jones Surveys the North-Shore Lake Ontario Baseline (Scarborough, Pickering, Whitby)",
+      "era": "upper_canada",
+      "date_start": "1791",
+      "date_end": "1793",
+      "date_display": "1791-1793",
+      "date_precision": "year",
+      "sort_year": 1791.75,
+      "summary": "Deputy Surveyor Augustus Jones ran the foundational north-shore survey baseline from the Trent River westward to the Humber River, laying out the initial fronts and boundaries of Whitby (1791-1792), Pickering (1791), and Scarborough (1791-1793) townships.",
+      "significance": "Imposed the British single-front concession grid of 200-acre farm lots and road allowances onto the north shore of Lake Ontario east of Toronto Harbour.",
+      "themes": [
+        "settlement",
+        "infrastructure",
+        "agriculture"
+      ],
+      "place_names": [
+        "Scarborough Township",
+        "Pickering Township",
+        "Whitby Township"
+      ],
+      "place_ids": [
+        "PLC-ST-019",
+        "PLC-ST-029",
+        "PLC-ST-030"
+      ],
+      "entity_ids": [
+        "ENT-UC-004"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-018",
+        "SRC-UC-035",
+        "SRC-UC-037"
+      ]
+    },
+    {
+      "id": "EVT-UC-005",
+      "title": "Simcoe's Proclamation Establishing Nineteen Counties Including York County",
+      "era": "upper_canada",
+      "date_start": "1792-07-16",
+      "date_end": null,
+      "date_display": "July 16, 1792",
+      "date_precision": "exact_day",
+      "sort_year": 1792.54,
+      "summary": "Lieutenant-Governor John Graves Simcoe proclaimed nineteen original counties across Upper Canada for parliamentary representation and militia organization, carving out York County spanning the central Lake Ontario shore and interior toward Lake Simcoe.",
+      "significance": "Established the territorial electoral and militia framework for central Upper Canada prior to the transfer of the provincial capital to York.",
+      "themes": [
+        "governance",
+        "settlement"
+      ],
+      "place_names": [
+        "Home District",
+        "York Township"
+      ],
+      "place_ids": [
+        "PLC-ST-016",
+        "PLC-ST-017"
+      ],
+      "entity_ids": [
+        "ENT-UC-001",
+        "ENT-UC-042"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-004",
+        "SRC-UC-036"
+      ]
+    },
+    {
+      "id": "EVT-UC-006",
+      "title": "Renaming of Nassau District as the Home District (32 Geo. III, c. 8)",
+      "era": "upper_canada",
+      "date_start": "1792-10-15",
+      "date_end": null,
+      "date_display": "October 15, 1792",
+      "date_precision": "exact_day",
+      "sort_year": 1792.79,
+      "summary": "During its inaugural session at Newark, the First Parliament of Upper Canada passed 32 Geo. III, c. 8, renaming the four 1788 administrative districts to Eastern, Midland, Home, and Western, placing the Lake Ontario-to-Lake Simcoe corridor under the Home District.",
+      "significance": "Created the Home District Court of Quarter Sessions and administrative framework that governed York, Peel, Ontario/Durham, and Simcoe townships until 1843-1849.",
+      "themes": [
+        "governance"
+      ],
+      "place_names": [
+        "Home District"
+      ],
+      "place_ids": [
+        "PLC-ST-016"
+      ],
+      "entity_ids": [
+        "ENT-UC-001",
+        "ENT-UC-042"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-002",
+        "SRC-UC-036"
+      ]
+    },
+    {
+      "id": "EVT-UC-007",
+      "title": "Lieutenant-Governor John Graves Simcoe's Inspection of Toronto Harbour",
+      "era": "upper_canada",
+      "date_start": "1793-05-02",
+      "date_end": "1793-05-13",
+      "date_display": "May 2-13, 1793",
+      "date_precision": "exact_day",
+      "sort_year": 1793.33,
+      "summary": "Traveling from Newark (Niagara-on-the-Lake) in open boats (bateaux) coasting around the Head of the Lake while the Provincial Marine vessels Caldwell and Buffalo sailed separately in support, Simcoe inspected the sheltered natural harbour behind the Toronto sandspit peninsula and concluded it offered the finest naval and military base on the north shore of Lake Ontario.",
+      "significance": "Triggered the strategic relocation of Upper Canada's administrative and military center away from American cannon range across the Niagara River.",
+      "themes": [
+        "governance",
+        "war_conflict",
+        "settlement",
+        "transportation"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)",
+        "Fort York"
+      ],
+      "place_ids": [
+        "PLC-ST-001",
+        "PLC-ST-002"
+      ],
+      "entity_ids": [
+        "ENT-UC-001",
+        "ENT-UC-002"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-004",
+        "SRC-UC-005",
+        "SRC-UC-006",
+        "SRC-UC-019"
+      ]
+    },
+    {
+      "id": "EVT-UC-008",
+      "title": "Passage of Upper Canada's Act to Limit Slavery (33 Geo. III, c. 7)",
+      "era": "upper_canada",
+      "date_start": "1793-07-09",
+      "date_end": null,
+      "date_display": "July 9, 1793",
+      "date_precision": "exact_day",
+      "sort_year": 1793.52,
+      "summary": "Prompted by the violent abduction and cross-border sale of enslaved woman Chloe Cooley, Simcoe championed legislation banning the further importation of enslaved persons into Upper Canada and freeing children subsequently born to enslaved mothers at age twenty-five.",
+      "significance": "Became the British Empire's earliest anti-slavery statute, laying the legal foundation that later drew Underground Railroad freedom seekers to Toronto, Oro Township, and communities across the corridor.",
+      "themes": [
+        "governance",
+        "culture",
+        "demographics"
+      ],
+      "place_names": [
+        "Home District",
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-016",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-UC-001"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-003",
+        "SRC-UC-016",
+        "SRC-UC-023",
+        "SRC-UC-039"
+      ]
+    },
+    {
+      "id": "EVT-UC-009",
+      "title": "Founding of Fort York and Survey of the Original Ten-Block Town of York",
+      "era": "upper_canada",
+      "date_start": "1793-07-29",
+      "date_end": "1793-08-26",
+      "date_display": "July 29-August 1793",
+      "date_precision": "exact_day",
+      "sort_year": 1793.58,
+      "summary": "Simcoe arrived with the Queen's Rangers at Toronto Harbour on July 29-30, 1793 to establish a garrison guarding the western harbour entrance (Fort York), while Deputy Surveyor Alexander Aitken laid out the original ten-block Old Town of York near the Don River mouth and the first concession of York Township.",
+      "significance": "Marked the permanent colonial founding of modern Toronto and established Fort York as the military linchpin of the north shore.",
+      "themes": [
+        "settlement",
+        "war_conflict",
+        "urbanization",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)",
+        "Fort York",
+        "York Township"
+      ],
+      "place_ids": [
+        "PLC-ST-001",
+        "PLC-ST-002",
+        "PLC-ST-017"
+      ],
+      "entity_ids": [
+        "ENT-UC-001",
+        "ENT-UC-002",
+        "ENT-UC-003",
+        "ENT-UC-005"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-004",
+        "SRC-UC-005",
+        "SRC-UC-006",
+        "SRC-UC-019",
+        "SRC-UC-031"
+      ]
+    },
+    {
+      "id": "EVT-UC-010",
+      "title": "Royal Salute Officially Naming the Settlement 'York'",
+      "era": "upper_canada",
+      "date_start": "1793-08-27",
+      "date_end": null,
+      "date_display": "August 27, 1793",
+      "date_precision": "exact_day",
+      "sort_year": 1793.65,
+      "summary": "Simcoe ordered a royal artillery salute at Toronto Harbour formally renaming the settlement York in honour of Prince Frederick, Duke of York and Albany, upon news of his military success at Famars in Flanders.",
+      "significance": "Formally inaugurated the Town of York, which retained that name for over four decades until civic incorporation restored the Indigenous-derived name Toronto in 1834.",
+      "themes": [
+        "governance",
+        "urbanization",
+        "culture"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)",
+        "Fort York"
+      ],
+      "place_ids": [
+        "PLC-ST-001",
+        "PLC-ST-002"
+      ],
+      "entity_ids": [
+        "ENT-UC-001",
+        "ENT-UC-002",
+        "ENT-UC-003"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-004",
+        "SRC-UC-005",
+        "SRC-UC-006",
+        "SRC-UC-037"
+      ]
+    },
+    {
+      "id": "EVT-UC-011",
+      "title": "Simcoe's Overland Expedition Along the Toronto Carrying-Place to Lake Simcoe and Kempenfelt Bay",
+      "era": "upper_canada",
+      "date_start": "1793-09-25",
+      "date_end": "1793-10-11",
+      "date_display": "September 25-October 11, 1793",
+      "date_precision": "exact_day",
+      "sort_year": 1793.73,
+      "summary": "Guided by Indigenous trails up the Humber valley and across the Oak Ridges Moraine to the Holland River, Simcoe paddled north into Lac aux Claies (Ouentironk)—renaming it Lake Simcoe after his late father, Captain John Simcoe—and named its western arm Kempenfelt Bay after Rear-Admiral Richard Kempenfelt before scouting Matchedash Bay on Georgian Bay.",
+      "significance": "Confirmed the strategic feasibility of a direct interior military route from York to Lake Simcoe and Georgian Bay, directly inspiring the survey and construction of Yonge Street.",
+      "themes": [
+        "transportation",
+        "war_conflict",
+        "watersheds",
+        "governance"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)",
+        "Holland Landing",
+        "Kempenfelt Bay and Town of Barrie"
+      ],
+      "place_ids": [
+        "PLC-ST-001",
+        "PLC-ST-007",
+        "PLC-ST-008"
+      ],
+      "entity_ids": [
+        "ENT-UC-001"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-004",
+        "SRC-UC-005",
+        "SRC-UC-029",
+        "SRC-UC-037"
+      ]
+    },
+    {
+      "id": "EVT-UC-012",
+      "title": "Commencement of Dundas Street (Governor's Road) West of York",
+      "era": "upper_canada",
+      "date_start": "1793-10",
+      "date_end": "1794",
+      "date_display": "Autumn 1793-1794",
+      "date_precision": "month",
+      "sort_year": 1793.8,
+      "summary": "Simcoe ordered the Queen's Rangers and Deputy Surveyor Augustus Jones to survey and open Dundas Street (named for Home Secretary Henry Dundas) westward from Burlington Bay toward the Thames River and eastward across the Credit and Humber rivers toward York.",
+      "significance": "Created the southern east-west military trunk line across Etobicoke and future Peel County, later anchoring the 1806 Old Survey of Toronto Township.",
+      "themes": [
+        "transportation",
+        "infrastructure",
+        "war_conflict",
+        "settlement"
+      ],
+      "place_names": [
+        "Dundas Street (Governor's Road)",
+        "Etobicoke Township",
+        "Toronto Township"
+      ],
+      "place_ids": [
+        "PLC-ST-004",
+        "PLC-ST-018",
+        "PLC-ST-031"
+      ],
+      "entity_ids": [
+        "ENT-UC-001",
+        "ENT-UC-003",
+        "ENT-UC-004"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-004",
+        "SRC-UC-013",
+        "SRC-UC-018"
+      ]
+    },
+    {
+      "id": "EVT-UC-013",
+      "title": "William Berczy and 64 German Families Settle Markham Township (German Mills) and Cut Lower Yonge Street",
+      "era": "upper_canada",
+      "date_start": "1794-06",
+      "date_end": "1794-11",
+      "date_display": "June-November 1794",
+      "date_precision": "month",
+      "sort_year": 1794.45,
+      "summary": "After leaving New York's Genesee Tract, William Berczy brought approximately 64 German families (180-200 settlers) to York and Markham Township under an Executive Council land allocation, establishing German Mills and cutting Yonge Street southward from Elgin Mills to York.",
+      "significance": "Launched the first large organized inland European agricultural settlement north of York and built early sawmills, gristmills, and road links despite prolonged Executive Council disputes over Berczy's land patents.",
+      "themes": [
+        "settlement",
+        "transportation",
+        "agriculture",
+        "industry"
+      ],
+      "place_names": [
+        "Markham Township",
+        "German Mills",
+        "Yonge Street Military Road"
+      ],
+      "place_ids": [
+        "PLC-ST-021",
+        "PLC-ST-040",
+        "PLC-ST-003"
+      ],
+      "entity_ids": [
+        "ENT-UC-008",
+        "ENT-UC-009",
+        "ENT-UC-001"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-014",
+        "SRC-UC-024",
+        "SRC-UC-037"
+      ]
+    },
+    {
+      "id": "EVT-UC-014",
+      "title": "Initial Surveys of Markham, Vaughan, and Etobicoke Townships",
+      "era": "upper_canada",
+      "date_start": "1794",
+      "date_end": "1795",
+      "date_display": "1794-1795",
+      "date_precision": "year",
+      "sort_year": 1794.85,
+      "summary": "Deputy Surveyor Abraham Iredell initiated the single-front surveys of Markham Township (1794) and Vaughan Township (1795, with phased surveys and retracements continuing through 1851), while Augustus Jones surveyed Etobicoke Township (1795) west of the Humber River.",
+      "significance": "Opened the inner agricultural ring immediately north and west of York Township to Crown grants, reserve lots, and pioneer farmsteads.",
+      "themes": [
+        "settlement",
+        "agriculture",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Markham Township",
+        "Vaughan Township",
+        "Etobicoke Township"
+      ],
+      "place_ids": [
+        "PLC-ST-021",
+        "PLC-ST-020",
+        "PLC-ST-018"
+      ],
+      "entity_ids": [
+        "ENT-UC-004"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-018",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "EVT-UC-015",
+      "title": "Augustus Jones and the Queen's Rangers Complete Yonge Street to Holland Landing",
+      "era": "upper_canada",
+      "date_start": "1796-01-04",
+      "date_end": "1796-02-20",
+      "date_display": "January 4-February 20, 1796",
+      "date_precision": "exact_day",
+      "sort_year": 1796.05,
+      "summary": "With swamps frozen solid, Deputy Surveyor Augustus Jones and detachments of the Queen's Rangers surveyed and chopped a 33-foot cartway straight north from Eglinton across the Oak Ridges Moraine to the navigable East Holland River at Holland Landing (Pine Fort / St. Alban's), naming it for British Secretary at War Sir George Yonge.",
+      "significance": "Established the central 56-kilometre overland axis linking Lake Ontario to Lake Simcoe, permanently shifting corridor settlement away from the older Humber Carrying-Place onto the Yonge Street spine.",
+      "themes": [
+        "transportation",
+        "infrastructure",
+        "war_conflict",
+        "settlement"
+      ],
+      "place_names": [
+        "Yonge Street Military Road",
+        "Holland Landing",
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-003",
+        "PLC-ST-007",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-UC-001",
+        "ENT-UC-003",
+        "ENT-UC-004"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-004",
+        "SRC-UC-005",
+        "SRC-UC-013",
+        "SRC-UC-018",
+        "SRC-UC-033"
+      ]
+    },
+    {
+      "id": "EVT-UC-016",
+      "title": "David and Mary Thomson Establish the First Permanent European Homestead in Scarborough",
+      "era": "upper_canada",
+      "date_start": "1796",
+      "date_end": "1799",
+      "date_display": "1796-1799",
+      "date_precision": "year",
+      "sort_year": 1796.5,
+      "summary": "Scottish stonemason David Thomson and his wife Mary Glendinning Thomson immigrated to Upper Canada (traditionally dated 1796), completed masonry work on early York government buildings, and established Scarborough Township's first permanent European farmstead on Highland Creek (documented by land petition by 1799).",
+      "significance": "Marked the start of enduring Scottish and Loyalist agricultural settlement across Scarborough's uplands.",
+      "themes": [
+        "settlement",
+        "agriculture"
+      ],
+      "place_names": [
+        "Scarborough Township"
+      ],
+      "place_ids": [
+        "PLC-ST-019"
+      ],
+      "entity_ids": [
+        "ENT-UC-023"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-025",
+        "SRC-UC-033"
+      ]
+    },
+    {
+      "id": "EVT-UC-017",
+      "title": "Transfer of Upper Canada's Seat of Government and Parliament from Newark to York",
+      "era": "upper_canada",
+      "date_start": "1797-06-01",
+      "date_end": null,
+      "date_display": "June 1797",
+      "date_precision": "month",
+      "sort_year": 1797.45,
+      "summary": "Following Simcoe's departure on leave (1796) and Administrator Peter Russell's completion of twin brick legislative pavilions at the foot of Parliament Street, Upper Canada's Second Parliament convened for the first time at York in June 1797.",
+      "significance": "Consolidated York as the permanent administrative, judicial, and political capital of Upper Canada, accelerating urban growth and concentrating Crown patronage at Toronto Harbour.",
+      "themes": [
+        "governance",
+        "urbanization"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-UC-001",
+        "ENT-UC-042"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-016",
+        "SRC-UC-026"
+      ]
+    },
+    {
+      "id": "EVT-UC-018",
+      "title": "Comte Joseph de Puisaye Establishes the French Royalist Windham Settlement on Yonge Street",
+      "era": "upper_canada",
+      "date_start": "1798-11",
+      "date_end": "1806",
+      "date_display": "November 1798-1806",
+      "date_precision": "month",
+      "sort_year": 1798.85,
+      "summary": "Comte Joseph-Geneviève de Puisaye led roughly 40 aristocratic French Royalist émigrés and retainers—including Laurent Quetton St. George—onto Crown grants straddling Yonge Street at Oak Ridges (Markham, Vaughan, King, and Whitchurch), naming the colony Windham for British minister William Windham.",
+      "significance": "Although frontier rigours caused Windham's abandonment by 1806, the settlement cleared tracts along central Yonge Street and introduced enduring commercial leaders like Quetton St. George to York and Lake Simcoe.",
+      "themes": [
+        "settlement",
+        "culture",
+        "trade"
+      ],
+      "place_names": [
+        "Windham (French Royalist Settlement / Oak Ridges)",
+        "Yonge Street Military Road",
+        "Richmond Hill"
+      ],
+      "place_ids": [
+        "PLC-ST-041",
+        "PLC-ST-003",
+        "PLC-ST-043"
+      ],
+      "entity_ids": [
+        "ENT-UC-010",
+        "ENT-UC-011"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-014",
+        "SRC-UC-030",
+        "SRC-UC-033",
+        "SRC-UC-037"
+      ]
+    },
+    {
+      "id": "EVT-UC-019",
+      "title": "Asa Danforth Jr. Cuts the Danforth Road Eastward from the Don River",
+      "era": "upper_canada",
+      "date_start": "1799",
+      "date_end": "1801",
+      "date_display": "1799-1801",
+      "date_precision": "year",
+      "sort_year": 1799.5,
+      "summary": "Under contract with the Upper Canada government, American road-builder Asa Danforth Jr. hacked a 106-mile pioneer roadway eastward from the Don River through Scarborough, Pickering, and Whitby toward the Bay of Quinte and Trent River.",
+      "significance": "Opened the first continuous overland wagon and post route linking York to eastern Upper Canada before marshy ravines prompted construction of the lakeshore Kingston Road in 1817.",
+      "themes": [
+        "transportation",
+        "infrastructure",
+        "settlement"
+      ],
+      "place_names": [
+        "Danforth Road and Kingston Road Corridor",
+        "Scarborough Township",
+        "Pickering Township",
+        "Whitby Township"
+      ],
+      "place_ids": [
+        "PLC-ST-005",
+        "PLC-ST-019",
+        "PLC-ST-029",
+        "PLC-ST-030"
+      ],
+      "entity_ids": [
+        "ENT-UC-007"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-018",
+        "SRC-UC-033"
+      ]
+    },
+    {
+      "id": "EVT-UC-020",
+      "title": "Survey of Whitchurch, King, East Gwillimbury, and North Gwillimbury Townships",
+      "era": "upper_canada",
+      "date_start": "1800",
+      "date_end": "1802",
+      "date_display": "1800-1802 (interior phases to 1811)",
+      "date_precision": "year",
+      "sort_year": 1800.4,
+      "summary": "Crown surveyors including John Stegmann (King, 1799-1800; Whitchurch, 1800-1802) and later Samuel Street Wilmot laid out the concessions of Whitchurch, King, East Gwillimbury, and North Gwillimbury townships spanning the Oak Ridges Moraine and Lake Simcoe's southern Cook's Bay shore.",
+      "significance": "Opened northern York County to organized Quaker, Loyalist, and British agrarian settlement along the upper Yonge Street corridor.",
+      "themes": [
+        "settlement",
+        "agriculture",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Whitchurch Township",
+        "King Township",
+        "East Gwillimbury Township",
+        "North Gwillimbury Township"
+      ],
+      "place_ids": [
+        "PLC-ST-023",
+        "PLC-ST-022",
+        "PLC-ST-024",
+        "PLC-ST-025"
+      ],
+      "entity_ids": [
+        "ENT-UC-002",
+        "ENT-UC-006"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-025",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "EVT-UC-021",
+      "title": "Timothy Rogers and Samuel Lundy Found the Yonge Street Quaker Settlement and Joseph Hill Builds Newmarket's First Mill",
+      "era": "upper_canada",
+      "date_start": "1801-05",
+      "date_end": "1812",
+      "date_display": "Spring 1801 (Meeting House 1810-1812)",
+      "date_precision": "month",
+      "sort_year": 1801.35,
+      "summary": "Vermont Quaker leader Timothy Rogers and Pennsylvania Quakers led by Samuel Lundy's kin took up 40 Crown farm grants along Yonge Street in Whitchurch, King, and East Gwillimbury, while Joseph Hill dammed the East Holland River in 1801 to build Newmarket's first gristmill, store, and tannery.",
+      "significance": "Created Upper Canada's largest Society of Friends community, transformed Newmarket into northern York County's commercial hub, and established a Quaker cultural and economic ethos extending to Uxbridge (1806) and Pickering (1808-1809).",
+      "themes": [
+        "settlement",
+        "agriculture",
+        "culture",
+        "industry"
+      ],
+      "place_names": [
+        "Newmarket",
+        "Whitchurch Township",
+        "King Township",
+        "East Gwillimbury Township"
+      ],
+      "place_ids": [
+        "PLC-ST-045",
+        "PLC-ST-023",
+        "PLC-ST-022",
+        "PLC-ST-024"
+      ],
+      "entity_ids": [
+        "ENT-UC-012",
+        "ENT-UC-013",
+        "ENT-UC-014"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-014",
+        "SRC-UC-021",
+        "SRC-UC-025",
+        "SRC-UC-033"
+      ]
+    },
+    {
+      "id": "EVT-UC-022",
+      "title": "Confirmation of the Toronto Purchase (Treaty 13) and Survey of Uxbridge Township",
+      "era": "upper_canada",
+      "date_start": "1805-08-01",
+      "date_end": null,
+      "date_display": "August 1, 1805 (Uxbridge surveyed 1805)",
+      "date_precision": "exact_day",
+      "sort_year": 1805.58,
+      "summary": "British officials and Mississauga chiefs executed Treaty 13 at the Credit River to rectify the invalid 1787 blank deed for a nominal ten-shilling payment—though disputing the inclusion of the Toronto Islands and larger boundaries—while Deputy Surveyor Samuel Street Wilmot laid out Uxbridge Township (1804-1805) on the eastern moraine.",
+      "significance": "Formally regularized Crown land patents across York, Etobicoke, Vaughan, and King townships while setting the stage for the 1806 Quaker settlement of Uxbridge and a two-century Specific Claim resolved in 2010.",
+      "themes": [
+        "treaties",
+        "indigenous",
+        "settlement"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)",
+        "Uxbridge Township"
+      ],
+      "place_ids": [
+        "PLC-ST-001",
+        "PLC-ST-028"
+      ],
+      "entity_ids": [
+        "ENT-UC-014"
+      ],
+      "confidence": "contested",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-013",
+        "SRC-UC-017",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "EVT-UC-023",
+      "title": "Samuel Street Wilmot Completes the 'Old Survey' of Toronto Township (Mississauga)",
+      "era": "upper_canada",
+      "date_start": "1806",
+      "date_end": null,
+      "date_display": "1806",
+      "date_precision": "year",
+      "sort_year": 1806.5,
+      "summary": "Following provisional Treaty 13A (August 2, 1805, formalized as the Head of the Lake Purchase, Treaty 14, on September 5-6, 1806) with the Mississaugas, Deputy Surveyor Samuel Street Wilmot surveyed the southern portion ('Old Survey') of Toronto Township astride Dundas Street between Etobicoke Creek and the Credit River.",
+      "significance": "Opened Peel County's earliest European farmsteads along Dundas Street and the lower Credit River, setting the template for Streetsville and western corridor grain commerce.",
+      "themes": [
+        "settlement",
+        "treaties",
+        "agriculture",
+        "transportation"
+      ],
+      "place_names": [
+        "Toronto Township",
+        "Dundas Street (Governor's Road)"
+      ],
+      "place_ids": [
+        "PLC-ST-031",
+        "PLC-ST-004"
+      ],
+      "entity_ids": [
+        "ENT-UC-006"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-018",
+        "SRC-UC-035",
+        "SRC-UC-041",
+        "SRC-UC-042"
+      ]
+    },
+    {
+      "id": "EVT-UC-024",
+      "title": "Samuel Street Wilmot Surveys the Penetanguishene Road Alignment",
+      "era": "upper_canada",
+      "date_start": "1808",
+      "date_end": "1811",
+      "date_display": "1808-1811",
+      "date_precision": "year",
+      "sort_year": 1811.4,
+      "summary": "Deputy Surveyor Samuel Street Wilmot blazed and surveyed a 30-mile military road alignment northward from Kempenfelt Bay on Lake Simcoe to Penetanguishene Bay on Georgian Bay, extending Simcoe's vision of an interior naval corridor.",
+      "significance": "Provided the surveyed blueprint that military road crews cleared during the winter of 1814-1815 and that later divided Oro and Vespra townships.",
+      "themes": [
+        "transportation",
+        "infrastructure",
+        "war_conflict"
+      ],
+      "place_names": [
+        "Penetanguishene Road",
+        "Kempenfelt Bay and Town of Barrie"
+      ],
+      "place_ids": [
+        "PLC-ST-006",
+        "PLC-ST-008"
+      ],
+      "entity_ids": [
+        "ENT-UC-006"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-029",
+        "SRC-UC-033"
+      ]
+    },
+    {
+      "id": "EVT-UC-025",
+      "title": "Outbreak of the War of 1812 and Mobilization of York Militia and the Coloured Corps",
+      "era": "upper_canada",
+      "date_start": "1812-06-18",
+      "date_end": "1812-10",
+      "date_display": "June 18, 1812",
+      "date_precision": "exact_day",
+      "sort_year": 1812.46,
+      "summary": "Following the United States declaration of war against Great Britain, Upper Canada mobilized York militia regiments, Indigenous allies, and—at the urging of 68-year-old Black Loyalist Richard Pierpoint—Captain Runchey's Company of Coloured Men (the Coloured Corps), while activating Yonge Street as a military artery.",
+      "significance": "Transformed the corridor into an active wartime theatre and forged the Coloured Corps service record that later yielded the 1819 Oro Township Black veteran land grants.",
+      "themes": [
+        "war_conflict",
+        "governance",
+        "transportation"
+      ],
+      "place_names": [
+        "Fort York",
+        "Town of York (City of Toronto)",
+        "Yonge Street Military Road"
+      ],
+      "place_ids": [
+        "PLC-ST-002",
+        "PLC-ST-001",
+        "PLC-ST-003"
+      ],
+      "entity_ids": [
+        "ENT-UC-017",
+        "ENT-UC-018",
+        "ENT-UC-025"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-019",
+        "SRC-UC-020",
+        "SRC-UC-028",
+        "SRC-UC-039"
+      ]
+    },
+    {
+      "id": "EVT-UC-026",
+      "title": "David Willson Founds the Children of Peace in the Village of Hope (Sharon)",
+      "era": "upper_canada",
+      "date_start": "1812-09",
+      "date_end": null,
+      "date_display": "September 1812",
+      "date_precision": "month",
+      "sort_year": 1812.7,
+      "summary": "Disowned by the orthodox Yonge Street Quaker Meeting over prophetic theology, liturgical music, and wartime witness, David Willson and allied Friends families organized the Children of Peace (Davidites) in East Gwillimbury's Village of Hope (later Sharon).",
+      "significance": "Launched Upper Canada's most distinctive utopian religious and cooperative community, whose economic experiments and Reform solidarity deeply shaped northern York County politics.",
+      "themes": [
+        "culture",
+        "settlement",
+        "governance"
+      ],
+      "place_names": [
+        "Sharon Temple and Village of Hope",
+        "East Gwillimbury Township",
+        "Newmarket"
+      ],
+      "place_ids": [
+        "PLC-ST-011",
+        "PLC-ST-024",
+        "PLC-ST-045"
+      ],
+      "entity_ids": [
+        "ENT-UC-015",
+        "ENT-UC-016",
+        "ENT-UC-014"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-021",
+        "SRC-UC-032",
+        "SRC-UC-038"
+      ]
+    },
+    {
+      "id": "EVT-UC-027",
+      "title": "Battle of York, Grand Magazine Explosion, and Burning of the Parliament Buildings",
+      "era": "upper_canada",
+      "date_start": "1813-04-27",
+      "date_end": "1813-05-08",
+      "date_display": "April 27, 1813 (ground occupation to May 2; fleet departed May 8)",
+      "date_precision": "exact_day",
+      "sort_year": 1813.32,
+      "summary": "An American amphibious force of ~1,700 troops under Brig.-Gen. Zebulon Pike landed near the Humber/Sunnyside and drove back ~700 British regulars, York militia, and Mississauga/Ojibwe defenders under Maj.-Gen. Roger Hale Sheaffe. As Sheaffe retreated toward Kingston, the British ignited Fort York's grand powder magazine, killing or wounding roughly 250 Americans (including Pike); total six-hour battle losses reached 157 British and 320 American killed or wounded. During the six-day ground occupation (April 27-May 2), American troops looted the town and burned the Parliament buildings on April 30 before re-embarking on May 2, though contrary winds kept Chauncey's squadron in Toronto Harbour until departing on May 8, 1813.",
+      "significance": "Devastated Upper Canada's capital, prompted major 1813-1815 fortifications at Fort York, and served as a direct British pretext for the August 1814 burning of public buildings in Washington, D.C.",
+      "themes": [
+        "war_conflict",
+        "governance",
+        "urbanization"
+      ],
+      "place_names": [
+        "Fort York",
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-002",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-UC-025",
+        "ENT-UC-026"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-019",
+        "SRC-UC-020",
+        "SRC-UC-031",
+        "SRC-UC-039"
+      ]
+    },
+    {
+      "id": "EVT-UC-028",
+      "title": "Second American Raid on York by Commodore Isaac Chauncey's Squadron",
+      "era": "upper_canada",
+      "date_start": "1813-07-31",
+      "date_end": "1813-08-01",
+      "date_display": "July 31-August 1, 1813",
+      "date_precision": "exact_day",
+      "sort_year": 1813.58,
+      "summary": "Commodore Isaac Chauncey's Lake Ontario fleet returned unopposed to York, landing Marines and troops who seized flour, naval provisions, cannon, and boats, released prisoners from the jail, and burned remaining barracks and public storehouses on Gibraltar Point before departing.",
+      "significance": "Underscored York's acute vulnerability from Lake Ontario and accelerated British construction of Fort York's resilient brick and timber blockhouse complex.",
+      "themes": [
+        "war_conflict",
+        "urbanization"
+      ],
+      "place_names": [
+        "Fort York",
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-002",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-019",
+        "SRC-UC-031"
+      ]
+    },
+    {
+      "id": "EVT-UC-029",
+      "title": "Activation of the Yonge Street-Holland Landing-Nine Mile Portage-Fort Willow Supply Lifeline",
+      "era": "upper_canada",
+      "date_start": "1813-09",
+      "date_end": "1814-05",
+      "date_display": "September 1813-Spring 1814",
+      "date_precision": "month",
+      "sort_year": 1813.85,
+      "summary": "After the British defeat at the Battle of Lake Erie (September 10, 1813) severed western water routes, the British military converted Yonge Street, Holland Landing, Lake Simcoe, Kempenfelt Bay, the Nine Mile Portage, and the palisaded Fort Willow depot on Willow Creek into the primary secret supply corridor sustaining Fort Michilimackinac.",
+      "significance": "Vindicated Simcoe's 1793 strategic design for the Lake Ontario-Lake Simcoe corridor, turning Holland Landing, Barrie (Kempenfelt), and Fort Willow into crucial logistical hubs.",
+      "themes": [
+        "war_conflict",
+        "transportation",
+        "infrastructure",
+        "watersheds"
+      ],
+      "place_names": [
+        "Yonge Street Military Road",
+        "Holland Landing",
+        "Kempenfelt Bay and Town of Barrie",
+        "Nine Mile Portage",
+        "Fort Willow (Willow Creek Depot)"
+      ],
+      "place_ids": [
+        "PLC-ST-003",
+        "PLC-ST-007",
+        "PLC-ST-008",
+        "PLC-ST-009",
+        "PLC-ST-010"
+      ],
+      "entity_ids": [
+        "ENT-UC-027"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-029",
+        "SRC-UC-034",
+        "SRC-UC-040"
+      ]
+    },
+    {
+      "id": "EVT-UC-030",
+      "title": "Destruction of HMS Nancy on the Nottawasaga River and Capture of USS Tigress and USS Scorpion",
+      "era": "upper_canada",
+      "date_start": "1814-08-14",
+      "date_end": "1814-09-06",
+      "date_display": "August 14-September 6, 1814",
+      "date_precision": "exact_day",
+      "sort_year": 1814.62,
+      "summary": "Outgunned by an American squadron blockading the Nottawasaga River supply mouth linked to Fort Willow, Lt. Miller Worsley defended and blew up the armed schooner HMS Nancy on August 14, 1814, then rowed to Michilimackinac and led a daring night boarding capture of USS Tigress and USS Scorpion on September 3-6, 1814.",
+      "significance": "Broke the American naval blockade of Lake Huron and kept the York-Lake Simcoe-Fort Willow supply artery operational until the Treaty of Ghent ended the war.",
+      "themes": [
+        "war_conflict",
+        "transportation",
+        "watersheds"
+      ],
+      "place_names": [
+        "Fort Willow (Willow Creek Depot)",
+        "Nine Mile Portage"
+      ],
+      "place_ids": [
+        "PLC-ST-010",
+        "PLC-ST-009"
+      ],
+      "entity_ids": [
+        "ENT-UC-027"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-029",
+        "SRC-UC-034",
+        "SRC-UC-039"
+      ]
+    },
+    {
+      "id": "EVT-UC-031",
+      "title": "Dr. William 'Tiger' Dunlop Clears the Penetanguishene Road and the Giant Frigate Anchor Halts at Holland Landing",
+      "era": "upper_canada",
+      "date_start": "1814-12",
+      "date_end": "1815-03",
+      "date_display": "Winter 1814-1815",
+      "date_precision": "month",
+      "sort_year": 1814.95,
+      "summary": "To connect Kempenfelt Bay with a planned 44-gun Royal Navy frigate dockyard at Penetanguishene, British forces under Dr. William 'Tiger' Dunlop cut the Penetanguishene Road through heavy snow while teams hauled massive naval hardware—including a 4,000-pound (1,814 kg) kedge anchor—up Yonge Street to Holland Landing, where peace news in early 1815 halted the haul.",
+      "significance": "Opened northern Simcoe County to postwar settlement and left the stranded giant frigate anchor as Holland Landing's iconic War of 1812 relic.",
+      "themes": [
+        "war_conflict",
+        "transportation",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Penetanguishene Road",
+        "Holland Landing",
+        "Kempenfelt Bay and Town of Barrie",
+        "Yonge Street Military Road"
+      ],
+      "place_ids": [
+        "PLC-ST-006",
+        "PLC-ST-007",
+        "PLC-ST-008",
+        "PLC-ST-003"
+      ],
+      "entity_ids": [
+        "ENT-UC-028"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-029",
+        "SRC-UC-033",
+        "SRC-UC-034",
+        "SRC-UC-040"
+      ]
+    },
+    {
+      "id": "EVT-UC-032",
+      "title": "Opening of Kingston Road Lakeshore Route and Survey of Georgina Township",
+      "era": "upper_canada",
+      "date_start": "1817",
+      "date_end": null,
+      "date_display": "1817",
+      "date_precision": "year",
+      "sort_year": 1817.5,
+      "summary": "Following postwar road appropriations, Kingston Road was formally established along a more reliable lakeshore alignment replacing much of Asa Danforth's swampy 1799 trail east of York, while Duncan McDonald surveyed Georgina Township on Lake Simcoe's southeastern shore under Surveyor-General Thomas Ridout.",
+      "significance": "Strengthened York's eastern stagecoach and trade link to Kingston while completing township surveys along Lake Simcoe's south shore.",
+      "themes": [
+        "transportation",
+        "infrastructure",
+        "settlement"
+      ],
+      "place_names": [
+        "Danforth Road and Kingston Road Corridor",
+        "Georgina Township"
+      ],
+      "place_ids": [
+        "PLC-ST-005",
+        "PLC-ST-027"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-007",
+        "SRC-UC-013",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "EVT-UC-033",
+      "title": "Postwar Double-Front Survey Wave Across Peel and Simcoe Townships (1819-1820)",
+      "era": "upper_canada",
+      "date_start": "1819",
+      "date_end": "1820",
+      "date_display": "1819-1820",
+      "date_precision": "year",
+      "sort_year": 1819.3,
+      "summary": "Following the 1818 Lake Simcoe-Nottawasaga and Ajetance treaties and Crown adoption of the double-front township survey system (splitting 200-acre lots into opposing 100-acre half-lots), surveyors rapidly laid out Chinguacousy, Caledon, Albion, West Gwillimbury (George and Samuel Lount), Innisfil, Tecumseth, Essa, Oro, and Vespra townships.",
+      "significance": "Opened hundreds of thousands of acres across modern Peel Region and Simcoe County to massive British, Scottish, Irish, and Black settlement waves, permanently shaping rural road networks.",
+      "themes": [
+        "settlement",
+        "agriculture",
+        "infrastructure",
+        "treaties"
+      ],
+      "place_names": [
+        "Chinguacousy Township",
+        "Caledon Township",
+        "Albion Township",
+        "West Gwillimbury Township",
+        "Innisfil Township",
+        "Tecumseth Township",
+        "Essa Township",
+        "Oro Township",
+        "Vespra Township"
+      ],
+      "place_ids": [
+        "PLC-ST-032",
+        "PLC-ST-033",
+        "PLC-ST-034",
+        "PLC-ST-026",
+        "PLC-ST-035",
+        "PLC-ST-036",
+        "PLC-ST-037",
+        "PLC-ST-038",
+        "PLC-ST-039"
+      ],
+      "entity_ids": [
+        "ENT-UC-034"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-017",
+        "SRC-UC-018",
+        "SRC-UC-029",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "EVT-UC-034",
+      "title": "Founding of the Oro Township African-Canadian Settlement Along Wilberforce Street",
+      "era": "upper_canada",
+      "date_start": "1819",
+      "date_end": "1831",
+      "date_display": "1819-1831",
+      "date_precision": "year",
+      "sort_year": 1819.45,
+      "summary": "Beginning in 1819 and expanding through 1831, Upper Canada granted Crown farm lots along Wilberforce Street (Concession 2) in Oro Township to Black veterans of the War of 1812 Coloured Corps and free Black immigrants to guard the Penetanguishene Road corridor and establish an agricultural settlement.",
+      "significance": "Created Upper Canada's earliest government-sponsored free Black pioneer community, preserving an enduring African-Canadian heritage along the north shore of Lake Simcoe despite harsh soils and discriminatory title obstacles.",
+      "themes": [
+        "settlement",
+        "demographics",
+        "culture",
+        "agriculture"
+      ],
+      "place_names": [
+        "Oro Township",
+        "Oro African Methodist Episcopal Church and Wilberforce Street",
+        "Penetanguishene Road"
+      ],
+      "place_ids": [
+        "PLC-ST-038",
+        "PLC-ST-012",
+        "PLC-ST-006"
+      ],
+      "entity_ids": [
+        "ENT-UC-017",
+        "ENT-UC-018"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-014",
+        "SRC-UC-028",
+        "SRC-UC-029",
+        "SRC-UC-033"
+      ]
+    },
+    {
+      "id": "EVT-UC-035",
+      "title": "Displaced Red River (Selkirk) Scottish Highlanders Found the West Gwillimbury 'Scotch Settlement'",
+      "era": "upper_canada",
+      "date_start": "1819-08",
+      "date_end": "1820",
+      "date_display": "Summer 1819",
+      "date_precision": "month",
+      "sort_year": 1819.62,
+      "summary": "Following fur-trade conflict and hardship at Lord Selkirk's Red River Colony in Manitoba, Highland Scottish families traveled east to Holland Landing and immediately settled Concessions 4, 5, and 6 of West Gwillimbury Township upon completion of George and Samuel Lount's 1819 survey.",
+      "significance": "Anchored the earliest sustained agricultural community in Simcoe County, catalyzing Bradford's growth and establishing one of Upper Canada's notable Highland Scottish enclaves.",
+      "themes": [
+        "settlement",
+        "demographics",
+        "agriculture"
+      ],
+      "place_names": [
+        "West Gwillimbury Township",
+        "Bradford",
+        "Holland Landing"
+      ],
+      "place_ids": [
+        "PLC-ST-026",
+        "PLC-ST-046",
+        "PLC-ST-007"
+      ],
+      "entity_ids": [
+        "ENT-UC-024",
+        "ENT-UC-034"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-014",
+        "SRC-UC-029",
+        "SRC-UC-040"
+      ]
+    },
+    {
+      "id": "EVT-UC-036",
+      "title": "Rise of Corridor Milling and Crossroads Villages (Thornhill, Streetsville, Aurora, Richmond Hill, Woodbridge, Brougham)",
+      "era": "upper_canada",
+      "date_start": "1820",
+      "date_end": "1837",
+      "date_display": "1820s-1830s",
+      "date_precision": "decade",
+      "sort_year": 1822.0,
+      "summary": "Water-powered sawmills, gristmills, tanneries, and distilleries transformed pioneer road crossings into thriving service villages: Benjamin Thorne built Thornhill's mills on the Don (1820s), Timothy Street founded Streetsville on the Credit (c. 1820), Richard Machell established his store at Yonge and Wellington in the early 1830s (~1833-1834) anchoring Aurora (Machell's Corners), Rowland Burr founded Burwick (Woodbridge) in 1837, and milling clusters grew at Richmond Hill, Brougham, and Lloydtown.",
+      "significance": "Forged the pre-railway rural industrial and wheat-export economy linking Home District farmsteads to York's harbour wharves.",
+      "themes": [
+        "industry",
+        "agriculture",
+        "settlement",
+        "trade"
+      ],
+      "place_names": [
+        "Thornhill",
+        "Streetsville",
+        "Aurora (Machell's Corners)",
+        "Richmond Hill",
+        "Woodbridge and Kleinburg",
+        "Brougham",
+        "Lloydtown"
+      ],
+      "place_ids": [
+        "PLC-ST-042",
+        "PLC-ST-047",
+        "PLC-ST-044",
+        "PLC-ST-043",
+        "PLC-ST-049",
+        "PLC-ST-051",
+        "PLC-ST-050"
+      ],
+      "entity_ids": [
+        "ENT-UC-030",
+        "ENT-UC-036"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-007",
+        "SRC-UC-025",
+        "SRC-UC-030",
+        "SRC-UC-037",
+        "SRC-UC-041",
+        "SRC-UC-042"
+      ]
+    },
+    {
+      "id": "EVT-UC-037",
+      "title": "Children of Peace Build Upper Canada's First Barrel Organ, Form Canada's First Civilian Band, and Co-Found the Farmers' Storehouse",
+      "era": "upper_canada",
+      "date_start": "1820",
+      "date_end": "1824",
+      "date_display": "1820-1824",
+      "date_precision": "year",
+      "sort_year": 1824.4,
+      "summary": "Under David Willson's direction, master craftsman Richard Coates built Upper Canada's first barrel organ (1820) and trained the Children of Peace's pioneering civilian band (later the Sharon Silver Band), while sect members co-founded the Farmers' Storehouse Company on Toronto's waterfront (1824) and operated internal mutual charity credit funds.",
+      "significance": "Pioneered Canada's cooperative marketing, credit-union, and civic band traditions, constructing an autonomous agrarian 'joint-stock democracy' outside Family Compact merchant monopolies.",
+      "themes": [
+        "culture",
+        "trade",
+        "agriculture",
+        "governance"
+      ],
+      "place_names": [
+        "Sharon Temple and Village of Hope",
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-011",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-UC-015",
+        "ENT-UC-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-021",
+        "SRC-UC-022",
+        "SRC-UC-032",
+        "SRC-UC-039"
+      ]
+    },
+    {
+      "id": "EVT-UC-038",
+      "title": "Construction and Dedication of the Sharon Temple in East Gwillimbury",
+      "era": "upper_canada",
+      "date_start": "1825",
+      "date_end": "1832",
+      "date_display": "1825-1832",
+      "date_precision": "year",
+      "sort_year": 1825.5,
+      "summary": "Using pegged mortise-and-tenon heavy pine timber framing (with cut nails securing exterior cladding and columns, while the strict no-nails craftsmanship tradition applied specifically to John Doan's central Ark), the Children of Peace constructed the three-tiered, square Sharon Temple modeled on Solomon's Temple and the New Jerusalem, featuring four equal cardinal doors, twelve outer pillars representing the Apostles, four inner pillars (Faith, Hope, Love, Charity), and the central Ark of the Covenant.",
+      "significance": "Created one of nineteenth-century North America's most extraordinary vernacular architectural monuments, embodying egalitarian theology, craftsmanship, and peaceful social reform.",
+      "themes": [
+        "culture",
+        "settlement"
+      ],
+      "place_names": [
+        "Sharon Temple and Village of Hope",
+        "East Gwillimbury Township"
+      ],
+      "place_ids": [
+        "PLC-ST-011",
+        "PLC-ST-024"
+      ],
+      "entity_ids": [
+        "ENT-UC-015",
+        "ENT-UC-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-021",
+        "SRC-UC-032",
+        "SRC-UC-039"
+      ]
+    },
+    {
+      "id": "EVT-UC-039",
+      "title": "Founding of First Baptist Church of Toronto by Underground Railroad Freedom Seekers",
+      "era": "upper_canada",
+      "date_start": "1826",
+      "date_end": null,
+      "date_display": "1826",
+      "date_precision": "year",
+      "sort_year": 1826.5,
+      "summary": "Elder Washington Christian and twelve formerly enslaved men and women who reached Upper Canada via the Underground Railroad organized Toronto's First Baptist Church, establishing the city's oldest Black religious and mutual-aid institution.",
+      "significance": "Anchored the civic, religious, and anti-slavery community life of York/Toronto's Black population centered around St. John's Ward and Victoria/Queen streets.",
+      "themes": [
+        "culture",
+        "demographics",
+        "urbanization"
+      ],
+      "place_names": [
+        "St. John's Ward, First Baptist Church, and Blackburn Homestead",
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-014",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-UC-021"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-007",
+        "SRC-UC-023",
+        "SRC-UC-033"
+      ]
+    },
+    {
+      "id": "EVT-UC-040",
+      "title": "Expansion of Yonge Street Stagecoach Lines, Vaughan Road, and Tavern Commerce",
+      "era": "upper_canada",
+      "date_start": "1828",
+      "date_end": "1835",
+      "date_display": "Late 1820s-Mid-1830s",
+      "date_precision": "decade",
+      "sort_year": 1830.5,
+      "summary": "Entrepreneur William Weller established regular bright-yellow Royal Mail stagecoach and winter sleigh lines running up Yonge Street from York to Holland Landing and along Kingston Road, while diagonal farm roads such as Vaughan Road connected western concessions to Toronto's St. Lawrence Market and taverns proliferated every few miles (including John Montgomery's Tavern at Eglinton).",
+      "significance": "Integrated the rural townships between Lake Ontario and Lake Simcoe into a cohesive pre-railway passenger, postal, and political communications corridor.",
+      "themes": [
+        "transportation",
+        "trade",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Yonge Street Military Road",
+        "Vaughan Road Corridor",
+        "Montgomery's Tavern",
+        "Holland Landing"
+      ],
+      "place_ids": [
+        "PLC-ST-003",
+        "PLC-ST-052",
+        "PLC-ST-013",
+        "PLC-ST-007"
+      ],
+      "entity_ids": [
+        "ENT-UC-031"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-007",
+        "SRC-UC-025",
+        "SRC-UC-030",
+        "SRC-UC-038"
+      ]
+    },
+    {
+      "id": "EVT-UC-041",
+      "title": "Official Survey of the Town Plot of Barrie at Kempenfelt Bay",
+      "era": "upper_canada",
+      "date_start": "1833",
+      "date_end": null,
+      "date_display": "1833",
+      "date_precision": "year",
+      "sort_year": 1833.4,
+      "summary": "Crown surveyors laid out the town plot of Barrie at the western head of Kempenfelt Bay where the Nine Mile Portage met Lake Simcoe, naming the new settlement for Rear-Admiral Sir Robert Barrie, naval commander at Kingston.",
+      "significance": "Transformed the former War of 1812 portage landing into the permanent commercial and administrative capital of Simcoe County.",
+      "themes": [
+        "urbanization",
+        "settlement",
+        "transportation"
+      ],
+      "place_names": [
+        "Kempenfelt Bay and Town of Barrie",
+        "Vespra Township",
+        "Nine Mile Portage"
+      ],
+      "place_ids": [
+        "PLC-ST-008",
+        "PLC-ST-039",
+        "PLC-ST-009"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-029",
+        "SRC-UC-040"
+      ]
+    },
+    {
+      "id": "EVT-UC-042",
+      "title": "Sir John Colborne Refuses Extradition of Thornton and Lucie Blackburn",
+      "era": "upper_canada",
+      "date_start": "1833-06",
+      "date_end": "1833-08",
+      "date_display": "June-August 1833",
+      "date_precision": "month",
+      "sort_year": 1833.55,
+      "summary": "After self-emancipated Kentucky freedom seekers Thornton and Lucie Blackburn escaped recapture during the June 1833 Detroit Blackburn Riots and crossed into Upper Canada, Lieutenant-Governor Sir John Colborne and his Executive Council rejected Michigan's extradition request, ruling that their offense would not warrant return to slavery under British law.",
+      "significance": "Established the foundational Upper Canadian legal precedent protecting fugitive freedom seekers from extradition, cementing Upper Canada and Toronto as the primary northern terminus of the Underground Railroad.",
+      "themes": [
+        "governance",
+        "culture",
+        "demographics"
+      ],
+      "place_names": [
+        "St. John's Ward, First Baptist Church, and Blackburn Homestead",
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-014",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-UC-019",
+        "ENT-UC-020"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-023",
+        "SRC-UC-039"
+      ]
+    },
+    {
+      "id": "EVT-UC-043",
+      "title": "Incorporation of the City of Toronto (4 Wm. IV, c. 23) and Platting of Brampton",
+      "era": "upper_canada",
+      "date_start": "1834-03-06",
+      "date_end": null,
+      "date_display": "March 6, 1834",
+      "date_precision": "exact_day",
+      "sort_year": 1834.18,
+      "summary": "The Parliament of Upper Canada incorporated the Town of York (~9,250 inhabitants) as the City of Toronto under 4 Wm. IV, c. 23, restoring the Indigenous-derived name and electing Reformer William Lyon Mackenzie as first mayor later that month; in the same year, pioneer John Elliott platted village lots and named Brampton in Chinguacousy Township.",
+      "significance": "Gave Upper Canada's metropolis self-governing municipal status independent of unelected Home District magistrates and signaled rapid urban maturation across the Lake Ontario hinterland.",
+      "themes": [
+        "governance",
+        "urbanization",
+        "settlement"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)",
+        "Brampton",
+        "Chinguacousy Township"
+      ],
+      "place_ids": [
+        "PLC-ST-001",
+        "PLC-ST-048",
+        "PLC-ST-032"
+      ],
+      "entity_ids": [
+        "ENT-UC-032",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-007",
+        "SRC-UC-009",
+        "SRC-UC-026",
+        "SRC-UC-038",
+        "SRC-UC-042"
+      ]
+    },
+    {
+      "id": "EVT-UC-044",
+      "title": "The Polarizing 1836 Upper Canada Election and Radicalization of Corridor Reformers",
+      "era": "upper_canada",
+      "date_start": "1836-06",
+      "date_end": "1836-07",
+      "date_display": "June-July 1836",
+      "date_precision": "month",
+      "sort_year": 1836.48,
+      "summary": "Following a constitutional deadlock over responsible government, Lieutenant-Governor Sir Francis Bond Head dissolved the Reform-controlled Assembly, campaigned personally with British loyalty appeals, and issued hasty land patents to Tory voters—defeating William Lyon Mackenzie, Samuel Lount, and dozens of Reformers amidst widespread Orange Order polling violence.",
+      "significance": "Convinced radical York, Simcoe, and Pickering farmers that constitutional reform was blocked by Family Compact manipulation, spurring secret political unions, pike forging at Holland Landing, and armed drilling at Lloydtown and Newmarket.",
+      "themes": [
+        "governance",
+        "war_conflict",
+        "agriculture"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)",
+        "Holland Landing",
+        "Lloydtown",
+        "Sharon Temple and Village of Hope",
+        "Brougham"
+      ],
+      "place_ids": [
+        "PLC-ST-001",
+        "PLC-ST-007",
+        "PLC-ST-050",
+        "PLC-ST-011",
+        "PLC-ST-051"
+      ],
+      "entity_ids": [
+        "ENT-UC-032",
+        "ENT-UC-033",
+        "ENT-UC-034",
+        "ENT-UC-035",
+        "ENT-UC-036",
+        "ENT-UC-029"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-008",
+        "SRC-UC-016",
+        "SRC-UC-022"
+      ]
+    },
+    {
+      "id": "EVT-UC-045",
+      "title": "Thornton Blackburn Launches 'The City,' Toronto's First Horse-Drawn Cab Service",
+      "era": "upper_canada",
+      "date_start": "1837",
+      "date_end": null,
+      "date_display": "1837",
+      "date_precision": "year",
+      "sort_year": 1837.3,
+      "summary": "Having settled permanently in Toronto by 1834, Thornton and Lucie Blackburn commissioned a bright red-and-yellow four-passenger one-horse enclosed box cab (hackney cab) named 'The City,' launching Toronto's first public taxi service and building substantial independent wealth used to acquire real estate and aid freedom seekers.",
+      "significance": "Demonstrated thriving Black entrepreneurship in early Toronto and initiated the city's public passenger cab industry; the Blackburns' red-and-yellow livery later echoed across Toronto transit heritage.",
+      "themes": [
+        "transportation",
+        "urbanization",
+        "culture",
+        "trade"
+      ],
+      "place_names": [
+        "St. John's Ward, First Baptist Church, and Blackburn Homestead",
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-014",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-UC-019",
+        "ENT-UC-020"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-023",
+        "SRC-UC-039"
+      ]
+    },
+    {
+      "id": "EVT-UC-046",
+      "title": "Upper Canada Rebellion and the Battle of Montgomery's Tavern",
+      "era": "upper_canada",
+      "date_start": "1837-12-04",
+      "date_end": "1837-12-07",
+      "date_display": "December 4-7, 1837",
+      "date_precision": "exact_day",
+      "sort_year": 1837.93,
+      "summary": "Hundreds of armed Reformers from Holland Landing, Lloydtown, Newmarket, Sharon, Vaughan, Markham, and Pickering assembled under William Lyon Mackenzie, Samuel Lount, Peter Matthews, David Gibson, and Col. Anthony Van Egmond at Montgomery's Tavern on Yonge Street. On December 4, loyalist Col. Robert Moodie and rebel commander Anthony Anderson (shot near Gallows Hill at Yonge and St. Clair/Davenport by captured Alderman John Powell) were killed in separate encounters; on December 5, after a truce envoy met at Gallows Hill, a rebel march down Yonge Street broke after a brief ambush by Sheriff Jarvis's picket near Maitland Street (just north of College/Carlton); and on December 7, ~1,000 loyalist militia with artillery under Allan MacNab and Bond Head routed the ~400 remaining rebels in roughly thirty minutes and burned Montgomery's Tavern and David Gibson's house.",
+      "significance": "Culminated decades of rural agrarian frustration with the Family Compact and Clergy Reserves; though militarily crushed in four days, the rising forced imperial intervention and ultimately set Canada on the path to responsible government.",
+      "themes": [
+        "war_conflict",
+        "governance",
+        "transportation"
+      ],
+      "place_names": [
+        "Montgomery's Tavern",
+        "Yonge Street Military Road",
+        "Town of York (City of Toronto)",
+        "Aurora (Machell's Corners)",
+        "Lloydtown",
+        "Holland Landing"
+      ],
+      "place_ids": [
+        "PLC-ST-013",
+        "PLC-ST-003",
+        "PLC-ST-001",
+        "PLC-ST-044",
+        "PLC-ST-050",
+        "PLC-ST-007"
+      ],
+      "entity_ids": [
+        "ENT-UC-032",
+        "ENT-UC-033",
+        "ENT-UC-034",
+        "ENT-UC-035",
+        "ENT-UC-036",
+        "ENT-UC-037",
+        "ENT-UC-038"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-008",
+        "SRC-UC-016",
+        "SRC-UC-022",
+        "SRC-UC-033",
+        "SRC-UC-038"
+      ]
+    },
+    {
+      "id": "EVT-UC-047",
+      "title": "Execution of Samuel Lount and Peter Matthews and Penal Transportation to Van Diemen's Land",
+      "era": "upper_canada",
+      "date_start": "1838-04-12",
+      "date_end": "1839-09",
+      "date_display": "April 12, 1838 (transportations 1838-1839)",
+      "date_precision": "exact_day",
+      "sort_year": 1838.28,
+      "summary": "Rejecting massive clemency petitions bearing thousands of signatures (historically reported up to ~30,000) and Elizabeth Lount's personal plea, new Lieutenant-Governor Sir George Arthur ordered Samuel Lount and Peter Matthews publicly hanged at the Toronto jail on April 12, 1838. Across 1838-1839, hundreds of suspected rebels were jailed (where Col. Anthony Van Egmond died in January 1838), and 92 English-speaking Upper Canada insurrection and Patriot War convicts were transported to the penal colony of Van Diemen's Land (Tasmania), mostly aboard HMS Buffalo.",
+      "significance": "Deepened political alienation across York, Simcoe, and Pickering townships while elevating Lount and Matthews into enduring symbols of the struggle for self-government.",
+      "themes": [
+        "governance",
+        "war_conflict",
+        "culture"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)",
+        "Holland Landing",
+        "Pickering Township"
+      ],
+      "place_ids": [
+        "PLC-ST-001",
+        "PLC-ST-007",
+        "PLC-ST-029"
+      ],
+      "entity_ids": [
+        "ENT-UC-034",
+        "ENT-UC-035",
+        "ENT-UC-038"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-008",
+        "SRC-UC-016",
+        "SRC-UC-038",
+        "SRC-UC-039"
+      ]
+    },
+    {
+      "id": "EVT-UC-048",
+      "title": "Lord Durham's Report (1839) and the Act of Union Creating the Province of Canada (1840-1841)",
+      "era": "upper_canada",
+      "date_start": "1839-01-31",
+      "date_end": "1841-02-10",
+      "date_display": "January 31, 1839-February 10, 1841",
+      "date_precision": "exact_day",
+      "sort_year": 1840.56,
+      "summary": "Following his 1838 inquiry, Lord Durham submitted his Report on the Affairs of British North America (January 31, 1839) condemning Family Compact oligarchy and recommending responsible government and legislative union. Parliament passed the Act of Union (3 & 4 Vict., c. 35) on July 23, 1840, merging Upper and Lower Canada into the Province of Canada (Canada West and Canada East) effective February 10, 1841.",
+      "significance": "Formally ended the separate colony of Upper Canada, shifted the provincial capital temporarily away from Toronto to Kingston, and opened the constitutional pathway that Robert Baldwin and Louis-Hippolyte LaFontaine used to win responsible government in 1848.",
+      "themes": [
+        "governance"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)",
+        "Home District"
+      ],
+      "place_ids": [
+        "PLC-ST-001",
+        "PLC-ST-016"
+      ],
+      "entity_ids": [
+        "ENT-UC-029",
+        "ENT-UC-040"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-010",
+        "SRC-UC-011",
+        "SRC-UC-016"
+      ]
+    },
+    {
+      "id": "EVT-UC-049",
+      "title": "Proclamation of the Separate Simcoe District with Barrie as District Town",
+      "era": "upper_canada",
+      "date_start": "1843-01-11",
+      "date_end": "1843-02-14",
+      "date_display": "January 11, 1843",
+      "date_precision": "exact_day",
+      "sort_year": 1843.03,
+      "summary": "After local taxpayers erected a courthouse and jail at Barrie, Governor-General Sir Charles Bagot proclaimed Simcoe County separated from the sprawling Home District as the independent Simcoe District on January 11, 1843, with its inaugural council convening on February 14, 1843.",
+      "significance": "Ended half a century of northern Simcoe settlers traveling south to York/Toronto for district courts and administration, cementing Barrie as the civic capital of the Lake Simcoe basin.",
+      "themes": [
+        "governance",
+        "urbanization"
+      ],
+      "place_names": [
+        "Kempenfelt Bay and Town of Barrie",
+        "Home District",
+        "West Gwillimbury Township",
+        "Innisfil Township"
+      ],
+      "place_ids": [
+        "PLC-ST-008",
+        "PLC-ST-016",
+        "PLC-ST-026",
+        "PLC-ST-035"
+      ],
+      "entity_ids": [
+        "ENT-UC-042"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-029",
+        "SRC-UC-036",
+        "SRC-UC-040"
+      ]
+    },
+    {
+      "id": "EVT-UC-050",
+      "title": "Irish Famine Typhus Epidemic, Toronto Waterfront Fever Sheds, and Death of Bishop Michael Power",
+      "era": "upper_canada",
+      "date_start": "1847-05",
+      "date_end": "1847-10-01",
+      "date_display": "May-October 1847",
+      "date_precision": "month",
+      "sort_year": 1847.55,
+      "summary": "During 'Black '47,' approximately 38,560 destitute Irish Famine migrants disembarked at Toronto Harbour—nearly double the city's ~20,000 resident population—bringing epidemic ship-fever (typhus). The Board of Health erected emergency timber fever sheds at King and John Streets beside Toronto General Hospital; 1,186 migrants died in Toronto alongside caregivers including Roman Catholic Bishop Michael Power, who died of typhus on October 1, 1847.",
+      "significance": "Reshaped Toronto's demographic, religious, and public-health landscape, leaving a substantial Irish Catholic and Protestant working-class population across Toronto and rural corridor townships from Peel to Simcoe.",
+      "themes": [
+        "demographics",
+        "urbanization",
+        "culture",
+        "governance"
+      ],
+      "place_names": [
+        "Toronto Waterfront Fever Sheds and Hospital Grounds (1847)",
+        "Town of York (City of Toronto)",
+        "St. John's Ward, First Baptist Church, and Blackburn Homestead"
+      ],
+      "place_ids": [
+        "PLC-ST-015",
+        "PLC-ST-001",
+        "PLC-ST-014"
+      ],
+      "entity_ids": [
+        "ENT-UC-039",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-026",
+        "SRC-UC-027",
+        "SRC-UC-038"
+      ]
+    },
+    {
+      "id": "EVT-UC-051",
+      "title": "Passage of the Baldwin Act (Municipal Corporations Act of 1849) Abolishing the Home District",
+      "era": "upper_canada",
+      "date_start": "1849-05-30",
+      "date_end": "1850-01-01",
+      "date_display": "May 30, 1849 (effective January 1, 1850)",
+      "date_precision": "exact_day",
+      "sort_year": 1849.41,
+      "summary": "Robert Baldwin's Municipal Corporations Act (12 Vict., c. 81) received royal assent on May 30, 1849 and took effect January 1, 1850, abolishing the colonial District system—including the 57-year-old Home District—and establishing uniform elected municipal councils for counties, townships, incorporated villages, towns, and cities across Canada West.",
+      "significance": "Closed the formative Upper Canada administrative era and laid the modern constitutional framework for York, Peel, Ontario (Durham), and Simcoe county and township self-government.",
+      "themes": [
+        "governance",
+        "urbanization"
+      ],
+      "place_names": [
+        "Home District",
+        "Town of York (City of Toronto)",
+        "Kempenfelt Bay and Town of Barrie"
+      ],
+      "place_ids": [
+        "PLC-ST-016",
+        "PLC-ST-001",
+        "PLC-ST-008"
+      ],
+      "entity_ids": [
+        "ENT-UC-040",
+        "ENT-UC-041",
+        "ENT-UC-042"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-012",
+        "SRC-UC-036",
+        "SRC-UC-038"
+      ]
+    },
+    {
+      "id": "EVT-UC-052",
+      "title": "Construction of the Oro African Methodist Episcopal Church Along Wilberforce Street",
+      "era": "upper_canada",
+      "date_start": "1849",
+      "date_end": null,
+      "date_display": "1849",
+      "date_precision": "year",
+      "sort_year": 1849.7,
+      "summary": "Free Black pioneer families and descendants of War of 1812 Coloured Corps veterans raised a hand-hewn dovetailed log African Methodist Episcopal Church along Wilberforce Street in Oro Township, establishing a durable spiritual and civic anchor north of Lake Simcoe.",
+      "significance": "Survives today as a National Historic Site and the last standing architectural witness to Upper Canada's earliest government-sponsored free Black settlement.",
+      "themes": [
+        "culture",
+        "settlement",
+        "demographics"
+      ],
+      "place_names": [
+        "Oro African Methodist Episcopal Church and Wilberforce Street",
+        "Oro Township"
+      ],
+      "place_ids": [
+        "PLC-ST-012",
+        "PLC-ST-038"
+      ],
+      "entity_ids": [
+        "ENT-UC-017",
+        "ENT-UC-018"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-UC-028",
+        "SRC-UC-033"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "schema_version": "1.0",
+  "shard": "01_indigenous_contact",
+  "records": [
+    {
+      "id": "ENT-IC-001",
+      "name": "Huron-Wendat Nation (Wendat Confederacy / Nation huronne-wendat)",
+      "entity_type": "indigenous_nation",
+      "lifespan_or_active": "Pre-contact to present",
+      "role": "Iroquoian confederacy of Wendake and ancestral stewards of the Lake Ontario-Lake Simcoe corridor",
+      "biography_or_summary": "A confederacy of four (later five) Iroquoian nations—Attignawantan (Bear), Attigneenongnahac (Cord), Arendarhonon (Rock), Tahontaenrat (Deer), and Ataronchronon—whose ancestral villages spanned the Humber, Don, and Rouge valleys before coalescing in Wendake (between Lake Simcoe and Georgian Bay) by the early seventeenth century. Devastated by 1634-1640 European epidemics and dispersed by Haudenosaunee campaigns in 1648-1650, surviving lineages reconstituted at Wendake (Lorette) near Quebec, where they concluded the September 5, 1760 Murray Treaty (affirmed in R. v. Sioui, 1990), and in Wyandot communities in the United States and southwestern Ontario.",
+      "corridor_connection": "Ancestral village network throughout York Region, Toronto, and Simcoe County; active heritage stewardship in Ontario including the 2013 Thonnakona ossuary repatriation (1,760 ancestors) and membership on the Rouge National Urban Park First Nations Advisory Circle.",
+      "source_ids": ["SRC-CT-004", "SRC-CT-005", "SRC-CT-028", "SRC-CT-036", "SRC-CT-038"]
+    },
+    {
+      "id": "ENT-IC-002",
+      "name": "Haudenosaunee Confederacy (Five / Six Nations)",
+      "entity_type": "indigenous_nation",
+      "lifespan_or_active": "Pre-contact to present",
+      "role": "Iroquoian confederacy governing south of Lake Ontario and north-shore villages (c. 1665-1687)",
+      "biography_or_summary": "Confederacy of the Mohawk, Oneida, Onondaga, Cayuga, and Seneca (joined by the Tuscarora in 1722) united under the Great Law of Peace (Kayanerenkowa). Following the 1648-1651 dispersals of the Wendat, Petun, and Neutral nations, Haudenosaunee nations expanded across southern Ontario, establishing north-shore Lake Ontario villages before concluding the 1701 Nanfan Treaty and Great Peace of Montreal and reaffirming the Dish With One Spoon covenant with the Anishinaabeg.",
+      "corridor_connection": "Controlled the Lake Ontario-Lake Simcoe fur-trade portages from c. 1665 to 1687; Six Nations of the Grand River later offered refuge and land to the Mississaugas of the Credit in 1847 and sits on the Rouge National Urban Park First Nations Advisory Circle.",
+      "source_ids": ["SRC-CT-009", "SRC-CT-011", "SRC-CT-012", "SRC-CT-036"]
+    },
+    {
+      "id": "ENT-IC-003",
+      "name": "Seneca Nation (Onondowa'ga:' — North-Shore Lake Ontario Villages)",
+      "entity_type": "indigenous_nation",
+      "lifespan_or_active": "c. 1665-1687 in Toronto corridor; pre-contact to present overall",
+      "role": "Keepers of the Western Door of the Haudenosaunee Confederacy and founders of Teiaiagon and Ganatsekwyagon",
+      "biography_or_summary": "The westernmost nation of the Haudenosaunee Confederacy, whose north-shore colonists (Iroquois du Nord) established the fortified villages of Teiaiagon on the Humber River, Ganatsekwyagon on the Rouge River, and Quinaouatoua near Burlington Bay around 1665 to control access to beaver hunting grounds and Lake Simcoe portages. Evacuated the north shore after Marquis de Denonville's July 1687 invasion of the Seneca homeland south of Lake Ontario.",
+      "corridor_connection": "Built and governed Teiaiagon (Baby Point) and Ganatsekwyagon (Bead Hill National Historic Site), directly anchoring seventeenth-century trade and diplomacy on the Humber and Rouge rivers.",
+      "source_ids": ["SRC-CT-006", "SRC-CT-009", "SRC-CT-010", "SRC-CT-036"]
+    },
+    {
+      "id": "ENT-IC-004",
+      "name": "Cayuga Nation (Gayogohono — North-Shore Lake Ontario Villages)",
+      "entity_type": "indigenous_nation",
+      "lifespan_or_active": "c. 1665-1687 on eastern north shore; pre-contact to present overall",
+      "role": "Haudenosaunee nation anchoring eastern north-shore villages at Ganaraske, Kente, and Kentsio",
+      "biography_or_summary": "Member nation of the Haudenosaunee Confederacy that established the eastern Iroquois du Nord villages of Kente (Bay of Quinte), Ganaraske (Port Hope), and Kentsio (Rice Lake) alongside Seneca settlements further west, hosting the Sulpician mission at Kente from 1668 to 1680.",
+      "corridor_connection": "Formed the eastern flank of the north-shore Haudenosaunee trade network linking Kente and Ganaraske directly to Ganatsekwyagon and Teiaiagon.",
+      "source_ids": ["SRC-CT-006", "SRC-CT-007", "SRC-CT-009"]
+    },
+    {
+      "id": "ENT-IC-005",
+      "name": "Council of the Three Fires (Anishinaabe Confederacy)",
+      "entity_type": "indigenous_nation",
+      "lifespan_or_active": "Pre-contact to present",
+      "role": "Long-standing alliance of the Ojibwe (Chippewa/Mississauga), Odawa, and Potawatomi nations",
+      "biography_or_summary": "Algonquian-speaking confederacy comprising the Ojibwe (Keepers of the Faith), Odawa (Keepers of Trade), and Potawatomi (Keepers of the Fire). Following the late seventeenth-century southward return and conflicts with the Haudenosaunee, Anishinaabe communities—specifically the Michi Saagiig (Mississaugas) and Lake Simcoe/Huron Chippewas—established enduring sovereignty across the Lake Ontario-Lake Simcoe corridor.",
+      "corridor_connection": "Provided the diplomatic, clan, and alliance framework uniting Lake Simcoe Chippewas and north-shore Lake Ontario Mississaugas in war, peacemaking (1701), and Crown treaty councils (1764-1923).",
+      "source_ids": ["SRC-CT-012", "SRC-CT-013", "SRC-CT-014"]
+    },
+    {
+      "id": "ENT-IC-006",
+      "name": "Mississaugas of the Credit First Nation (Michi Saagiig Anishinaabeg)",
+      "entity_type": "indigenous_nation",
+      "lifespan_or_active": "c. 1690s to present in Lake Ontario corridor",
+      "role": "Treaty holders of the Toronto Purchase (Treaty 13), Head of the Lake (Treaty 14), Ajetance (Treaty 19), and Rouge Tract",
+      "biography_or_summary": "Anishinaabe (Ojibwe) First Nation whose name derives from Michi Saagiig ('People of the Big River Mouths'). Settled along the Credit, Humber, Don, Rouge, and Twelve/Sixteen Mile creeks by c. 1700, they negotiated the 1787/1805 Toronto Purchase, Treaties 13A, 14, 19, 22, and 23, relocated from the Credit Mission to New Credit (adjacent to Six Nations) in 1847, and reverted officially to Mississaugas of the Credit First Nation in 2019. Secured the $145 million Toronto Purchase settlement (2010), the $183.4 million Rouge River Valley Tract settlement (2025-2026), a $30 million advance on Treaties 22 & 23 (2025), and filed an Aboriginal Title Claim to Water (2016).",
+      "corridor_connection": "Primary Indigenous treaty nation for Toronto, Mississauga, Brampton, Oakville, Burlington, Vaughan, Markham, and southern York/Peel/Halton regions.",
+      "source_ids": ["SRC-CT-015", "SRC-CT-022", "SRC-CT-023", "SRC-CT-029", "SRC-CT-030"]
+    },
+    {
+      "id": "ENT-IC-007",
+      "name": "Chippewas of Georgina Island First Nation",
+      "entity_type": "indigenous_nation",
+      "lifespan_or_active": "c. 1700 to present in Lake Simcoe basin",
+      "role": "Anishinaabe First Nation of southern Lake Simcoe and member of the Chippewa Tri-Council and Williams Treaties First Nations",
+      "biography_or_summary": "Lake Simcoe Anishinaabe First Nation tracing its nineteenth-century consolidation to Chief Joseph Snake (Kinosew), whose band participated in the 1830-1836 Coldwater-Narrows reserve before establishing on Snake, Fox, and Georgina Islands (centering on Georgina Island by 1860). Co-signatory to Treaties 16, 18, the 1856 island surrender, the 1923 Williams Treaties, the 2012 $307 million Coldwater-Narrows settlement, and the 2018 $1.11 billion Williams Treaties settlement.",
+      "corridor_connection": "Directly located within the GENGTA corridor on Georgina, Snake, and Fox Islands in southern Lake Simcoe; treaty holder for northern York Region and southern Simcoe watersheds.",
+      "source_ids": ["SRC-CT-026", "SRC-CT-027", "SRC-CT-034", "SRC-CT-040"]
+    },
+    {
+      "id": "ENT-IC-008",
+      "name": "Chippewas of Rama First Nation (Mnjikaning)",
+      "entity_type": "indigenous_nation",
+      "lifespan_or_active": "c. 1700 to present in Lake Simcoe-Couchiching basin",
+      "role": "Anishinaabe First Nation at Lake Couchiching, stewards of the Mnjikaning Fish Weirs, member of the Chippewa Tri-Council and Williams Treaties",
+      "biography_or_summary": "Anishinaabe First Nation led in the early nineteenth century by Head Chief William Yellowhead (Musquakie) of the Deer Clan. After the coercive 1836 Coldwater-Narrows surrender, the community purchased land in Rama Township in 1838 using annuity funds. Signatory to Treaties 5, 16, 18, the 1856 island surrender, and the 1923 Williams Treaties; co-claimant in the 2012 Coldwater-Narrows ($307M) and 2018 Williams Treaties ($1.11B) settlements, and host of the November 17, 2018 formal Crown apologies.",
+      "corridor_connection": "Anchors the northern terminus of the GENGTA corridor at Lake Simcoe and Lake Couchiching and stewards the Mnjikaning Fish Weirs National Historic Site.",
+      "source_ids": ["SRC-CT-016", "SRC-CT-026", "SRC-CT-027", "SRC-CT-035", "SRC-CT-037"]
+    },
+    {
+      "id": "ENT-IC-009",
+      "name": "Beausoleil First Nation (Chimnissing / G'chi Mnissing)",
+      "entity_type": "indigenous_nation",
+      "lifespan_or_active": "c. 1700 to present in Lake Simcoe-Georgian Bay region",
+      "role": "Anishinaabe First Nation of Christian, Hope, and Beckwith Islands; member of Chippewa Tri-Council and Williams Treaties",
+      "biography_or_summary": "Anishinaabe First Nation descended from Chief John Aisance's Otter Clan band of the Chippewas of Lakes Huron and Simcoe. After participating in the 1830-1836 Coldwater-Narrows reserve, the community settled on Beausoleil Island in 1842 before relocating permanently in 1856 to Christian Island (G'chi Mnissing) following the June 5, 1856 island surrender. Co-signatory to the 1923 Williams Treaties and the 2012 ($307M) and 2018 ($1.11B) settlements.",
+      "corridor_connection": "Historic co-holder of Treaties 5, 16, and 18 spanning Lake Simcoe to Georgian Bay, Coldwater-Narrows reserve co-claimant, and member of the Rouge National Urban Park First Nations Advisory Circle.",
+      "source_ids": ["SRC-CT-026", "SRC-CT-027", "SRC-CT-035", "SRC-CT-040"]
+    },
+    {
+      "id": "ENT-IC-010",
+      "name": "Alderville First Nation",
+      "entity_type": "indigenous_nation",
+      "lifespan_or_active": "1826 to present (ancestral Michi Saagiig presence c. 1700)",
+      "role": "Michi Saagiig (Mississauga) First Nation, lead plaintiff in the Alderville Williams Treaties litigation",
+      "biography_or_summary": "Michi Saagiig First Nation whose ancestors inhabited the Bay of Quinte and northern Lake Ontario shore before consolidating at Grape Island (1826) and relocating to Alnwick Township south of Rice Lake in 1836-1837. Signatory to Treaty 20 (1818) and the 1923 Williams Treaties; served as lead plaintiff in Alderville Indian Band v. Canada (filed 1992), culminating in the 2018 $1.11 billion Williams Treaties Settlement Agreement.",
+      "corridor_connection": "Eastern treaty nation with overlapping Gunshot Treaty / Williams Treaties harvesting and consultation rights across eastern GTA and Durham Region; member of the Rouge National Urban Park First Nations Advisory Circle.",
+      "source_ids": ["SRC-CT-024", "SRC-CT-026", "SRC-CT-036", "SRC-CT-041"]
+    },
+    {
+      "id": "ENT-IC-011",
+      "name": "Curve Lake First Nation (Wshkiigmong)",
+      "entity_type": "indigenous_nation",
+      "lifespan_or_active": "1829 to present (ancestral Michi Saagiig presence c. 1700)",
+      "role": "Michi Saagiig (Mississauga) First Nation of the Kawarthas and signatory to the Williams Treaties",
+      "biography_or_summary": "Michi Saagiig First Nation established at Mud Lake (Curve Lake) between Buckhorn and Chemong lakes in 1829 on lands granted through the New England Company following the 1818 Treaty 20 Rice Lake Purchase. Signed the Mississauga Williams Treaty on November 15, 1923 and achieved harvesting rights recognition and compensation under the 2018 $1.11 billion settlement.",
+      "corridor_connection": "Holds recognized Williams Treaties harvesting and consultation rights extending into Durham Region, York Region, and Rouge National Urban Park.",
+      "source_ids": ["SRC-CT-024", "SRC-CT-026", "SRC-CT-036", "SRC-CT-041"]
+    },
+    {
+      "id": "ENT-IC-012",
+      "name": "Hiawatha First Nation",
+      "entity_type": "indigenous_nation",
+      "lifespan_or_active": "1828 to present (ancestral Michi Saagiig presence c. 1700)",
+      "role": "Michi Saagiig (Mississauga) First Nation of Rice Lake and community of R. v. Howard (1994)",
+      "biography_or_summary": "Michi Saagiig First Nation established on the north shore of Rice Lake in 1828 following Treaty 20 (1818). Signatory to the 1923 Williams Treaties; member George Henry Howard was the appellant in R. v. Howard ([1994] 2 S.C.R. 299), whose adverse Supreme Court ruling galvanized the seven-nation Alderville litigation and the 2018 settlement restoring recognized treaty harvesting rights.",
+      "corridor_connection": "Holds Williams Treaties consultation and harvesting rights in the eastern corridor and participates on the Rouge National Urban Park First Nations Advisory Circle.",
+      "source_ids": ["SRC-CT-024", "SRC-CT-025", "SRC-CT-026", "SRC-CT-036", "SRC-CT-041"]
+    },
+    {
+      "id": "ENT-IC-013",
+      "name": "Mississaugas of Scugog Island First Nation",
+      "entity_type": "indigenous_nation",
+      "lifespan_or_active": "1843 to present (ancestral Michi Saagiig presence c. 1700)",
+      "role": "Michi Saagiig (Mississauga) First Nation on Lake Scugog and signatory to the 1923 Williams Treaties",
+      "biography_or_summary": "Michi Saagiig First Nation whose ancestors relocated from Balsam Lake in 1843-1844 to 800 acres purchased on Scugog Island in Durham Region. Signed the Mississauga Williams Treaty on November 21, 1923 and secured financial compensation, land-addition entitlements, and harvesting rights recognition in the 2018 settlement.",
+      "corridor_connection": "Situated directly on the eastern edge of the GENGTA corridor in Durham Region; active in Oak Ridges Moraine, Durham, and Rouge National Urban Park co-management.",
+      "source_ids": ["SRC-CT-026", "SRC-CT-031", "SRC-CT-036", "SRC-CT-041"]
+    },
+    {
+      "id": "ENT-IC-014",
+      "name": "Chippewas of Nawash Unceded First Nation (Neyaashiinigmiing)",
+      "entity_type": "indigenous_nation",
+      "lifespan_or_active": "c. 1700 to present",
+      "role": "Saugeen Ojibway Nation community and co-claimant in the 2012 Coldwater-Narrows settlement",
+      "biography_or_summary": "Anishinaabe First Nation on the Saugeen (Bruce) Peninsula (Cape Croker) sharing deep historical kinship and land ties with the Chippewas of Lakes Huron and Simcoe, including shared historical interests in the 1830-1836 Coldwater-Narrows Reserve.",
+      "corridor_connection": "Co-signatory alongside Rama, Georgina Island, and Beausoleil in the 2012 $307 million Coldwater-Narrows specific claim settlement covering the northern Lake Simcoe-Matchedash corridor.",
+      "source_ids": ["SRC-CT-027", "SRC-CT-031"]
+    },
+    {
+      "id": "ENT-IC-015",
+      "name": "Etienne Brule",
+      "entity_type": "person",
+      "lifespan_or_active": "c. 1592-c. June 1633",
+      "role": "French interpreter (truchement), courier de bois, and first documented European to traverse the Toronto Carrying-Place",
+      "biography_or_summary": "Arriving in New France with Samuel de Champlain and sent to live among Algonquin and Wendat hosts from 1610 to learn Indigenous languages and trade routes, Brule accompanied Champlain to Cahiague in August 1615. Dispatched with twelve Wendat guides in September 1615 to enlist Susquehannock (Carantouan) allies, he descended Lake Simcoe and the Humber River Carrying-Place to Lake Ontario. Later fell out with Champlain during the 1629 Kirke capture of Quebec and was killed at Toanche in Wendake around June 1633.",
+      "corridor_connection": "First recorded European traveler to cross the Lake Simcoe-Humber River Toronto Carrying-Place corridor to Lake Ontario (September 1615).",
+      "source_ids": ["SRC-CT-001", "SRC-CT-006", "SRC-CT-032", "SRC-CT-042"]
+    },
+    {
+      "id": "ENT-IC-016",
+      "name": "Samuel de Champlain",
+      "entity_type": "person",
+      "lifespan_or_active": "c. 1567-1635",
+      "role": "Founder of Quebec, explorer, cartographer, and architect of the French-Wendat alliance",
+      "biography_or_summary": "French navigator and geographer who founded Quebec in 1608 and forged the pivotal trade and military alliance with the Huron-Wendat and Algonquin nations. Reached Wendake via the Ottawa-French River route on August 1, 1615, arrived at Cahiague on August 17, 1615, and departed on September 1, 1615 across Lac Ouentaronk (Lake Simcoe) and the Trent-Severn route to raid an Onondaga fort before wintering in Wendake (1615-1616).",
+      "corridor_connection": "Produced the earliest European written accounts and cartography of Lake Simcoe (Lac Ouentaronk), the Mnjikaning Fish Weirs, and Cahiague, and directed Brule's 1615 Carrying-Place mission.",
+      "source_ids": ["SRC-CT-001", "SRC-CT-004", "SRC-CT-005", "SRC-CT-032"]
+    },
+    {
+      "id": "ENT-IC-017",
+      "name": "Jean de Brebeuf",
+      "entity_type": "person",
+      "lifespan_or_active": "1593-1649",
+      "role": "Jesuit missionary, linguist, and founder of the Jesuit Wendake mission",
+      "biography_or_summary": "French Jesuit priest who first arrived in Wendake in 1626, returned in 1634 to direct the mission, authored extensive Wendat linguistic works and primary dispatches in the Jesuit Relations, and oversaw the 1639 founding of Sainte-Marie among the Hurons. Captured by Haudenosaunee warriors at Saint-Louis on March 16, 1649 and killed at Taenhatentaron (Saint-Ignace II) alongside Gabriel Lalemant.",
+      "corridor_connection": "Authored foundational primary ethnographic and demographic observations of Wendake (1634-1649), including the 1634-1640 epidemics and Feast of the Dead ossuary rites.",
+      "source_ids": ["SRC-CT-002", "SRC-CT-004", "SRC-CT-032"]
+    },
+    {
+      "id": "ENT-IC-018",
+      "name": "Gabriel Sagard",
+      "entity_type": "person",
+      "lifespan_or_active": "Active 1614-1636",
+      "role": "Recollet lay brother, ethnographer, and author of Le Grand Voyage du pays des Hurons (1632)",
+      "biography_or_summary": "French Recollet friar who lived in Wendake from 1623 to 1624 alongside Fathers Joseph Le Caron and Nicolas Viel. Published Le Grand Voyage du pays des Hurons (1632) and a Wendat dictionary, providing an irreplaceable pre-epidemic eyewitness record of Wendat villages, agriculture, trade, and governance.",
+      "corridor_connection": "Recorded pre-epidemic Wendat lifeways and regional trade networks operating between Wendake and the Lake Ontario shoreline.",
+      "source_ids": ["SRC-CT-003", "SRC-CT-004", "SRC-CT-032"]
+    },
+    {
+      "id": "ENT-IC-019",
+      "name": "Abbe Francois de Salignac de la Mothe-Fenelon",
+      "entity_type": "person",
+      "lifespan_or_active": "1641-1679",
+      "role": "Sulpician missionary at Kente and Ganatsekwyagon",
+      "biography_or_summary": "French Sulpician priest (elder half-brother of the famous Archbishop of Cambrai) who co-founded the Sulpician mission at the Cayuga village of Kente on the Bay of Quinte in 1668 with Claude Trouve. Spent the winter of 1669-1670 ministering at the Seneca village of Ganatsekwyagon on the Rouge River, leaving the earliest European eyewitness presence on the Rouge.",
+      "corridor_connection": "First documented European resident on the Rouge River (Ganatsekwyagon, winter 1669-1670), confirming the active Haudenosaunee north-shore village network.",
+      "source_ids": ["SRC-CT-006", "SRC-CT-007", "SRC-CT-032"]
+    },
+    {
+      "id": "ENT-IC-020",
+      "name": "Louis Jolliet",
+      "entity_type": "person",
+      "lifespan_or_active": "1645-1700",
+      "role": "Canadian-born explorer, hydrographer, and cartographer of the Great Lakes and Mississippi",
+      "biography_or_summary": "Explorer and cartographer who, while returning eastward from Lake Superior in September 1669 via Lake Erie and the Grand River portage, met La Salle, Dollier de Casson, and Galinee at the Seneca village of Quinaouatoua on September 24, 1669, sharing maps of the Upper Great Lakes routes before later co-leading the 1673 Mississippi expedition with Jacques Marquette.",
+      "corridor_connection": "Mapped the north-shore Lake Ontario waterways and villages during his 1669 return journey and influenced French cartography of the Toronto portage.",
+      "source_ids": ["SRC-CT-006", "SRC-CT-007", "SRC-CT-032", "SRC-CT-042"]
+    },
+    {
+      "id": "ENT-IC-021",
+      "name": "Rene-Robert Cavelier, Sieur de La Salle",
+      "entity_type": "person",
+      "lifespan_or_active": "1643-1687",
+      "role": "French explorer, fur-trade monopolist, and commander of Fort Frontenac",
+      "biography_or_summary": "French nobleman and explorer who established Fort Frontenac (1673), explored the Great Lakes and Illinois Country, and claimed the Mississippi basin for France (1682). Met Jolliet at Quinaouatoua in September 1669 and personally traversed the Humber-Holland Toronto Carrying-Place via Teiaiagon in May 1680 and August 1681 as his preferred shortcut between Lake Ontario and Georgian Bay.",
+      "corridor_connection": "Repeatedly utilized Teiaiagon and the Toronto Carrying-Place (1680-1681), embedding the corridor in French imperial cartography and logistics.",
+      "source_ids": ["SRC-CT-006", "SRC-CT-007", "SRC-CT-008", "SRC-CT-032", "SRC-CT-042"]
+    },
+    {
+      "id": "ENT-IC-022",
+      "name": "Jacques-Rene de Brisay, Marquis de Denonville",
+      "entity_type": "person",
+      "lifespan_or_active": "1637-1710",
+      "role": "Governor General of New France (1685-1689)",
+      "biography_or_summary": "French military officer and Governor General of New France who sought to break Haudenosaunee control over the Great Lakes fur trade. In July 1687, Denonville led a force of French regulars, Canadian militia, and Indigenous allies across Lake Ontario to invade and burn major Seneca villages south of the lake, triggering the strategic withdrawal of the north-shore villages including Teiaiagon and Ganatsekwyagon.",
+      "corridor_connection": "His 1687 campaign ended the two-decade Haudenosaunee north-shore village era along the Humber and Rouge rivers, opening the geopolitical transition to Anishinaabe territorial consolidation.",
+      "source_ids": ["SRC-CT-006", "SRC-CT-009", "SRC-CT-011", "SRC-CT-032"]
+    },
+    {
+      "id": "ENT-IC-023",
+      "name": "Philippe Dagneau Douville de La Saussaye",
+      "entity_type": "person",
+      "lifespan_or_active": "1688-1740s",
+      "role": "French colonial trader and builder of the 1720 Magasin Royal at Toronto",
+      "biography_or_summary": "Member of the prominent Dagneau Douville trading family of New France who, under commission from Governor Philippe de Rigaud de Vaudreuil, erected the first European structure in the Toronto area—the Magasin Royal (Fort Douville)—near Baby Point on the Humber River in 1720 to intercept Mississauga fur trade before it reached Albany.",
+      "corridor_connection": "Constructed and operated the 1720 Magasin Royal on the lower Humber River, initiating direct French royal commercial presence at Toronto.",
+      "source_ids": ["SRC-CT-006", "SRC-CT-032"]
+    },
+    {
+      "id": "ENT-IC-024",
+      "name": "Alexandre Dagneau Douville",
+      "entity_type": "person",
+      "lifespan_or_active": "1698-1774",
+      "role": "French colonial officer (Troupes de la Marine), interpreter, and final commander of Fort Rouille (1759)",
+      "biography_or_summary": "Brother of Philippe Dagneau Douville and veteran Great Lakes military officer, trader, and Indigenous diplomat in the Pays d'en Haut. Stationed across Lake Ontario and Fort Presqu'ile, Captain Alexandre Dagneau Douville commanded Fort Rouille during the final year of the French regime and carried out orders in July 1759 to burn and evacuate the post following the fall of Fort Niagara.",
+      "corridor_connection": "Directed the July 1759 destruction and evacuation of Fort Rouille on the Toronto shoreline, closing the French Regime in the GENGTA corridor.",
+      "source_ids": ["SRC-CT-006", "SRC-CT-032"]
+    },
+    {
+      "id": "ENT-IC-025",
+      "name": "Chevalier Pierre Robineau de Portneuf",
+      "entity_type": "person",
+      "lifespan_or_active": "1708-1761",
+      "role": "French colonial officer and builder of Fort Toronto (1750) and Fort Rouille (1750-1751)",
+      "biography_or_summary": "Officer of the Troupes de la Marine commissioned by Governor La Jonquiere and Intendant Bigot in 1750 to re-establish a fortified French presence at Toronto to counter British Fort Oswego. Constructed the temporary Fort Toronto (Fort Portneuf) at the mouth of the Humber River in April-May 1750 and then built the larger four-bastioned Fort Rouille east along the shoreline between August 1750 and April 1751.",
+      "corridor_connection": "Designed and built both Fort Toronto (1750) and Fort Rouille (1750-1751), establishing the first fortified European post on Toronto's central waterfront.",
+      "source_ids": ["SRC-CT-006", "SRC-CT-010", "SRC-CT-032"]
+    },
+    {
+      "id": "ENT-IC-026",
+      "name": "Sir William Johnson",
+      "entity_type": "person",
+      "lifespan_or_active": "1715-1774",
+      "role": "British Superintendent of Northern Indian Affairs and convenor of the 1764 Treaty of Niagara",
+      "biography_or_summary": "Anglo-Irish colonial official and Mohawk adoptee who oversaw British diplomatic relations with Indigenous nations across the northern colonies. Following Pontiac's War and the Royal Proclamation of 1763, Johnson convened over 2,000 chiefs from roughly twenty-four Indigenous nations—including Mississaugas and Lake Simcoe Chippewas—at Fort Niagara in July-August 1764, exchanging the Covenant Chain and Twenty-Four Nations wampum belts.",
+      "corridor_connection": "Forged the bilateral 1764 Treaty of Niagara framework that shaped Crown-Anishinaabe legal and diplomatic expectations throughout Upper Canada.",
+      "source_ids": ["SRC-CT-017", "SRC-CT-018", "SRC-CT-032"]
+    },
+    {
+      "id": "ENT-IC-027",
+      "name": "Sir John Johnson",
+      "entity_type": "person",
+      "lifespan_or_active": "1741-1830",
+      "role": "British Superintendent General of Indian Affairs and negotiator of the 1787 Toronto Purchase and Gunshot Treaty",
+      "biography_or_summary": "Son of Sir William Johnson, Loyalist commander, and Superintendent General of Indian Affairs from 1782 until his death. Presided over the September 23, 1787 council at the Bay of Quinte Carrying-Place that produced the defective 'blank deed' for the Toronto Purchase and directed Colonel John Butler in the 1787-1788 Gunshot Treaty negotiations.",
+      "corridor_connection": "Directly responsible for the 1787 Toronto Purchase and 1787-1788 Gunshot Treaty irregularities whose legal defects required the 1805 Treaty 13 confirmation, 1923 Williams Treaties, 2010 settlement, and 2025-2026 Rouge settlement.",
+      "source_ids": ["SRC-CT-021", "SRC-CT-022", "SRC-CT-032"]
+    },
+    {
+      "id": "ENT-IC-028",
+      "name": "Jean-Baptiste Rousseau (St. John)",
+      "entity_type": "person",
+      "lifespan_or_active": "1758-1812",
+      "role": "Fur trader, British Indian Department interpreter, and early Humber River resident",
+      "biography_or_summary": "Son of Montreal trader Jean-Bonaventure Rousseau (who traded at the Humber mouth from c. 1770), Jean-Baptiste Rousseau—known to English speakers as St. John—operated the trading post at the mouth of the Humber River during the 1780s and 1790s. Fluent in Mohawk and Anishinaabemowin, he served as an interpreter for the Indian Department, traded extensively with Mississauga bands, piloted Lieutenant-Governor Simcoe into Toronto Bay in 1793, and later founded Ancaster.",
+      "corridor_connection": "Bridged the French-to-British transition on the Toronto shoreline, operating the sole permanent European commercial post at the Humber mouth prior to the 1793 founding of York.",
+      "source_ids": ["SRC-CT-006", "SRC-CT-032"]
+    },
+    {
+      "id": "ENT-IC-029",
+      "name": "Chief Wabakinine",
+      "entity_type": "person",
+      "lifespan_or_active": "Active 1780s-August 1796",
+      "role": "Principal Chief of the Mississaugas of the Credit and signatory of the 1787 Toronto Purchase",
+      "biography_or_summary": "Leading Mississauga diplomat and Eagle Clan chief whose band camped along the Credit, Humber, and Toronto Bay waters. Alongside chiefs Neace and Pakquan, Wabakinine attended the September 23, 1787 Bay of Quinte council. In August 1796, he was fatally beaten in York by a British Queen's Rangers soldier (Charles McCuen) after defending his sister from assault; the soldier's subsequent acquittal nearly sparked a major Mississauga uprising.",
+      "corridor_connection": "Principal Mississauga leader during the 1787 Toronto Purchase and the earliest years of British York, symbolizing both Mississauga diplomacy and early colonial legal injustice.",
+      "source_ids": ["SRC-CT-015", "SRC-CT-022", "SRC-CT-032"]
+    },
+    {
+      "id": "ENT-IC-030",
+      "name": "Chief Ajetance (James Ajetance)",
+      "entity_type": "person",
+      "lifespan_or_active": "Active c. 1805-1829",
+      "role": "Mississauga Chief of the Credit River and principal signatory of Treaty 19 (1818)",
+      "biography_or_summary": "Prominent Eagle Clan chief of the Mississaugas of the Credit who signed Treaty 13 (1805), Treaty 14 (1806), and served as principal signatory to the October 28, 1818 Ajetance Purchase (Treaty 19), negotiating perpetual annual goods payments (£522 10s) to support his people amid rapidly encroaching Upper Canada settlement.",
+      "corridor_connection": "Negotiated the 1818 Ajetance Purchase covering 648,000 acres across Peel, Halton, Wellington, and Dufferin counties, including Brampton, Caledon, and Georgetown.",
+      "source_ids": ["SRC-CT-015", "SRC-CT-020", "SRC-CT-023", "SRC-CT-031"]
+    },
+    {
+      "id": "ENT-IC-031",
+      "name": "Peter Jones (Kahkewaquonaby)",
+      "entity_type": "person",
+      "lifespan_or_active": "1802-1856",
+      "role": "Mississauga Chief, Methodist missionary, translator, and author of History of the Ojebway Indians",
+      "biography_or_summary": "Born to Welsh surveyor Augustus Jones and Mississauga mother Tuhbenahneequay at Burlington Heights, Kahkewaquonaby ('Sacred Feathers') became an ordained Methodist minister and elected chief of the Mississaugas of the Credit. Led the creation of the prosperous Credit Mission agricultural village (1826), travelled to Britain to petition King William IV and Queen Victoria for secure land title deeds, and guided his community's 1847 relocation to New Credit.",
+      "corridor_connection": "Central voice of nineteenth-century Mississauga sovereignty, advocacy, and literacy along the Credit River and Toronto shoreline.",
+      "source_ids": ["SRC-CT-015", "SRC-CT-016", "SRC-CT-032"]
+    },
+    {
+      "id": "ENT-IC-032",
+      "name": "Chief William Yellowhead (Musquakie)",
+      "entity_type": "person",
+      "lifespan_or_active": "c. 1773-1864",
+      "role": "Head Chief of the Chippewas of Lakes Huron and Simcoe and founder of Rama First Nation",
+      "biography_or_summary": "Deer Clan hereditary chief who succeeded his father (the elder Chief Yellowhead) as Principal Chief of the Lake Simcoe and Lake Huron Chippewas after both fought alongside British forces at the Battle of York (April 27, 1813)—where Musquakie suffered a facial musket-ball wound and his father was severely wounded. Signed Treaties 16 (1815) and 18 (1818), led the Narrows settlement of the 1830 Coldwater-Narrows Reserve, and after Bond Head's coercive 1836 surrender, purchased 1,600 acres in Rama Township in 1838 to secure a permanent home for his nation.",
+      "corridor_connection": "Principal Anishinaabe statesman of the Lake Simcoe watershed for over half a century, linking the War of 1812, Treaties 16 and 18, Coldwater-Narrows, and Rama First Nation.",
+      "source_ids": ["SRC-CT-016", "SRC-CT-027", "SRC-CT-032", "SRC-CT-035"]
+    },
+    {
+      "id": "ENT-IC-033",
+      "name": "Chief Joseph Snake (Kinosew / Ashawgashel)",
+      "entity_type": "person",
+      "lifespan_or_active": "Active c. 1815-1859",
+      "role": "Chippewa Chief of Snake Island and Georgina Island in Lake Simcoe",
+      "biography_or_summary": "Influential Lake Simcoe Chippewa chief who signed Treaties 16 (1815) and 18 (1818), participated in the 1830-1836 Coldwater-Narrows Reserve experiment, and following the 1836 surrender re-established his community on Snake Island and nearby Georgina and Fox Islands in southern Lake Simcoe, laying the foundation for modern Chippewas of Georgina Island First Nation.",
+      "corridor_connection": "Secured the permanent Anishinaabe island homeland in southern Lake Simcoe within the northern GENGTA corridor.",
+      "source_ids": ["SRC-CT-027", "SRC-CT-032", "SRC-CT-034", "SRC-CT-040"]
+    },
+    {
+      "id": "ENT-IC-034",
+      "name": "Chief John Aisance (Assance)",
+      "entity_type": "person",
+      "lifespan_or_active": "Active c. 1815-1847",
+      "role": "Otter Clan Chippewa Chief of Coldwater and Beausoleil Island",
+      "biography_or_summary": "Otter Clan leader of the western Lake Simcoe / Matchedash Bay Chippewa band who signed Treaties 16 (1815) and 18 (1818), led the Coldwater end of the 1830-1836 Coldwater-Narrows Reserve, and following Sir Francis Bond Head's November 1836 surrender relocated his people to Beausoleil Island in 1842 (prior to their 1856 move to Christian Island).",
+      "corridor_connection": "Co-signatory to the Lake Simcoe-Georgian Bay treaties and ancestor-founder of Beausoleil First Nation.",
+      "source_ids": ["SRC-CT-027", "SRC-CT-032", "SRC-CT-035"]
+    },
+    {
+      "id": "ENT-IC-035",
+      "name": "Society of Jesus (Jesuit Mission to Wendake)",
+      "entity_type": "religious_community",
+      "lifespan_or_active": "1626-1650 in Wendake",
+      "role": "Catholic missionary order operating Sainte-Marie among the Hurons and authoring the Jesuit Relations",
+      "biography_or_summary": "Catholic religious order that assumed primary missionary responsibility in Wendake from the Recollets in 1634, establishing permanent headquarters at Sainte-Marie among the Hurons (1639-1649). While their presence deepened divisions between Christian converts and traditionalist Wendat factions during the 1634-1640 epidemics, their annual Jesuit Relations remain the richest seventeenth-century documentary archive for central Ontario.",
+      "corridor_connection": "Built Ontario's first European settlement at Sainte-Marie among the Hurons (1639) and chronicled Wendake, Lake Simcoe, and regional trade networks prior to 1650.",
+      "source_ids": ["SRC-CT-002", "SRC-CT-004", "SRC-CT-005", "SRC-CT-037"]
+    },
+    {
+      "id": "ENT-IC-036",
+      "name": "Williams Treaties First Nations (Seven Signatory Nations)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1923 to present",
+      "role": "Coalition of seven Anishinaabe First Nations signatory to the 1923 Williams Treaties and 2018 Settlement Agreement",
+      "biography_or_summary": "Collective political and legal coalition comprising the three Lake Simcoe-Georgian Bay Chippewa nations (Beausoleil, Georgina Island, Rama) and four Kawartha-Lake Ontario Mississauga nations (Alderville, Curve Lake, Hiawatha, Scugog Island). Following decades of prosecution after the 1923 treaties and R. v. Howard (1994), their 1992 Alderville litigation culminated in the September 2018 $1.11 billion settlement, recognition of pre-existing harvesting rights, 11,000-acre land additions per nation, and November 17, 2018 Crown apologies.",
+      "corridor_connection": "Holds recognized treaty harvesting, governance, and consultation rights across northern York Region, Durham Region, Simcoe County, and Rouge National Urban Park.",
+      "source_ids": ["SRC-CT-024", "SRC-CT-025", "SRC-CT-026", "SRC-CT-031"]
+    },
+    {
+      "id": "ENT-IC-037",
+      "name": "Native Canadian Centre of Toronto (NCCT)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1962 to present",
+      "role": "Oldest urban Indigenous Friendship Centre and cultural institution in Toronto",
+      "biography_or_summary": "Founded in 1962 (growing out of the 1950s North American Indian Club), the Native Canadian Centre of Toronto operates from 16 Spadina Road as a hub for Indigenous language revitalization, cultural ceremonies, youth and elder programs, legal/social advocacy, and urban community governance alongside partner institutions including Anishnawbe Health Toronto (est. 1984), Miziwe Biik, and Dodem Kanonhsa'.",
+      "corridor_connection": "Anchors modern urban Indigenous cultural continuity and civic presence in the heart of Treaty 13 Toronto.",
+      "source_ids": ["SRC-CT-039"]
+    },
+    {
+      "id": "ENT-IC-038",
+      "name": "Rouge National Urban Park First Nations Advisory Circle",
+      "entity_type": "organization",
+      "lifespan_or_active": "2012 to present",
+      "role": "Ten-nation Indigenous co-management and heritage advisory body for Rouge National Urban Park",
+      "biography_or_summary": "Established in 2012 alongside Parks Canada's creation of Canada's first national urban park (legally constituted by the Rouge National Urban Park Act in 2015), bringing together ten First Nations with historic ties to the Rouge watershed—the seven Williams Treaties First Nations, Mississaugas of the Credit First Nation, Six Nations of the Grand River, and the Huron-Wendat Nation—to guide ecological restoration, archaeology (including Bead Hill / Ganatsekwyagon), and interpretation.",
+      "corridor_connection": "Model modern multi-nation Indigenous co-stewardship institution linking Wendat, Haudenosaunee, and Anishinaabe heritage across the eastern GTA corridor.",
+      "source_ids": ["SRC-CT-036"]
+    }
+  ]
+}

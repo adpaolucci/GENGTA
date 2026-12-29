@@ -1,0 +1,608 @@
+{
+  "schema_version": "1.0",
+  "shard": "02_upper_canada",
+  "records": [
+    {
+      "id": "ENT-UC-001",
+      "name": "John Graves Simcoe",
+      "entity_type": "person",
+      "lifespan_or_active": "1752-1806",
+      "role": "First Lieutenant-Governor of Upper Canada (1791-1796) and Commander of the Queen's Rangers",
+      "biography_or_summary": "British Army officer and American Revolutionary War commander of the Queen's Rangers who was appointed first Lieutenant-Governor of Upper Canada under the Constitutional Act of 1791. Championed British parliamentary institutions, spearheaded the landmark 1793 Act to Limit Slavery, founded the garrison and Town of York, and initiated Upper Canada's military colonization road network.",
+      "corridor_connection": "Inspected Toronto Harbour on May 2, 1793, founded York and Fort York in July-August 1793, led the September-October 1793 overland expedition along the Toronto Carrying-Place to Lake Simcoe (naming it after his father) and Kempenfelt Bay, and ordered Yonge Street and Dundas Street cut to secure an inland route bypassing the Niagara frontier.",
+      "source_ids": [
+        "SRC-UC-001",
+        "SRC-UC-003",
+        "SRC-UC-004",
+        "SRC-UC-016",
+        "SRC-UC-037"
+      ]
+    },
+    {
+      "id": "ENT-UC-002",
+      "name": "Elizabeth Posthuma Simcoe",
+      "entity_type": "person",
+      "lifespan_or_active": "1762-1850",
+      "role": "Diarist, watercolourist, and wife of Lieutenant-Governor John Graves Simcoe",
+      "biography_or_summary": "Born Elizabeth Posthuma Gwillim in Aldwincle, Northamptonshire (baptized September 22, 1762) with ancestral family roots at The Old Court in Whitchurch, Herefordshire, she documented Upper Canada's formative landscape, flora, Indigenous diplomacy, and early colonial society in her diary and over 500 watercolour sketches between 1791 and 1796.",
+      "corridor_connection": "Co-named Scarborough after the resemblance of its lakeshore bluffs to Scarborough, Yorkshire; gave her maternal family home and surname to Whitchurch and East, North, and West Gwillimbury townships; and left the primary eyewitness account of York's founding camp and Castle Frank.",
+      "source_ids": [
+        "SRC-UC-005",
+        "SRC-UC-006",
+        "SRC-UC-037"
+      ]
+    },
+    {
+      "id": "ENT-UC-003",
+      "name": "Queen's Rangers (Upper Canada Corps)",
+      "entity_type": "military_unit",
+      "lifespan_or_active": "1791-1802",
+      "role": "British provincial military regiment and military construction corps in Upper Canada",
+      "biography_or_summary": "Re-raised by John Graves Simcoe in 1791 specifically for garrison defense and wilderness engineering in Upper Canada, combining regular military duties with road-cutting, wharf-building, and town clearing.",
+      "corridor_connection": "Landed at Toronto Harbour in July 1793 to clear the site of Fort York and the Town of York, constructed Dundas Street's initial sections, and cut Yonge Street north to Holland Landing during the winter of January-February 1796.",
+      "source_ids": [
+        "SRC-UC-004",
+        "SRC-UC-006",
+        "SRC-UC-019"
+      ]
+    },
+    {
+      "id": "ENT-UC-004",
+      "name": "Augustus Jones",
+      "entity_type": "person",
+      "lifespan_or_active": "c. 1757-1836",
+      "role": "Deputy Provincial Land Surveyor of the Nassau/Home District",
+      "biography_or_summary": "New York-born surveyor trained in the Mohawk Valley who became Upper Canada's premier frontier surveyor; married Tuhbenahneequay (Sarah Henry), daughter of Mississauga Chief Wahbanosay, and fathered Methodist missionary and Mississauga Chief Peter Jones (Kahkewaquonaby).",
+      "corridor_connection": "Cut the 1791 Lake Ontario north-shore baseline bounding Scarborough, Pickering, and Whitby; surveyed Etobicoke Township (1795), portions of York Township, Dundas Street, and the 1794-1796 alignment of Yonge Street to the Holland River.",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-018",
+        "SRC-UC-035",
+        "SRC-UC-037"
+      ]
+    },
+    {
+      "id": "ENT-UC-005",
+      "name": "Alexander Aitken",
+      "entity_type": "person",
+      "lifespan_or_active": "c. 1752-1799",
+      "role": "Deputy Crown Surveyor in the Midland and Home Districts",
+      "biography_or_summary": "Scottish-born surveyor who laid out early Kingston and Lake Ontario shoreline tracts under Surveyor-General John Collins and John Graves Simcoe.",
+      "corridor_connection": "Attempted the first survey of the disputed 1787 Toronto Purchase in 1788 (halted by Mississauga protests over undefined boundaries) and returned in August 1793 to map Toronto Harbour and lay out the original ten-block Town of York and First Concession of York Township.",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-013",
+        "SRC-UC-018",
+        "SRC-UC-037"
+      ]
+    },
+    {
+      "id": "ENT-UC-006",
+      "name": "Samuel Street Wilmot",
+      "entity_type": "person",
+      "lifespan_or_active": "1774-1856",
+      "role": "Deputy Crown Surveyor and Upper Canada legislator",
+      "biography_or_summary": "Long-serving provincial surveyor whose field surveys defined major townships and military roads across central Upper Canada from the early 1800s through the 1830s.",
+      "corridor_connection": "Conducted the 1806 'Old Survey' of Toronto Township (Mississauga) astride Dundas Street, surveyed interior concessions in King and East/North Gwillimbury, and surveyed the route of the Penetanguishene Road north of Kempenfelt Bay (1808-1811).",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-018",
+        "SRC-UC-029",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "ENT-UC-007",
+      "name": "Asa Danforth Jr.",
+      "entity_type": "person",
+      "lifespan_or_active": "1768-c. 1821",
+      "role": "Pioneer American-born road contractor in Upper Canada",
+      "biography_or_summary": "New England-born entrepreneur and road-builder contracted by Administrator Peter Russell's Executive Council in 1799 to open overland travel east of York.",
+      "corridor_connection": "Cut the 106-mile Danforth Road (1799-1801) eastward from the Don River across Scarborough, Pickering, and Whitby to the Trent River, forming Upper Canada's first eastern overland artery prior to the 1817 lakeshore Kingston Road.",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-018",
+        "SRC-UC-033"
+      ]
+    },
+    {
+      "id": "ENT-UC-008",
+      "name": "William Berczy (Johann Albrecht Ulrich Moll)",
+      "entity_type": "person",
+      "lifespan_or_active": "1744-1813",
+      "role": "Colonizer, architect, portraitist, and co-founder of York and Markham",
+      "biography_or_summary": "Bavaria-born polymath, painter, and land agent who recruited German settlers for New York's Genesee Valley before leading 64 families north to Upper Canada in 1794 after contractual disputes with British land speculators. Though financially ruined by the Executive Council's refusal to patent his 64,000-acre Markham tract, he became a seminal figure in early Canadian art and settlement.",
+      "corridor_connection": "Founded German Mills in Markham Township (1794), directed his settlers in clearing Yonge Street south of Elgin Mills to York, built early mills on the Don/Rouge headwaters, and petitioned unsuccessfully for decades to secure promised Crown patents.",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-014",
+        "SRC-UC-024",
+        "SRC-UC-037"
+      ]
+    },
+    {
+      "id": "ENT-UC-009",
+      "name": "Berczy Settlers",
+      "entity_type": "organization",
+      "lifespan_or_active": "1794-1810s",
+      "role": "German pioneer colonization group of Markham Township",
+      "biography_or_summary": "Approximately 64 German-speaking families (roughly 180-200 people) led into Upper Canada by William Berczy in June 1794; endured severe crop failures, winter famine, and legal insecurity over land titles while transforming forested wilderness into productive farms.",
+      "corridor_connection": "Cleared the southern stretch of Yonge Street in 1794, founded German Mills on the Don/Rouge watershed border, and established the foundational European agricultural community of Markham Township.",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-014",
+        "SRC-UC-024"
+      ]
+    },
+    {
+      "id": "ENT-UC-010",
+      "name": "Comte Joseph-Geneviève de Puisaye",
+      "entity_type": "person",
+      "lifespan_or_active": "1755-1827",
+      "role": "French Royalist general and founder of the Windham émigré colony",
+      "biography_or_summary": "Aristocratic counter-revolutionary leader of the Chouannerie and the failed 1795 Quiberon expedition who persuaded British Secretary at War William Windham to finance a military colony of exiled French Royalists in Upper Canada before departing for Niagara and returning to England in 1802.",
+      "corridor_connection": "Led roughly 40 French Royalist officers and retainers up Yonge Street in late 1798 to establish the Windham settlement across Oak Ridges (Markham, Vaughan, King, and Whitchurch townships).",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-014",
+        "SRC-UC-030",
+        "SRC-UC-033",
+        "SRC-UC-037"
+      ]
+    },
+    {
+      "id": "ENT-UC-011",
+      "name": "Laurent Quetton St. George",
+      "entity_type": "person",
+      "lifespan_or_active": "1771-1821",
+      "role": "French Royalist émigré officer, merchant, and early Toronto landowner",
+      "biography_or_summary": "Lieutenant-colonel in Puisaye's Royalist party who overcame frontier hardship where most aristocratic émigrés failed, learning English, entering the fur trade around Lake Simcoe, and building one of York's foremost wholesale and retail mercantile enterprises before returning to France in 1815.",
+      "corridor_connection": "Settled at Windham on Yonge Street in 1798, traded directly with Anishinaabe communities across Lake Simcoe and Orillia, operated prominent stores in York, and gave his name to Toronto's St. George Street.",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-030",
+        "SRC-UC-037"
+      ]
+    },
+    {
+      "id": "ENT-UC-012",
+      "name": "Timothy Rogers",
+      "entity_type": "person",
+      "lifespan_or_active": "1756-1827",
+      "role": "Quaker pioneer colonizer and leader of the Yonge Street and Pickering settlements",
+      "biography_or_summary": "Vermont-based minister of the Religious Society of Friends who secured Crown grants for forty Quaker farm families along Yonge Street in 1800-1801 and later organized a second Quaker settlement in Pickering Township (1808-1809).",
+      "corridor_connection": "Brought the first wave of Vermont Quakers to Whitchurch and King townships in spring 1801, catalyzing Newmarket's founding and later extending Quaker settlement east to Pickering and Uxbridge.",
+      "source_ids": [
+        "SRC-UC-014",
+        "SRC-UC-021",
+        "SRC-UC-025",
+        "SRC-UC-033"
+      ]
+    },
+    {
+      "id": "ENT-UC-013",
+      "name": "Samuel Lundy",
+      "entity_type": "person",
+      "lifespan_or_active": "1727-1826",
+      "role": "Pennsylvania Quaker patriarch and co-organizer of the Yonge Street Friends migration",
+      "biography_or_summary": "Pennsylvania Quaker pioneer (born December 13, 1727) who migrated with his extended family and co-religionists alongside Timothy Rogers's Vermont migrants in 1801 to establish prosperous farms, mills, and the Yonge Street Monthly Meeting, residing in Whitchurch Township for 25 years until his death on February 4, 1826.",
+      "corridor_connection": "Co-anchored the 1801 Quaker settlement along Yonge Street in Whitchurch, King, and East Gwillimbury, creating Upper Canada's largest Friends community.",
+      "source_ids": [
+        "SRC-UC-014",
+        "SRC-UC-021",
+        "SRC-UC-033"
+      ]
+    },
+    {
+      "id": "ENT-UC-014",
+      "name": "Yonge Street Monthly Meeting of the Religious Society of Friends (Quakers)",
+      "entity_type": "religious_community",
+      "lifespan_or_active": "1801-present",
+      "role": "Foundational pacifist religious community and agricultural network of northern York County",
+      "biography_or_summary": "Established in 1801 by Vermont and Pennsylvania Quakers (officially set off as a Monthly Meeting in 1806), erecting its timber meeting house on Yonge Street in Newmarket in 1810-1812; maintained strict pacifism during the War of 1812 and fostered education, milling, and civic stewardship.",
+      "corridor_connection": "Populated Whitchurch, King, East Gwillimbury, Uxbridge, and Pickering townships; the 1812 theological schism within this meeting birthed the Children of Peace.",
+      "source_ids": [
+        "SRC-UC-021",
+        "SRC-UC-025",
+        "SRC-UC-033"
+      ]
+    },
+    {
+      "id": "ENT-UC-015",
+      "name": "David Willson",
+      "entity_type": "person",
+      "lifespan_or_active": "1778-1866",
+      "role": "Mystic, hymn writer, political reformer, and founder of the Children of Peace",
+      "biography_or_summary": "New York-born carpenter and Quaker convert who broke with the orthodox Yonge Street Meeting in 1812 over pacifist conscientiousness, prophetic ministry, and liturgical music; led the Children of Peace for over five decades as a visionary builder and tireless advocate of democratic Reform.",
+      "corridor_connection": "Founded the Village of Hope (Sharon) in East Gwillimbury, designed the symbolic Sharon Temple (1825-1832), pioneered cooperative marketing and credit funds, and rallied northern York voters behind William Lyon Mackenzie and Robert Baldwin.",
+      "source_ids": [
+        "SRC-UC-021",
+        "SRC-UC-022",
+        "SRC-UC-032",
+        "SRC-UC-038"
+      ]
+    },
+    {
+      "id": "ENT-UC-016",
+      "name": "Children of Peace (Davidites)",
+      "entity_type": "religious_community",
+      "lifespan_or_active": "1812-1889",
+      "role": "Utopian, cooperative, and musically innovative Quaker-offshoot sect",
+      "biography_or_summary": "Millenarian breakaway Quaker community combining egalitarian moral theology, elaborate architectural symbolism, Canada's first civilian silver band and pipe/barrel organs, the Farmers' Storehouse Company cooperative (1824), mutual charity credit systems, and grassroots political activism.",
+      "corridor_connection": "Built the Village of Hope (Sharon) and Sharon Temple in East Gwillimbury; mobilized York County farmers in 1834-1837 Reform campaigns and later helped secure Robert Baldwin's 1841 election.",
+      "source_ids": [
+        "SRC-UC-021",
+        "SRC-UC-022",
+        "SRC-UC-032",
+        "SRC-UC-039"
+      ]
+    },
+    {
+      "id": "ENT-UC-017",
+      "name": "Richard Pierpoint",
+      "entity_type": "person",
+      "lifespan_or_active": "c. 1744-c. 1838",
+      "role": "Black Loyalist veteran, War of 1812 Coloured Corps founder, and pioneer petitioner",
+      "biography_or_summary": "Born in Bondu (Senegal), enslaved as a youth, and freed after serving with Butler's Rangers during the American Revolution. At age 68 in 1812 he petitioned Upper Canada's government to raise an all-Black militia unit, resulting in Captain Runchey's Company of Coloured Men (the Coloured Corps).",
+      "corridor_connection": "Catalyzed the Coloured Corps whose War of 1812 veterans received Crown land grants in Oro Township along Wilberforce Street beginning in 1819, establishing a foundational Black pioneer presence north of Lake Simcoe.",
+      "source_ids": [
+        "SRC-UC-014",
+        "SRC-UC-028",
+        "SRC-UC-038",
+        "SRC-UC-039"
+      ]
+    },
+    {
+      "id": "ENT-UC-018",
+      "name": "The Coloured Corps (Captain Runchey's Company of Coloured Men)",
+      "entity_type": "military_unit",
+      "lifespan_or_active": "1812-1815",
+      "role": "Segregated Black provincial militia and artificer corps in the War of 1812",
+      "biography_or_summary": "Formed in 1812 following Richard Pierpoint's petition; fought at Queenston Heights and Fort George and performed vital military engineering and fortification repairs on the Niagara frontier.",
+      "corridor_connection": "Veterans of the Coloured Corps formed the nucleus of the 1819-1831 government-sponsored free Black settlement along Wilberforce Street in Oro Township on the north shore of Lake Simcoe.",
+      "source_ids": [
+        "SRC-UC-014",
+        "SRC-UC-028",
+        "SRC-UC-033",
+        "SRC-UC-039"
+      ]
+    },
+    {
+      "id": "ENT-UC-019",
+      "name": "Thornton Blackburn",
+      "entity_type": "person",
+      "lifespan_or_active": "c. 1812-1890",
+      "role": "Underground Railroad freedom seeker, Toronto's first cab owner, and abolitionist philanthropist",
+      "biography_or_summary": "Escaped enslavement in Louisville, Kentucky in 1831 with his wife Lucie; freed by abolitionists during the June 1833 Detroit Blackburn Riots and sheltered in Upper Canada after Sir John Colborne refused extradition. Built a prosperous livery and cab business in Toronto and aided arriving refugees.",
+      "corridor_connection": "Settled in Toronto by 1834 and launched 'The City' in 1837—a red-and-yellow horse-drawn cab establishing Toronto's first public taxi service; his Sackville Street homestead was excavated in 1985 as Canada's first Underground Railroad archaeological dig.",
+      "source_ids": [
+        "SRC-UC-023",
+        "SRC-UC-039"
+      ]
+    },
+    {
+      "id": "ENT-UC-020",
+      "name": "Lucie (Ruthie) Blackburn",
+      "entity_type": "person",
+      "lifespan_or_active": "c. 1803-1895",
+      "role": "Underground Railroad freedom seeker, co-founder of Toronto's cab enterprise, and community benefactor",
+      "biography_or_summary": "Born into slavery in Kentucky; escaped prison in Detroit in June 1833 by exchanging clothes with a visitor before reuniting with Thornton in Upper Canada. Co-built their Toronto real estate and cab business, helped fund Little Trinity Church and the Anti-Slavery Society, and remained an anchor of Toronto's Black community until her death in 1895.",
+      "corridor_connection": "Together with Thornton Blackburn, anchored Toronto's landmark 1833 non-extradition precedent and built a thriving home and refuge network in eastern Toronto near St. John's Ward.",
+      "source_ids": [
+        "SRC-UC-023",
+        "SRC-UC-039"
+      ]
+    },
+    {
+      "id": "ENT-UC-021",
+      "name": "First Baptist Church of Toronto and St. John's Ward Black Community",
+      "entity_type": "religious_community",
+      "lifespan_or_active": "1826-present",
+      "role": "Oldest Black religious and civic institution in Toronto",
+      "biography_or_summary": "Founded in 1826 by Elder Washington Christian and twelve formerly enslaved freedom seekers arriving via the Underground Railroad; functioned alongside St. John's Ward mutual aid networks and AME/BME churches as an epicenter of Black worship, education, and abolitionist organizing.",
+      "corridor_connection": "Provided spiritual refuge, literacy instruction, and resettlement support for hundreds of Black families settling in York/Toronto and along the Yonge Street and Lake Simcoe corridors.",
+      "source_ids": [
+        "SRC-UC-007",
+        "SRC-UC-015",
+        "SRC-UC-023",
+        "SRC-UC-033"
+      ]
+    },
+    {
+      "id": "ENT-UC-022",
+      "name": "Mary Ann Shadd Cary",
+      "entity_type": "person",
+      "lifespan_or_active": "1823-1893",
+      "role": "Abolitionist, educator, lawyer, and first Black woman newspaper publisher in North America",
+      "biography_or_summary": "Free-born Delaware educator who relocated to Canada West after the 1850 U.S. Fugitive Slave Act; authored 'A Plea for Emigration' (1852) and launched 'The Provincial Freeman' (1853), publishing from Windsor, Toronto, and Chatham to champion Black self-reliance, integration, and equal rights.",
+      "corridor_connection": "Operated her abolitionist press and public advocacy directly from Toronto's St. Lawrence Hall and St. John's Ward community during the early 1850s, building directly upon Upper Canada's 1793-1849 anti-slavery legal and civic legacy.",
+      "source_ids": [
+        "SRC-UC-015",
+        "SRC-UC-023",
+        "SRC-UC-039"
+      ]
+    },
+    {
+      "id": "ENT-UC-023",
+      "name": "David Thomson",
+      "entity_type": "person",
+      "lifespan_or_active": "1763-1834",
+      "role": "Scottish stonemason and first permanent European settler of Scarborough Township",
+      "biography_or_summary": "Dumfriesshire stonemason who immigrated to Upper Canada (traditionally dated to 1796), helped construct early public buildings in York and Newark, and with his wife Mary Glendinning Thomson cleared Scarborough Township's first permanent European farmstead on Highland Creek (documented by land petition by 1799).",
+      "corridor_connection": "Pioneered agricultural settlement east of the Don River in Scarborough and helped cut pioneer roads connecting Scarborough farms to York.",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-025",
+        "SRC-UC-033"
+      ]
+    },
+    {
+      "id": "ENT-UC-024",
+      "name": "West Gwillimbury Red River (Selkirk) Scottish Settlers",
+      "entity_type": "organization",
+      "lifespan_or_active": "1819-1850s",
+      "role": "Highland Scottish pioneer community relocating from Lord Selkirk's Red River Colony",
+      "biography_or_summary": "Displaced Sutherland and Inverness-shire Highlanders who departed Manitoba's strife-torn Red River settlement, wintered near Holland Landing, and immediately took up Crown grants on Concessions 4-6 of West Gwillimbury after George and Samuel Lount completed the 1819 township survey.",
+      "corridor_connection": "Founded the historic 'Scotch Settlement' near Bradford in southern Simcoe County, pioneering Presbyterian institutions and commercial wheat farming north of the Holland Marsh.",
+      "source_ids": [
+        "SRC-UC-014",
+        "SRC-UC-029",
+        "SRC-UC-040"
+      ]
+    },
+    {
+      "id": "ENT-UC-025",
+      "name": "Major-General Roger Hale Sheaffe",
+      "entity_type": "person",
+      "lifespan_or_active": "1763-1851",
+      "role": "British commander and Administrator of Upper Canada during the 1813 Battle of York",
+      "biography_or_summary": "Boston-born British regular officer who led British and Indigenous forces to victory at Queenston Heights after Sir Isaac Brock's death (October 1812) and commanded the defense of York on April 27, 1813.",
+      "corridor_connection": "Ordered the destruction of the unfinished warship Sir Isaac Brock and Fort York's grand powder magazine during the Battle of York before withdrawing his regulars eastward toward Kingston, leaving local militia officers to capitulate.",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-019",
+        "SRC-UC-031"
+      ]
+    },
+    {
+      "id": "ENT-UC-026",
+      "name": "Brigadier-General Zebulon Montgomery Pike",
+      "entity_type": "person",
+      "lifespan_or_active": "1779-1813",
+      "role": "United States Army field commander at the Battle of York",
+      "biography_or_summary": "American explorer and brigadier-general selected by Maj.-Gen. Henry Dearborn to lead the 1,700-man amphibious landing against York on April 27, 1813.",
+      "corridor_connection": "Led the assault from the Humber/Sunnyside landing eastward to Fort York, where he was mortally struck by stone debris when the fort's grand magazine exploded on April 27, 1813, dying aboard Commodore Chauncey's flagship USS Madison.",
+      "source_ids": [
+        "SRC-UC-019",
+        "SRC-UC-031",
+        "SRC-UC-039"
+      ]
+    },
+    {
+      "id": "ENT-UC-027",
+      "name": "Lieutenant Miller Worsley, RN",
+      "entity_type": "person",
+      "lifespan_or_active": "1791-1835",
+      "role": "Royal Navy commander of HMS Nancy and the Upper Lakes supply lifeline (1814)",
+      "biography_or_summary": "Trafalgar veteran assigned to command the armed supply schooner HMS Nancy on Lake Huron in 1814. After blowing up the Nancy on the Nottawasaga River on August 14, 1814 to prevent capture, he led his crew in open boats to Michilimackinac and captured the American blockade schooners USS Tigress and USS Scorpion on September 3-6, 1814.",
+      "corridor_connection": "Operated directly off the northern terminus of the York-Yonge Street-Holland Landing-Nine Mile Portage-Fort Willow supply chain, preserving British control of Lake Huron through war's end.",
+      "source_ids": [
+        "SRC-UC-029",
+        "SRC-UC-034",
+        "SRC-UC-039"
+      ]
+    },
+    {
+      "id": "ENT-UC-028",
+      "name": "Dr. William 'Tiger' Dunlop",
+      "entity_type": "person",
+      "lifespan_or_active": "1792-1848",
+      "role": "British Army surgeon, road-clearing supervisor, Canada Company warden, and writer",
+      "biography_or_summary": "Scottish military surgeon of the 89th Regiment who treated War of 1812 wounded at Niagara before commanding winter road-cutting parties in northern Upper Canada and later becoming a celebrated Canada Company official and humorist.",
+      "corridor_connection": "Directed the arduous winter clearing of the Penetanguishene Road from Kempenfelt Bay toward Georgian Bay (December 1814-March 1815), opening the overland corridor north of Lake Simcoe.",
+      "source_ids": [
+        "SRC-UC-029",
+        "SRC-UC-033",
+        "SRC-UC-034"
+      ]
+    },
+    {
+      "id": "ENT-UC-029",
+      "name": "Family Compact",
+      "entity_type": "organization",
+      "lifespan_or_active": "c. 1815-1841",
+      "role": "Conservative Anglican-Tory governing oligarchy of Upper Canada",
+      "biography_or_summary": "Informal interlocking network of unelected Executive and Legislative Councillors, judges, Crown land officials, and Church of England clergy (led by Bishop John Strachan and Chief Justice John Beverley Robinson) who monopolized patronage, the Bank of Upper Canada, and Clergy Reserves administration.",
+      "corridor_connection": "Headquartered in York/Toronto, its land-grant favouritism, Clergy Reserves obstructions, and rejection of responsible government ignited grassroots rural opposition across York, Simcoe, and Pickering townships culminating in 1837.",
+      "source_ids": [
+        "SRC-UC-007",
+        "SRC-UC-010",
+        "SRC-UC-016",
+        "SRC-UC-017"
+      ]
+    },
+    {
+      "id": "ENT-UC-030",
+      "name": "Benjamin Thorne",
+      "entity_type": "person",
+      "lifespan_or_active": "1794-1848",
+      "role": "English-born miller, grain merchant, and founder of Thornhill's commercial prominence",
+      "biography_or_summary": "Dorset-born entrepreneur who immigrated to Upper Canada in 1820 and acquired extensive Don River mill privileges on Yonge Street, expanding into flour exporting, tanning, and banking before financial losses during the 1848 commercial crisis led to his death.",
+      "corridor_connection": "Gave his name to Thornhill ('Thorne's Mills' / 'Thorne's Hill') and built one of the Home District's premier pre-railway wheat-milling and export complexes serving Markham and Vaughan farmers.",
+      "source_ids": [
+        "SRC-UC-025",
+        "SRC-UC-037"
+      ]
+    },
+    {
+      "id": "ENT-UC-031",
+      "name": "William Weller",
+      "entity_type": "person",
+      "lifespan_or_active": "1799-1863",
+      "role": "Stagecoach entrepreneur ('Stagecoach King of Upper Canada') and mail contractor",
+      "biography_or_summary": "Vermont-born transportation magnate who built an extensive network of bright yellow Royal Mail coaches and winter sleigh lines across Upper Canada from the late 1820s through the pre-railway 1840s.",
+      "corridor_connection": "Operated scheduled Yonge Street stagecoach lines linking Toronto with Thornhill, Richmond Hill, Aurora, Newmarket, and Holland Landing alongside Kingston Road trunk lines, sustaining the corridor's tavern economy.",
+      "source_ids": [
+        "SRC-UC-007",
+        "SRC-UC-030",
+        "SRC-UC-038"
+      ]
+    },
+    {
+      "id": "ENT-UC-032",
+      "name": "William Lyon Mackenzie",
+      "entity_type": "person",
+      "lifespan_or_active": "1795-1861",
+      "role": "Journalist, first Mayor of Toronto (1834), Reform MLA, and leader of the 1837 Rebellion",
+      "biography_or_summary": "Scottish-born printer and founder of the 'Colonial Advocate' whose relentless exposés of Family Compact corruption won him five successive expulsions and re-elections in York County before he became Toronto's inaugural mayor in 1834 and led the ill-fated December 1837 insurrection.",
+      "corridor_connection": "Represented York County's rural townships, governed the newly incorporated City of Toronto in 1834, organized northern farmers from Lloydtown, Sharon, and Newmarket, and commanded the rebel assembly at Montgomery's Tavern on Yonge Street.",
+      "source_ids": [
+        "SRC-UC-008",
+        "SRC-UC-009",
+        "SRC-UC-016",
+        "SRC-UC-022",
+        "SRC-UC-038"
+      ]
+    },
+    {
+      "id": "ENT-UC-033",
+      "name": "Sir Francis Bond Head",
+      "entity_type": "person",
+      "lifespan_or_active": "1793-1875",
+      "role": "Lieutenant-Governor of Upper Canada (1836-1838)",
+      "biography_or_summary": "British Army veteran and travel writer unexpectedly appointed Lieutenant-Governor in late 1835; alienated moderate Reformers by refusing Executive Council accountability, personally campaigned with loyalty appeals and land patents to crush Reformers in the June 1836 election, and stripped York of regular troops just before December 1837.",
+      "corridor_connection": "His partisan intervention in the 1836 election radicalized north Yonge, Simcoe, and Pickering farmers; he personally accompanied loyalist militia marching up Yonge Street to burn Montgomery's Tavern on December 7, 1837.",
+      "source_ids": [
+        "SRC-UC-008",
+        "SRC-UC-016",
+        "SRC-UC-039"
+      ]
+    },
+    {
+      "id": "ENT-UC-034",
+      "name": "Samuel Lount",
+      "entity_type": "person",
+      "lifespan_or_active": "1791-1838",
+      "role": "Holland Landing blacksmith, surveyor, Simcoe County MLA, and 1837 Rebellion commander",
+      "biography_or_summary": "Pennsylvania-born Quaker-raised pioneer who co-surveyed West Gwillimbury (1819), represented Simcoe County in the Assembly (1834-1836), forged pikes at his Holland Landing smithy after electoral defeat in 1836, and led northern rebels to Montgomery's Tavern. Captured attempting to cross Lake Erie and hanged for high treason in Toronto on April 12, 1838 despite massive clemency petitions.",
+      "corridor_connection": "Deeply rooted in East and West Gwillimbury and Holland Landing; his execution alongside Peter Matthews turned him into Upper Canada's most enduring martyr for democratic reform.",
+      "source_ids": [
+        "SRC-UC-008",
+        "SRC-UC-029",
+        "SRC-UC-038",
+        "SRC-UC-040"
+      ]
+    },
+    {
+      "id": "ENT-UC-035",
+      "name": "Peter Matthews",
+      "entity_type": "person",
+      "lifespan_or_active": "1789-1838",
+      "role": "Pickering Township farmer, War of 1812 veteran, and 1837 Rebellion commander",
+      "biography_or_summary": "Loyalist-descended farmer and decorated War of 1812 volunteer from Pickering Township who commanded roughly sixty eastern Home District rebels during the December 1837 uprising, leading a diversionary raid on the Don Bridge. Captured after the rout and publicly hanged alongside Samuel Lount at Toronto's King Street Gaol on April 12, 1838.",
+      "corridor_connection": "Anchored rural Reform radicalism across Pickering (Brougham/Duffins Creek) and eastern York County, demonstrating that 1837 unrest spanned both northern and eastern agricultural corridors.",
+      "source_ids": [
+        "SRC-UC-008",
+        "SRC-UC-038",
+        "SRC-UC-039"
+      ]
+    },
+    {
+      "id": "ENT-UC-036",
+      "name": "Jesse Lloyd",
+      "entity_type": "person",
+      "lifespan_or_active": "c. 1788-1838",
+      "role": "Quaker-born King Township miller, founder of Lloydtown, and 1837 Rebellion courier",
+      "biography_or_summary": "Pennsylvania-born pioneer who built saw and grist mills in King Township (Lloydtown) and became one of Mackenzie's closest military organizers, carrying dispatches to Lower Canada Patriotes in late 1837. Escaped capture after Montgomery's Tavern but died broken in health in Indiana exile in September 1838.",
+      "corridor_connection": "Turned Lloydtown in northwestern King Township into the most militant rural stronghold of the 1837 Upper Canada Rebellion.",
+      "source_ids": [
+        "SRC-UC-008",
+        "SRC-UC-022",
+        "SRC-UC-025"
+      ]
+    },
+    {
+      "id": "ENT-UC-037",
+      "name": "David Gibson",
+      "entity_type": "person",
+      "lifespan_or_active": "1804-1864",
+      "role": "Scottish land surveyor, Willowdale Reform MLA, and Superintendent of Colonization Roads",
+      "biography_or_summary": "Trained Scottish surveyor who farmed at Willowdale on Yonge Street, sat as MLA for 1st Riding of York (1834-1837), and reluctantly joined the Montgomery's Tavern assembly (where he intervened to stop Mackenzie from burning Sheriff Jarvis's house). Fled to New York, received an amnesty in 1843, returned in 1848, and later served as a senior provincial road surveyor.",
+      "corridor_connection": "Surveyed key York County and Yonge Street tracts, represented northern York Township, and had his Willowdale homestead burned by loyalist troops on December 7, 1837.",
+      "source_ids": [
+        "SRC-UC-008",
+        "SRC-UC-038"
+      ]
+    },
+    {
+      "id": "ENT-UC-038",
+      "name": "Colonel Anthony Van Egmond",
+      "entity_type": "person",
+      "lifespan_or_active": "1775-1838",
+      "role": "Napoleonic War veteran, Huron Tract pioneer, and rebel field commander at Montgomery's Tavern",
+      "biography_or_summary": "Dutch-born veteran of European campaigns (born March 10, 1775 in Groesbeek, Netherlands) who settled in the Huron Tract after quarrelling with the Canada Company and accepted Mackenzie's call to serve as professional military adviser at Montgomery's Tavern on December 7, 1837. Captured after the rout and died of exposure and illness in the Toronto jail on January 5, 1838.",
+      "corridor_connection": "Led the final defensive deployment at Montgomery's Tavern on Yonge Street on December 7, 1837, vainly urging Mackenzie to avoid pitched combat against superior loyalist artillery.",
+      "source_ids": [
+        "SRC-UC-008",
+        "SRC-UC-038"
+      ]
+    },
+    {
+      "id": "ENT-UC-039",
+      "name": "Bishop Michael Power",
+      "entity_type": "person",
+      "lifespan_or_active": "1804-1847",
+      "role": "First Roman Catholic Bishop of Toronto (1842-1847) and charity caregiver during the 1847 typhus epidemic",
+      "biography_or_summary": "Halifax-born priest appointed December 17, 1841 and consecrated first Bishop of Toronto on May 8, 1842; laid the cornerstone of St. Michael's Cathedral (1845), chaired the provincial Board of Education, and personally ministered daily inside the King and John Street fever sheds during the 1847 Irish Famine typhus crisis until succumbing to typhus on October 1, 1847.",
+      "corridor_connection": "Led Toronto's humanitarian response to the 38,560 Irish Famine migrants arriving at Toronto Harbour in 1847, becoming an enduring civic emblem of the crisis.",
+      "source_ids": [
+        "SRC-UC-026",
+        "SRC-UC-027",
+        "SRC-UC-038"
+      ]
+    },
+    {
+      "id": "ENT-UC-040",
+      "name": "Robert Baldwin",
+      "entity_type": "person",
+      "lifespan_or_active": "1804-1858",
+      "role": "Toronto constitutional lawyer, co-premier of the Province of Canada, and architect of the 1849 Baldwin Act",
+      "biography_or_summary": "York-born moderate Reform statesman who rejected armed rebellion in 1837 in favour of constitutional responsible government; allied with Louis-Hippolyte LaFontaine to establish Canada's first responsible ministry (1848) and authored the Municipal Corporations Act of 1849.",
+      "corridor_connection": "Represented North York (Fourth Riding of York) with decisive backing from the Children of Peace and northern corridor farmers, and permanently reshaped corridor governance by abolishing the Home District through the 1849 Baldwin Act.",
+      "source_ids": [
+        "SRC-UC-012",
+        "SRC-UC-022",
+        "SRC-UC-038"
+      ]
+    },
+    {
+      "id": "ENT-UC-041",
+      "name": "City of Toronto Municipal Corporation",
+      "entity_type": "municipality_gov",
+      "lifespan_or_active": "1834-present",
+      "role": "Incorporated municipal government succeeding the Town of York",
+      "biography_or_summary": "Created on March 6, 1834 by Upper Canada statute 4 Wm. IV, c. 23, replacing appointed Home District magistrates with an elected mayor, aldermen, and common councilmen across five civic wards; grappled immediately with wooden sidewalks, cholera outbreaks, municipal debt, and the 1847 typhus emergency.",
+      "corridor_connection": "Anchored the southern port, commercial market, and administrative metropolis for the entire Lake Ontario-to-Lake Simcoe hinterland.",
+      "source_ids": [
+        "SRC-UC-007",
+        "SRC-UC-009",
+        "SRC-UC-026"
+      ]
+    },
+    {
+      "id": "ENT-UC-042",
+      "name": "Home District Court of Quarter Sessions and District Council",
+      "entity_type": "municipality_gov",
+      "lifespan_or_active": "1792-1849",
+      "role": "Provincial administrative and judicial authority governing the corridor from 1792 to 1849",
+      "biography_or_summary": "Initially composed of Crown-appointed Justices of the Peace meeting in Quarter Sessions at York (and partially democratized under the 1841 District Councils Act), exercising authority over roads, bridges, taverns, jails, and township assessments until abolished by the 1849 Baldwin Act.",
+      "corridor_connection": "Administered all townships across York, Peel, Ontario/Durham, and Simcoe (until Simcoe District separated on January 11, 1843), forming the institutional skeleton of the Upper Canada era.",
+      "source_ids": [
+        "SRC-UC-002",
+        "SRC-UC-012",
+        "SRC-UC-036",
+        "SRC-UC-040"
+      ]
+    }
+  ]
+}

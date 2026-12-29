@@ -1,0 +1,1134 @@
+{
+  "schema_version": "1.0",
+  "shard": "03_historic_settlements",
+  "records": [
+    {
+      "id": "PLC-ST-001",
+      "name": "Town of York (City of Toronto)",
+      "alternate_names": [
+        "York",
+        "Muddy York",
+        "Old Town of York",
+        "Toronto"
+      ],
+      "place_type": "municipality",
+      "lat": 43.6505,
+      "lon": -79.3712,
+      "coord_precision": "exact",
+      "watershed": "Don River / Toronto Harbour",
+      "municipality_modern": "City of Toronto",
+      "historic_jurisdiction": "York County, Home District, Upper Canada",
+      "era_active": "1793-present",
+      "description": "Original ten-block colonial town plot laid out by Deputy Surveyor Alexander Aitken in August 1793 near the mouth of the Don River; served as provincial capital of Upper Canada from 1797 until union in 1841 and incorporated as the City of Toronto on March 6, 1834.",
+      "source_ids": [
+        "SRC-UC-004",
+        "SRC-UC-006",
+        "SRC-UC-007",
+        "SRC-UC-009",
+        "SRC-UC-026"
+      ]
+    },
+    {
+      "id": "PLC-ST-002",
+      "name": "Fort York",
+      "alternate_names": [
+        "Garrison of York",
+        "Fort York National Historic Site"
+      ],
+      "place_type": "fort_post",
+      "lat": 43.6389,
+      "lon": -79.4035,
+      "coord_precision": "exact",
+      "watershed": "Garrison Creek / Lake Ontario",
+      "municipality_modern": "City of Toronto",
+      "historic_jurisdiction": "Town of York, Home District, Upper Canada",
+      "era_active": "1793-present",
+      "description": "Strategic British military garrison founded by Lt.-Gov. John Graves Simcoe and the Queen's Rangers in July-August 1793 guarding the western entrance to Toronto Harbour; site of the April 27, 1813 Battle of York and grand powder magazine explosion, rebuilt in 1813-1815.",
+      "source_ids": [
+        "SRC-UC-004",
+        "SRC-UC-019",
+        "SRC-UC-031"
+      ]
+    },
+    {
+      "id": "PLC-ST-003",
+      "name": "Yonge Street Military Road",
+      "alternate_names": [
+        "Yonge Street",
+        "King's Highway to Lake Simcoe"
+      ],
+      "place_type": "infrastructure",
+      "lat": 43.88,
+      "lon": -79.44,
+      "coord_precision": "approximate",
+      "watershed": "Don River / Humber River / Holland River",
+      "municipality_modern": "Toronto / Markham / Vaughan / Richmond Hill / Aurora / Newmarket / East Gwillimbury",
+      "historic_jurisdiction": "York County, Home District, Upper Canada",
+      "era_active": "1794-present",
+      "description": "Surveyed by Augustus Jones and cut by the Berczy settlers (south section, 1794) and the Queen's Rangers (January-February 1796) roughly 56 km from York to Holland Landing as an inland military bypass of the vulnerable Niagara frontier; became the spine of corridor settlement, stagecoach transit, and 1837 Reform mobilization.",
+      "source_ids": [
+        "SRC-UC-004",
+        "SRC-UC-013",
+        "SRC-UC-018",
+        "SRC-UC-024",
+        "SRC-UC-033"
+      ]
+    },
+    {
+      "id": "PLC-ST-004",
+      "name": "Dundas Street (Governor's Road)",
+      "alternate_names": [
+        "Dundas Highway",
+        "Governor's Road"
+      ],
+      "place_type": "infrastructure",
+      "lat": 43.589,
+      "lon": -79.6441,
+      "coord_precision": "approximate",
+      "watershed": "Credit River / Etobicoke Creek / Humber River",
+      "municipality_modern": "Toronto / Mississauga / Oakville",
+      "historic_jurisdiction": "York County, Home District, Upper Canada",
+      "era_active": "1793-present",
+      "description": "Western military colonization road initiated by Simcoe in 1793 and surveyed by Augustus Jones to link York across the Humber and Credit rivers with Burlington Bay and the Thames River interior, anchoring the Old Survey of Toronto Township (1806).",
+      "source_ids": [
+        "SRC-UC-004",
+        "SRC-UC-013",
+        "SRC-UC-018"
+      ]
+    },
+    {
+      "id": "PLC-ST-005",
+      "name": "Danforth Road and Kingston Road Corridor",
+      "alternate_names": [
+        "Danforth Road",
+        "Kingston Road"
+      ],
+      "place_type": "infrastructure",
+      "lat": 43.7315,
+      "lon": -79.2644,
+      "coord_precision": "approximate",
+      "watershed": "Don River / Highland Creek / Rouge River / Duffins Creek",
+      "municipality_modern": "Toronto (Scarborough) / Pickering / Ajax / Whitby",
+      "historic_jurisdiction": "York County, Home District, Upper Canada",
+      "era_active": "1799-present",
+      "description": "Eastern overland corridor cut first by contractor Asa Danforth Jr. (1799-1801) across Scarborough, Pickering, and Whitby toward the Trent River, and superseded after 1817 by the improved lakeshore alignment of Kingston Road.",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-018",
+        "SRC-UC-033"
+      ]
+    },
+    {
+      "id": "PLC-ST-006",
+      "name": "Penetanguishene Road",
+      "alternate_names": [
+        "Military Road to Penetanguishene"
+      ],
+      "place_type": "infrastructure",
+      "lat": 44.52,
+      "lon": -79.77,
+      "coord_precision": "approximate",
+      "watershed": "Lake Simcoe / Nottawasaga River / Georgian Bay",
+      "municipality_modern": "Barrie / Springwater / Oro-Medonte / Tiny",
+      "historic_jurisdiction": "Simcoe County, Home District (Simcoe District after 1843)",
+      "era_active": "1814-present",
+      "description": "Northern military road surveyed by Samuel Street Wilmot (1808-1811) and cleared under Dr. William 'Tiger' Dunlop during the winter of 1814-1815 to link Kempenfelt Bay on Lake Simcoe with the planned Royal Navy dockyard at Penetanguishene on Georgian Bay.",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-029",
+        "SRC-UC-033",
+        "SRC-UC-034"
+      ]
+    },
+    {
+      "id": "PLC-ST-007",
+      "name": "Holland Landing",
+      "alternate_names": [
+        "Pine Fort",
+        "St. Alban's",
+        "Beverley",
+        "Lower Landing"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.0972,
+      "lon": -79.4883,
+      "coord_precision": "exact",
+      "watershed": "East Holland River (Lake Simcoe Basin)",
+      "municipality_modern": "Town of East Gwillimbury",
+      "historic_jurisdiction": "East Gwillimbury Township, York County, Home District",
+      "era_active": "1793-present",
+      "description": "Northern navigable terminus of Yonge Street on the East Holland River where Simcoe planned 'Pine Fort'; served as a major War of 1812 military and naval depot (where a 4,000-pound frigate anchor halted in 1815), home of Reformer Samuel Lount, and gateway to Lake Simcoe shipping.",
+      "source_ids": [
+        "SRC-UC-004",
+        "SRC-UC-008",
+        "SRC-UC-029",
+        "SRC-UC-034"
+      ]
+    },
+    {
+      "id": "PLC-ST-008",
+      "name": "Kempenfelt Bay and Town of Barrie",
+      "alternate_names": [
+        "Kempenfelt",
+        "Barrie",
+        "Head of Kempenfelt Bay"
+      ],
+      "place_type": "municipality",
+      "lat": 44.3894,
+      "lon": -79.6903,
+      "coord_precision": "exact",
+      "watershed": "Lake Simcoe Basin",
+      "municipality_modern": "City of Barrie",
+      "historic_jurisdiction": "Vespra Township, Simcoe County, Home District (Simcoe District town 1843)",
+      "era_active": "1793-present",
+      "description": "Western arm of Lake Simcoe named by Simcoe in autumn 1793 for Rear-Admiral Richard Kempenfelt; eastern terminus of the Nine Mile Portage, War of 1812 supply depot, surveyed as the town plot of Barrie in 1833 (named for Sir Robert Barrie), and proclaimed district town of Simcoe District in 1843.",
+      "source_ids": [
+        "SRC-UC-004",
+        "SRC-UC-029",
+        "SRC-UC-034",
+        "SRC-UC-040"
+      ]
+    },
+    {
+      "id": "PLC-ST-009",
+      "name": "Nine Mile Portage",
+      "alternate_names": [
+        "Willow Creek Portage",
+        "Kempenfelt-Nottawasaga Portage"
+      ],
+      "place_type": "portage_trail",
+      "lat": 44.393,
+      "lon": -79.756,
+      "coord_precision": "approximate",
+      "watershed": "Lake Simcoe / Nottawasaga River Divide",
+      "municipality_modern": "City of Barrie / Township of Springwater",
+      "historic_jurisdiction": "Vespra Township, Simcoe County, Home District",
+      "era_active": "Pre-contact-1840s",
+      "description": "Ancient Indigenous overland portage widened by British military engineers during the War of 1812 to haul bateaux, ordnance, and provisions roughly 14.5 km from Kempenfelt Bay across the watershed divide to Willow Creek and Fort Willow.",
+      "source_ids": [
+        "SRC-UC-029",
+        "SRC-UC-034",
+        "SRC-UC-040"
+      ]
+    },
+    {
+      "id": "PLC-ST-010",
+      "name": "Fort Willow (Willow Creek Depot)",
+      "alternate_names": [
+        "Willow Creek Supply Depot",
+        "Fort Willow Conservation Area"
+      ],
+      "place_type": "fort_post",
+      "lat": 44.3952,
+      "lon": -79.8216,
+      "coord_precision": "exact",
+      "watershed": "Willow Creek / Nottawasaga River",
+      "municipality_modern": "Township of Springwater",
+      "historic_jurisdiction": "Vespra Township, Simcoe County, Home District",
+      "era_active": "1814-1815",
+      "description": "Palisaded War of 1812 British supply depot at the western end of the Nine Mile Portage where provisions were transferred into bateaux descending Willow Creek and the Nottawasaga River to supply HMS Nancy and Fort Michilimackinac.",
+      "source_ids": [
+        "SRC-UC-029",
+        "SRC-UC-034"
+      ]
+    },
+    {
+      "id": "PLC-ST-011",
+      "name": "Sharon Temple and Village of Hope",
+      "alternate_names": [
+        "Hope",
+        "Sharon",
+        "Temple of the Children of Peace"
+      ],
+      "place_type": "landmark",
+      "lat": 44.1014,
+      "lon": -79.4439,
+      "coord_precision": "exact",
+      "watershed": "East Holland River (Lake Simcoe Basin)",
+      "municipality_modern": "Town of East Gwillimbury",
+      "historic_jurisdiction": "East Gwillimbury Township, York County, Home District",
+      "era_active": "1812-present",
+      "description": "Utopian settlement founded by David Willson and the Children of Peace, centered on the symbolic three-tiered timber Sharon Temple constructed between 1825 and 1832; hub of early cooperative economics, sacred band music, and York County Reform politics.",
+      "source_ids": [
+        "SRC-UC-021",
+        "SRC-UC-022",
+        "SRC-UC-032"
+      ]
+    },
+    {
+      "id": "PLC-ST-012",
+      "name": "Oro African Methodist Episcopal Church and Wilberforce Street",
+      "alternate_names": [
+        "Oro African Church",
+        "Edgar African Church",
+        "Wilberforce Street Settlement"
+      ],
+      "place_type": "landmark",
+      "lat": 44.5027,
+      "lon": -79.6365,
+      "coord_precision": "exact",
+      "watershed": "Lake Simcoe Basin",
+      "municipality_modern": "Township of Oro-Medonte",
+      "historic_jurisdiction": "Oro Township, Simcoe County, Home District (Simcoe District after 1843)",
+      "era_active": "1819-present",
+      "description": "Heart of Upper Canada's earliest government-sponsored free Black settlement along Wilberforce Street (begun 1819 for Coloured Corps veterans of the War of 1812 and Black pioneers), anchored by the hand-hewn log African Methodist Episcopal Church erected in 1849.",
+      "source_ids": [
+        "SRC-UC-014",
+        "SRC-UC-028",
+        "SRC-UC-033"
+      ]
+    },
+    {
+      "id": "PLC-ST-013",
+      "name": "Montgomery's Tavern",
+      "alternate_names": [
+        "John Montgomery's Tavern",
+        "Yonge and Eglinton Rebel Headquarters"
+      ],
+      "place_type": "landmark",
+      "lat": 43.7098,
+      "lon": -79.399,
+      "coord_precision": "exact",
+      "watershed": "Don River (West Don / Mud Creek)",
+      "municipality_modern": "City of Toronto",
+      "historic_jurisdiction": "York Township, York County, Home District",
+      "era_active": "1830-1837",
+      "description": "Prominent Yonge Street stagecoach inn north of Eglinton Avenue owned by Reformer John Montgomery; served as rebel headquarters during the December 4-7, 1837 Upper Canada Rebellion before being burned by loyalist militia after the December 7 rout.",
+      "source_ids": [
+        "SRC-UC-008",
+        "SRC-UC-016",
+        "SRC-UC-033"
+      ]
+    },
+    {
+      "id": "PLC-ST-014",
+      "name": "St. John's Ward, First Baptist Church, and Blackburn Homestead",
+      "alternate_names": [
+        "The Ward",
+        "Sackville Street Blackburn Site"
+      ],
+      "place_type": "landmark",
+      "lat": 43.6556,
+      "lon": -79.3833,
+      "coord_precision": "approximate",
+      "watershed": "Don River / Taddle Creek",
+      "municipality_modern": "City of Toronto",
+      "historic_jurisdiction": "City of Toronto, Home District, Upper Canada",
+      "era_active": "1826-1895",
+      "description": "Urban core of early Toronto's African-Canadian and immigrant communities, including First Baptist Church (founded 1826 by Elder Washington Christian and twelve freedom seekers) and nearby eastern Toronto homestead and stable of cab pioneers Thornton and Lucie Blackburn.",
+      "source_ids": [
+        "SRC-UC-007",
+        "SRC-UC-015",
+        "SRC-UC-023",
+        "SRC-UC-033"
+      ]
+    },
+    {
+      "id": "PLC-ST-015",
+      "name": "Toronto Waterfront Fever Sheds and Hospital Grounds (1847)",
+      "alternate_names": [
+        "King and John Fever Sheds",
+        "Emigrant Sheds of 1847"
+      ],
+      "place_type": "landmark",
+      "lat": 43.6465,
+      "lon": -79.389,
+      "coord_precision": "exact",
+      "watershed": "Toronto Harbour / Lake Ontario",
+      "municipality_modern": "City of Toronto",
+      "historic_jurisdiction": "City of Toronto, Home District, Province of Canada",
+      "era_active": "1847",
+      "description": "Emergency timber quarantine and treatment sheds erected by the Toronto Board of Health around King and John Streets beside Toronto General Hospital during the 1847 Irish Famine typhus epidemic, where hundreds of the 1,186 Toronto victims died and Bishop Michael Power contracted fatal typhus.",
+      "source_ids": [
+        "SRC-UC-026",
+        "SRC-UC-027",
+        "SRC-UC-038"
+      ]
+    },
+    {
+      "id": "PLC-ST-016",
+      "name": "Home District",
+      "alternate_names": [
+        "Nassau District (1788-1792)"
+      ],
+      "place_type": "region_county",
+      "lat": 43.85,
+      "lon": -79.45,
+      "coord_precision": "watershed_generalized",
+      "watershed": "Lake Ontario / Lake Simcoe Corridor",
+      "municipality_modern": "Toronto / York / Peel / Durham / Simcoe",
+      "historic_jurisdiction": "Home District, Upper Canada / Canada West",
+      "era_active": "1792-1849",
+      "description": "Primary judicial and administrative district of central Upper Canada renamed from Nassau District in 1792; encompassed York, Peel, Ontario/Durham, and Simcoe townships (until Simcoe separated in 1843) before abolition under the 1849 Baldwin Act.",
+      "source_ids": [
+        "SRC-UC-002",
+        "SRC-UC-012",
+        "SRC-UC-036"
+      ]
+    },
+    {
+      "id": "PLC-ST-017",
+      "name": "York Township",
+      "alternate_names": [
+        "Township of York"
+      ],
+      "place_type": "historic_township",
+      "lat": 43.7,
+      "lon": -79.42,
+      "coord_precision": "approximate",
+      "watershed": "Don River / Humber River",
+      "municipality_modern": "City of Toronto",
+      "historic_jurisdiction": "York County, Home District",
+      "era_active": "1793-1998",
+      "description": "Central township surrounding the Town of York surveyed starting in 1793 by Alexander Aitken and Augustus Jones on a single-front grid, straddling Yonge Street and stretching from the Humber River to Victoria Park Avenue.",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-013",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "PLC-ST-018",
+      "name": "Etobicoke Township",
+      "alternate_names": [
+        "Township of Etobicoke"
+      ],
+      "place_type": "historic_township",
+      "lat": 43.6435,
+      "lon": -79.5656,
+      "coord_precision": "approximate",
+      "watershed": "Humber River / Mimico Creek / Etobicoke Creek",
+      "municipality_modern": "City of Toronto (Etobicoke)",
+      "historic_jurisdiction": "York County, Home District",
+      "era_active": "1795-1998",
+      "description": "Western township bounded by the Humber River and Etobicoke Creek, laid out by Augustus Jones (1795) and crossed by Dundas Street; early mills operated along the Humber and Mimico Creek.",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-018",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "PLC-ST-019",
+      "name": "Scarborough Township",
+      "alternate_names": [
+        "Township of Scarborough",
+        "Thomson Settlement"
+      ],
+      "place_type": "historic_township",
+      "lat": 43.7731,
+      "lon": -79.2578,
+      "coord_precision": "approximate",
+      "watershed": "Highland Creek / Rouge River",
+      "municipality_modern": "City of Toronto (Scarborough)",
+      "historic_jurisdiction": "York County, Home District",
+      "era_active": "1793-1998",
+      "description": "Eastern lakeshore township initially surveyed by Augustus Jones (1791-1793) and named by Elizabeth Simcoe for the resemblance of its bluffs to Scarborough, Yorkshire; first permanently settled by Scottish stonemason David Thomson and his wife Mary (traditionally dated 1796, documented on Highland Creek by land petition in 1799).",
+      "source_ids": [
+        "SRC-UC-005",
+        "SRC-UC-013",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "PLC-ST-020",
+      "name": "Vaughan Township",
+      "alternate_names": [
+        "Township of Vaughan"
+      ],
+      "place_type": "historic_township",
+      "lat": 43.8361,
+      "lon": -79.4983,
+      "coord_precision": "approximate",
+      "watershed": "Humber River / Don River",
+      "municipality_modern": "City of Vaughan",
+      "historic_jurisdiction": "York County, Home District",
+      "era_active": "1795-present",
+      "description": "Agricultural and milling township west of Yonge Street classified by AOLS as a single-front township, first surveyed beginning in 1795 by Abraham Iredell (with phased surveys and retracements through 1851); settled by Pennsylvania German, British, and French Royalist pioneers along the Humber River branches and Yonge Street.",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-025",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "PLC-ST-021",
+      "name": "Markham Township",
+      "alternate_names": [
+        "Township of Markham"
+      ],
+      "place_type": "historic_township",
+      "lat": 43.8561,
+      "lon": -79.337,
+      "coord_precision": "approximate",
+      "watershed": "Rouge River / Don River",
+      "municipality_modern": "City of Markham / Town of Richmond Hill",
+      "historic_jurisdiction": "York County, Home District",
+      "era_active": "1794-present",
+      "description": "Fertile single-front township east of Yonge Street surveyed starting in 1794 by Abraham Iredell; opened by William Berczy's 64 German families at German Mills (1794) and subsequent Pennsylvania Mennonite, British, and French Royalist settlers.",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-024",
+        "SRC-UC-025",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "PLC-ST-022",
+      "name": "King Township",
+      "alternate_names": [
+        "Township of King"
+      ],
+      "place_type": "historic_township",
+      "lat": 43.9288,
+      "lon": -79.5276,
+      "coord_precision": "approximate",
+      "watershed": "Humber River / Schomberg River (Holland River Basin)",
+      "municipality_modern": "Township of King",
+      "historic_jurisdiction": "York County, Home District",
+      "era_active": "1800-present",
+      "description": "Moraine upland township west of Yonge Street initially surveyed by John Stegmann (1799-1800, with interior surveys by Samuel Street Wilmot continuing into 1811); settled by Quakers, Loyalists, Scottish and Irish farmers, and home to Lloydtown's 1837 Rebellion organizers.",
+      "source_ids": [
+        "SRC-UC-008",
+        "SRC-UC-013",
+        "SRC-UC-025",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "PLC-ST-023",
+      "name": "Whitchurch Township",
+      "alternate_names": [
+        "Township of Whitchurch"
+      ],
+      "place_type": "historic_township",
+      "lat": 43.972,
+      "lon": -79.366,
+      "coord_precision": "approximate",
+      "watershed": "East Holland River / Rouge River / Duffins Creek",
+      "municipality_modern": "Town of Whitchurch-Stouffville / Town of Aurora / Town of Newmarket",
+      "historic_jurisdiction": "York County, Home District",
+      "era_active": "1800-present",
+      "description": "Oak Ridges Moraine township east of Yonge Street surveyed by John Stegmann (1800-1802) and named for Elizabeth Simcoe's ancestral family home in Whitchurch, Herefordshire; primary heartland of the 1801 Timothy Rogers and Samuel Lundy Quaker settlement.",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-021",
+        "SRC-UC-025",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "PLC-ST-024",
+      "name": "East Gwillimbury Township",
+      "alternate_names": [
+        "Township of East Gwillimbury"
+      ],
+      "place_type": "historic_township",
+      "lat": 44.1,
+      "lon": -79.43,
+      "coord_precision": "approximate",
+      "watershed": "East Holland River / Maskinonge River (Lake Simcoe Basin)",
+      "municipality_modern": "Town of East Gwillimbury",
+      "historic_jurisdiction": "York County, Home District",
+      "era_active": "1800-present",
+      "description": "Northern York County township surveyed starting in 1800-1801 encompassing Holland Landing, Mount Albert, and Sharon (Village of Hope); epicenter of the Children of Peace cooperative community and northern Reform organizing.",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-021",
+        "SRC-UC-022",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "PLC-ST-025",
+      "name": "North Gwillimbury Township",
+      "alternate_names": [
+        "Township of North Gwillimbury"
+      ],
+      "place_type": "historic_township",
+      "lat": 44.23,
+      "lon": -79.43,
+      "coord_precision": "approximate",
+      "watershed": "Cook's Bay / Lake Simcoe Basin",
+      "municipality_modern": "Town of Georgina",
+      "historic_jurisdiction": "York County, Home District",
+      "era_active": "1800-1971",
+      "description": "Lake Simcoe shoreline township along the east side of Cook's Bay surveyed starting in 1800-1811, named for Elizabeth Simcoe's family (Gwillim); settled by Loyalists, Quakers, and British half-pay officers.",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "PLC-ST-026",
+      "name": "West Gwillimbury Township",
+      "alternate_names": [
+        "Township of West Gwillimbury",
+        "Scotch Settlement"
+      ],
+      "place_type": "historic_township",
+      "lat": 44.12,
+      "lon": -79.63,
+      "coord_precision": "approximate",
+      "watershed": "West Holland River / Cook's Bay (Lake Simcoe Basin)",
+      "municipality_modern": "Town of Bradford West Gwillimbury",
+      "historic_jurisdiction": "Simcoe County, Home District (Simcoe District after 1843)",
+      "era_active": "1819-present",
+      "description": "First Simcoe County township opened to large-scale settlement, surveyed in 1819 by brothers George and Samuel Lount; settled immediately on concessions 4-6 by displaced Scottish Highlanders from Lord Selkirk's Red River Colony alongside Irish and English immigrants.",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-014",
+        "SRC-UC-029",
+        "SRC-UC-040"
+      ]
+    },
+    {
+      "id": "PLC-ST-027",
+      "name": "Georgina Township",
+      "alternate_names": [
+        "Township of Georgina"
+      ],
+      "place_type": "historic_township",
+      "lat": 44.296,
+      "lon": -79.3,
+      "coord_precision": "approximate",
+      "watershed": "Black River / Pefferlaw Brook (Lake Simcoe Basin)",
+      "municipality_modern": "Town of Georgina",
+      "historic_jurisdiction": "York County, Home District",
+      "era_active": "1817-present",
+      "description": "Southeastern Lake Simcoe township surveyed in 1817 by Duncan McDonald under Surveyor-General Thomas Ridout; attracted retired British military officers and Irish and English settlers around Sutton and Jackson's Point.",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "PLC-ST-028",
+      "name": "Uxbridge Township",
+      "alternate_names": [
+        "Township of Uxbridge"
+      ],
+      "place_type": "historic_township",
+      "lat": 44.1097,
+      "lon": -79.1206,
+      "coord_precision": "approximate",
+      "watershed": "Uxbridge Brook / Black River (Lake Simcoe Basin)",
+      "municipality_modern": "Township of Uxbridge",
+      "historic_jurisdiction": "York County, Home District (Ontario County after 1852)",
+      "era_active": "1805-present",
+      "description": "Eastern moraine township surveyed by Samuel Street Wilmot (1804-1805) and first settled by Pennsylvania Quakers arriving via Yonge Street in 1806; developed thriving grist and lumber mills and produced Reform leader Joseph Gould.",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-035",
+        "SRC-UC-039"
+      ]
+    },
+    {
+      "id": "PLC-ST-029",
+      "name": "Pickering Township",
+      "alternate_names": [
+        "Township of Pickering"
+      ],
+      "place_type": "historic_township",
+      "lat": 43.88,
+      "lon": -79.1,
+      "coord_precision": "approximate",
+      "watershed": "Duffins Creek / Rouge River / Petticoat Creek",
+      "municipality_modern": "City of Pickering / Town of Ajax",
+      "historic_jurisdiction": "York County, Home District (Ontario County after 1852)",
+      "era_active": "1791-present",
+      "description": "Eastern front township bounded by Augustus Jones's 1791 baseline and crossed by Danforth and Kingston roads; settled by Timothy Rogers's second Quaker colony (1808-1809) and Reform leader Peter Matthews of Brougham/Pickering.",
+      "source_ids": [
+        "SRC-UC-008",
+        "SRC-UC-013",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "PLC-ST-030",
+      "name": "Whitby Township",
+      "alternate_names": [
+        "Township of Whitby"
+      ],
+      "place_type": "historic_township",
+      "lat": 43.8975,
+      "lon": -78.9429,
+      "coord_precision": "approximate",
+      "watershed": "Lynde Creek / Pringle Creek",
+      "municipality_modern": "Town of Whitby / City of Oshawa",
+      "historic_jurisdiction": "York County, Home District (Ontario County after 1852)",
+      "era_active": "1791-present",
+      "description": "Eastern Home District lakeshore township surveyed starting in 1791-1792 by Augustus Jones; developed Windsor Bay (Port Whitby) as a major Lake Ontario grain-shipping harbour serving inland townships.",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-018",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "PLC-ST-031",
+      "name": "Toronto Township",
+      "alternate_names": [
+        "Township of Toronto",
+        "Old Survey (1806)"
+      ],
+      "place_type": "historic_township",
+      "lat": 43.589,
+      "lon": -79.6441,
+      "coord_precision": "approximate",
+      "watershed": "Credit River / Etobicoke Creek",
+      "municipality_modern": "City of Mississauga",
+      "historic_jurisdiction": "York County, Home District (Peel County after 1851)",
+      "era_active": "1806-1968",
+      "description": "First Peel-area township surveyed in 1806 ('Old Survey') by Samuel Street Wilmot astride Dundas Street following provisional Treaty 13A (August 2, 1805, formalized as the Head of the Lake Purchase, Treaty 14, on September 5-6, 1806), with the northern 'New Survey' opened in 1819.",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-035",
+        "SRC-UC-041",
+        "SRC-UC-042"
+      ]
+    },
+    {
+      "id": "PLC-ST-032",
+      "name": "Chinguacousy Township",
+      "alternate_names": [
+        "Township of Chinguacousy"
+      ],
+      "place_type": "historic_township",
+      "lat": 43.7315,
+      "lon": -79.7624,
+      "coord_precision": "approximate",
+      "watershed": "Etobicoke Creek / Credit River",
+      "municipality_modern": "City of Brampton / Town of Caledon",
+      "historic_jurisdiction": "York County, Home District (Peel County after 1851)",
+      "era_active": "1819-1974",
+      "description": "Rich wheat-growing Peel township surveyed in 1819 by Richard Bristol and Samuel Benson using the newly adopted double-front system (two 100-acre half-lots per 200-acre lot) running parallel to Hurontario Street.",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-018",
+        "SRC-UC-035",
+        "SRC-UC-042"
+      ]
+    },
+    {
+      "id": "PLC-ST-033",
+      "name": "Caledon Township",
+      "alternate_names": [
+        "Township of Caledon"
+      ],
+      "place_type": "historic_township",
+      "lat": 43.8367,
+      "lon": -79.969,
+      "coord_precision": "approximate",
+      "watershed": "Credit River / Humber River",
+      "municipality_modern": "Town of Caledon",
+      "historic_jurisdiction": "York County, Home District (Peel County after 1851)",
+      "era_active": "1819-present",
+      "description": "Niagara Escarpment and Oak Ridges Moraine upland township surveyed on the double-front system in 1819 by Samuel Ryckman and James Grant Chewett; settled heavily by Scottish, Ulster Irish, and English pioneers.",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-035",
+        "SRC-UC-042"
+      ]
+    },
+    {
+      "id": "PLC-ST-034",
+      "name": "Albion Township",
+      "alternate_names": [
+        "Township of Albion"
+      ],
+      "place_type": "historic_township",
+      "lat": 43.878,
+      "lon": -79.78,
+      "coord_precision": "approximate",
+      "watershed": "Humber River (Main and West Branches)",
+      "municipality_modern": "Town of Caledon",
+      "historic_jurisdiction": "York County, Home District (Peel County after 1851)",
+      "era_active": "1819-1974",
+      "description": "Upper Humber River township surveyed in 1819 by James Grant Chewett under the double-front system; anchored by George Bolton's early gristmill (1822) and Irish and English rural farming communities.",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-035",
+        "SRC-UC-042"
+      ]
+    },
+    {
+      "id": "PLC-ST-035",
+      "name": "Innisfil Township",
+      "alternate_names": [
+        "Township of Innisfil"
+      ],
+      "place_type": "historic_township",
+      "lat": 44.3,
+      "lon": -79.63,
+      "coord_precision": "approximate",
+      "watershed": "Lake Simcoe Basin (Kempenfelt Bay / Cook's Bay)",
+      "municipality_modern": "Town of Innisfil",
+      "historic_jurisdiction": "Simcoe County, Home District (Simcoe District after 1843)",
+      "era_active": "1820-present",
+      "description": "Lake Simcoe shoreline township south of Kempenfelt Bay surveyed in 1820 on the double-front system; traversed by the northern extension of Yonge Street toward Barrie and settled predominantly by Scottish and Irish pioneers.",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-029",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "PLC-ST-036",
+      "name": "Tecumseth Township",
+      "alternate_names": [
+        "Township of Tecumseth"
+      ],
+      "place_type": "historic_township",
+      "lat": 44.083,
+      "lon": -79.783,
+      "coord_precision": "approximate",
+      "watershed": "Nottawasaga River / Schomberg River",
+      "municipality_modern": "Town of New Tecumseth",
+      "historic_jurisdiction": "Simcoe County, Home District (Simcoe District after 1843)",
+      "era_active": "1820-1991",
+      "description": "Southern Simcoe County township surveyed in 1820 and named in honour of Shawnee leader Tecumseh; settled by Irish, Scottish, and English immigrants and linked closely to neighbouring West Gwillimbury and King Township.",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-029",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "PLC-ST-037",
+      "name": "Essa Township",
+      "alternate_names": [
+        "Township of Essa"
+      ],
+      "place_type": "historic_township",
+      "lat": 44.25,
+      "lon": -79.8,
+      "coord_precision": "approximate",
+      "watershed": "Nottawasaga River",
+      "municipality_modern": "Township of Essa",
+      "historic_jurisdiction": "Simcoe County, Home District (Simcoe District after 1843)",
+      "era_active": "1820-present",
+      "description": "Simcoe County township in the Nottawasaga valley surveyed in 1820 under the double-front system; developed agricultural hamlets and lumbering tied to the Kempenfelt Bay and Barrie markets.",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-029",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "PLC-ST-038",
+      "name": "Oro Township",
+      "alternate_names": [
+        "Township of Oro"
+      ],
+      "place_type": "historic_township",
+      "lat": 44.48,
+      "lon": -79.55,
+      "coord_precision": "approximate",
+      "watershed": "Lake Simcoe Basin (Kempenfelt Bay North Shore)",
+      "municipality_modern": "Township of Oro-Medonte",
+      "historic_jurisdiction": "Simcoe County, Home District (Simcoe District after 1843)",
+      "era_active": "1820-1994",
+      "description": "North-shore Lake Simcoe township surveyed in 1820 adjacent to the Penetanguishene Road; site of Upper Canada's 1819-1831 Crown land-grant settlement for Black War of 1812 veterans and pioneers along Wilberforce Street alongside Scottish settlers.",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-028",
+        "SRC-UC-029",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "PLC-ST-039",
+      "name": "Vespra Township",
+      "alternate_names": [
+        "Township of Vespra"
+      ],
+      "place_type": "historic_township",
+      "lat": 44.43,
+      "lon": -79.75,
+      "coord_precision": "approximate",
+      "watershed": "Willow Creek / Nottawasaga River / Lake Simcoe",
+      "municipality_modern": "Township of Springwater / City of Barrie",
+      "historic_jurisdiction": "Simcoe County, Home District (Simcoe District after 1843)",
+      "era_active": "1820-1994",
+      "description": "Simcoe County township partially surveyed in 1820 and completed in 1835; encompassed the Nine Mile Portage, Fort Willow depot, and the western approach to Kempenfelt Bay and Barrie.",
+      "source_ids": [
+        "SRC-UC-013",
+        "SRC-UC-029",
+        "SRC-UC-035"
+      ]
+    },
+    {
+      "id": "PLC-ST-040",
+      "name": "German Mills",
+      "alternate_names": [
+        "Berczy Settlement"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.813,
+      "lon": -79.373,
+      "coord_precision": "exact",
+      "watershed": "Don River (German Mills Creek / East Don)",
+      "municipality_modern": "City of Markham",
+      "historic_jurisdiction": "Markham Township, York County, Home District",
+      "era_active": "1794-1840s",
+      "description": "Industrial nucleus established by William Berczy and his 64 German settler families in 1794 in southwest Markham, featuring early sawmills, gristmills, a distillery, and a brewery serving pioneer Yonge Street and York.",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-024",
+        "SRC-UC-037"
+      ]
+    },
+    {
+      "id": "PLC-ST-041",
+      "name": "Windham (French Royalist Settlement / Oak Ridges)",
+      "alternate_names": [
+        "Windham",
+        "Oak Ridges",
+        "Puisaye Settlement"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.943,
+      "lon": -79.461,
+      "coord_precision": "approximate",
+      "watershed": "Oak Ridges Moraine (Humber / Don / Holland Divide)",
+      "municipality_modern": "City of Richmond Hill / Town of Aurora",
+      "historic_jurisdiction": "Markham, Vaughan, King, and Whitchurch Townships, Home District",
+      "era_active": "1798-1806",
+      "description": "Émigré military colony along Yonge Street founded in late 1798 by Comte Joseph-Geneviève de Puisaye and roughly 40 French Royalist officers and retainers (including Laurent Quetton St. George); named for British Secretary at War William Windham and largely abandoned by 1806.",
+      "source_ids": [
+        "SRC-UC-006",
+        "SRC-UC-014",
+        "SRC-UC-030",
+        "SRC-UC-033",
+        "SRC-UC-037"
+      ]
+    },
+    {
+      "id": "PLC-ST-042",
+      "name": "Thornhill",
+      "alternate_names": [
+        "Thorne's Mills",
+        "Thorne's Hill",
+        "Purdy's Mills"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.8167,
+      "lon": -79.4239,
+      "coord_precision": "exact",
+      "watershed": "Don River (East Don)",
+      "municipality_modern": "City of Markham / City of Vaughan",
+      "historic_jurisdiction": "Markham and Vaughan Townships, York County, Home District",
+      "era_active": "1794-present",
+      "description": "Flourishing Yonge Street milling and stagecoach village straddling the Markham-Vaughan border, transformed in the 1820s by English entrepreneur Benjamin Thorne's flour mills, tannery, sawmill, and general store.",
+      "source_ids": [
+        "SRC-UC-025",
+        "SRC-UC-037"
+      ]
+    },
+    {
+      "id": "PLC-ST-043",
+      "name": "Richmond Hill",
+      "alternate_names": [
+        "Mount Pleasant",
+        "Miles' Hill"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.8828,
+      "lon": -79.4403,
+      "coord_precision": "exact",
+      "watershed": "Don River / Rouge River",
+      "municipality_modern": "City of Richmond Hill",
+      "historic_jurisdiction": "Markham and Vaughan Townships, York County, Home District",
+      "era_active": "1794-present",
+      "description": "Key Yonge Street crossroads community between Thornhill and Oak Ridges, originally anchored by pioneer innkeeper Abner Miles's tavern and early Presbyterian and Anglican churches; named around 1819 for Governor-in-Chief the Duke of Richmond.",
+      "source_ids": [
+        "SRC-UC-025",
+        "SRC-UC-030"
+      ]
+    },
+    {
+      "id": "PLC-ST-044",
+      "name": "Aurora (Machell's Corners)",
+      "alternate_names": [
+        "Machell's Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.0065,
+      "lon": -79.4504,
+      "coord_precision": "exact",
+      "watershed": "East Holland River (Lake Simcoe Basin)",
+      "municipality_modern": "Town of Aurora",
+      "historic_jurisdiction": "Whitchurch and King Townships, York County, Home District",
+      "era_active": "1795-present",
+      "description": "Early Yonge Street crossroads village at Wellington Street first known as Machell's Corners after merchant Richard Machell; served as a major stagecoach stop and staging point for northern Reformers during the 1837 Rebellion.",
+      "source_ids": [
+        "SRC-UC-008",
+        "SRC-UC-025"
+      ]
+    },
+    {
+      "id": "PLC-ST-045",
+      "name": "Newmarket",
+      "alternate_names": [
+        "Upper Village",
+        "Yonge Street Quaker Settlement"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.0592,
+      "lon": -79.4613,
+      "coord_precision": "exact",
+      "watershed": "East Holland River (Lake Simcoe Basin)",
+      "municipality_modern": "Town of Newmarket",
+      "historic_jurisdiction": "Whitchurch and East Gwillimbury Townships, York County, Home District",
+      "era_active": "1801-present",
+      "description": "Commercial and Quaker center founded in 1801 when Joseph Hill built the settlement's first gristmill on the East Holland River alongside Timothy Rogers and Samuel Lundy's Yonge Street Quaker pioneers; site of Upper Canada's largest Friends meeting house (1810-1812).",
+      "source_ids": [
+        "SRC-UC-021",
+        "SRC-UC-025",
+        "SRC-UC-033"
+      ]
+    },
+    {
+      "id": "PLC-ST-046",
+      "name": "Bradford",
+      "alternate_names": [
+        "Edmanson's Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.1145,
+      "lon": -79.5632,
+      "coord_precision": "exact",
+      "watershed": "West Holland River / Holland Marsh",
+      "municipality_modern": "Town of Bradford West Gwillimbury",
+      "historic_jurisdiction": "West Gwillimbury Township, Simcoe County, Home District",
+      "era_active": "1819-present",
+      "description": "Gateway village of West Gwillimbury overlooking the Holland River crossing immediately north of Holland Landing, growing rapidly in the 1830s-1840s as the market hub for the Scottish and Irish farms of southern Simcoe County.",
+      "source_ids": [
+        "SRC-UC-029",
+        "SRC-UC-040"
+      ]
+    },
+    {
+      "id": "PLC-ST-047",
+      "name": "Streetsville",
+      "alternate_names": [
+        "Street's Mills"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.5828,
+      "lon": -79.7136,
+      "coord_precision": "exact",
+      "watershed": "Credit River",
+      "municipality_modern": "City of Mississauga",
+      "historic_jurisdiction": "Toronto Township, York County, Home District (Peel County after 1851)",
+      "era_active": "1820-present",
+      "description": "Industrial milling village founded around 1820 by pioneer surveyor and miller Timothy Street on the Credit River, becoming one of Peel's premier pre-railway flour, woollen, and sawmill centers.",
+      "source_ids": [
+        "SRC-UC-041",
+        "SRC-UC-042"
+      ]
+    },
+    {
+      "id": "PLC-ST-048",
+      "name": "Brampton",
+      "alternate_names": [
+        "Buffy's Corners",
+        "Martin's Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.6858,
+      "lon": -79.7599,
+      "coord_precision": "exact",
+      "watershed": "Etobicoke Creek",
+      "municipality_modern": "City of Brampton",
+      "historic_jurisdiction": "Chinguacousy Township, York County, Home District (Peel County after 1851)",
+      "era_active": "1820-present",
+      "description": "Crossroads market hamlet at Hurontario Street (Centre Road) and Queen Street in Chinguacousy Township, platted into village lots and named Brampton in 1834 by English-born pioneer John Elliott.",
+      "source_ids": [
+        "SRC-UC-042"
+      ]
+    },
+    {
+      "id": "PLC-ST-049",
+      "name": "Woodbridge and Kleinburg",
+      "alternate_names": [
+        "Burwick",
+        "Humber Valley Milling Villages"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.785,
+      "lon": -79.596,
+      "coord_precision": "approximate",
+      "watershed": "Humber River",
+      "municipality_modern": "City of Vaughan",
+      "historic_jurisdiction": "Vaughan Township, York County, Home District",
+      "era_active": "1837-present",
+      "description": "Pair of water-powered Humber River valley milling villages in Vaughan Township—Woodbridge (founded as Burwick in 1837 by millwright Rowland Burr on earlier Vaughan mill tracts and renamed Woodbridge in 1855 for its wooden bridges and to resolve postal confusion with Berwick) and Kleinburg (founded by German-born miller John Nicholas Kline in the late 1840s)—illustrating pre-railway agrarian industry.",
+      "source_ids": [
+        "SRC-UC-025"
+      ]
+    },
+    {
+      "id": "PLC-ST-050",
+      "name": "Lloydtown",
+      "alternate_names": [
+        "Lloyd's Mills"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.9908,
+      "lon": -79.6947,
+      "coord_precision": "exact",
+      "watershed": "Schomberg River (Lake Simcoe Basin)",
+      "municipality_modern": "Township of King",
+      "historic_jurisdiction": "King Township, York County, Home District",
+      "era_active": "1812-present",
+      "description": "Quaker-rooted milling village in northwestern King Township founded by Jesse Lloyd; served as a major nerve center of agrarian radicalism and rebel recruitment prior to the December 1837 march on Toronto.",
+      "source_ids": [
+        "SRC-UC-008",
+        "SRC-UC-022",
+        "SRC-UC-025"
+      ]
+    },
+    {
+      "id": "PLC-ST-051",
+      "name": "Brougham",
+      "alternate_names": [
+        "Bentley's Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.9144,
+      "lon": -79.1036,
+      "coord_precision": "exact",
+      "watershed": "West Duffins Creek",
+      "municipality_modern": "City of Pickering",
+      "historic_jurisdiction": "Pickering Township, York County, Home District",
+      "era_active": "1820-present",
+      "description": "Historic Pickering crossroads community along Concession 5 (Highway 7 corridor) rooted in Quaker and yeoman farming settlement; heart of the Pickering Reform constituency led by Peter Matthews in 1837.",
+      "source_ids": [
+        "SRC-UC-008",
+        "SRC-UC-025"
+      ]
+    },
+    {
+      "id": "PLC-ST-052",
+      "name": "Vaughan Road Corridor",
+      "alternate_names": [
+        "Vaughan Plank Road"
+      ],
+      "place_type": "infrastructure",
+      "lat": 43.691,
+      "lon": -79.433,
+      "coord_precision": "approximate",
+      "watershed": "Cedarvale Ravine / Humber River",
+      "municipality_modern": "City of Toronto / City of Vaughan",
+      "historic_jurisdiction": "York and Vaughan Townships, York County, Home District",
+      "era_active": "1820s-present",
+      "description": "Diagonal pioneer trail and planked farm-to-market road cutting northwest out of York across the Lake Iroquois shoreline escarpment toward Vaughan Township's concessions, relieving heavy grain and timber cartage west of Yonge Street.",
+      "source_ids": [
+        "SRC-UC-007",
+        "SRC-UC-025"
+      ]
+    }
+  ]
+}

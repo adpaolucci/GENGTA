@@ -1,0 +1,606 @@
+{
+  "schema_version": "1.0",
+  "shard": "04_upper_canada",
+  "records": [
+    {
+      "id": "SRC-UC-001",
+      "title": "The Constitutional Act, 1791 (An Act to repeal certain parts of an Act passed in the fourteenth year of His Majesty's reign, intituled, An Act for making more effectual provision for the Government of the Province of Quebec in North America; and to make further provision for the Government of the said Province)",
+      "authors": [
+        "Parliament of Great Britain"
+      ],
+      "year": 1791,
+      "publisher": "King's Printer, Westminster",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "31 Geo. III, c. 31",
+      "notes": "Divided the Province of Quebec into Upper Canada and Lower Canada, established elected legislative assemblies and appointed legislative/executive councils, and created the one-seventh Clergy Reserves provision."
+    },
+    {
+      "id": "SRC-UC-002",
+      "title": "An Act for building a Gaol and Court House in every district throughout this Province, and for altering the names of the said Districts (Home District Act, 1792)",
+      "authors": [
+        "Parliament of Upper Canada"
+      ],
+      "year": 1792,
+      "publisher": "First Parliament of Upper Canada, Newark",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "32 Geo. III, c. 8",
+      "notes": "Renamed Lord Dorchester's 1788 Lunenburg, Mecklenburg, Nassau, and Hesse districts as the Eastern, Midland, Home, and Western Districts; placed the entire Lake Ontario-to-Lake Simcoe corridor under Home District administration."
+    },
+    {
+      "id": "SRC-UC-003",
+      "title": "An Act to Prevent the Further Introduction of Slaves, and to Limit the Term of Contracts for Servitude Within This Province (Act to Limit Slavery, July 9, 1793)",
+      "authors": [
+        "Parliament of Upper Canada"
+      ],
+      "year": 1793,
+      "publisher": "First Parliament of Upper Canada, Newark",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "33 Geo. III, c. 7",
+      "notes": "First anti-slavery statute in the British Empire; prohibited the importation of enslaved persons into Upper Canada and mandated gradual emancipation at age 25 for children subsequently born to enslaved mothers."
+    },
+    {
+      "id": "SRC-UC-004",
+      "title": "The Correspondence of Lieut. Governor John Graves Simcoe, with Allied Documents Relating to His Administration of the Government of Upper Canada (5 vols.)",
+      "authors": [
+        "Ernest Alexander Cruikshank"
+      ],
+      "year": "1923-1931",
+      "publisher": "Ontario Historical Society",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": null,
+      "notes": "Foundational five-volume primary documentary collection detailing Simcoe's 1793 reconnaissance of Toronto Harbour, founding of York, September-October 1793 expedition to Lake Simcoe and Kempenfelt Bay, Queen's Rangers road-building, and early township grants."
+    },
+    {
+      "id": "SRC-UC-005",
+      "title": "Mrs. Simcoe's Diary",
+      "authors": [
+        "Elizabeth Posthuma Simcoe",
+        "Mary Quayle Innis"
+      ],
+      "year": 1965,
+      "publisher": "Macmillan of Canada",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": null,
+      "notes": "Edited diaries (1791-1796) recording daily observations of the founding of York, garrison camp life at Fort York, Toronto Harbour ecology, Castle Frank, Scarborough Bluffs, and Yonge Street's initial cutting."
+    },
+    {
+      "id": "SRC-UC-006",
+      "title": "The Town of York, 1793-1815: A Collection of Documents of Early Toronto",
+      "authors": [
+        "Edith G. Firth"
+      ],
+      "year": 1962,
+      "publisher": "The Champlain Society / University of Toronto Press",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Champlain Society Ontario Series V",
+      "notes": "Authoritative primary-source documentary history of York's founding, transfer of the capital from Newark, early urban governance, Berczy and French Royalist settlements, and the 1813 Battle of York."
+    },
+    {
+      "id": "SRC-UC-007",
+      "title": "The Town of York, 1815-1834: A Further Collection of Documents of Early Toronto",
+      "authors": [
+        "Edith G. Firth"
+      ],
+      "year": 1966,
+      "publisher": "The Champlain Society / University of Toronto Press",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Champlain Society Ontario Series VIII",
+      "notes": "Primary documentary collection tracing York's postwar commercial expansion, Yonge Street stagecoach and mill hinterlands, Family Compact dominance, Black community growth, and the 1834 municipal incorporation as Toronto."
+    },
+    {
+      "id": "SRC-UC-008",
+      "title": "The Rebellion of 1837 in Upper Canada: A Collection of Documents",
+      "authors": [
+        "Colin Read",
+        "Ronald J. Stagg"
+      ],
+      "year": 1985,
+      "publisher": "The Champlain Society / Carleton University Press",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Champlain Society Ontario Series XII",
+      "notes": "Comprehensive primary documentation of the 1836 election crisis, north Yonge Street / Home District Reform mobilization, Montgomery's Tavern clashes (December 4-7, 1837), treason trials, clemency petitions, executions of Lount and Matthews, and penal transportations."
+    },
+    {
+      "id": "SRC-UC-009",
+      "title": "An Act to Extend the Limits of the Town of York, to Erect the Said Town into a City, and to Incorporate It Under the Name of the City of Toronto (March 6, 1834)",
+      "authors": [
+        "Parliament of Upper Canada"
+      ],
+      "year": 1834,
+      "publisher": "Parliament of Upper Canada, York",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "4 Wm. IV, c. 23",
+      "notes": "Incorporated the Town of York as the City of Toronto with five wards (St. David, St. Lawrence, St. George, St. Andrew, St. Patrick), an elected council of aldermen and common councilmen, and William Lyon Mackenzie as first mayor."
+    },
+    {
+      "id": "SRC-UC-010",
+      "title": "Report on the Affairs of British North America (Durham Report)",
+      "authors": [
+        "John George Lambton, Earl of Durham"
+      ],
+      "year": 1839,
+      "publisher": "House of Commons, British Parliamentary Papers",
+      "source_type": "government_official",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "British Parliamentary Papers 1839 (3)",
+      "notes": "Inquiry into the 1837-1838 rebellions diagnosing the structural conflict between elected assemblies and unaccountable colonial executives (the Family Compact) and recommending responsible government and legislative union of Upper and Lower Canada."
+    },
+    {
+      "id": "SRC-UC-011",
+      "title": "An Act to Re-unite the Provinces of Upper and Lower Canada, and for the Government of Canada (Act of Union, July 23, 1840)",
+      "authors": [
+        "Parliament of the United Kingdom"
+      ],
+      "year": 1840,
+      "publisher": "Queen's Printer, Westminster",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "3 & 4 Vict., c. 35",
+      "notes": "Abolished the separate legislatures of Upper and Lower Canada and created the united Province of Canada (Canada West and Canada East), taking effect February 10, 1841."
+    },
+    {
+      "id": "SRC-UC-012",
+      "title": "An Act to Provide, by One General Law, for the Erection of Municipal Corporations, and the Establishment of Regulations of Police, in and for the Several Counties, Cities, Towns, Townships and Villages in Upper Canada (Municipal Corporations Act / Baldwin Act, May 30, 1849)",
+      "authors": [
+        "Parliament of the Province of Canada"
+      ],
+      "year": 1849,
+      "publisher": "Queen's Printer, Montreal",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "12 Vict., c. 81",
+      "notes": "Effective January 1, 1850; abolished the Upper Canada district system (including the Home District) and instituted elected county, township, village, town, and city municipal councils across Canada West."
+    },
+    {
+      "id": "SRC-UC-013",
+      "title": "Records of the Ministry of Natural Resources: Surveyor General's Township Survey Diaries, Field Notes, and Patent Plans (1791-1849)",
+      "authors": [
+        "Archives of Ontario"
+      ],
+      "year": "1791-1849",
+      "publisher": "Archives of Ontario",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": "https://www.archives.gov.on.ca",
+      "identifier": "Archives of Ontario RG 1",
+      "notes": "Primary field notes and original township plans by Augustus Jones, Alexander Aitken, Abraham Iredell, John Stegmann, Samuel Street Wilmot, George and Samuel Lount, Duncan McDonald, James Chewett, and Richard Bristol."
+    },
+    {
+      "id": "SRC-UC-014",
+      "title": "Upper Canada Land Petitions and Executive Council Land Books (Home District and Simcoe County Grants, 1793-1849)",
+      "authors": [
+        "Library and Archives Canada",
+        "Archives of Ontario"
+      ],
+      "year": "1793-1849",
+      "publisher": "Library and Archives Canada",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": "https://library-archives.canada.ca",
+      "identifier": "LAC RG 1 L3",
+      "notes": "Primary land petitions documenting Crown grants, settlement duties, Berczy Markham claims, French Royalist lots at Windham, Quaker grants along Yonge Street, Oro Township Coloured Corps petitions, and West Gwillimbury Red River settler petitions."
+    },
+    {
+      "id": "SRC-UC-015",
+      "title": "A Plea for Emigration; or, Notes of Canada West, in Its Moral, Social, and Political Aspect",
+      "authors": [
+        "Mary Ann Shadd"
+      ],
+      "year": 1852,
+      "publisher": "George W. Pattison, Detroit",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": null,
+      "notes": "Contemporary African-Canadian emigrant guide describing free Black settlement, civil rights, churches, schools, and economic life in Toronto and Canada West in the wake of Upper Canada's anti-slavery precedents and the 1850 U.S. Fugitive Slave Act."
+    },
+    {
+      "id": "SRC-UC-016",
+      "title": "Upper Canada: The Formative Years, 1784-1841",
+      "authors": [
+        "Gerald M. Craig"
+      ],
+      "year": 1963,
+      "publisher": "McClelland and Stewart",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Classic scholarly synthesis of Upper Canada's constitutional structure, Loyalist and British immigration waves, War of 1812, Family Compact politics, Clergy Reserves crisis, 1837 Rebellion, and union."
+    },
+    {
+      "id": "SRC-UC-017",
+      "title": "Land Policies of Upper Canada",
+      "authors": [
+        "Lillian F. Gates"
+      ],
+      "year": 1968,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Definitive monograph analyzing Crown and Clergy Reserves, 200-acre lot allocations, settlement duties, land speculation, Executive Council patronage, and how agrarian land grievances fueled Upper Canadian Reform politics."
+    },
+    {
+      "id": "SRC-UC-018",
+      "title": "They Left Their Mark: Surveyors and Their Role in the Settlement of Ontario",
+      "authors": [
+        "John L. Ladell"
+      ],
+      "year": 1993,
+      "publisher": "Dundurn Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Authoritative history of Ontario's Crown survey corps, documenting the evolution from single-front to double-front township systems, baseline errors, Yonge and Dundas road surveys, and Home District township subdivision."
+    },
+    {
+      "id": "SRC-UC-019",
+      "title": "Historic Fort York, 1793-1993",
+      "authors": [
+        "Carl Benn"
+      ],
+      "year": 1993,
+      "publisher": "Natural Heritage / Natural History Inc.",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Definitive military and architectural study of Fort York, including rigorous casualty totals for the April 27, 1813 Battle of York (157 British and 320 American killed/wounded), the grand magazine explosion, the July 31, 1813 raid, and postwar reconstruction."
+    },
+    {
+      "id": "SRC-UC-020",
+      "title": "The Iroquois in the War of 1812",
+      "authors": [
+        "Carl Benn"
+      ],
+      "year": 1998,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Scholarly examination of Haudenosaunee and Anishinaabe military diplomacy and combat participation during the War of 1812, including Indigenous defense forces at York and Upper Lakes supply corridors."
+    },
+    {
+      "id": "SRC-UC-021",
+      "title": "Awaiting the Millennium: The Children of Peace and the Village of Hope, 1812-1889",
+      "authors": [
+        "Albert Schrauwers"
+      ],
+      "year": 1993,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Definitive anthropological and historical monograph on David Willson, the Yonge Street Quaker schism of 1812, Sharon Temple's millennial architectural symbolism (1825-1832), musical innovation, and moral economy."
+    },
+    {
+      "id": "SRC-UC-022",
+      "title": "'Union Is Strength': W.L. Mackenzie, the Children of Peace, and the Emergence of Joint Stock Democracy in Upper Canada",
+      "authors": [
+        "Albert Schrauwers"
+      ],
+      "year": 2009,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Examines how the Children of Peace pioneered the Farmers' Storehouse Company (1824), mutual charity credit systems, and cooperative democratic organization linking north York County directly to William Lyon Mackenzie's Reform movement."
+    },
+    {
+      "id": "SRC-UC-023",
+      "title": "I've Got a Home in Glory Land: A Lost Tale of the Underground Railroad",
+      "authors": [
+        "Karolyn Smardz Frost"
+      ],
+      "year": 2007,
+      "publisher": "Thomas Allen Publishers",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Governor General's Award-winning historical and archaeological biography of Thornton and Lucie Blackburn, the 1833 Detroit Blackburn Riots, Sir John Colborne's landmark extradition refusal, Toronto's first cab ('The City'), and Black community life in St. John's Ward and eastern Toronto."
+    },
+    {
+      "id": "SRC-UC-024",
+      "title": "William Berczy: Co-founder of Toronto",
+      "authors": [
+        "John André"
+      ],
+      "year": 1967,
+      "publisher": "Borough of York",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Detailed archival biography of William Berczy (1744-1813), the 1794 migration of 64 German settler families to Markham Township (German Mills), their road-cutting on lower Yonge Street, and their prolonged land-patent dispute with the Executive Council."
+    },
+    {
+      "id": "SRC-UC-025",
+      "title": "Rural Roots: Pre-Confederation Buildings of the York Region of Ontario",
+      "authors": [
+        "Mary Byers",
+        "Jan Kennedy",
+        "Margaret McBurney",
+        "Junior League of Toronto"
+      ],
+      "year": 1976,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Architectural and local settlement history surveying pre-1867 homesteads, gristmills, taverns, and churches across historic York Region townships including York, Scarborough, Etobicoke, Vaughan, Markham, King, Whitchurch, and East Gwillimbury."
+    },
+    {
+      "id": "SRC-UC-026",
+      "title": "Toronto to 1918: An Illustrated History",
+      "authors": [
+        "J.M.S. Careless"
+      ],
+      "year": 1984,
+      "publisher": "James Lorimer & Company / National Museum of Man",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Standard urban history tracing Toronto's transformation from Simcoe's 1793 garrison town of York through its 1834 municipal incorporation, pre-rail commercial hinterland, 1837 Rebellion aftermath, and 1847 Irish Famine crisis."
+    },
+    {
+      "id": "SRC-UC-027",
+      "title": "Death or Canada: The Irish Famine Migration to Toronto, 1847",
+      "authors": [
+        "Mark G. McGowan"
+      ],
+      "year": 2009,
+      "publisher": "Novalis Publishing",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Rigorous archival study establishing the scale of Toronto's 1847 typhus crisis: 38,560 Irish Famine arrivals into a city of roughly 20,000, the King and John Street fever sheds, 1,186 documented migrant deaths, and the death of Bishop Michael Power on October 1, 1847."
+    },
+    {
+      "id": "SRC-UC-028",
+      "title": "Men of Colour: An Historical Account of the Black Settlement on Wilberforce Street and in Oro Township, Simcoe County, Ontario, 1819-1949",
+      "authors": [
+        "Gary E. French"
+      ],
+      "year": 1978,
+      "publisher": "Kaste Books",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Pioneering local history documenting Crown land grants in Oro Township along Wilberforce Street beginning in 1819 for War of 1812 Coloured Corps veterans and free Black settlers, and the 1849 Oro African Methodist Episcopal Church."
+    },
+    {
+      "id": "SRC-UC-029",
+      "title": "A History of Simcoe County (2 vols.: Public Affairs and The Pioneers)",
+      "authors": [
+        "Andrew F. Hunter"
+      ],
+      "year": 1909,
+      "publisher": "County Council of Simcoe, Barrie",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Foundational county history covering the 1819-1820 surveys of West Gwillimbury, Tecumseth, Innisfil, Essa, Oro, and Vespra, the 1819 Red River Scottish settlement, Penetanguishene Road, Nine Mile Portage, Barrie's 1833 survey, and the 1843 Simcoe District separation."
+    },
+    {
+      "id": "SRC-UC-030",
+      "title": "Early Days in Richmond Hill: A History of the Community to 1930",
+      "authors": [
+        "Robert M. Stamp"
+      ],
+      "year": 1991,
+      "publisher": "Richmond Hill Public Library Board",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Scholarly local history documenting Yonge Street settlement straddling Markham and Vaughan townships, the Windham French Royalist colony at Oak Ridges, tavern and stagecoach commerce, and 1837 Rebellion sympathies."
+    },
+    {
+      "id": "SRC-UC-031",
+      "title": "Fort York National Historic Site: The Battle of York (April 27, 1813) and Garrison History",
+      "authors": [
+        "City of Toronto Museums & Heritage Services",
+        "The Friends of Fort York"
+      ],
+      "year": 2024,
+      "publisher": "City of Toronto",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://www.toronto.ca/explore-enjoy/history-art-culture/museums/fort-york-national-historic-site/",
+      "identifier": null,
+      "notes": "Official curatorial documentation of Fort York's 1793 establishment by Simcoe and the Queen's Rangers, the 1813 amphibious assault and magazine explosion, the July 31, 1813 raid, and surviving 1813-1815 brick and blockhouse buildings."
+    },
+    {
+      "id": "SRC-UC-032",
+      "title": "Sharon Temple National Historic Site and Museum: History of the Children of Peace",
+      "authors": [
+        "Sharon Temple National Historic Site and Museum"
+      ],
+      "year": 2024,
+      "publisher": "Sharon Temple National Historic Site and Museum",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://www.sharonmuseumandgardens.ca",
+      "identifier": null,
+      "notes": "Institutional curatorial overview of the 1825-1832 Sharon Temple's four-door, twelve-pillar, three-tier symbolic architecture, Richard Coates's barrel organ, the Sharon Silver Band, and cooperative relief institutions."
+    },
+    {
+      "id": "SRC-UC-033",
+      "title": "Ontario Heritage Trust Provincial Plaque Database: Upper Canada Corridor Plaques",
+      "authors": [
+        "Ontario Heritage Trust"
+      ],
+      "year": 2024,
+      "publisher": "Ontario Heritage Trust",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://www.heritagetrust.on.ca",
+      "identifier": null,
+      "notes": "Vetted provincial historical markers documenting Yonge Street, Danforth Road, Penetanguishene Road, Windham French Royalist Settlement, Yonge Street Quaker Meeting, Oro African Methodist Episcopal Church, First Baptist Church, and Montgomery's Tavern."
+    },
+    {
+      "id": "SRC-UC-034",
+      "title": "Fort Willow (Nine Mile Portage) and HMS Nancy Nottawasaga Corridor Heritage Documentation",
+      "authors": [
+        "Parks Canada",
+        "Nottawasaga Valley Conservation Authority"
+      ],
+      "year": 2024,
+      "publisher": "Parks Canada / NVCA",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://parks.canada.ca",
+      "identifier": null,
+      "notes": "Official heritage documentation of the War of 1812 strategic supply line running from York via Yonge Street, Holland Landing, Lake Simcoe, Kempenfelt Bay, Nine Mile Portage, and Fort Willow to HMS Nancy on the Nottawasaga River and Fort Mackinac."
+    },
+    {
+      "id": "SRC-UC-035",
+      "title": "Township Survey Systems and Historic Survey Dates of Ontario",
+      "authors": [
+        "Association of Ontario Land Surveyors"
+      ],
+      "year": 2024,
+      "publisher": "Association of Ontario Land Surveyors",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.aols.org",
+      "identifier": null,
+      "notes": "Technical reference documenting single-front (1791-1818) versus double-front (introduced 1818) township survey rules, 200-acre lot geometry, road allowances, and initial survey years across York, Peel, Ontario/Durham, and Simcoe townships."
+    },
+    {
+      "id": "SRC-UC-036",
+      "title": "The Changing Shape of Ontario: Early Districts and Counties, 1788-1899",
+      "authors": [
+        "Archives of Ontario"
+      ],
+      "year": 2024,
+      "publisher": "Archives of Ontario",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.archives.gov.on.ca",
+      "identifier": null,
+      "notes": "Official historical cartographic guide tracing the evolution from the 1788 Nassau District and 1792 Home District through the 1843 Simcoe District separation to the 1849 Baldwin Act municipal county reorganization."
+    },
+    {
+      "id": "SRC-UC-037",
+      "title": "Dictionary of Canadian Biography: Early Upper Canada Founders, Surveyors, and Merchants (Simcoe, Jones, Aitken, Berczy, Puisaye, Quetton St. George, Thorne)",
+      "authors": [
+        "University of Toronto",
+        "Université Laval"
+      ],
+      "year": "1966-2024",
+      "publisher": "University of Toronto / Université Laval",
+      "source_type": "reference_encyclopedia",
+      "tier": "tier4_reference",
+      "url": "https://www.biographi.ca",
+      "identifier": null,
+      "notes": "Peer-edited scholarly biographical entries providing verified lifespans, career details, and archival citations for John Graves Simcoe, Augustus Jones, Alexander Aitken, William Berczy, Joseph-Geneviève de Puisaye, Laurent Quetton St. George, and Benjamin Thorne."
+    },
+    {
+      "id": "SRC-UC-038",
+      "title": "Dictionary of Canadian Biography: Reformers, Pioneers, Rebels, and Civic Leaders (Willson, Pierpoint, Mackenzie, Lount, Matthews, Gibson, Van Egmond, Weller, Power, Baldwin)",
+      "authors": [
+        "University of Toronto",
+        "Université Laval"
+      ],
+      "year": "1966-2024",
+      "publisher": "University of Toronto / Université Laval",
+      "source_type": "reference_encyclopedia",
+      "tier": "tier4_reference",
+      "url": "https://www.biographi.ca",
+      "identifier": null,
+      "notes": "Peer-edited scholarly biographical entries documenting David Willson, Richard Pierpoint, William Lyon Mackenzie, Samuel Lount, Peter Matthews, David Gibson, Anthony Van Egmond, William Weller, Bishop Michael Power, and Robert Baldwin."
+    },
+    {
+      "id": "SRC-UC-039",
+      "title": "The Canadian Encyclopedia: Upper Canada, War of 1812, Underground Railroad, and Rebellion of 1837 Entries",
+      "authors": [
+        "Historica Canada"
+      ],
+      "year": 2024,
+      "publisher": "Historica Canada",
+      "source_type": "reference_encyclopedia",
+      "tier": "tier4_reference",
+      "url": "https://www.thecanadianencyclopedia.ca",
+      "identifier": null,
+      "notes": "Vetted reference entries synthesizing Upper Canada's constitutional history, the 1793 Act to Limit Slavery, Battle of York, HMS Nancy, Children of Peace, Thornton and Lucie Blackburn, Mary Ann Shadd Cary, and the 1837 Rebellion."
+    },
+    {
+      "id": "SRC-UC-040",
+      "title": "Simcoe County Archives: Early Surveys, West Gwillimbury Scotch Settlement, Kempenfelt Bay, and Simcoe District Records (1814-1849)",
+      "authors": [
+        "Simcoe County Archives",
+        "County of Simcoe"
+      ],
+      "year": 2024,
+      "publisher": "County of Simcoe",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://www.simcoe.ca",
+      "identifier": null,
+      "notes": "Regional archival overview documenting the 1819 West Gwillimbury survey by George and Samuel Lount, the Red River Selkirk Scottish settlers, Kempenfelt Bay / Barrie's 1833 survey, and the January 11, 1843 proclamation of Simcoe District."
+    },
+    {
+      "id": "SRC-UC-041",
+      "title": "The Governor's Road: Early Buildings and Families from Mississauga to London",
+      "authors": [
+        "Mary Byers",
+        "Margaret McBurney"
+      ],
+      "year": 1982,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Scholarly architectural and settlement history (with photography by Hugh Robertson) documenting Dundas Street (Governor's Road), Toronto Township (Mississauga), Timothy Street's Credit River mills at Streetsville, and pioneer Peel families."
+    },
+    {
+      "id": "SRC-UC-042",
+      "title": "Peel Art Gallery, Museum and Archives (PAMA): Historic Townships and Settlement Collections of Peel County",
+      "authors": [
+        "Peel Art Gallery, Museum and Archives"
+      ],
+      "year": 2024,
+      "publisher": "Region of Peel",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://www.pama.peelregion.ca/",
+      "identifier": null,
+      "notes": "Regional archives and heritage documentation covering early surveys, land grants, and pioneer communities across Toronto Township, Chinguacousy, Caledon, Albion, Streetsville (Timothy Street), and Brampton (John Elliott, 1834)."
+    }
+  ]
+}

@@ -1,0 +1,1680 @@
+{
+  "schema_version": "1.0",
+  "shard": "census_series",
+  "records": [
+    {
+      "id": "DEM-001",
+      "jurisdiction": "Town of York / City of Toronto (pre-1998 boundaries)",
+      "year": 1793,
+      "population": 12,
+      "boundary_note": "Approximate European settler/garrison household count at founding of Town of York by Lt.-Gov. John Graves Simcoe; excludes surrounding Mississauga Anishinaabeg camps and seasonal populations.",
+      "source_type": "colonial_estimate",
+      "source_ids": ["SRC-MD-033"]
+    },
+    {
+      "id": "DEM-002",
+      "jurisdiction": "City of Toronto (pre-1998 boundaries)",
+      "year": 1834,
+      "population": 9254,
+      "boundary_note": "Population of Town of York upon incorporation as the City of Toronto on March 6, 1834 (reported in contemporary civic returns as 9,252–9,254).",
+      "source_type": "colonial_estimate",
+      "source_ids": ["SRC-MD-033"]
+    },
+    {
+      "id": "DEM-003",
+      "jurisdiction": "City of Toronto (pre-1998 boundaries)",
+      "year": 1851,
+      "population": 30775,
+      "boundary_note": "1851–52 Census of Canada West; historical City of Toronto proper prior to late-19th-century annexations.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-004",
+      "jurisdiction": "City of Toronto (pre-1998 boundaries)",
+      "year": 1861,
+      "population": 44821,
+      "boundary_note": "1861 Census of Canada West; historical City of Toronto proper.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-005",
+      "jurisdiction": "City of Toronto (pre-1998 boundaries)",
+      "year": 1871,
+      "population": 56092,
+      "boundary_note": "First post-Confederation Census of Canada; historical City of Toronto proper.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-006",
+      "jurisdiction": "City of Toronto (pre-1998 boundaries)",
+      "year": 1881,
+      "population": 86415,
+      "boundary_note": "1881 Census of Canada; historical City of Toronto proper prior to 1883–1889 annexations of Yorkville, Brockton, Parkdale, and Riverdale.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-007",
+      "jurisdiction": "City of Toronto (pre-1998 boundaries)",
+      "year": 1891,
+      "population": 181215,
+      "boundary_note": "1891 Census of Canada; reflects rapid industrialization and major 1880s annexations from York Township.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-008",
+      "jurisdiction": "City of Toronto (pre-1998 boundaries)",
+      "year": 1901,
+      "population": 208040,
+      "boundary_note": "1901 Census of Canada; City of Toronto proper within contemporary 1901 municipal limits (238,080 adjusted to include 1908–1912 annexations).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-009",
+      "jurisdiction": "City of Toronto (pre-1998 boundaries)",
+      "year": 1911,
+      "population": 376538,
+      "boundary_note": "1911 Census of Canada; incorporates West Toronto Junction, East Toronto, Deer Park, and Wychwood annexations.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-010",
+      "jurisdiction": "City of Toronto (pre-1998 boundaries)",
+      "year": 1921,
+      "population": 521893,
+      "boundary_note": "1921 Census of Canada; incorporates North Toronto (1912) and Moore Park annexations; largely stable outer city boundary until 1967.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-011",
+      "jurisdiction": "City of Toronto (pre-1998 boundaries)",
+      "year": 1931,
+      "population": 631207,
+      "boundary_note": "1931 Census of Canada; pre-1967 City of Toronto proper.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-012",
+      "jurisdiction": "City of Toronto (pre-1998 boundaries)",
+      "year": 1941,
+      "population": 667457,
+      "boundary_note": "1941 Census of Canada; pre-1967 City of Toronto proper.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-013",
+      "jurisdiction": "City of Toronto (pre-1998 boundaries)",
+      "year": 1951,
+      "population": 675754,
+      "boundary_note": "1951 Census of Canada; City of Toronto proper immediately prior to creation of Metropolitan Toronto (1954).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-014",
+      "jurisdiction": "City of Toronto (pre-1998 boundaries)",
+      "year": 1961,
+      "population": 672407,
+      "boundary_note": "1961 Census of Canada; lower-tier City of Toronto proper within Metropolitan Toronto (prior to 1967 Forest Hill & Swansea merger).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-015",
+      "jurisdiction": "City of Toronto (pre-1998 boundaries)",
+      "year": 1971,
+      "population": 712786,
+      "boundary_note": "1971 Census of Canada; enlarged lower-tier City of Toronto following January 1, 1967 absorption of Forest Hill and Swansea.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-016",
+      "jurisdiction": "City of Toronto (pre-1998 boundaries)",
+      "year": 1981,
+      "population": 599217,
+      "boundary_note": "1981 Census of Canada; lower-tier City of Toronto reflecting household-size contraction and suburban out-migration prior to late-century condominium resurgence.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-017",
+      "jurisdiction": "City of Toronto (pre-1998 boundaries)",
+      "year": 1991,
+      "population": 635395,
+      "boundary_note": "1991 Census of Canada; lower-tier City of Toronto within Metropolitan Toronto.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-018",
+      "jurisdiction": "City of Toronto (pre-1998 boundaries)",
+      "year": 1996,
+      "population": 653734,
+      "boundary_note": "Final census before January 1, 1998 megacity amalgamation; lower-tier City of Toronto proper (part of Metro Toronto total 2,385,421).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-019",
+      "jurisdiction": "Metropolitan Toronto (1954–1997 boundaries)",
+      "year": 1951,
+      "population": 1117470,
+      "boundary_note": "1951 Census aggregate for the 13 southern York County municipalities federated into Metropolitan Toronto on January 1, 1954.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-020",
+      "jurisdiction": "Metropolitan Toronto (1954–1997 boundaries)",
+      "year": 1961,
+      "population": 1618787,
+      "boundary_note": "1961 Census of Canada; upper-tier Municipality of Metropolitan Toronto (13 constituent municipalities).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-021",
+      "jurisdiction": "Metropolitan Toronto (1954–1997 boundaries)",
+      "year": 1971,
+      "population": 2089729,
+      "boundary_note": "1971 Census of Canada; upper-tier Municipality of Metropolitan Toronto (6 constituent municipalities following 1967 reorganization).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-022",
+      "jurisdiction": "Metropolitan Toronto (1954–1997 boundaries)",
+      "year": 1981,
+      "population": 2137395,
+      "boundary_note": "1981 Census of Canada; upper-tier Municipality of Metropolitan Toronto (6 constituent municipalities).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-023",
+      "jurisdiction": "Metropolitan Toronto (1954–1997 boundaries)",
+      "year": 1986,
+      "population": 2192721,
+      "boundary_note": "1986 Census of Canada; upper-tier Municipality of Metropolitan Toronto.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-024",
+      "jurisdiction": "Metropolitan Toronto (1954–1997 boundaries)",
+      "year": 1991,
+      "population": 2275771,
+      "boundary_note": "1991 Census of Canada; upper-tier Municipality of Metropolitan Toronto.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-025",
+      "jurisdiction": "Metropolitan Toronto (1954–1997 boundaries)",
+      "year": 1996,
+      "population": 2385421,
+      "boundary_note": "1996 Census of Canada; final count for Metropolitan Toronto (exact sum of Toronto 653,734 + North York 589,653 + Scarborough 558,960 + Etobicoke 328,718 + York 146,534 + East York 107,822).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-026",
+      "jurisdiction": "North York (former Metro municipality)",
+      "year": 1996,
+      "population": 589653,
+      "boundary_note": "1996 Census of Canada; City of North York immediately prior to 1998 Toronto amalgamation.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-027",
+      "jurisdiction": "Scarborough (former Metro municipality)",
+      "year": 1996,
+      "population": 558960,
+      "boundary_note": "1996 Census of Canada; City of Scarborough immediately prior to 1998 Toronto amalgamation.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-028",
+      "jurisdiction": "Etobicoke (former Metro municipality)",
+      "year": 1996,
+      "population": 328718,
+      "boundary_note": "1996 Census of Canada; City of Etobicoke immediately prior to 1998 Toronto amalgamation.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-029",
+      "jurisdiction": "York (former Metro municipality)",
+      "year": 1996,
+      "population": 146534,
+      "boundary_note": "1996 Census of Canada; City of York immediately prior to 1998 Toronto amalgamation.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-030",
+      "jurisdiction": "East York (former Metro municipality)",
+      "year": 1996,
+      "population": 107822,
+      "boundary_note": "1996 Census of Canada; Borough of East York immediately prior to 1998 Toronto amalgamation.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-031",
+      "jurisdiction": "City of Toronto (post-1998 amalgamated boundaries)",
+      "year": 2001,
+      "population": 2481494,
+      "boundary_note": "First census of the amalgamated single-tier City of Toronto (coterminous with former Metropolitan Toronto boundaries).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-032",
+      "jurisdiction": "City of Toronto (post-1998 amalgamated boundaries)",
+      "year": 2006,
+      "population": 2503281,
+      "boundary_note": "2006 Census of Canada; amalgamated single-tier City of Toronto.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-033",
+      "jurisdiction": "City of Toronto (post-1998 amalgamated boundaries)",
+      "year": 2011,
+      "population": 2615060,
+      "boundary_note": "2011 Census of Canada; amalgamated single-tier City of Toronto.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-034",
+      "jurisdiction": "City of Toronto (post-1998 amalgamated boundaries)",
+      "year": 2016,
+      "population": 2731571,
+      "boundary_note": "2016 Census of Canada; amalgamated single-tier City of Toronto.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-035",
+      "jurisdiction": "City of Toronto (post-1998 amalgamated boundaries)",
+      "year": 2021,
+      "population": 2794356,
+      "boundary_note": "2021 Census of Canada; amalgamated single-tier City of Toronto (55.7% visible minority; 46.6% immigrant; 22,925 reporting Indigenous identity in City proper [~0.8%], 44,635 in Toronto CMA).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031", "SRC-MD-032"]
+    },
+    {
+      "id": "DEM-036",
+      "jurisdiction": "Toronto Census Metropolitan Area (CMA)",
+      "year": 2001,
+      "population": 4682897,
+      "boundary_note": "2001 Census of Canada; Statistics Canada Toronto CMA spanning Toronto, York, Peel, and parts of Halton, Durham, Simcoe, and Dufferin.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-037",
+      "jurisdiction": "Toronto Census Metropolitan Area (CMA)",
+      "year": 2006,
+      "population": 5113149,
+      "boundary_note": "2006 Census of Canada; Statistics Canada Toronto CMA.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-038",
+      "jurisdiction": "Toronto Census Metropolitan Area (CMA)",
+      "year": 2011,
+      "population": 5583064,
+      "boundary_note": "2011 Census of Canada; Statistics Canada Toronto CMA.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-039",
+      "jurisdiction": "Toronto Census Metropolitan Area (CMA)",
+      "year": 2016,
+      "population": 5928040,
+      "boundary_note": "2016 Census of Canada; Statistics Canada Toronto CMA.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-040",
+      "jurisdiction": "Toronto Census Metropolitan Area (CMA)",
+      "year": 2021,
+      "population": 6202225,
+      "boundary_note": "2021 Census of Canada; Statistics Canada Toronto CMA (including Bradford West Gwillimbury, Orangeville, and Georgina Island within commuting shed; 57.0% visible minority).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031", "SRC-MD-032"]
+    },
+    {
+      "id": "DEM-041",
+      "jurisdiction": "York County (historic pre-1971 boundaries)",
+      "year": 1851,
+      "population": 65754,
+      "boundary_note": "1851–52 Census of Canada West; historic York County after separation of Ontario and Peel Counties (includes City of Toronto and both southern and northern York townships).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-042",
+      "jurisdiction": "York County (historic pre-1971 boundaries)",
+      "year": 1871,
+      "population": 115974,
+      "boundary_note": "1871 Census of Canada; historic York County Census Division including City of Toronto (56,092) and all townships from Lake Ontario to Lake Simcoe.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-043",
+      "jurisdiction": "York County (historic pre-1971 boundaries)",
+      "year": 1901,
+      "population": 272663,
+      "boundary_note": "1901 Census of Canada; historic York County including City of Toronto and surrounding rural/suburban townships.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-044",
+      "jurisdiction": "York County (historic pre-1971 boundaries)",
+      "year": 1951,
+      "population": 1176622,
+      "boundary_note": "1951 Census of Canada; final pre-Metro York County Census Division total encompassing City of Toronto, the 12 future Metro suburbs, and the northern York townships.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-045",
+      "jurisdiction": "Regional Municipality of York (York Region)",
+      "year": 1971,
+      "population": 169248,
+      "boundary_note": "First census following January 1, 1971 creation of York Region north of Steeles Avenue (distinct from pre-1971 York County which included Toronto/Metro).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-046",
+      "jurisdiction": "Regional Municipality of York (York Region)",
+      "year": 1981,
+      "population": 252053,
+      "boundary_note": "1981 Census of Canada; Regional Municipality of York (nine local municipalities plus Georgina Island).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-047",
+      "jurisdiction": "Regional Municipality of York (York Region)",
+      "year": 1986,
+      "population": 350602,
+      "boundary_note": "1986 Census of Canada; Regional Municipality of York.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-048",
+      "jurisdiction": "Regional Municipality of York (York Region)",
+      "year": 1991,
+      "population": 504981,
+      "boundary_note": "1991 Census of Canada; Regional Municipality of York (surpassed half a million residents within 20 years of formation).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-049",
+      "jurisdiction": "Regional Municipality of York (York Region)",
+      "year": 1996,
+      "population": 592445,
+      "boundary_note": "1996 Census of Canada; Regional Municipality of York.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-050",
+      "jurisdiction": "Regional Municipality of York (York Region)",
+      "year": 2001,
+      "population": 729254,
+      "boundary_note": "2001 Census of Canada; Regional Municipality of York.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-051",
+      "jurisdiction": "Regional Municipality of York (York Region)",
+      "year": 2006,
+      "population": 892712,
+      "boundary_note": "2006 Census of Canada; Regional Municipality of York.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-052",
+      "jurisdiction": "Regional Municipality of York (York Region)",
+      "year": 2011,
+      "population": 1032524,
+      "boundary_note": "2011 Census of Canada; Regional Municipality of York (first census exceeding one million residents).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-053",
+      "jurisdiction": "Regional Municipality of York (York Region)",
+      "year": 2016,
+      "population": 1109909,
+      "boundary_note": "2016 Census of Canada; Regional Municipality of York.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-054",
+      "jurisdiction": "Regional Municipality of York (York Region)",
+      "year": 2021,
+      "population": 1173334,
+      "boundary_note": "2021 Census of Canada; York Region Census Division 3519 (47.8% immigrant population; 55.0% visible minority; exact sum of 9 local municipalities 1,173,103 + Georgina Island 33 231 = 1,173,334).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031", "SRC-MD-032"]
+    },
+    {
+      "id": "DEM-055",
+      "jurisdiction": "Markham",
+      "year": 1971,
+      "population": 36700,
+      "boundary_note": "1971 Census; newly consolidated Town of Markham within York Region.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-056",
+      "jurisdiction": "Markham",
+      "year": 1981,
+      "population": 77040,
+      "boundary_note": "1981 Census of Canada; Town of Markham.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-057",
+      "jurisdiction": "Markham",
+      "year": 1991,
+      "population": 153811,
+      "boundary_note": "1991 Census of Canada; Town of Markham.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-058",
+      "jurisdiction": "Markham",
+      "year": 1996,
+      "population": 173383,
+      "boundary_note": "1996 Census of Canada; Town of Markham.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-059",
+      "jurisdiction": "Markham",
+      "year": 2001,
+      "population": 208615,
+      "boundary_note": "2001 Census of Canada; Town of Markham.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-060",
+      "jurisdiction": "Markham",
+      "year": 2006,
+      "population": 261573,
+      "boundary_note": "2006 Census of Canada; Town of Markham.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-061",
+      "jurisdiction": "Markham",
+      "year": 2011,
+      "population": 301709,
+      "boundary_note": "2011 Census of Canada; Town of Markham (became City of Markham on July 1, 2012).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-062",
+      "jurisdiction": "Markham",
+      "year": 2016,
+      "population": 328966,
+      "boundary_note": "2016 Census of Canada; City of Markham.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-063",
+      "jurisdiction": "Markham",
+      "year": 2021,
+      "population": 338503,
+      "boundary_note": "2021 Census of Canada; City of Markham (82.1% visible minority—highest share among large Canadian cities; 58.6% immigrant).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031", "SRC-MD-032"]
+    },
+    {
+      "id": "DEM-064",
+      "jurisdiction": "Vaughan",
+      "year": 1971,
+      "population": 16189,
+      "boundary_note": "1971 Census; newly consolidated Town of Vaughan (Vaughan Township + Village of Woodbridge + western Thornhill).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-065",
+      "jurisdiction": "Vaughan",
+      "year": 1981,
+      "population": 30386,
+      "boundary_note": "1981 Census of Canada; Town of Vaughan.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-066",
+      "jurisdiction": "Vaughan",
+      "year": 1991,
+      "population": 115477,
+      "boundary_note": "1991 Census of Canada; first census as City of Vaughan (city status January 1, 1991).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-067",
+      "jurisdiction": "Vaughan",
+      "year": 1996,
+      "population": 132549,
+      "boundary_note": "1996 Census of Canada; City of Vaughan.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-068",
+      "jurisdiction": "Vaughan",
+      "year": 2001,
+      "population": 182022,
+      "boundary_note": "2001 Census of Canada; City of Vaughan.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-069",
+      "jurisdiction": "Vaughan",
+      "year": 2006,
+      "population": 238866,
+      "boundary_note": "2006 Census of Canada; City of Vaughan.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-070",
+      "jurisdiction": "Vaughan",
+      "year": 2011,
+      "population": 288301,
+      "boundary_note": "2011 Census of Canada; City of Vaughan.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-071",
+      "jurisdiction": "Vaughan",
+      "year": 2016,
+      "population": 306233,
+      "boundary_note": "2016 Census of Canada; City of Vaughan.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-072",
+      "jurisdiction": "Vaughan",
+      "year": 2021,
+      "population": 323103,
+      "boundary_note": "2021 Census of Canada; City of Vaughan (46.4% immigrant; major Italian, Jewish, South Asian, East Asian, and Eastern European communities).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031", "SRC-MD-032"]
+    },
+    {
+      "id": "DEM-073",
+      "jurisdiction": "Richmond Hill",
+      "year": 1971,
+      "population": 33030,
+      "boundary_note": "1971 Census; enlarged Town of Richmond Hill after 1971 York Region boundary expansion absorbing Oak Ridges.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-074",
+      "jurisdiction": "Richmond Hill",
+      "year": 1981,
+      "population": 38685,
+      "boundary_note": "1981 Census of Canada; Town of Richmond Hill.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-075",
+      "jurisdiction": "Richmond Hill",
+      "year": 1991,
+      "population": 80142,
+      "boundary_note": "1991 Census of Canada; Town of Richmond Hill.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-076",
+      "jurisdiction": "Richmond Hill",
+      "year": 1996,
+      "population": 101725,
+      "boundary_note": "1996 Census of Canada; Town of Richmond Hill.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-077",
+      "jurisdiction": "Richmond Hill",
+      "year": 2001,
+      "population": 132030,
+      "boundary_note": "2001 Census of Canada; Town of Richmond Hill.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-078",
+      "jurisdiction": "Richmond Hill",
+      "year": 2006,
+      "population": 162704,
+      "boundary_note": "2006 Census of Canada; Town of Richmond Hill.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-079",
+      "jurisdiction": "Richmond Hill",
+      "year": 2011,
+      "population": 185541,
+      "boundary_note": "2011 Census of Canada; Town of Richmond Hill.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-080",
+      "jurisdiction": "Richmond Hill",
+      "year": 2016,
+      "population": 195022,
+      "boundary_note": "2016 Census of Canada; Town of Richmond Hill (attained City status March 2019).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-081",
+      "jurisdiction": "Richmond Hill",
+      "year": 2021,
+      "population": 202022,
+      "boundary_note": "2021 Census of Canada; City of Richmond Hill (66.4% visible minority; 58.2% immigrant).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031", "SRC-MD-032"]
+    },
+    {
+      "id": "DEM-082",
+      "jurisdiction": "Newmarket",
+      "year": 1971,
+      "population": 18941,
+      "boundary_note": "1971 Census; Town of Newmarket as newly designated administrative seat of York Region.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-083",
+      "jurisdiction": "Newmarket",
+      "year": 1981,
+      "population": 29753,
+      "boundary_note": "1981 Census of Canada; Town of Newmarket.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-084",
+      "jurisdiction": "Newmarket",
+      "year": 1991,
+      "population": 45474,
+      "boundary_note": "1991 Census of Canada; Town of Newmarket.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-085",
+      "jurisdiction": "Newmarket",
+      "year": 2001,
+      "population": 65788,
+      "boundary_note": "2001 Census of Canada; Town of Newmarket.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-086",
+      "jurisdiction": "Newmarket",
+      "year": 2011,
+      "population": 79978,
+      "boundary_note": "2011 Census of Canada; Town of Newmarket.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-087",
+      "jurisdiction": "Newmarket",
+      "year": 2016,
+      "population": 84224,
+      "boundary_note": "2016 Census of Canada; Town of Newmarket.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-088",
+      "jurisdiction": "Newmarket",
+      "year": 2021,
+      "population": 87942,
+      "boundary_note": "2021 Census of Canada; Town of Newmarket.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-089",
+      "jurisdiction": "Aurora",
+      "year": 1971,
+      "population": 13614,
+      "boundary_note": "1971 Census; enlarged Town of Aurora within York Region.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-090",
+      "jurisdiction": "Aurora",
+      "year": 1981,
+      "population": 16267,
+      "boundary_note": "1981 Census of Canada; Town of Aurora.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-091",
+      "jurisdiction": "Aurora",
+      "year": 1991,
+      "population": 29454,
+      "boundary_note": "1991 Census of Canada; Town of Aurora.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-092",
+      "jurisdiction": "Aurora",
+      "year": 2001,
+      "population": 40167,
+      "boundary_note": "2001 Census of Canada; Town of Aurora.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-093",
+      "jurisdiction": "Aurora",
+      "year": 2011,
+      "population": 53203,
+      "boundary_note": "2011 Census of Canada; Town of Aurora.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-094",
+      "jurisdiction": "Aurora",
+      "year": 2016,
+      "population": 55445,
+      "boundary_note": "2016 Census of Canada; Town of Aurora.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-095",
+      "jurisdiction": "Aurora",
+      "year": 2021,
+      "population": 62057,
+      "boundary_note": "2021 Census of Canada; Town of Aurora.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-096",
+      "jurisdiction": "Georgina",
+      "year": 1991,
+      "population": 29746,
+      "boundary_note": "1991 Census of Canada; Town of Georgina (attained town status 1986 following 1971 union of North Gwillimbury, Georgina Twp, and Sutton).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-097",
+      "jurisdiction": "Georgina",
+      "year": 2001,
+      "population": 39263,
+      "boundary_note": "2001 Census of Canada; Town of Georgina.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-098",
+      "jurisdiction": "Georgina",
+      "year": 2011,
+      "population": 43517,
+      "boundary_note": "2011 Census of Canada; Town of Georgina.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-099",
+      "jurisdiction": "Georgina",
+      "year": 2016,
+      "population": 45418,
+      "boundary_note": "2016 Census of Canada; Town of Georgina.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-100",
+      "jurisdiction": "Georgina",
+      "year": 2021,
+      "population": 47642,
+      "boundary_note": "2021 Census of Canada; Town of Georgina.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-101",
+      "jurisdiction": "Whitchurch-Stouffville",
+      "year": 2016,
+      "population": 45837,
+      "boundary_note": "2016 Census of Canada; Town of Whitchurch-Stouffville (York Region).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-102",
+      "jurisdiction": "Whitchurch-Stouffville",
+      "year": 2021,
+      "population": 49864,
+      "boundary_note": "2021 Census of Canada; Town of Whitchurch-Stouffville (+8.8% over 2016).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-103",
+      "jurisdiction": "East Gwillimbury",
+      "year": 2016,
+      "population": 23991,
+      "boundary_note": "2016 Census of Canada; Town of East Gwillimbury (York Region).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-104",
+      "jurisdiction": "East Gwillimbury",
+      "year": 2021,
+      "population": 34637,
+      "boundary_note": "2021 Census of Canada; Town of East Gwillimbury (+44.4% surge following 2014 Highway 404 extension).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-105",
+      "jurisdiction": "King Township",
+      "year": 2016,
+      "population": 24512,
+      "boundary_note": "2016 Census of Canada; Township of King (York Region).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-106",
+      "jurisdiction": "King Township",
+      "year": 2021,
+      "population": 27333,
+      "boundary_note": "2021 Census of Canada; Township of King (+11.5% over 2016, concentrated in King City, Nobleton, and Schomberg).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-107",
+      "jurisdiction": "Regional Municipality of Peel",
+      "year": 1981,
+      "population": 490731,
+      "boundary_note": "1981 Census of Canada; Regional Municipality of Peel (formed January 1, 1974).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-108",
+      "jurisdiction": "Regional Municipality of Peel",
+      "year": 1991,
+      "population": 732798,
+      "boundary_note": "1991 Census of Canada; Regional Municipality of Peel.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-109",
+      "jurisdiction": "Regional Municipality of Peel",
+      "year": 2001,
+      "population": 988948,
+      "boundary_note": "2001 Census of Canada; Regional Municipality of Peel.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-110",
+      "jurisdiction": "Regional Municipality of Peel",
+      "year": 2011,
+      "population": 1296809,
+      "boundary_note": "2011 Census of Canada; Regional Municipality of Peel.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-111",
+      "jurisdiction": "Regional Municipality of Peel",
+      "year": 2016,
+      "population": 1381739,
+      "boundary_note": "2016 Census of Canada; Regional Municipality of Peel.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-112",
+      "jurisdiction": "Regional Municipality of Peel",
+      "year": 2021,
+      "population": 1451022,
+      "boundary_note": "2021 Census of Canada; exact sum of Mississauga (717,961) + Brampton (656,480) + Caledon (76,581).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-113",
+      "jurisdiction": "Mississauga",
+      "year": 1971,
+      "population": 172352,
+      "boundary_note": "1971 Census; Town of Mississauga prior to 1974 City incorporation and annexation of Port Credit and Streetsville.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-114",
+      "jurisdiction": "Mississauga",
+      "year": 1981,
+      "population": 315055,
+      "boundary_note": "1981 Census of Canada; City of Mississauga (post-1974 boundaries).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-115",
+      "jurisdiction": "Mississauga",
+      "year": 1991,
+      "population": 463388,
+      "boundary_note": "1991 Census of Canada; City of Mississauga.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-116",
+      "jurisdiction": "Mississauga",
+      "year": 2001,
+      "population": 612925,
+      "boundary_note": "2001 Census of Canada; City of Mississauga.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-117",
+      "jurisdiction": "Mississauga",
+      "year": 2011,
+      "population": 713443,
+      "boundary_note": "2011 Census of Canada; City of Mississauga.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-118",
+      "jurisdiction": "Mississauga",
+      "year": 2016,
+      "population": 721599,
+      "boundary_note": "2016 Census of Canada; City of Mississauga (greenfield buildout peak).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-119",
+      "jurisdiction": "Mississauga",
+      "year": 2021,
+      "population": 717961,
+      "boundary_note": "2021 Census of Canada; City of Mississauga (61.9% visible minority; 53.2% immigrant).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031", "SRC-MD-032"]
+    },
+    {
+      "id": "DEM-120",
+      "jurisdiction": "Brampton",
+      "year": 1971,
+      "population": 41211,
+      "boundary_note": "1971 Census; pre-1974 Town of Brampton prior to amalgamation with Chinguacousy Township (incl. Bramalea) and Toronto Gore.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-121",
+      "jurisdiction": "Brampton",
+      "year": 1981,
+      "population": 149030,
+      "boundary_note": "1981 Census of Canada; amalgamated City of Brampton (post-1974 boundaries).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-122",
+      "jurisdiction": "Brampton",
+      "year": 1991,
+      "population": 234445,
+      "boundary_note": "1991 Census of Canada; City of Brampton.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-123",
+      "jurisdiction": "Brampton",
+      "year": 2001,
+      "population": 325428,
+      "boundary_note": "2001 Census of Canada; City of Brampton.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-124",
+      "jurisdiction": "Brampton",
+      "year": 2011,
+      "population": 523906,
+      "boundary_note": "2011 Census of Canada; City of Brampton.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-125",
+      "jurisdiction": "Brampton",
+      "year": 2016,
+      "population": 593638,
+      "boundary_note": "2016 Census of Canada; City of Brampton.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-126",
+      "jurisdiction": "Brampton",
+      "year": 2021,
+      "population": 656480,
+      "boundary_note": "2021 Census of Canada; City of Brampton (80.6% visible minority—2nd highest among large Canadian cities; 52.9% immigrant).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031", "SRC-MD-032"]
+    },
+    {
+      "id": "DEM-127",
+      "jurisdiction": "Caledon",
+      "year": 2021,
+      "population": 76581,
+      "boundary_note": "2021 Census of Canada; Town of Caledon (Peel Region; up from 66,502 in 2016).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-128",
+      "jurisdiction": "Regional Municipality of Durham",
+      "year": 1991,
+      "population": 405273,
+      "boundary_note": "1991 Census of Canada; Regional Municipality of Durham (formed January 1, 1974).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-129",
+      "jurisdiction": "Regional Municipality of Durham",
+      "year": 2001,
+      "population": 506901,
+      "boundary_note": "2001 Census of Canada; Regional Municipality of Durham.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-130",
+      "jurisdiction": "Regional Municipality of Durham",
+      "year": 2011,
+      "population": 608124,
+      "boundary_note": "2011 Census of Canada; Regional Municipality of Durham.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-131",
+      "jurisdiction": "Regional Municipality of Durham",
+      "year": 2016,
+      "population": 645862,
+      "boundary_note": "2016 Census of Canada; Regional Municipality of Durham.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-132",
+      "jurisdiction": "Regional Municipality of Durham",
+      "year": 2021,
+      "population": 696992,
+      "boundary_note": "2021 Census of Canada; Regional Municipality of Durham (eight local municipalities).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-133",
+      "jurisdiction": "Pickering",
+      "year": 1991,
+      "population": 68831,
+      "boundary_note": "1991 Census of Canada; Town of Pickering (post-1974 boundaries; became City of Pickering in 2000).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-134",
+      "jurisdiction": "Pickering",
+      "year": 2001,
+      "population": 87139,
+      "boundary_note": "2001 Census of Canada; City of Pickering.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-135",
+      "jurisdiction": "Pickering",
+      "year": 2011,
+      "population": 88721,
+      "boundary_note": "2011 Census of Canada; City of Pickering.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-136",
+      "jurisdiction": "Pickering",
+      "year": 2021,
+      "population": 99186,
+      "boundary_note": "2021 Census of Canada; City of Pickering (up from 91,771 in 2016).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-137",
+      "jurisdiction": "Ajax",
+      "year": 1971,
+      "population": 12515,
+      "boundary_note": "1971 Census; Town of Ajax prior to 1974 Durham Region expansion absorbing Pickering Village.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-138",
+      "jurisdiction": "Ajax",
+      "year": 1991,
+      "population": 57350,
+      "boundary_note": "1991 Census of Canada; enlarged Town of Ajax (post-1974 boundaries).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-139",
+      "jurisdiction": "Ajax",
+      "year": 2001,
+      "population": 73753,
+      "boundary_note": "2001 Census of Canada; Town of Ajax.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-140",
+      "jurisdiction": "Ajax",
+      "year": 2011,
+      "population": 109600,
+      "boundary_note": "2011 Census of Canada; Town of Ajax.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-141",
+      "jurisdiction": "Ajax",
+      "year": 2021,
+      "population": 126666,
+      "boundary_note": "2021 Census of Canada; Town of Ajax (up from 119,677 in 2016; 64.6% visible minority, 41.8% immigrant).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031", "SRC-MD-032"]
+    },
+    {
+      "id": "DEM-142",
+      "jurisdiction": "Whitby",
+      "year": 1971,
+      "population": 25324,
+      "boundary_note": "1971 Census; Town of Whitby following 1968 merger with Whitby Township.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-143",
+      "jurisdiction": "Whitby",
+      "year": 1991,
+      "population": 61281,
+      "boundary_note": "1991 Census of Canada; Town of Whitby.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-144",
+      "jurisdiction": "Whitby",
+      "year": 2001,
+      "population": 87413,
+      "boundary_note": "2001 Census of Canada; Town of Whitby.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-145",
+      "jurisdiction": "Whitby",
+      "year": 2011,
+      "population": 122022,
+      "boundary_note": "2011 Census of Canada; Town of Whitby.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-146",
+      "jurisdiction": "Whitby",
+      "year": 2021,
+      "population": 138501,
+      "boundary_note": "2021 Census of Canada; Town of Whitby (up from 128,377 in 2016).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-147",
+      "jurisdiction": "Oshawa",
+      "year": 1971,
+      "population": 91587,
+      "boundary_note": "1971 Census; City of Oshawa prior to 1974 Durham Region boundary expansion.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-148",
+      "jurisdiction": "Oshawa",
+      "year": 1991,
+      "population": 129344,
+      "boundary_note": "1991 Census of Canada; City of Oshawa.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-149",
+      "jurisdiction": "Oshawa",
+      "year": 2001,
+      "population": 139051,
+      "boundary_note": "2001 Census of Canada; City of Oshawa.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-150",
+      "jurisdiction": "Oshawa",
+      "year": 2011,
+      "population": 149607,
+      "boundary_note": "2011 Census of Canada; City of Oshawa.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-151",
+      "jurisdiction": "Oshawa",
+      "year": 2021,
+      "population": 175383,
+      "boundary_note": "2021 Census of Canada; City of Oshawa (up from 159,458 in 2016).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-152",
+      "jurisdiction": "Uxbridge",
+      "year": 2021,
+      "population": 21556,
+      "boundary_note": "2021 Census of Canada; Township of Uxbridge (Durham Region).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-153",
+      "jurisdiction": "Scugog",
+      "year": 2021,
+      "population": 21581,
+      "boundary_note": "2021 Census of Canada; Township of Scugog (Durham Region).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-154",
+      "jurisdiction": "Brock",
+      "year": 2021,
+      "population": 12567,
+      "boundary_note": "2021 Census of Canada; Township of Brock (Durham Region, eastern Lake Simcoe shore).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-155",
+      "jurisdiction": "Barrie",
+      "year": 1871,
+      "population": 3398,
+      "boundary_note": "1871 Census of Canada; Town of Barrie (Simcoe County).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-156",
+      "jurisdiction": "Barrie",
+      "year": 1901,
+      "population": 5949,
+      "boundary_note": "1901 Census of Canada; Town of Barrie.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-157",
+      "jurisdiction": "Barrie",
+      "year": 1951,
+      "population": 12514,
+      "boundary_note": "1951 Census of Canada; Town of Barrie immediately prior to 1952 Highway 400 opening.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-158",
+      "jurisdiction": "Barrie",
+      "year": 1971,
+      "population": 27676,
+      "boundary_note": "1971 Census of Canada; Separated City of Barrie (separated from Simcoe County January 1, 1959).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-159",
+      "jurisdiction": "Barrie",
+      "year": 1991,
+      "population": 62728,
+      "boundary_note": "1991 Census of Canada; City of Barrie (reflecting post-1980s GTA spillover and annexations).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-160",
+      "jurisdiction": "Barrie",
+      "year": 2001,
+      "population": 103710,
+      "boundary_note": "2001 Census of Canada; City of Barrie (first census exceeding 100,000 residents).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-161",
+      "jurisdiction": "Barrie",
+      "year": 2011,
+      "population": 136063,
+      "boundary_note": "2011 Census of Canada; City of Barrie (incorporating 2010 southern Innisfil land annexation).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-162",
+      "jurisdiction": "Barrie",
+      "year": 2016,
+      "population": 141434,
+      "boundary_note": "2016 Census of Canada; City of Barrie.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-163",
+      "jurisdiction": "Barrie",
+      "year": 2021,
+      "population": 147829,
+      "boundary_note": "2021 Census of Canada; City of Barrie (Barrie CMA 16.9% immigrant, 15.4% visible minority).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031", "SRC-MD-032"]
+    },
+    {
+      "id": "DEM-164",
+      "jurisdiction": "Bradford West Gwillimbury",
+      "year": 1871,
+      "population": 4166,
+      "boundary_note": "1871 Census combined total of historic West Gwillimbury Township (3,036) and Village of Bradford (1,130) prior to 1991 amalgamation.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-165",
+      "jurisdiction": "Bradford West Gwillimbury",
+      "year": 1951,
+      "population": 4096,
+      "boundary_note": "1951 Census combined total of West Gwillimbury Township (2,613) and Town of Bradford (1,483).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-166",
+      "jurisdiction": "Bradford West Gwillimbury",
+      "year": 1971,
+      "population": 5926,
+      "boundary_note": "1971 Census combined total of West Gwillimbury Township (3,584) and Town of Bradford (2,342).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-167",
+      "jurisdiction": "Bradford West Gwillimbury",
+      "year": 1991,
+      "population": 17702,
+      "boundary_note": "1991 Census of Canada; first census as amalgamated Town of Bradford West Gwillimbury (merged January 1, 1991).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-168",
+      "jurisdiction": "Bradford West Gwillimbury",
+      "year": 2001,
+      "population": 22228,
+      "boundary_note": "2001 Census of Canada; Town of Bradford West Gwillimbury.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-169",
+      "jurisdiction": "Bradford West Gwillimbury",
+      "year": 2011,
+      "population": 28077,
+      "boundary_note": "2011 Census of Canada; Town of Bradford West Gwillimbury.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-170",
+      "jurisdiction": "Bradford West Gwillimbury",
+      "year": 2016,
+      "population": 35325,
+      "boundary_note": "2016 Census of Canada; Town of Bradford West Gwillimbury.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-171",
+      "jurisdiction": "Bradford West Gwillimbury",
+      "year": 2021,
+      "population": 42880,
+      "boundary_note": "2021 Census of Canada; Town of Bradford West Gwillimbury (+21.4% over 2016; included in Toronto CMA).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-172",
+      "jurisdiction": "Innisfil",
+      "year": 1871,
+      "population": 5480,
+      "boundary_note": "1871 Census of Canada; historic Township of Innisfil (Simcoe County).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-173",
+      "jurisdiction": "Innisfil",
+      "year": 1951,
+      "population": 3401,
+      "boundary_note": "1951 Census of Canada; Township of Innisfil (rural trough prior to post-Highway 400 lakeside suburbanization).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-174",
+      "jurisdiction": "Innisfil",
+      "year": 1971,
+      "population": 10485,
+      "boundary_note": "1971 Census of Canada; Township of Innisfil.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-175",
+      "jurisdiction": "Innisfil",
+      "year": 1991,
+      "population": 21348,
+      "boundary_note": "1991 Census of Canada; newly amalgamated Town of Innisfil (incorporating Village of Cookstown on January 1, 1991).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-030"]
+    },
+    {
+      "id": "DEM-176",
+      "jurisdiction": "Innisfil",
+      "year": 2001,
+      "population": 29547,
+      "boundary_note": "2001 Census of Canada; Town of Innisfil.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-177",
+      "jurisdiction": "Innisfil",
+      "year": 2011,
+      "population": 35662,
+      "boundary_note": "2011 Census of Canada; Town of Innisfil (following 2010 boundary adjustment transferring northern annex lands to Barrie).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-178",
+      "jurisdiction": "Innisfil",
+      "year": 2016,
+      "population": 36566,
+      "boundary_note": "2016 Census of Canada; Town of Innisfil.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-179",
+      "jurisdiction": "Innisfil",
+      "year": 2021,
+      "population": 43326,
+      "boundary_note": "2021 Census of Canada; Town of Innisfil (+18.5% over 2016).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-180",
+      "jurisdiction": "New Tecumseth",
+      "year": 2021,
+      "population": 43948,
+      "boundary_note": "2021 Census of Canada; Town of New Tecumseth (Simcoe County; +28.3% from 34,242 in 2016).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-181",
+      "jurisdiction": "Essa",
+      "year": 2021,
+      "population": 22970,
+      "boundary_note": "2021 Census of Canada; Township of Essa (Simcoe County; up from 21,083 in 2016).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-182",
+      "jurisdiction": "Oro-Medonte",
+      "year": 2021,
+      "population": 23017,
+      "boundary_note": "2021 Census of Canada; Township of Oro-Medonte (Simcoe County; up from 21,036 in 2016).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-183",
+      "jurisdiction": "Orillia",
+      "year": 2021,
+      "population": 33411,
+      "boundary_note": "2021 Census of Canada; Separated City of Orillia (up from 31,166 in 2016).",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031"]
+    },
+    {
+      "id": "DEM-184",
+      "jurisdiction": "Chippewas of Georgina Island First Nation (Reserve No. 33)",
+      "year": 2021,
+      "population": 231,
+      "boundary_note": "2021 Census on-reserve population for Georgina Island 33 (CSD 3519076, York Census Division; down from 261 in 2016; sums exactly with 9 York municipalities 1,173,103 to York CD 3519 total 1,173,334); total registered First Nation membership is approximately 930 including off-reserve citizens.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031", "SRC-MD-036"]
+    },
+    {
+      "id": "DEM-185",
+      "jurisdiction": "Chippewas of Rama First Nation (Mnjikaning First Nation 32)",
+      "year": 2021,
+      "population": 998,
+      "boundary_note": "2021 Census on-reserve population for Chippewas of Rama First Nation (CSD 3543050, Simcoe Census Division, renamed from Mnjikaning First Nation 32 in 2021; up 13.7% from 878 in 2016); total registered membership exceeds 2,100.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031", "SRC-MD-036"]
+    },
+    {
+      "id": "DEM-186",
+      "jurisdiction": "Mississaugas of the Credit First Nation (New Credit Reserve No. 40A)",
+      "year": 2021,
+      "population": 775,
+      "boundary_note": "2021 Census on-reserve population at New Credit Indian Reserve 40A (near Hagersville, relocated 1847 from Credit River); total registered membership is approximately 2,400–2,800 including urban GTA citizens.",
+      "source_type": "census_official",
+      "source_ids": ["SRC-MD-031", "SRC-MD-036"]
+    }
+  ]
+}

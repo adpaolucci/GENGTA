@@ -812,7 +812,19 @@ console.log("JS_HELPERS_OK");
                             "url": "https://example.org/files/Greenbelt_en.pdf?a=1&b=2#top",
                             "identifier": "DOI:10.1000/greenbelt_2025",
                             "notes": "Exercises single-pass BibTeX escaping and verbatim url/doi.",
-                        }
+                        },
+                        {
+                            "id": "SRC-EX-002",
+                            "title": "Corridor Atlas Companion",
+                            "authors": ["Archive Press"],
+                            "year": 2024,
+                            "publisher": "Toronto Press",
+                            "source_type": "academic_monograph",
+                            "tier": "tier2_scholarly",
+                            "url": None,
+                            "identifier": "ISBN-13: 978-0-8020-3925-5 (2nd ed.)",
+                            "notes": "Exercises ISBN-13 prefix extraction.",
+                        },
                     ],
                 },
             )
@@ -846,7 +858,7 @@ console.log("JS_HELPERS_OK");
             bib_path = out_dir / "bibliography.bib"
             self.assertTrue(bib_path.is_file())
             bib_text = bib_path.read_text(encoding="utf-8")
-            self.assertEqual(manifest["bibtex"]["entries"], 3)
+            self.assertEqual(manifest["bibtex"]["entries"], 4)
             self.assertIn(
                 r"title = {{Greenbelt \$145M Plan \& Review\_2025 (100\% A\textbackslash{}B)}}",
                 bib_text,
@@ -854,6 +866,8 @@ console.log("JS_HELPERS_OK");
             self.assertNotIn(r"\textbackslash\{\}", bib_text)
             self.assertIn("url = {https://example.org/files/Greenbelt_en.pdf?a=1&b=2#top}", bib_text)
             self.assertIn("doi = {10.1000/greenbelt_2025}", bib_text)
+            self.assertIn("isbn = {978-0-8020-3925-5}", bib_text)
+            self.assertIn("note = {ISBN-13: 978-0-8020-3925-5 (2nd ed.)}", bib_text)
 
             # 3. RFC 4180 UTF-8 BOM-free CSVs with exact row counts & no archaeology coords
             expected_csv_counts = {
@@ -864,7 +878,7 @@ console.log("JS_HELPERS_OK");
                 "entities": 1,
                 "demographics": 2,
                 "disputes": 1,
-                "sources": 3,
+                "sources": 4,
             }
             for domain, exp_rows in expected_csv_counts.items():
                 csv_path = out_dir / "csv" / f"{domain}.csv"

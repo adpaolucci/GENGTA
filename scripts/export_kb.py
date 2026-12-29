@@ -210,7 +210,11 @@ def format_bibtex_entry(src: dict[str, Any]) -> str:
     ident = (src.get("identifier") or "").strip()
     if ident:
         m_doi = re.match(r"^(?:doi:\s*)?(10\.\d{4,9}/\S+?)(?:[;,]\s*(.*))?$", ident, re.IGNORECASE)
-        m_isbn = re.match(r"^isbn[-:\s]*([0-9X-]+)(.*)$", ident, re.IGNORECASE)
+        m_isbn = re.match(
+            r"^isbn(?:[-:\s]*(?:10|13)(?=[-:\s]))?[-:\s]*([0-9X-]+)(.*)$",
+            ident,
+            re.IGNORECASE,
+        )
         if m_doi:
             fields.append(f"  doi = {{{bib_verbatim(m_doi.group(1).rstrip('.;,'))}}}")
             if m_doi.group(2) and m_doi.group(2).strip():

@@ -1,0 +1,505 @@
+{
+  "schema_version": "1.0",
+  "shard": "10_cartography",
+  "records": [
+    {
+      "id": "SRC-CM-001",
+      "title": "Unfinished 1616 Engraved Plate ('faict par le Sr de Champlain -1616-') and Carte de la Nouvelle France (1632)",
+      "authors": [
+        "Samuel de Champlain"
+      ],
+      "year": "1616; 1632",
+      "publisher": "John Carter Brown Library (unique 1616 copperplate proof; altered and issued 1653 by Pierre Du Val) / Paris (1632 engraved edition; reproduced in H. P. Biggar, The Works of Samuel de Champlain, Champlain Society, 1922-1936)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Champlain 1616 JCB Proof; 1632 Carte de la Nouvelle France",
+      "notes": "Earliest European cartographic depictions of the Lake Simcoe (Wendat Ouentaronk) and Lake Ontario region—comprising the unfinished, unpublished 1616 engraved copperplate (unique proof at the John Carter Brown Library, later completed/issued by Pierre Du Val in 1653) and the 1632 Carte de la Nouvelle France."
+    },
+    {
+      "id": "SRC-CM-002",
+      "title": "Explorations and Mapping of Samuel de Champlain, 1603-1632",
+      "authors": [
+        "Conrad E. Heidenreich"
+      ],
+      "year": 1976,
+      "publisher": "Cartographica (University of Toronto Press), Monograph No. 17",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "Cartographica Monograph No. 17 (1976)",
+      "notes": "Definitive historical-cartographic evaluation of Champlain's navigational instruments, latitude/longitude errors, Indigenous geographic sources, and mapping of Huronia and Lake Ontario."
+    },
+    {
+      "id": "SRC-CM-003",
+      "title": "Amérique Septentrionale (1650) and Le Canada, ou Nouvelle France (1656)",
+      "authors": [
+        "Nicolas Sanson"
+      ],
+      "year": "1650; 1656",
+      "publisher": "Pierre Mariette (Paris)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Sanson Maps (1650; 1656)",
+      "notes": "Mid-17th-century royal French printed maps integrating Jesuit Relations intelligence to delineate all five Great Lakes, labeling Lake Ontario 'Ontario ou Lac de St. Louis'."
+    },
+    {
+      "id": "SRC-CM-004",
+      "title": "Novae Franciae Accurata Delineatio (1657)",
+      "authors": [
+        "Francesco Giuseppe Bressani"
+      ],
+      "year": 1657,
+      "publisher": "[Place of publication not identified] (Italy; variously attributed to Rome, Macerata, or conjecturally Bologna)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Bressani 1657 Map (Novae Franciae Accurata Delineatio)",
+      "notes": "Italian Jesuit missionary engraved map of New France (bearing no printed city imprint) incorporating firsthand Great Lakes geography, labeling Lake Ontario 'lacus seu Sanci Lvdovici' and refining the Huronia-Lake Ontario interior."
+    },
+    {
+      "id": "SRC-CM-005",
+      "title": "Carte du Lac Ontario et des habitations qui l'environnent (1670 Manuscript Map)",
+      "authors": [
+        "René de Bréhant de Galinée"
+      ],
+      "year": 1670,
+      "publisher": "Archives of the Dépôt des Cartes et Plans de la Marine (Paris; copies at LAC)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Galinée 1670 Great Lakes Manuscript Map",
+      "notes": "Result of the 1669-1670 Dollier de Casson and Galinée Sulpician expedition; documents active Iroquois du Nord settlements along Lake Ontario's north shore—including Teiaiagon and Ganatsekwyagon—controlling the Carrying-Place trails to Lake Huron."
+    },
+    {
+      "id": "SRC-CM-006",
+      "title": "Carte pour servir à l'éclaircissement du papier terrier de la Nouvelle-France (1678, Tarontos Lac) and Carte de l'Amérique Septentrionale (1688)",
+      "authors": [
+        "Jean-Baptiste-Louis Franquelin"
+      ],
+      "year": "1678; 1688",
+      "publisher": "Bibliothèque nationale de France (Cartes et Plans, Paris)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "BnF Franquelin Manuscript Maps (1678; 1688)",
+      "notes": "Landmark manuscript maps by New France's first Royal Hydrographer; the 1678 map labels modern Lake Simcoe 'Tarontos Lac', anchoring the southward migration of the toponym Tkaronto down the Humber-Holland Carrying-Place Trail."
+    },
+    {
+      "id": "SRC-CM-007",
+      "title": "Partie Occidentale du Canada ou de la Nouvelle France (1688)",
+      "authors": [
+        "Vincenzo Maria Coronelli"
+      ],
+      "year": 1688,
+      "publisher": "Jean-Baptiste Nolin (Paris) / Venice",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Coronelli 1688 Great Lakes Map",
+      "notes": "Widely circulated European engraved map synthesizing Franquelin and La Salle intelligence, codifying the shapes of the Great Lakes and north-shore Lake Ontario portage routes."
+    },
+    {
+      "id": "SRC-CM-008",
+      "title": "Carte des Lacs du Canada (1744) and Carte de la Partie Occidentale de la Nouvelle France (1755)",
+      "authors": [
+        "Jacques-Nicolas Bellin"
+      ],
+      "year": "1744; 1755",
+      "publisher": "Dépôt des Cartes et Plans de la Marine (Paris)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Bellin Maps (1744 in Charlevoix; 1755)",
+      "notes": "Standardized mid-18th-century French naval cartography by the chief Ingénieur de la Marine refining Lake Ontario's hydrography and highlighting the strategic prominence of Toronto Bay."
+    },
+    {
+      "id": "SRC-CM-009",
+      "title": "French Military Fortification Plans of Fort Rouillé / Toronto Bay (1750-1759) and Mémoires sur la dernière guerre de l'Amérique septentrionale (1781)",
+      "authors": [
+        "Gaspard-Joseph Chaussegros de Léry",
+        "Pierre Pouchot"
+      ],
+      "year": "1750-1781",
+      "publisher": "Archives nationales d'outre-mer (France) / Yverdon (Pouchot 1781)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Léry Fortification Plans; Pouchot Mémoires & Map (1781)",
+      "notes": "Seven Years' War military engineering cartography documenting French defenses around Lake Ontario, Toronto Bay, the Humber mouth, and Fort Rouillé (established 1750-1751, burned 1759)."
+    },
+    {
+      "id": "SRC-CM-010",
+      "title": "Plan of Torento [sic] Harbour with the proposed Town and part of the Settlement (December 6, 1788)",
+      "authors": [
+        "Gother Mann",
+        "John Collins"
+      ],
+      "year": 1788,
+      "publisher": "Surveyor General's Office / Royal Engineers, Province of Quebec (held at LAC / British Library)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Mann / Collins Dec. 6, 1788 Toronto Harbour Plan",
+      "notes": "Pre-Simcoe British colonial harbour and townsite reconnaissance drawn by Capt. Gother Mann (Dec. 6, 1788) following Deputy Surveyor General John Collins's reconnaissance after the 1787 Toronto Purchase council."
+    },
+    {
+      "id": "SRC-CM-011",
+      "title": "Plan of Toronto Harbour, with the Rocks, Shoals & Soundings Thereof (1792-1793 Manuscript) and Plan of York Harbour (August 12, 1815 Engraved Plate)",
+      "authors": [
+        "Joseph Bouchette"
+      ],
+      "year": "1792-1793; 1815",
+      "publisher": "City of Toronto Archives (MT101) / LAC; engraved plate by John Walker for W. Faden (London, in Bouchette's A Topographical Description of the Province of Lower Canada, Aug. 12, 1815)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "CTA MT101 (Bouchette 1792-1793); Plan of York Harbour (W. Faden, Aug. 12, 1815)",
+      "notes": "Foundational hydrographic chart recording detailed bathymetric soundings, rocks, shoals, the natural Toronto Peninsula sandbar, marshes, and pre-urban shoreline surveyed by 19-year-old Joseph Bouchette under Simcoe's direction."
+    },
+    {
+      "id": "SRC-CM-012",
+      "title": "Plan of York Harbour Surveyed by Order of Lt. Govr. Simcoe (1793) and Augustus Jones's Lakeshore (1791-1793) & Yonge Street (1794) Surveys",
+      "authors": [
+        "Alexander Aitken",
+        "Augustus Jones"
+      ],
+      "year": "1791-1796",
+      "publisher": "Surveyor General's Office of Upper Canada (Archives of Ontario RG 1 / LAC)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Aitken 1793 York Plan; Augustus Jones Surveys (1791-1793 Lakeshore; Feb.-Mar. 1794 Yonge St.)",
+      "notes": "Foundational British cadastral surveys establishing the original ten-block Town of York grid (Front, George, Adelaide, Berkeley), the Toronto Park Lots, Jones's 1791-1793 Lake Ontario shoreline townships (Pickering, Whitby, Scarborough), and his Feb.-March 1794 Yonge Street survey (begun Feb. 26, 1794; road cut by the Queen's Rangers Jan.-Feb. 1796)."
+    },
+    {
+      "id": "SRC-CM-013",
+      "title": "Sketch of Upper Canada (1795-1796, Ink on Birchbark Map, King George III's Topographical Collection)",
+      "authors": [
+        "Elizabeth Posthuma Simcoe"
+      ],
+      "year": "1795-1796",
+      "publisher": "British Library (King's Topographical Collection, London)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "British Library Maps K. Top. 119.15",
+      "notes": "Rare ink-on-birchbark cartographic artifact from an album of 32 birchbark works presented to King George III in 1796, fusing British colonial mapping with Indigenous birchbark medium."
+    },
+    {
+      "id": "SRC-CM-014",
+      "title": "A Short Topographical Description of His Majesty's Province of Upper Canada in North America (1799; 2nd ed. 1813) and Surveyor General's Office Maps",
+      "authors": [
+        "David William Smith (D. W. Smyth)",
+        "William Chewett"
+      ],
+      "year": "1799; 1813",
+      "publisher": "W. Faden (London) / Surveyor General's Office of Upper Canada",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Smith Topographical Description (1799; 1813); Chewett Plans",
+      "notes": "First official printed provincial gazetteer and accompanying provincial map compiled by Surveyor-General D. W. Smith alongside Chief Draftsman William Chewett's (1753-1849) manuscript plans of York and Upper Canada."
+    },
+    {
+      "id": "SRC-CM-015",
+      "title": "Royal Navy Admiralty Hydrographic Surveys of Lake Ontario, Georgian Bay, and the Upper Great Lakes (1814-1825)",
+      "authors": [
+        "William Fitzwilliam Owen",
+        "Henry Wolsey Bayfield"
+      ],
+      "year": "1814-1825",
+      "publisher": "Hydrographic Office of the Admiralty (London)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Admiralty Great Lakes Surveys (Owen 1814-1816; Bayfield 1817-1825)",
+      "notes": "First rigorous trigonometric Admiralty hydrographic charting of Lake Ontario and Georgian Bay under Capt. W. F. Owen (1814-1816), extended across Lakes Erie, Huron, and Superior by Admiral H. W. Bayfield (1817-1825)."
+    },
+    {
+      "id": "SRC-CM-016",
+      "title": "Topographical Plan of the City and Liberties of Toronto (1842)",
+      "authors": [
+        "James Cane"
+      ],
+      "year": 1842,
+      "publisher": "James Cane (Toronto; engraved by Sherman & Smith, New York)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Cane 1842 Topographical Plan of Toronto",
+      "notes": "First comprehensive large-scale urban plan of Toronto after its 1834 incorporation, documenting the built footprint, harbour wharves, ravines, and expanding Liberties of early Victorian Toronto."
+    },
+    {
+      "id": "SRC-CM-017",
+      "title": "Mapping Upper Canada, 1780-1867: An Annotated Bibliography of Manuscript and Printed Maps",
+      "authors": [
+        "Joan Winearls"
+      ],
+      "year": 1991,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-2794-8",
+      "notes": "Standard scholarly cartobibliography cataloguing over two thousand manuscript and printed maps, township patent plans, hydrographic charts, and town plans of Upper Canada and Canada West."
+    },
+    {
+      "id": "SRC-CM-018",
+      "title": "Historical Atlas of Toronto",
+      "authors": [
+        "Derek Hayes"
+      ],
+      "year": 2008,
+      "publisher": "Douglas & McIntyre (Vancouver / Toronto)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-55365-290-8",
+      "notes": "Comprehensive visual cartographic synthesis reproducing hundreds of archival maps, plans, transit blueprints, and aerial views tracing Toronto and its Lake Simcoe hinterland from the 17th to 21st centuries."
+    },
+    {
+      "id": "SRC-CM-019",
+      "title": "Map of the Township of York (1851)",
+      "authors": [
+        "John Ownsworth Browne"
+      ],
+      "year": 1851,
+      "publisher": "J. O. Browne (Toronto)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "J. O. Browne 1851 Map of the Township of York",
+      "notes": "Detailed mid-century survey capturing Toronto's 1850s speculative land boom and surrounding hamlets (such as Yorkville), recording mills, taverns, tanneries, distilleries, property owners, and thousands of individual footprints."
+    },
+    {
+      "id": "SRC-CM-020",
+      "title": "Atlas of the City of Toronto and Vicinity (1858)",
+      "authors": [
+        "William Somerville Boulton",
+        "Henry Carew Boulton"
+      ],
+      "year": 1858,
+      "publisher": "John Ellis (Lithographer, Toronto)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Boulton Atlas of Toronto (1858, 30 sheets, 1 in. = 100 ft.)",
+      "notes": "Landmark 30-sheet large-scale urban atlas at 1 inch to 100 feet colour-coding construction materials (red for brick, grey/white for wood frame, with stone categorized distinctly)—the direct structural precursor to Charles E. Goad's fire insurance plans."
+    },
+    {
+      "id": "SRC-CM-021",
+      "title": "Map of the County of York, Canada West (1860)",
+      "authors": [
+        "George R. Tremaine"
+      ],
+      "year": 1860,
+      "publisher": "Geo. C. Tremaine (Toronto)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Tremaine 1860 Map of the County of York",
+      "notes": "Large-scale commercial wall map compiled from surveys showing rural lot/concession ownership across York County, residences, schools, churches, subscriber directories, and an inset plan of Toronto."
+    },
+    {
+      "id": "SRC-CM-022",
+      "title": "Map of the County of Simcoe (1871) and Illustrated Atlas of the County of Simcoe (1881)",
+      "authors": [
+        "John Hogg",
+        "H. Belden & Co."
+      ],
+      "year": "1871; 1881",
+      "publisher": "John Hogg (Collingwood, 1871) / H. Belden & Co. (Toronto, 1881)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Hogg 1871 Simcoe Map; Belden 1881 Simcoe Atlas",
+      "notes": "Twin late-19th-century cartographic benchmarks for Simcoe County documenting Barrie, Bradford, Innisfil, Oro, colonization roads, railways, lot owners, and biographical subscriber directories."
+    },
+    {
+      "id": "SRC-CM-023",
+      "title": "Illustrated Historical County Atlases of Ontario (1877), Peel (1877), and York (1878)",
+      "authors": [
+        "J. H. Beers & Co.",
+        "Walker & Miles",
+        "J. H. Pope",
+        "Miles & Co."
+      ],
+      "year": "1877-1878",
+      "publisher": "J. H. Beers & Co. / Walker & Miles / Miles & Co. (Toronto; digitized via McGill University)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Beers (Ontario 1877); Walker & Miles (Peel 1877); Miles (York 1878)",
+      "notes": "Subscription-funded county atlases mapping rural landowners, village plans, rail lines, and biographical sketches across Ontario, Peel, and York counties (with Miles 1878 also covering West Gwillimbury & Bradford)."
+    },
+    {
+      "id": "SRC-CM-024",
+      "title": "Toronto Fire Insurance Plans (1880+) and Atlas of the City of Toronto and Vicinity (1884-1924)",
+      "authors": [
+        "Charles E. Goad"
+      ],
+      "year": "1880-1924",
+      "publisher": "Chas. E. Goad Co. (Montreal / Toronto / London)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Goad Toronto Fire Insurance Plans (1880+; Atlases incl. 1884, 1890, 1893, 1899, 1903, 1910, 1913, 1924)",
+      "notes": "Subscription urban insurance cartography (50 ft. to 1 in. for dense central commercial blocks; 100 ft. to 1 in. for outlying residential districts) documenting exact footprints, construction materials (pink/red = brick/masonry, yellow/amber = wood frame, blue = stone, and orange added by the 1910s for fireproof/reinforced concrete), window openings, water mains, industrial hazards, and pasted revision slips."
+    },
+    {
+      "id": "SRC-CM-025",
+      "title": "Canada 1:63,360 (One Inch to One Mile) Topographic Map Series — Southern Ontario Corridor Sheets (Toronto 030M11, Ed. 1, 1909, and Companion Sheets)",
+      "authors": [
+        "Department of Militia and Defence (Survey Division)",
+        "Geographical Section, General Staff"
+      ],
+      "year": "1907-1920s",
+      "publisher": "Department of Militia and Defence (Ottawa)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "Militia & Defence 1:63,360 Series; Toronto Sheet 030M11 (1909)",
+      "notes": "First systematic contoured military topographic survey of the corridor (Toronto 030M11 published 1909, alongside regional Markham, Newmarket, Bolton, Oshawa, and Barrie coverage), capturing pre-suburban watercourses, radial railways, road grids, and woodlots."
+    },
+    {
+      "id": "SRC-CM-026",
+      "title": "The Pleistocene of the Toronto Region (1933) and Lake Iroquois (1937)",
+      "authors": [
+        "Arthur Philemon Coleman"
+      ],
+      "year": "1933; 1937",
+      "publisher": "Ontario Department of Mines (41st Annual Report, Vol. XLI, Pt. VII, 1932 [pub. 1933]; 45th Annual Report, Vol. XLV, Pt. VII, 1936 [pub. 1937])",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ODM Vol. XLI Pt. VII (1933); ODM Vol. XLV Pt. VII (1937)",
+      "notes": "Foundational Pleistocene geological reports and surficial maps charting the Don Valley / Scarborough Bluffs interglacial deposits, glacial Lake Iroquois shoreline bluffs, and post-glacial isostatic rebound across the Toronto basin."
+    },
+    {
+      "id": "SRC-CM-027",
+      "title": "The Physiography of Southern Ontario",
+      "authors": [
+        "Lyman J. Chapman",
+        "Donald F. Putnam"
+      ],
+      "year": 1951,
+      "publisher": "University of Toronto Press (for the Ontario Research Foundation)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "Ontario Research Foundation / UTP (1951)",
+      "notes": "Definitive physiographic classification and landform map series delineating the Oak Ridges Moraine, Peel Ponding/Clay Plain, South Slope, Iroquois Plain, Schomberg Clay Plains, and Simcoe Lowlands."
+    },
+    {
+      "id": "SRC-CM-028",
+      "title": "Master Plan for the City of Toronto and Environs (December 31, 1943)",
+      "authors": [
+        "Toronto City Planning Board",
+        "Eugenio Giacomo (Eugene G.) Faludi",
+        "Tracy D. leMay"
+      ],
+      "year": 1943,
+      "publisher": "City of Toronto Planning Board (Toronto)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "Toronto Master Plan (Dec. 31, 1943)",
+      "notes": "Visionary wartime metropolitan spatial plan drafted by Hungarian-born, Italy-trained architect-planner Eugenio Giacomo (Eugene G.) Faludi and Tracy D. leMay; though Toronto City Council shelved the plan and restructured/reconstituted the board as the City of Toronto Planning Board in late 1945, its subway lines, expressway/parkway corridors, and greenbelt-framed suburbs guided post-1953 Metropolitan Toronto."
+    },
+    {
+      "id": "SRC-CM-029",
+      "title": "National Air Photo Library (NAPL, est. 1925) and Archives of Ontario Aerial Photography Collection (RG 1-429-7, 1920s-1999)",
+      "authors": [
+        "Natural Resources Canada (National Air Photo Library)",
+        "Archives of Ontario"
+      ],
+      "year": "1925-1999",
+      "publisher": "Government of Canada (Ottawa) / Government of Ontario (Toronto)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "NAPL / EODMS (est. 1925); AO RG 1-429-7",
+      "notes": "Federal and provincial vertical and oblique aerial photography baselines enabling objective decade-by-decade tracking of corridor urbanization, drainage, and agricultural land conversion."
+    },
+    {
+      "id": "SRC-CM-030",
+      "title": "Metropolitan Toronto Aerial Photographs (CTA Fonds 220, Series 12, 1947-1992) and University of Toronto Map and Data Library 1954 GTA Air Photo Mosaics",
+      "authors": [
+        "Municipality of Metropolitan Toronto",
+        "City of Toronto Archives",
+        "University of Toronto Map and Data Library"
+      ],
+      "year": "1947-1992",
+      "publisher": "City of Toronto Archives / University of Toronto Robarts Library",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "CTA Fonds 220 Series 12 (1947-1992); U of T MDL 1954 Air Photos",
+      "notes": "High-resolution metropolitan aerial series capturing the immediate pre-suburban baseline (1947) and the crucial 1954 Hurricane Hazel floodplain transformation across Toronto's river valleys."
+    },
+    {
+      "id": "SRC-CM-031",
+      "title": "Ontario Base Map (OBM) Program (1:10,000 Southern Ontario, est. 1977-1978) and Corridor Watershed / Oak Ridges Moraine Mapping (TRCA & LSRCA)",
+      "authors": [
+        "Ontario Ministry of Natural Resources",
+        "Toronto and Region Conservation Authority (TRCA)",
+        "Lake Simcoe Region Conservation Authority (LSRCA)"
+      ],
+      "year": "1977-present",
+      "publisher": "Government of Ontario / TRCA / LSRCA",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "OBM 1:10,000 / 1:20,000; TRCA & LSRCA Regulatory Mapping",
+      "notes": "Standardized late-20th-century provincial topographic base mapping (1:10,000 south, 1:20,000 north) paired with Conservation Authority regulatory floodplain and Oak Ridges Moraine hydrogeological mapping."
+    },
+    {
+      "id": "SRC-CM-032",
+      "title": "Ontario GeoHub: South Central Ontario Orthophotography Project (SCOOP 2013, 2018, 2023) and Ontario Digital Terrain Model (Lidar-Derived)",
+      "authors": [
+        "Geospatial Ontario",
+        "Ontario Ministry of Natural Resources and Forestry"
+      ],
+      "year": "2013-2026",
+      "publisher": "Ontario GeoHub / Government of Ontario",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://geohub.lio.gov.on.ca/",
+      "identifier": "SCOOP (20 cm in 2013; 16 cm in 2018/2023); Ontario Lidar-Derived DTM (1 km tiles)",
+      "notes": "Modern provincial open spatial infrastructure delivering leaf-off orthophotography across 5-year cycles—SCOOP 2013 at 20 cm pixel resolution (50 cm accuracy @ 90% CL), SCOOP 2018 at 16 cm (45 cm @ 95% CL), and SCOOP 2023 at 16 cm (50 cm @ 95% CL) across UTM Zones 17-18—plus 1 km x 1 km bare-earth LiDAR terrain tiles revealing glacial landforms and historic earthworks."
+    },
+    {
+      "id": "SRC-CM-033",
+      "title": "Open Digital Historical Map and Aerial Viewers: City of Toronto Archives Maps, Historical Maps of Toronto (oldtorontomaps.blogspot.com), and U of T School of Cities Historical Aerial Imagery Viewer",
+      "authors": [
+        "City of Toronto Archives",
+        "University of Toronto School of Cities",
+        "Nathan Ng"
+      ],
+      "year": "2015-2026",
+      "publisher": "City of Toronto / University of Toronto / oldtorontomaps.blogspot.com",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://www.toronto.ca/city-government/accountability-operations/access-city-information/city-of-toronto-archives/whats-in-the-archives/maps/",
+      "identifier": "CTA Maps Portal; oldtorontomaps.blogspot.com & goadstoronto.blogspot.com; School of Cities 1947+ Aerial Viewer",
+      "notes": "Public web-GIS and digital cartographic platforms enabling side-by-side comparison of 19th-century Toronto plans, Goad atlases (via CTA and Nathan Ng's oldtorontomaps.blogspot.com / goadstoronto.blogspot.com), and 1947-to-present aerial mosaics."
+    },
+    {
+      "id": "SRC-CM-034",
+      "title": "Ethical Cartographic Masking Frameworks: Ontario Heritage Act (Part VI / OASDB PastPort) and Funeral, Burial and Cremation Services Act, 2002 (S.O. 2002, c. 33)",
+      "authors": [
+        "Legislative Assembly of Ontario",
+        "Ontario Ministry of Citizenship and Multiculturalism"
+      ],
+      "year": "1975-2026",
+      "publisher": "Government of Ontario (Toronto)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "R.S.O. 1990, c. O.18 (Part VI); S.O. 2002, c. 33; OASDB / PastPort",
+      "notes": "Provincial statutory and professional standards restricting public disclosure of precise archaeological and ancestral burial coordinates in GIS portals, requiring watershed-level generalization in public heritage mapping."
+    }
+  ]
+}

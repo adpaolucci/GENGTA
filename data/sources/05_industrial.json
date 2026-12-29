@@ -1,0 +1,615 @@
+{
+  "schema_version": "1.0",
+  "shard": "05_industrial",
+  "records": [
+    {
+      "id": "SRC-IN-001",
+      "title": "An Act to Incorporate the Toronto, Simcoe and Lake Huron Union Rail-road Company (12 Vict., c. 196) and Amending Acts (Ontario, Simcoe and Huron Union Railroad, 1849–1858)",
+      "authors": [
+        "Province of Canada Legislative Assembly"
+      ],
+      "year": 1849,
+      "publisher": "Queen's Printer, Province of Canada",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "12 Vict., c. 196 (1849); 22 Vict. (1858)",
+      "notes": "Founding statutory charter and 1858 reorganization statute transforming the Ontario, Simcoe and Huron Union Railroad into the Northern Railway of Canada."
+    },
+    {
+      "id": "SRC-IN-002",
+      "title": "Toronto's Railway Heritage",
+      "authors": [
+        "Derek Boles"
+      ],
+      "year": 2009,
+      "publisher": "Arcadia Publishing",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-7385-6570-5",
+      "notes": "Illustrated historical synthesis of Toronto's steam railways, locomotive works, Union Stations, and freight corridors authored by the Toronto Railway Historical Association historian."
+    },
+    {
+      "id": "SRC-IN-003",
+      "title": "Toronto Railway Historical Association Archival Monographs and Railway Histories (OS&H, Northern, GTR, T&N, TG&B, CPR, CNOR, Union Station)",
+      "authors": [
+        "Toronto Railway Historical Association"
+      ],
+      "year": "2008–2026",
+      "publisher": "Toronto Railway Historical Association (TRHA)",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://trha.ca/",
+      "identifier": null,
+      "notes": "Curated railway history records covering James Good's locomotive Toronto, OS&H opening dates, broad-gauge conversion, George Laidlaw's railways, and Union Station construction."
+    },
+    {
+      "id": "SRC-IN-004",
+      "title": "Narrow Gauge for Us: The Story of the Toronto and Nipissing Railway",
+      "authors": [
+        "Charles Cooper"
+      ],
+      "year": 1982,
+      "publisher": "The Boston Mills Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 0-919822-72-X",
+      "notes": "Definitive monograph on North America's first public 3 ft 6 in narrow-gauge common carrier through Scarborough, Markham, Stouffville, Uxbridge, and Coboconk."
+    },
+    {
+      "id": "SRC-IN-005",
+      "title": "Old Time Trains: Ontario Railway Corporate Histories, Timetables, and Subdivision Profiles",
+      "authors": [
+        "R. L. Kennedy"
+      ],
+      "year": "2000–2026",
+      "publisher": "Old Time Trains Digital Archive",
+      "source_type": "reference_encyclopedia",
+      "tier": "tier4_reference",
+      "url": "https://www.trainweb.us/oldtimetrains/",
+      "identifier": null,
+      "notes": "Detailed technical reference on Ontario railway mergers, Credit Valley Railway, Ontario and Quebec Railway, Canadian Northern Bala Subdivision, and radial railways."
+    },
+    {
+      "id": "SRC-IN-006",
+      "title": "Ghost Railways of Ontario",
+      "authors": [
+        "Ron Brown"
+      ],
+      "year": 1994,
+      "publisher": "Broadview Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 1-55111-054-7",
+      "notes": "Historical geography of abandoned southern and central Ontario branch railways, including the Schomberg and Aurora Railway and narrow-gauge lines."
+    },
+    {
+      "id": "SRC-IN-007",
+      "title": "Directory of Federal Heritage Designations: Union Station National Historic Site of Canada, Markham Station, and Unionville Station",
+      "authors": [
+        "Parks Canada",
+        "Historic Sites and Monuments Board of Canada"
+      ],
+      "year": "1975–2026",
+      "publisher": "Parks Canada Agency",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.pc.gc.ca/",
+      "identifier": null,
+      "notes": "Federal heritage documentation for Toronto's 1927 Beaux-Arts Union Station (Ross and Macdonald, Hugh G. Jones, John M. Lyle) and surviving T&N railway stations."
+    },
+    {
+      "id": "SRC-IN-008",
+      "title": "The Canadian Encyclopedia: Ontario Railways, Civic Infrastructure, Holland Marsh, and World War II Articles",
+      "authors": [
+        "Historica Canada"
+      ],
+      "year": "1985–2026",
+      "publisher": "Historica Canada",
+      "source_type": "reference_encyclopedia",
+      "tier": "tier4_reference",
+      "url": "https://www.thecanadianencyclopedia.ca/",
+      "identifier": null,
+      "notes": "Peer-edited Canadian reference entries covering Northern Railway, Grand Trunk, CPR, CNR, Great Toronto Fire of 1904, Toronto Harbour Commissioners, R.C. Harris Water Treatment Plant, and Holland Marsh."
+    },
+    {
+      "id": "SRC-IN-009",
+      "title": "Dictionary of Canadian Biography: Biographies of Ontario Railway Promoters, Industrialists, and Civic Leaders",
+      "authors": [
+        "University of Toronto",
+        "Université Laval"
+      ],
+      "year": "1966–2026",
+      "publisher": "University of Toronto Press / Les Presses de l'Université Laval",
+      "source_type": "reference_encyclopedia",
+      "tier": "tier2_scholarly",
+      "url": "https://www.biographi.ca/",
+      "identifier": null,
+      "notes": "Scholarly biographical entries on James Good, George Laidlaw, Sir William Mackenzie, Sir Donald Mann, Sir William Mulock, Sir Allen Aylesworth, Sir Adam Beck, Timothy Eaton, Hart Massey, and Sir Henry Pellatt."
+    },
+    {
+      "id": "SRC-IN-010",
+      "title": "Canadian National Railways Act (9–10 Geo. V, c. 13) and 1923 Amalgamation Orders-in-Council",
+      "authors": [
+        "Parliament of Canada"
+      ],
+      "year": 1919,
+      "publisher": "King's Printer, Ottawa",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "S.C. 1919, c. 13; P.C. 181 (Jan 30, 1923)",
+      "notes": "Federal legislation establishing Canadian National Railways and consolidating the Canadian Northern, Grand Trunk, and Grand Trunk Pacific networks by 1923."
+    },
+    {
+      "id": "SRC-IN-011",
+      "title": "Riding the Radials: Toronto's Suburban Electric Streetcar Lines",
+      "authors": [
+        "Robert M. Stamp"
+      ],
+      "year": 1989,
+      "publisher": "The Boston Mills Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 1-55046-008-0",
+      "notes": "Authoritative monograph on the Metropolitan Street Railway, Bond Lake Park, Toronto and York Radial Railway (Metropolitan, Mimico, Scarboro divisions), Schomberg and Aurora Railway, and North Yonge Railways."
+    },
+    {
+      "id": "SRC-IN-012",
+      "title": "The Intercity Electric Railway Industry in Canada",
+      "authors": [
+        "John F. Due"
+      ],
+      "year": 1966,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "Canadian Studies in Economics No. 18",
+      "notes": "Classic economic history analyzing the rise, operating finances, Hydro-Electric Power Commission takeover, and automotive-era decline of Ontario radial railways."
+    },
+    {
+      "id": "SRC-IN-013",
+      "title": "Transit Toronto: Electric Radials, TTC Surface & Subway Histories, and GO Transit Corridors",
+      "authors": [
+        "James Bow",
+        "Transit Toronto Contributors"
+      ],
+      "year": "1998–2026",
+      "publisher": "Transit Toronto",
+      "source_type": "reference_encyclopedia",
+      "tier": "tier4_reference",
+      "url": "https://transittoronto.ca/",
+      "identifier": null,
+      "notes": "Comprehensive documented reference archive of exact opening, extension, and abandonment dates for Toronto radials, North Yonge Railways (1930–1948), TTC subways, and GO Transit rail lines."
+    },
+    {
+      "id": "SRC-IN-014",
+      "title": "The TTC Story: The First Seventy-five Years",
+      "authors": [
+        "Mike Filey"
+      ],
+      "year": 1996,
+      "publisher": "Dundurn Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-55002-244-5",
+      "notes": "Institutional history of the Toronto Transportation Commission / Toronto Transit Commission from its 1921 formation through radial railway management and subway construction."
+    },
+    {
+      "id": "SRC-IN-015",
+      "title": "Toronto Transit Commission Official Historical Milestones and Rapid Transit Line Service Records",
+      "authors": [
+        "Toronto Transit Commission"
+      ],
+      "year": "1954–2026",
+      "publisher": "Toronto Transit Commission (TTC)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.ttc.ca/",
+      "identifier": null,
+      "notes": "Official TTC operational chronologies for Line 1 (1954, 1963), Line 2 (1966), Line 3 Scarborough RT (1985–2023), Line 4 Sheppard (2002), Line 6 Finch West (Dec 7, 2025), and Line 5 Eglinton (Feb 8, 2026)."
+    },
+    {
+      "id": "SRC-IN-016",
+      "title": "A Respectable Ditch: A History of the Trent-Severn Waterway, 1833–1920",
+      "authors": [
+        "James T. Angus"
+      ],
+      "year": 1988,
+      "publisher": "McGill-Queen's University Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 0-7735-0597-0",
+      "notes": "Scholarly history of the Trent-Severn Waterway, Kirkfield Lift Lock (1907), full opening (1920), and the political and hydraulic failure of the Holland River / Newmarket Canal (1906–1912)."
+    },
+    {
+      "id": "SRC-IN-017",
+      "title": "Steamboating on the Trent-Severn",
+      "authors": [
+        "Richard Tatley"
+      ],
+      "year": 1978,
+      "publisher": "Mika Publishing Company",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 0-919303-24-2",
+      "notes": "Detailed maritime history of steamboats operating across Lake Simcoe, Lake Couchiching, and Trent-Severn ports, including Sir John Colborne, Beaver, Morning, J.C. Morrison, Emily May, Enterprise, Longford, and Islay."
+    },
+    {
+      "id": "SRC-IN-018",
+      "title": "Stories of Newmarket: An Old Ontario Town and Local Archival Studies of the Newmarket Canal",
+      "authors": [
+        "Robert Terence Carter",
+        "Elman W. Campbell Museum"
+      ],
+      "year": 1994,
+      "publisher": "Town of Newmarket / Elman W. Campbell Museum",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Municipal heritage documentation detailing the three concrete locks, turning basin, Rogers Reservoir, cost escalations, and 1912 abandonment of the Newmarket Ghost Canal."
+    },
+    {
+      "id": "SRC-IN-019",
+      "title": "The Memoirs of Susan Sibbald (1783–1812) and Eildon Hall / Sibbald Point Heritage Collection",
+      "authors": [
+        "Susan Sibbald",
+        "Francis Paget Hett"
+      ],
+      "year": 1926,
+      "publisher": "John Lane / Ontario Parks Heritage Archives",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": null,
+      "notes": "Primary pioneer memoir and archival estate papers documenting Susan Sibbald's settlement at Eildon Hall, the Sibbald family's acquisition of The Briars, and Lake Simcoe's 19th-century resort culture."
+    },
+    {
+      "id": "SRC-IN-020",
+      "title": "Ontario Heritage Trust Provincial Plaque Inventory: Corridor Railways, Canals, Estates, Waterworks, and Wartime Sites",
+      "authors": [
+        "Ontario Heritage Trust"
+      ],
+      "year": "1956–2026",
+      "publisher": "Ontario Heritage Trust, Government of Ontario",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.heritagetrust.on.ca/",
+      "identifier": null,
+      "notes": "Official provincial historical plaques verifying dates and significance for First Steamship on Lake Simcoe (1832), Northern Railway, Holland Marsh, David Dunlap Observatory, Camp Borden, Camp X, and R.C. Harris Water Treatment Plant."
+    },
+    {
+      "id": "SRC-IN-021",
+      "title": "Archives of Ontario: Records of the Hydro-Electric Power Commission, Department of Public Highways, and York/Simcoe Counties",
+      "authors": [
+        "Archives of Ontario"
+      ],
+      "year": "1850–2026",
+      "publisher": "Government of Ontario",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": "https://www.archives.gov.on.ca/",
+      "identifier": "RG 14 (Transportation); RG 19 (Treasury); F 1055",
+      "notes": "Primary provincial archival holdings documenting Ontario's road network, hydroelectric transmission corridors, municipal incorporation statutes, and agricultural drainage subsidies."
+    },
+    {
+      "id": "SRC-IN-022",
+      "title": "And the Swamp Flourished: The Bittersweet Story of Holland Marsh",
+      "authors": [
+        "Albert VanderMey"
+      ],
+      "year": 1994,
+      "publisher": "Vanderheide Publishing Company",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-895815-01-6",
+      "notes": "Comprehensive social and agricultural history of the Holland Marsh drainage project, John Snor's 1934 Dutch Reformed resettlement at Ansnorveldt, Springdale, and multi-ethnic immigrant farming."
+    },
+    {
+      "id": "SRC-IN-023",
+      "title": "Holland Marsh Reclamation Engineering Surveys and Drainage Scheme Reports (1910–1930)",
+      "authors": [
+        "William H. Day"
+      ],
+      "year": 1925,
+      "publisher": "Ontario Agricultural College / Townships of King and West Gwillimbury",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": null,
+      "notes": "Engineering plans and hydrological reports by Prof. William H. Day governing the 28-kilometre perimeter diversion canal, dykes, and polder pumping station draining over 7,000 acres of peatland."
+    },
+    {
+      "id": "SRC-IN-024",
+      "title": "Bradford West Gwillimbury Local History Archive and Holland Marsh Growers' Association Historical Collection",
+      "authors": [
+        "Bradford West Gwillimbury Public Library",
+        "Holland Marsh Growers' Association"
+      ],
+      "year": "1934–2026",
+      "publisher": "Bradford West Gwillimbury Public Library",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Local archival records of Bradford's transformation from a Northern Railway lumber and grain depot to the commercial capital of Ontario's vegetable muck-farming basin."
+    },
+    {
+      "id": "SRC-IN-025",
+      "title": "Toronto to 1918: An Illustrated History",
+      "authors": [
+        "J. M. S. Careless"
+      ],
+      "year": 1984,
+      "publisher": "James Lorimer & Company / National Museum of Man",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 0-88862-665-7",
+      "notes": "Foundational scholarly synthesis of Toronto's 19th- and early 20th-century metropolitan industrialization, annexations (1883–1912), Gooderham & Worts, Massey-Harris, Eaton's, and Great Fire of 1904."
+    },
+    {
+      "id": "SRC-IN-026",
+      "title": "Toronto the Way It Was",
+      "authors": [
+        "Michael Kluckner"
+      ],
+      "year": 1988,
+      "publisher": "Whitecap Books",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-921396-02-4",
+      "notes": "Architectural and urban history documenting Toronto's annexed villages, industrial complexes, estate landscapes, and lost civic infrastructure."
+    },
+    {
+      "id": "SRC-IN-027",
+      "title": "Reclaiming the Don: An Environmental History of Toronto's Don River Valley",
+      "authors": [
+        "Jennifer L. Bonnell"
+      ],
+      "year": 2014,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-4426-4384-0",
+      "notes": "Environmental history of the Don Improvement straightening project (1886–1891), industrial pollution, railway corridors through the Don Valley, Ashbridges Bay filling, and the Don Valley Parkway."
+    },
+    {
+      "id": "SRC-IN-028",
+      "title": "City of Toronto Archives: Annexation By-Laws (1883–1912), Great Fire of 1904 Records, 1912 Waterfront Plan, and R.C. Harris Water Treatment Plant Files",
+      "authors": [
+        "City of Toronto Archives"
+      ],
+      "year": "1883–1945",
+      "publisher": "City of Toronto",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": "https://www.toronto.ca/city-government/accountability-operations-customer-service/access-city-information-or-records/city-of-toronto-archives/",
+      "identifier": "Fonds 200; Fonds 1034; Toronto Harbour Commissioners 1912 Plan",
+      "notes": "Primary municipal records documenting Yorkville, Brockton, Parkdale, East Toronto, West Toronto, and North Toronto annexations, 1904 fire losses (over 100 buildings, ~$10M), Ashbridges Bay reclamation, and Victoria Park waterworks."
+    },
+    {
+      "id": "SRC-IN-029",
+      "title": "Power Commission Act (6 Edw. VII, c. 15, 1906) and Hydro One / Ontario Power Generation Corporate Historical Archives",
+      "authors": [
+        "Province of Ontario",
+        "Hydro One Networks Inc."
+      ],
+      "year": "1906–2026",
+      "publisher": "Government of Ontario / Hydro One",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.hydroone.com/",
+      "identifier": "S.O. 1906, c. 15",
+      "notes": "Statutory foundation of Sir Adam Beck's Hydro-Electric Power Commission of Ontario, arrival of Niagara power in Toronto (Feb 24 / May 2, 1911), 1974 renaming to Ontario Hydro, and 1999 transition to Hydro One and OPG."
+    },
+    {
+      "id": "SRC-IN-030",
+      "title": "David Dunlap Observatory (1935) Archival Collection and King Township Heritage Inventories (Mary Lake and Eaton Hall)",
+      "authors": [
+        "Richmond Hill Heritage Centre",
+        "University of Toronto Department of Astronomy and Astrophysics",
+        "Township of King Heritage Advisory Committee"
+      ],
+      "year": "1935–2026",
+      "publisher": "City of Richmond Hill / University of Toronto / Township of King",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Archival records of Clarence Chant and Jessie Donalda Dunlap's 74-inch reflector observatory (opened May 31, 1935), Sir Henry Pellatt's Mary Lake estate, and Lady Flora Eaton's Eaton Hall (1938–1939)."
+    },
+    {
+      "id": "SRC-IN-031",
+      "title": "Sunnybrook Military Hospital Founding and Opening Records (1943–1948)",
+      "authors": [
+        "Veterans Affairs Canada",
+        "Sunnybrook Health Sciences Centre"
+      ],
+      "year": "1943–2026",
+      "publisher": "Government of Canada / Sunnybrook Health Sciences Centre",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.veterans.gc.ca/",
+      "identifier": null,
+      "notes": "Official federal and hospital records documenting the 1943 land transfer of the Kilgour farm, Allward & Gouinlock architectural design, and June 12, 1948 official opening for WWII veterans."
+    },
+    {
+      "id": "SRC-IN-032",
+      "title": "CFB Borden Military Museum and Department of National Defence Historical Records: Camp Borden (1916) and Birthplace of the RCAF",
+      "authors": [
+        "Department of National Defence",
+        "Base Borden Military Museum"
+      ],
+      "year": "1916–2026",
+      "publisher": "Government of Canada",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.canada.ca/",
+      "identifier": null,
+      "notes": "Official military histories documenting Sir Sam Hughes's July 11, 1916 opening of Camp Borden, arrival of the Royal Flying Corps in March 1917, and 1924 founding of the Royal Canadian Air Force."
+    },
+    {
+      "id": "SRC-IN-033",
+      "title": "Inside Camp X: Canada's Secret Spy School (Special Training School 103, 1941–1944)",
+      "authors": [
+        "Lynn Philip Hodgson"
+      ],
+      "year": 2000,
+      "publisher": "Blake Book Distribution",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 0-9687062-0-7",
+      "notes": "Historical study of British Security Co-ordination's Special Training School 103 on the Whitby–Oshawa shoreline (opened Dec 6, 1941, school closed April 1944) and the Hydra communications station."
+    },
+    {
+      "id": "SRC-IN-034",
+      "title": "Defence Industries Limited (DIL) Pickering Works / Ajax Archival Collection (1941–1945)",
+      "authors": [
+        "Town of Ajax Archives",
+        "Ajax Public Library"
+      ],
+      "year": "1941–2026",
+      "publisher": "Town of Ajax",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Municipal archival records documenting the construction of the British Empire's largest shell-filling plant (over 40 million shells/components filled, peak ~9,000 workers, ~75–80% women) and the postwar creation of the Town of Ajax."
+    },
+    {
+      "id": "SRC-IN-035",
+      "title": "Bomb Girls: Trading Aprons for Ammo",
+      "authors": [
+        "Barbara Dickson"
+      ],
+      "year": 2015,
+      "publisher": "Dundurn Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-4597-3116-5",
+      "notes": "Historical account of the General Engineering Company (Canada) Limited (GECO) Project 24 munitions plant in Scarborough (1941–1945, >256 million units filled, ~5,300–5,400 peak / ~21,000 cumulative workers, zero catastrophic explosions)."
+    },
+    {
+      "id": "SRC-IN-036",
+      "title": "Greater Toronto Wartime Aerospace and Ordnance Production Archives (de Havilland Canada, Victory Aircraft, Small Arms Limited, John Inglis Co.)",
+      "authors": [
+        "Downsview Aerospace Innovation and Research Hub",
+        "Bomber Command Museum of Canada",
+        "Heritage Mississauga"
+      ],
+      "year": "1929–2026",
+      "publisher": "Canadian Aviation and Municipal Heritage Repositories",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Verified WWII output and peak workforce tallies: de Havilland Downsview (1,959 Tiger Moths, ~1,134 Mosquitos, ~7,000 workers), Victory Aircraft Malton (430 Lancasters, ~9,700 workers), Small Arms Long Branch (906,872 Lee-Enfields, 126,703 Stens, ~5,300–5,500 workers), and John Inglis Toronto (~186,000 Bren guns—passing 100,000 on August 20, 1943—~15,000–17,800 workers)."
+    },
+    {
+      "id": "SRC-IN-037",
+      "title": "Wartime Camps of Military District No. 2: CNE Exhibition Camp, Newmarket Basic Training Centre #23, and POW Camp 20 (Gravenhurst)",
+      "authors": [
+        "Canadian National Exhibition Heritage Archives",
+        "Town of Newmarket Historical Collections",
+        "Gravenhurst Archives"
+      ],
+      "year": "1914–1946",
+      "publisher": "Ontario Municipal and Exhibition Archives",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Archival documentation for WWI/WWII Exhibition Camp (Sept 1914–1945), Newmarket Military Camp / BTC #23 (Oct 1940–1945), and POW Camp 20 / Calydor for captured German officers (June 30, 1940–June 1946)."
+    },
+    {
+      "id": "SRC-IN-038",
+      "title": "The Yonge Street Story, 1793–1860: An Account from Letters, Diaries and Newspapers",
+      "authors": [
+        "F. R. Berchem"
+      ],
+      "year": 1996,
+      "publisher": "Natural Heritage / Natural History Inc.",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-896219-13-4",
+      "notes": "Historical monograph (1996 paperback reprint of the 1977 edition) detailing Upper Canada's colonial road surveys and settlement along Yonge Street (1793–1796), Dundas Street (1793), Danforth Road (1799), Penetanguishene Road (1814–1815), Kingston Road (1817), and mid-19th-century plank roads."
+    },
+    {
+      "id": "SRC-IN-039",
+      "title": "Ontario Ministry of Transportation Provincial Expressway Records, Highway 413 Corridor Designation (2025–2026), and Bradford Bypass Construction Releases (2026)",
+      "authors": [
+        "Ontario Ministry of Transportation"
+      ],
+      "year": "1939–2026",
+      "publisher": "Government of Ontario",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.ontario.ca/",
+      "identifier": null,
+      "notes": "Official provincial transportation history and project bulletins covering QEW (1939), Highways 400, 401, 404, 407 ETR, 409, 410, 427, DVP/Gardiner upload framework, Spadina cancellation (1971), Highway 413 PTHIA designation (Nov 2025) & EIA (Mar 2026), and Bradford Bypass West Section construction launch (May 2026)."
+    },
+    {
+      "id": "SRC-IN-040",
+      "title": "Metrolinx Regional Rail and Rapid Transit Program Documentation (GO Transit 1967–2026, UP Express, GO Expansion, Ontario Line, YNSE, Lines 5 & 6)",
+      "authors": [
+        "Metrolinx"
+      ],
+      "year": "1967–2026",
+      "publisher": "Metrolinx, Government of Ontario",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.metrolinx.com/",
+      "identifier": null,
+      "notes": "Official agency records for GO Transit line inaugurations (Lakeshore 1967, Kitchener 1974, Richmond Hill 1978, Milton 1981, Barrie & Stouffville 1982), UP Express (2015), GO Expansion enabling works, Ontario Line construction, YNSE Advance Tunnel contract (Aug 2025), Line 6 (Dec 2025), and Line 5 (Feb 2026)."
+    },
+    {
+      "id": "SRC-IN-041",
+      "title": "Transport Canada and Toronto Regional Aviation Records: Pearson, Billy Bishop, Downsview (1929–2024), Buttonville (1962–2023), and Pickering Lands Decision (Jan 27, 2025)",
+      "authors": [
+        "Transport Canada",
+        "Greater Toronto Airports Authority",
+        "PortsToronto"
+      ],
+      "year": "1937–2026",
+      "publisher": "Government of Canada",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://tc.canada.ca/",
+      "identifier": null,
+      "notes": "Federal aviation and airport governance records including the 1937–1939 founding of Malton and Island airports, Buttonville's Nov 30, 2023 closure, Downsview's April 2024 closure, and the January 27, 2025 cancellation of Pickering Airport and transfer of conservation lands to Parks Canada."
+    },
+    {
+      "id": "SRC-IN-042",
+      "title": "York–Durham Sewage System ('Big Pipe'), Duffin Creek WPCP, Lake Ontario–York Region Drinking Water Supply, and Regional Energy Pipeline Records",
+      "authors": [
+        "Regional Municipality of York",
+        "Regional Municipality of Durham",
+        "Ontario Ministry of the Environment, Conservation and Parks",
+        "Enbridge Gas Inc."
+      ],
+      "year": "1969–2026",
+      "publisher": "Regional Municipality of York / Government of Ontario",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.york.ca/",
+      "identifier": "Bill 5 (S.O. 2021, c. 30, following Bill 306); Supporting Growth and Housing in York and Durham Regions Act, 2022; MECP Approval (April 22, 2024)",
+      "notes": "Regional utility records documenting the 1969 Duffin Creek decision, 1975 Metro–York drinking water supply, phased 1975–early-1980s YDSS commissioning, 1999 Durham West water EA, 2013 Duffin Creek Phase 3 expansion, enacted Bill 5 (York Region Wastewater Act, 2021, S.O. 2021, c. 30, following Bill 306) and the Supporting Growth and Housing in York and Durham Regions Act, 2022 governing the April 22, 2024 York Region Sewage Works MECP approval, plus Consumers' Gas (1848) / Enbridge / TC Energy natural gas corridors."
+    }
+  ]
+}

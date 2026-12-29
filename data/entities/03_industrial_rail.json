@@ -1,0 +1,623 @@
+{
+  "schema_version": "1.0",
+  "shard": "03_industrial_rail",
+  "records": [
+    {
+      "id": "ENT-IN-001",
+      "name": "Ontario, Simcoe and Huron Union Railroad / Northern Railway of Canada",
+      "entity_type": "railway_transit",
+      "lifespan_or_active": "1849–1888",
+      "role": "First operating steam railway in Ontario (Canada West), connecting Lake Ontario to Lake Simcoe and Georgian Bay",
+      "biography_or_summary": "Chartered in 1849 as the Toronto, Simcoe and Lake Huron Union Railroad and renamed the Ontario, Simcoe and Huron Union Railroad, the line opened from Toronto to Machell's Corners (Aurora) on May 16, 1853, Bradford on June 13, 1853, Allandale (Barrie) on October 11, 1853, and Collingwood in January 1855. Built originally to 5 ft 6 in provincial broad gauge, it was reorganized as the Northern Railway of Canada in 1858, converted to standard gauge in 1881, and absorbed by the Grand Trunk Railway in 1888.",
+      "corridor_connection": "Established the primary north–south steam railway spine between Toronto, Newmarket, Bradford, Barrie, and Collingwood, today's CN Newmarket Subdivision / Barrie GO corridor.",
+      "source_ids": [
+        "SRC-IN-001",
+        "SRC-IN-002",
+        "SRC-IN-003",
+        "SRC-IN-008"
+      ]
+    },
+    {
+      "id": "ENT-IN-002",
+      "name": "Grand Trunk Railway of Canada",
+      "entity_type": "railway_transit",
+      "lifespan_or_active": "1852–1923",
+      "role": "Major eastern Canadian trunk railway connecting Montreal, Toronto, and Sarnia",
+      "biography_or_summary": "Incorporated in 1852 to knit together British North America, the Grand Trunk Railway completed its Montreal–Toronto line in October 1856 and reached Sarnia by 1859. It built Toronto's first (1858) and second (1873) Union Stations, leased the Midland/Toronto & Nipissing system in 1884, absorbed the Northern Railway in 1888, and co-developed the 1927 Union Station before financial distress led to nationalization into Canadian National Railways in 1923.",
+      "corridor_connection": "Built the Lake Ontario shoreline rail spine (modern GO Lakeshore and Kitchener corridors) and consolidated almost all 19th-century Lake Simcoe-bound lines before CNR.",
+      "source_ids": [
+        "SRC-IN-002",
+        "SRC-IN-003",
+        "SRC-IN-005",
+        "SRC-IN-008"
+      ]
+    },
+    {
+      "id": "ENT-IN-003",
+      "name": "Toronto and Nipissing Railway",
+      "entity_type": "railway_transit",
+      "lifespan_or_active": "1868–1882",
+      "role": "North America's first public 3 ft 6 in narrow-gauge common-carrier railway",
+      "biography_or_summary": "Chartered March 4, 1868 under promoter George Laidlaw and inspired by Norwegian engineer Carl Pihl's low-cost narrow-gauge designs, the Toronto and Nipissing opened from Scarborough Junction through Markham and Stouffville to Uxbridge in July 1871 and reached Coboconk by December 1872. Halted by the Panic of 1873, it merged into the Midland Railway in 1882, was converted to standard gauge, and entered the Grand Trunk in 1884.",
+      "corridor_connection": "Opened eastern York County (Unionville, Markham, Stouffville) and Uxbridge to rail commerce; its southern corridor survives today as the Metrolinx Uxbridge Subdivision (Stouffville GO line).",
+      "source_ids": [
+        "SRC-IN-003",
+        "SRC-IN-004",
+        "SRC-IN-007"
+      ]
+    },
+    {
+      "id": "ENT-IN-004",
+      "name": "Toronto, Grey and Bruce Railway",
+      "entity_type": "railway_transit",
+      "lifespan_or_active": "1868–1884",
+      "role": "Narrow-gauge agricultural and colonization railway linking Toronto to Orangeville, Owen Sound, and Teeswater",
+      "biography_or_summary": "A companion narrow-gauge (3 ft 6 in) venture promoted by George Laidlaw, the Toronto, Grey and Bruce Railway opened from Toronto to Orangeville in November 1871 before extending to Owen Sound and Teeswater. Interchange bottlenecks forced conversion to standard gauge in the early 1880s and absorption by the Canadian Pacific Railway via the Ontario and Quebec Railway in 1884.",
+      "corridor_connection": "Connected western Toronto and York Township northwest through Vaughan/Woodbridge and Bolton across the Humber headwaters toward Georgian Bay.",
+      "source_ids": [
+        "SRC-IN-003",
+        "SRC-IN-005",
+        "SRC-IN-006"
+      ]
+    },
+    {
+      "id": "ENT-IN-005",
+      "name": "Credit Valley Railway",
+      "entity_type": "railway_transit",
+      "lifespan_or_active": "1871–1884",
+      "role": "Standard-gauge western railway linking Toronto through Peel and Halton to Milton, Galt, and St. Thomas",
+      "biography_or_summary": "Promoted by George Laidlaw to break Grand Trunk freight monopolies west of Toronto, the standard-gauge Credit Valley Railway opened lines through Mississauga, Milton, Galt, and Orangeville in 1879 and reached St. Thomas in 1881. Leased to the Ontario and Quebec Railway in 1883–1884, it provided the Canadian Pacific Railway with its strategic western entrance into Toronto.",
+      "corridor_connection": "Formed the western metropolitan trunk now operated as the CPKC Galt Subdivision and GO Transit's Milton commuter rail line.",
+      "source_ids": [
+        "SRC-IN-003",
+        "SRC-IN-005"
+      ]
+    },
+    {
+      "id": "ENT-IN-006",
+      "name": "Canadian Pacific Railway (including Ontario and Quebec Railway)",
+      "entity_type": "railway_transit",
+      "lifespan_or_active": "1881–present",
+      "role": "Transcontinental railway that consolidated western and midtown Toronto rail access in 1884",
+      "biography_or_summary": "Incorporated in 1881 to build Canada's first transcontinental railway, the Canadian Pacific Railway used the Ontario and Quebec Railway as a corporate vehicle in 1884 to acquire the Toronto, Grey and Bruce and Credit Valley railways and construct an east–west midtown line through North Toronto and the Don Valley. CPR opened its landmark North Toronto Station in 1916 and co-built the 1927 Union Station.",
+      "corridor_connection": "Established the North Toronto midtown freight spine (CP North Toronto Subdivision), the Don Valley approach, and the MacTier Subdivision running west of Lake Simcoe.",
+      "source_ids": [
+        "SRC-IN-002",
+        "SRC-IN-003",
+        "SRC-IN-005",
+        "SRC-IN-008"
+      ]
+    },
+    {
+      "id": "ENT-IN-007",
+      "name": "Canadian Northern Ontario Railway (James Bay Railway)",
+      "entity_type": "railway_transit",
+      "lifespan_or_active": "1895–1918",
+      "role": "Eastern Ontario trunk line built by Mackenzie and Mann from Toronto through Richmond Hill and Beaverton to Parry Sound",
+      "biography_or_summary": "Originally chartered as the James Bay Railway and renamed the Canadian Northern Ontario Railway in June 1906, this line built by Sir William Mackenzie and Sir Donald Mann cut up the Don Valley through Oriole, Thornlea, Richmond Hill (station opened November 1906), Gormley, Zephyr, Pefferlaw, Beaverton, and Washago to Parry Sound and Capreol. Overextension led to federal nationalization in 1918–1919.",
+      "corridor_connection": "Constructed the central-eastern Lake Ontario–to–Lake Simcoe trunk now serving as the CN Bala Subdivision and GO Transit's Richmond Hill Line.",
+      "source_ids": [
+        "SRC-IN-003",
+        "SRC-IN-005",
+        "SRC-IN-008",
+        "SRC-IN-009"
+      ]
+    },
+    {
+      "id": "ENT-IN-008",
+      "name": "Canadian National Railways (CNR / CN)",
+      "entity_type": "railway_transit",
+      "lifespan_or_active": "1919–present",
+      "role": "Federal Crown railway created to consolidate Canada's insolvent private lines (1919–1923)",
+      "biography_or_summary": "Created by federal statute in 1919 and formally amalgamated in 1923, Canadian National Railways unified the Canadian Northern, Grand Trunk (including the former Northern Railway and Toronto & Nipissing), Intercolonial, and Grand Trunk Pacific lines under public ownership until privatization in 1995.",
+      "corridor_connection": "Became the dominant owner and operator of the Lakeshore, Newmarket, Bala, and Uxbridge subdivisions across the Lake Ontario–Lake Simcoe corridor, later building the CN York Subdivision freight bypass.",
+      "source_ids": [
+        "SRC-IN-002",
+        "SRC-IN-008",
+        "SRC-IN-010"
+      ]
+    },
+    {
+      "id": "ENT-IN-009",
+      "name": "Metropolitan Street Railway of Toronto",
+      "entity_type": "railway_transit",
+      "lifespan_or_active": "1885–1904",
+      "role": "Pioneering Yonge Street suburban horsecar and electric interurban radial railway",
+      "biography_or_summary": "Beginning horsecar service up Yonge Street north of Toronto's city limits in 1885 and electrifying in 1890, the Metropolitan Street Railway climbed the Oak Ridges Moraine through Thornhill to Richmond Hill (1896), opened the Bond Lake amusement park and powerhouse, and reached Aurora and Newmarket in 1899 before being acquired by Sir William Mackenzie's interests in 1904.",
+      "corridor_connection": "Pioneered electric suburban commuting and weekend leisure travel along the Yonge Street spine between Toronto and York County.",
+      "source_ids": [
+        "SRC-IN-011",
+        "SRC-IN-012",
+        "SRC-IN-013"
+      ]
+    },
+    {
+      "id": "ENT-IN-010",
+      "name": "Toronto and York Radial Railway (T&YRR)",
+      "entity_type": "railway_transit",
+      "lifespan_or_active": "1904–1927",
+      "role": "Consolidated interurban electric railway operating the Metropolitan, Mimico, and Scarboro radial divisions",
+      "biography_or_summary": "Formed in 1904 by Sir William Mackenzie and Sir Donald Mann's Toronto Railway Company, the T&YRR consolidated the Metropolitan (Yonge Street), Mimico (Lake Shore Road), and Scarboro (Kingston Road) electric radials. It extended the Metropolitan Division north past Newmarket and Holland Landing through Keswick to Jackson's Point (1907) and Sutton (1909) on Lake Simcoe before public takeover by Ontario Hydro (1922) and transfer to the TTC (1927).",
+      "corridor_connection": "Delivered direct electric interurban passenger, milk, and express-freight rail service across the entire 80+ km length of Yonge Street from Toronto to Lake Simcoe, plus eastern and western lakeshore wings.",
+      "source_ids": [
+        "SRC-IN-011",
+        "SRC-IN-012",
+        "SRC-IN-013"
+      ]
+    },
+    {
+      "id": "ENT-IN-011",
+      "name": "Schomberg and Aurora Railway",
+      "entity_type": "railway_transit",
+      "lifespan_or_active": "1896–1927",
+      "role": "14.4-mile rural branch railway connecting Schomberg and King Township to the Yonge Street radial",
+      "biography_or_summary": "Chartered in 1896 and opened in August 1902 as a steam branch line running 14.4 miles (23.2 km) westward from Schomberg Junction at Bond Lake/Oak Ridges across King Township to Schomberg, the line was acquired by the Mackenzie radial empire, electrified in 1916, and abandoned in 1927 under road competition.",
+      "corridor_connection": "Served agricultural communities across the Oak Ridges Moraine in King Township as a western feeder to the Metropolitan radial corridor.",
+      "source_ids": [
+        "SRC-IN-006",
+        "SRC-IN-011",
+        "SRC-IN-013"
+      ]
+    },
+    {
+      "id": "ENT-IN-012",
+      "name": "Toronto Transportation Commission / Toronto Transit Commission (TTC)",
+      "entity_type": "railway_transit",
+      "lifespan_or_active": "1921–present",
+      "role": "Public municipal transit operator unifying Toronto streetcars (1921), managing late radials, and operating Toronto's subway and LRT network",
+      "biography_or_summary": "Established on September 1, 1921 to take over the private Toronto Railway Company and civic lines, the TTC assumed operation of the former T&YRR radials in 1927, abandoned the Lake Simcoe Line in March 1930, operated the North Yonge Railways under municipal contract (1930–1948), and inaugurated Canada's first subway under Yonge Street on March 30, 1954.",
+      "corridor_connection": "Transformed Yonge Street and the urban Toronto core from private streetcars and interurban radials into a high-capacity rapid transit network extending to Vaughan (2017) and prospectively Richmond Hill (YNSE).",
+      "source_ids": [
+        "SRC-IN-013",
+        "SRC-IN-014",
+        "SRC-IN-015"
+      ]
+    },
+    {
+      "id": "ENT-IN-013",
+      "name": "North Yonge Railways",
+      "entity_type": "railway_transit",
+      "lifespan_or_active": "1930–1948",
+      "role": "Inter-municipal radial streetcar service preserving Yonge Street rail transit between Toronto and Richmond Hill",
+      "biography_or_summary": "Following the TTC's March 15, 1930 abandonment of the Lake Simcoe radial line, the municipalities of North York, Vaughan, Markham, and Richmond Hill jointly acquired the southern trackage from Glen Echo (Toronto city limits) to Richmond Hill and contracted the TTC to operate it from July 17, 1930 until final conversion to buses on October 9, 1948.",
+      "corridor_connection": "Sustained the final surviving electric radial link up Yonge Street across the Toronto–York County boundary through the Great Depression and World War II.",
+      "source_ids": [
+        "SRC-IN-011",
+        "SRC-IN-013",
+        "SRC-IN-014"
+      ]
+    },
+    {
+      "id": "ENT-IN-014",
+      "name": "GO Transit / Metrolinx",
+      "entity_type": "railway_transit",
+      "lifespan_or_active": "1967–present",
+      "role": "Provincial regional commuter rail and rapid transit agency serving the Greater Golden Horseshoe",
+      "biography_or_summary": "Launched by the Province of Ontario on May 23, 1967 as a Lakeshore commuter rail pilot, GO Transit expanded onto historic 19th- and early 20th-century steam railway corridors (Kitchener 1974, Richmond Hill 1978, Milton 1981, Barrie and Stouffville 1982). Integrated into Metrolinx (founded 2006), it operates UP Express (2015) and leads GO Expansion, the Ontario Line, and the Yonge North Subway Extension.",
+      "corridor_connection": "Revived passenger rail along all major 1853–1906 steam corridors connecting Lake Ontario and Lake Simcoe into a unified metropolitan commuter network.",
+      "source_ids": [
+        "SRC-IN-013",
+        "SRC-IN-040"
+      ]
+    },
+    {
+      "id": "ENT-IN-015",
+      "name": "James Good",
+      "entity_type": "person",
+      "lifespan_or_active": "1808–1878",
+      "role": "Irish-born Toronto foundry owner and builder of Canada's first domestic steam locomotive",
+      "biography_or_summary": "Operating the Toronto Locomotive Works near Queen and Yonge Streets, James Good built the broad-gauge 4-4-0 steam locomotive Toronto (Engine No. 2) for the Ontario, Simcoe and Huron Union Railroad in 1853. Moved over temporary relay tracks to Front Street, Toronto hauled Ontario's inaugural passenger train to Machell's Corners (Aurora) on May 16, 1853.",
+      "corridor_connection": "Launched Canadian railway manufacturing in downtown Toronto and supplied the motive power that inaugurated steam rail service toward Lake Simcoe.",
+      "source_ids": [
+        "SRC-IN-002",
+        "SRC-IN-003",
+        "SRC-IN-009"
+      ]
+    },
+    {
+      "id": "ENT-IN-016",
+      "name": "George Laidlaw",
+      "entity_type": "person",
+      "lifespan_or_active": "1828–1889",
+      "role": "Scottish-born grain merchant and promoter of Ontario's narrow-gauge and Credit Valley railways",
+      "biography_or_summary": "Seeking to break the Grand Trunk's rate monopoly and capture Ontario's interior agricultural and timber trade for Toronto, George Laidlaw spearheaded the chartering and municipal bonusing of the Toronto and Nipissing Railway (1868), the Toronto, Grey and Bruce Railway (1868), and the Credit Valley Railway (1871).",
+      "corridor_connection": "Engineered the three post-Confederation radial steam railways that radiated east, northwest, and west out of Toronto into York, Ontario, Peel, and Simcoe hinterlands.",
+      "source_ids": [
+        "SRC-IN-003",
+        "SRC-IN-004",
+        "SRC-IN-005",
+        "SRC-IN-009"
+      ]
+    },
+    {
+      "id": "ENT-IN-017",
+      "name": "Sir William Mackenzie",
+      "entity_type": "person",
+      "lifespan_or_active": "1849–1923",
+      "role": "Railway contractor, electric transit magnate, and co-founder of the Canadian Northern Railway",
+      "biography_or_summary": "Born in Kirkfield on the Trent-Severn corridor, William Mackenzie built a sprawling utility and transit empire encompassing the Toronto Railway Company, the Toronto and York Radial Railway (1904), the Toronto Electric Light Company, and—with Donald Mann—the transcontinental Canadian Northern Railway, including the 1906 James Bay / Bala Subdivision through Richmond Hill.",
+      "corridor_connection": "Simultaneously shaped Toronto's electric streetcar radials to Lake Simcoe and built the parallel Canadian Northern steam line through eastern York County.",
+      "source_ids": [
+        "SRC-IN-005",
+        "SRC-IN-009",
+        "SRC-IN-011"
+      ]
+    },
+    {
+      "id": "ENT-IN-018",
+      "name": "Sir Donald Mann",
+      "entity_type": "person",
+      "lifespan_or_active": "1853–1934",
+      "role": "Railway builder and operational partner in the Canadian Northern Railway",
+      "biography_or_summary": "Born in Acton, Ontario, Donald Mann partnered with William Mackenzie to direct construction and field operations across the Canadian Northern Railway network, overseeing the engineering of the Canadian Northern Ontario (James Bay) Railway out of Toronto's Don Valley toward Parry Sound and Sudbury.",
+      "corridor_connection": "Directed construction of the Canadian Northern line through the Don Valley, Richmond Hill, and Beaverton east of Lake Simcoe.",
+      "source_ids": [
+        "SRC-IN-005",
+        "SRC-IN-008",
+        "SRC-IN-009"
+      ]
+    },
+    {
+      "id": "ENT-IN-019",
+      "name": "Sir William Mulock",
+      "entity_type": "person",
+      "lifespan_or_active": "1843–1944",
+      "role": "Longtime Liberal MP for York North, Postmaster General, Chief Justice of Ontario, and patron of the Newmarket Canal",
+      "biography_or_summary": "Representing York North from 1882 to 1905 and residing on his Newmarket estate, Mulock championed the federal Holland River / Newmarket Canal extension of the Trent-Severn Waterway to give local industries leverage against railway freight rates, earning the ill-fated project the nickname 'Mulock's Madness.'",
+      "corridor_connection": "Anchored federal patronage in York North, driving the 1906–1912 Newmarket Canal works along the East Holland River between Lake Simcoe and Newmarket.",
+      "source_ids": [
+        "SRC-IN-009",
+        "SRC-IN-016",
+        "SRC-IN-018"
+      ]
+    },
+    {
+      "id": "ENT-IN-020",
+      "name": "Sir Allen Bristol Aylesworth",
+      "entity_type": "person",
+      "lifespan_or_active": "1854–1952",
+      "role": "Liberal MP for York North (1905–1911), Minister of Justice, and parliamentary defender of the Newmarket Canal",
+      "biography_or_summary": "Succeeding Sir William Mulock as MP for York North in 1905 and serving as Postmaster General and Minister of Justice under Sir Wilfrid Laurier, Aylesworth defended escalating appropriations for the Holland River Canal against fierce Conservative criticism, causing opponents to mock the waterway as 'The Aylesworth Ditch.'",
+      "corridor_connection": "Sustained federal funding for the three concrete locks of the Newmarket Canal until the Laurier government's defeat in 1911.",
+      "source_ids": [
+        "SRC-IN-009",
+        "SRC-IN-016",
+        "SRC-IN-018"
+      ]
+    },
+    {
+      "id": "ENT-IN-021",
+      "name": "Susan Sibbald",
+      "entity_type": "person",
+      "lifespan_or_active": "1783–1866",
+      "role": "British-born pioneer memoirist and matriarch of Eildon Hall on southern Lake Simcoe",
+      "biography_or_summary": "Arriving in Upper Canada in the 1830s, Susan Sibbald purchased shoreline land near Jackson's Point on Lake Simcoe and established Eildon Hall (now preserved in Sibbald Point Provincial Park). Her descendants acquired nearby The Briars in the late 1870s, transforming the Sibbald estates into a cornerstone of Lake Simcoe's cottage and resort heritage.",
+      "corridor_connection": "Embodied the transition of Lake Simcoe's southern shore (Georgina) from 19th-century gentry estates to summer resort tourism served by steamships and the Metropolitan radial.",
+      "source_ids": [
+        "SRC-IN-019",
+        "SRC-IN-020"
+      ]
+    },
+    {
+      "id": "ENT-IN-022",
+      "name": "William H. Day",
+      "entity_type": "person",
+      "lifespan_or_active": "1870–1938",
+      "role": "Ontario Agricultural College physics professor and chief engineering architect of the Holland Marsh reclamation",
+      "biography_or_summary": "Investigating the Holland River peat basin as early as 1910 alongside Bradford merchant Dave Watson, Prof. William H. Day designed the polder-style reclamation scheme executed from 1925 to 1930, using a 28-kilometre perimeter diversion canal, earthen dykes, and pumping stations to drain over 7,000 acres of organic muck soil.",
+      "corridor_connection": "Converted the historic wetland barrier at the foot of Cook's Bay (Bradford/King) into 'Ontario's Salad Bowl,' Canada's premier intensive vegetable-farming basin.",
+      "source_ids": [
+        "SRC-IN-008",
+        "SRC-IN-022",
+        "SRC-IN-023"
+      ]
+    },
+    {
+      "id": "ENT-IN-023",
+      "name": "John Snor",
+      "entity_type": "person",
+      "lifespan_or_active": "1889–1963",
+      "role": "Representative of the Netherlands Emigration Foundation and organizer of the 1934 Dutch settlement in Holland Marsh",
+      "biography_or_summary": "Recognizing that newly drained Holland Marsh muck soils required specialized polder-farming techniques during the Great Depression, John Snor negotiated government-backed 5-acre plots and resettled 15 to 18 unemployed Dutch immigrant farm families in 1934, founding the community of Ansnorveldt ('On Snor's Field') in King Township.",
+      "corridor_connection": "Anchored permanent agricultural settlement and Dutch Reformed community institutions inside the reclaimed Holland Marsh along the southern Lake Simcoe watershed.",
+      "source_ids": [
+        "SRC-IN-022",
+        "SRC-IN-024"
+      ]
+    },
+    {
+      "id": "ENT-IN-024",
+      "name": "Sir Adam Beck",
+      "entity_type": "person",
+      "lifespan_or_active": "1857–1925",
+      "role": "Founding Chair of the Hydro-Electric Power Commission of Ontario ('Power at Cost')",
+      "biography_or_summary": "A London, Ontario manufacturer and provincial cabinet minister, Adam Beck led the public-power movement that established the Hydro-Electric Power Commission of Ontario on May 14, 1906. On May 2, 1911, he threw the ceremonial switch illuminating Toronto with municipally distributed Niagara Falls electricity, later championing the Queenston-Chippawa generating station (1922) and provincial radial schemes.",
+      "corridor_connection": "Built Ontario's high-voltage transmission grid feeding Toronto's factories, streetcars, and expanding York County suburbs.",
+      "source_ids": [
+        "SRC-IN-009",
+        "SRC-IN-021",
+        "SRC-IN-029"
+      ]
+    },
+    {
+      "id": "ENT-IN-025",
+      "name": "Roland Caldwell (R. C.) Harris",
+      "entity_type": "person",
+      "lifespan_or_active": "1875–1945",
+      "role": "Toronto Commissioner of Works (1912–1945) and visionary of Toronto's modern civic infrastructure",
+      "biography_or_summary": "Serving 33 consecutive years as Toronto's Commissioner of Works, R. C. Harris championed the Prince Edward Viaduct (Bloor Street Viaduct, 1918) with a lower subway deck decades ahead of need, modernized sewage and roads, and masterminded the Art Deco Victoria Park filtration plant commissioned on November 1, 1941—renamed the R.C. Harris Water Treatment Plant after his death in 1945.",
+      "corridor_connection": "Engineered the cross-Don viaduct and Lake Ontario water purification infrastructure that allowed Toronto to expand across the Don Valley and supply clean water to its northern hinterland.",
+      "source_ids": [
+        "SRC-IN-008",
+        "SRC-IN-020",
+        "SRC-IN-028"
+      ]
+    },
+    {
+      "id": "ENT-IN-026",
+      "name": "Timothy Eaton",
+      "entity_type": "person",
+      "lifespan_or_active": "1834–1907",
+      "role": "Irish-born merchant and founder of the T. Eaton Company retail and mail-order empire",
+      "biography_or_summary": "Opening a modest dry-goods shop at 178 Yonge Street on December 8, 1869, Timothy Eaton transformed Canadian retailing with cash-only fixed pricing and an unconditional refund guarantee. He launched Eaton's mail-order catalogue in 1884 and the Toronto Santa Claus Parade in 1905, linking rural Ontario towns directly to Yonge Street commerce.",
+      "corridor_connection": "Centered Canada's premier retail, garment-manufacturing, and mail-order distribution powerhouse on Yonge Street, while his descendants established the landmark Eaton Hall estate in King City.",
+      "source_ids": [
+        "SRC-IN-009",
+        "SRC-IN-025",
+        "SRC-IN-030"
+      ]
+    },
+    {
+      "id": "ENT-IN-027",
+      "name": "Hart Almerrin Massey",
+      "entity_type": "person",
+      "lifespan_or_active": "1823–1896",
+      "role": "Industrialist, president of Massey-Harris, and Toronto philanthropist",
+      "biography_or_summary": "Relocating his family's Newcastle farm-implement foundry to King Street West in Toronto in 1879, Hart Massey merged with rival A. Harris, Son & Co. on May 6, 1891 to create Massey-Harris Company Limited—the largest agricultural machinery maker in the British Empire—while funding Massey Hall (1894) and Fred Victor Mission.",
+      "corridor_connection": "Anchored western downtown Toronto's heavy rail-served manufacturing district on King Street West, drawing labour and steel along the Grand Trunk and CPR tracks.",
+      "source_ids": [
+        "SRC-IN-009",
+        "SRC-IN-025",
+        "SRC-IN-026"
+      ]
+    },
+    {
+      "id": "ENT-IN-028",
+      "name": "Sir Henry Mill Pellatt",
+      "entity_type": "person",
+      "lifespan_or_active": "1859–1939",
+      "role": "Financier, electric-power entrepreneur, builder of Casa Loma, and developer of the Mary Lake estate",
+      "biography_or_summary": "A Toronto broker and militia commander who promoted the Toronto Electric Light Company and early Niagara power syndicates before losing out to Ontario Hydro, Sir Henry Pellatt constructed Casa Loma in Toronto and developed a vast country farm estate around Mary Lake in King City, advising Lady Flora Eaton to build nearby Eaton Hall.",
+      "corridor_connection": "Embodied the Gilded Age migration of Toronto industrial capital into Oak Ridges Moraine country estates in King Township.",
+      "source_ids": [
+        "SRC-IN-009",
+        "SRC-IN-026",
+        "SRC-IN-030"
+      ]
+    },
+    {
+      "id": "ENT-IN-029",
+      "name": "Clarence Augustus Chant",
+      "entity_type": "person",
+      "lifespan_or_active": "1865–1956",
+      "role": "University of Toronto astrophysicist and founder of the David Dunlap Observatory",
+      "biography_or_summary": "Widely regarded as the father of Canadian astronomy, Clarence Chant campaigned for decades for a world-class Canadian observatory outside Toronto's urban light dome. Securing endowment funds from Jessie Donalda Dunlap, he oversaw the opening of the David Dunlap Observatory in Richmond Hill on May 31, 1935, housing a 74-inch reflector then second-largest in the world.",
+      "corridor_connection": "Positioned Richmond Hill on the southern flank of the Oak Ridges Moraine as a global center of 20th-century observational astronomy.",
+      "source_ids": [
+        "SRC-IN-020",
+        "SRC-IN-030"
+      ]
+    },
+    {
+      "id": "ENT-IN-030",
+      "name": "Sir William Stephenson",
+      "entity_type": "person",
+      "lifespan_or_active": "1897–1989",
+      "role": "Canadian intelligence chief, head of British Security Co-ordination (BSC), and architect of Camp X",
+      "biography_or_summary": "Born in Winnipeg and tasked by Winston Churchill in 1940 to lead British Security Co-ordination across the Western Hemisphere, Sir William Stephenson championed the establishment of Special Training School 103 (Camp X) on Lake Ontario's north shore between Whitby and Oshawa to train Allied SOE and American OSS covert operatives.",
+      "corridor_connection": "Placed the Lake Ontario shoreline east of Toronto at the nerve centre of transatlantic WWII intelligence training and Hydra wireless relay operations.",
+      "source_ids": [
+        "SRC-IN-020",
+        "SRC-IN-033"
+      ]
+    },
+    {
+      "id": "ENT-IN-031",
+      "name": "Gooderham and Worts Limited",
+      "entity_type": "organization",
+      "lifespan_or_active": "1832–1990",
+      "role": "Distilling and railway-investment titan headquartered at the mouth of the Don River",
+      "biography_or_summary": "Founded by brothers-in-law James Worts and William Gooderham as a windmill gristmill in 1832 and distilling whiskey by 1837, Gooderham & Worts erected its monumental stone distillery complex in 1859–1861, becoming the largest distillery in the British Empire. Merging with Hiram Walker in 1926, it ceased distilling in 1990; the 13-acre National Historic Site reopened as Toronto's Distillery District in 2003.",
+      "corridor_connection": "Anchored eastern waterfront industrialization at the Don River mouth, funding early Ontario railways including the Toronto and Nipissing Railway.",
+      "source_ids": [
+        "SRC-IN-004",
+        "SRC-IN-008",
+        "SRC-IN-025",
+        "SRC-IN-026"
+      ]
+    },
+    {
+      "id": "ENT-IN-032",
+      "name": "Massey-Harris Company Limited",
+      "entity_type": "organization",
+      "lifespan_or_active": "1891–1953 (later Massey-Ferguson)",
+      "role": "British Empire's largest agricultural implement manufacturer",
+      "biography_or_summary": "Created on May 6, 1891 by merging Toronto's Massey Manufacturing Co. with Brantford's A. Harris, Son & Co., Massey-Harris operated a sprawling rail-linked factory complex along King Street West anchored by E.J. Lennox's 1883 head office (915 King Street West). Its Toronto manufacturing plant operated until October 1982.",
+      "corridor_connection": "Symbolized Toronto's industrial-era synergy between urban heavy manufacturing, transcontinental rail distribution, and agricultural mechanization across Ontario and the Prairies.",
+      "source_ids": [
+        "SRC-IN-025",
+        "SRC-IN-026"
+      ]
+    },
+    {
+      "id": "ENT-IN-033",
+      "name": "T. Eaton Company Limited (Eaton's)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1869–1999",
+      "role": "Dominant Canadian department store chain, garment manufacturer, and mail-order retailer",
+      "biography_or_summary": "Growing from Timothy Eaton's 1869 store at 178 Yonge Street into a vast complex at Yonge and Queen and College Street, Eaton's became Canada's largest retailer and one of Toronto's largest employers of industrial garment workers. Its mail-order catalogue (1884–1976) integrated rural York and Simcoe households into metropolitan consumer markets until the company's 1999 insolvency.",
+      "corridor_connection": "Defined Yonge Street's commercial gravity from downtown Toronto to Lake Simcoe, reinforced by Eaton's factories, warehouses, and the family's King City estate.",
+      "source_ids": [
+        "SRC-IN-008",
+        "SRC-IN-025",
+        "SRC-IN-026"
+      ]
+    },
+    {
+      "id": "ENT-IN-034",
+      "name": "Hydro-Electric Power Commission of Ontario (Ontario Hydro)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1906–1999",
+      "role": "Publicly owned provincial electricity generation and transmission utility",
+      "biography_or_summary": "Established in 1906 under Sir Adam Beck, the Commission delivered Niagara Falls hydroelectric power to Toronto in 1911, briefly managed Toronto's radial railways in the 1920s, and constructed high-voltage transmission corridors from Niagara, the Ottawa/Gatineau rivers, and later Lake Ontario nuclear stations. Renamed Ontario Hydro in 1974, it was reorganized into Hydro One and Ontario Power Generation on April 1, 1999.",
+      "corridor_connection": "Carved wide linear high-voltage hydro transmission corridors across Toronto, York, Durham, and Simcoe that today also serve as regional trails and transit easements.",
+      "source_ids": [
+        "SRC-IN-012",
+        "SRC-IN-021",
+        "SRC-IN-029"
+      ]
+    },
+    {
+      "id": "ENT-IN-035",
+      "name": "Toronto Harbour Commissioners (THC)",
+      "entity_type": "municipality_gov",
+      "lifespan_or_active": "1911–1999 (now PortsToronto)",
+      "role": "Joint municipal-federal agency that engineered Toronto's Port Lands reclamation and original airports",
+      "biography_or_summary": "Incorporated in 1911 following a municipal referendum, the Toronto Harbour Commissioners unveiled the landmark 1912 Waterfront Plan to dredge Toronto Harbour and fill roughly 1,000 acres of Ashbridges Bay wetland into the industrial Port Lands. In 1937–1939, the THC also built both Malton Airport (Pearson) and the Toronto Island Airport.",
+      "corridor_connection": "Re-engineered Lake Ontario's central Toronto shoreline from natural marshland into heavy maritime, rail-freight, and aviation terminals.",
+      "source_ids": [
+        "SRC-IN-008",
+        "SRC-IN-027",
+        "SRC-IN-028",
+        "SRC-IN-041"
+      ]
+    },
+    {
+      "id": "ENT-IN-036",
+      "name": "de Havilland Aircraft of Canada Limited",
+      "entity_type": "organization",
+      "lifespan_or_active": "1928–1992 (brand revived 2019)",
+      "role": "Pioneering Canadian aircraft manufacturer headquartered at Downsview",
+      "biography_or_summary": "Founded in 1928 and establishing its Downsview factory and airfield in 1929, de Havilland Canada scaled rapidly during World War II to a peak plant workforce of ~7,000 (plus ~8,000 subcontractor workers), producing 1,959 DH.82C Tiger Moth trainers, 375 Avro Anson II trainers, and approximately 1,134 DH.98 Mosquito combat aircraft before pioneering postwar bush and regional STOL planes (Beaver, Otter, Dash 8).",
+      "corridor_connection": "Anchored northern Toronto's aerospace hub at Downsview (adjacent to the CN Newmarket rail line) for nearly a century until the airfield closed in April 2024.",
+      "source_ids": [
+        "SRC-IN-036",
+        "SRC-IN-041"
+      ]
+    },
+    {
+      "id": "ENT-IN-037",
+      "name": "Victory Aircraft Limited",
+      "entity_type": "organization",
+      "lifespan_or_active": "1942–1945",
+      "role": "Crown-owned wartime heavy-bomber manufacturer at Malton Airport",
+      "biography_or_summary": "Nationalized by the Canadian government in November 1942 from National Steel Car's Malton aircraft facility (established 1937), Victory Aircraft employed roughly 9,700 workers at peak and built 430 four-engine Avro Lancaster Mk. X heavy bombers between 1943 and 1945 before postwar sale to A.V. Roe Canada (Avro Canada).",
+      "corridor_connection": "Transformed Malton Airport (today's Toronto Pearson International Airport) into a major wartime aerospace manufacturing and flight-testing complex.",
+      "source_ids": [
+        "SRC-IN-036",
+        "SRC-IN-041"
+      ]
+    },
+    {
+      "id": "ENT-IN-038",
+      "name": "Defence Industries Limited (DIL) — Pickering Works (Ajax)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1941–1945",
+      "role": "Largest shell-filling munitions plant in the British Empire during World War II",
+      "biography_or_summary": "Constructed in 1941 on expropriated Pickering Township farmland along the CN Lakeshore mainline, DIL Pickering Works employed roughly 9,000 workers at its peak—approximately 75% to 80% of them women ('Bomb Girls')—and filled more than 40 million artillery shells, anti-aircraft rounds, bombs, and mines by 1945.",
+      "corridor_connection": "Transformed rural Pickering Township east of the Rouge River into a planned wartime industrial town that incorporated after the war as the Town of Ajax.",
+      "source_ids": [
+        "SRC-IN-034",
+        "SRC-IN-035"
+      ]
+    },
+    {
+      "id": "ENT-IN-039",
+      "name": "General Engineering Company (Canada) Limited — GECO Scarborough (Project 24)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1941–1945",
+      "role": "Crown-owned fuse- and booster-filling munitions complex in Scarborough",
+      "biography_or_summary": "Operating between July 1941 and July 1945 along Eglinton Avenue East in Scarborough (around modern Warden/Birchmount), GECO Project 24 filled more than 256 million fuses, boosters, and igniters—handling the yellow-staining high explosive tetryl—with a peak concurrent workforce of 5,300–5,400 (~3,400 women) and roughly 21,000 cumulative workers without a single catastrophic explosion.",
+      "corridor_connection": "Catalyzed the industrial transformation of central Scarborough's Golden Mile along Eglinton Avenue East after World War II.",
+      "source_ids": [
+        "SRC-IN-035"
+      ]
+    },
+    {
+      "id": "ENT-IN-040",
+      "name": "John Inglis and Company Limited",
+      "entity_type": "organization",
+      "lifespan_or_active": "1859–1981 (Inglis brand continued under Whirlpool)",
+      "role": "Toronto heavy machinery manufacturer converted into a massive WWII Bren light machine gun factory",
+      "biography_or_summary": "Operating on Strachan Avenue in downtown Toronto, John Inglis and Co. retooled in 1938–1940 for Allied ordnance production, employing between 15,000 and 17,800 workers at wartime peak across multi-shift schedules to produce approximately 186,000 Bren light machine guns (passing 100,000 on August 20, 1943—roughly 60% of Allied wartime Bren output) and more than 150,000 Browning Hi-Power pistols for British, Canadian, and Chinese forces.",
+      "corridor_connection": "Turned Toronto's Liberty Village / Strachan Avenue rail-industrial belt into one of the Allied world's highest-output small-arms arsenals.",
+      "source_ids": [
+        "SRC-IN-025",
+        "SRC-IN-036"
+      ]
+    },
+    {
+      "id": "ENT-IN-041",
+      "name": "Small Arms Limited (Long Branch)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1940–1945",
+      "role": "Crown-owned rifle and submachine gun factory on the Etobicoke–Mississauga waterfront",
+      "biography_or_summary": "Established in 1940 beside the Lake Ontario shore at Long Branch, Small Arms Limited employed 5,300 to 5,500 workers at peak (roughly 62%–65% women) and manufactured 905,731 standard Lee-Enfield No. 4 rifles (plus ~1,141 sniper variants) and 126,703 Sten Mk. II submachine guns. Its surviving Small Arms Inspection Building is now a cultural heritage landmark.",
+      "corridor_connection": "Anchored western lakeshore wartime manufacturing between Mimico Creek and Etobicoke Creek along the QEW and CN Lakeshore rail corridor.",
+      "source_ids": [
+        "SRC-IN-036"
+      ]
+    },
+    {
+      "id": "ENT-IN-042",
+      "name": "Camp Borden Training Command / Royal Canadian Air Force (RCAF)",
+      "entity_type": "military_unit",
+      "lifespan_or_active": "1916–present",
+      "role": "Flagship Canadian military training base and birthplace of the Royal Canadian Air Force",
+      "biography_or_summary": "Opened July 11, 1916 by Militia Minister Sir Sam Hughes on Simcoe County's sandy pine plains west of Barrie to train Canadian Expeditionary Force battalions, Camp Borden received the Royal Flying Corps training school in March 1917 and formally became the founding station of the Royal Canadian Air Force on April 1, 1924, expanding hugely again during World War II.",
+      "corridor_connection": "Anchored the northern Simcoe County military-aviation flank of the Lake Ontario–Lake Simcoe corridor, supplied via Northern/CN railway spurs.",
+      "source_ids": [
+        "SRC-IN-020",
+        "SRC-IN-032"
+      ]
+    },
+    {
+      "id": "ENT-IN-043",
+      "name": "British Security Co-ordination — Special Training School 103 (Camp X)",
+      "entity_type": "military_unit",
+      "lifespan_or_active": "1941–1944 (Hydra operated until 1969)",
+      "role": "Clandestine Allied espionage, sabotage, and wireless intelligence school on the Whitby–Oshawa shoreline",
+      "biography_or_summary": "Opened December 6, 1941 under Sir William Stephenson's British Security Co-ordination and the British Special Operations Executive (SOE), STS 103 trained Canadian, British, and early American OSS agents in covert warfare until April 1944, while its Hydra telecommunications station relayed encrypted transatlantic traffic into the Cold War.",
+      "corridor_connection": "Positioned the eastern Lake Ontario lakeshore corridor (Whitby–Oshawa) as North America's premier secret intelligence and signals hub during World War II.",
+      "source_ids": [
+        "SRC-IN-020",
+        "SRC-IN-033"
+      ]
+    },
+    {
+      "id": "ENT-IN-044",
+      "name": "Holland Marsh Christian Reformed Community",
+      "entity_type": "religious_community",
+      "lifespan_or_active": "1934–present",
+      "role": "Dutch Reformed pioneer farming community that established Ansnorveldt and Springdale in the Holland Marsh",
+      "biography_or_summary": "Formed by the 15 to 18 Dutch immigrant families brought to the newly drained Holland Marsh by John Snor in 1934, this tight-knit Reformed community organized the Holland Marsh Christian Reformed Church in Ansnorveldt, expanded to a second Springdale congregation in 1952, and founded King Christian School while turning peat mucklands into an agricultural powerhouse.",
+      "corridor_connection": "Shaped the cultural, religious, and intensive-farming landscape of the King Township and Bradford West Gwillimbury Holland Marsh basin.",
+      "source_ids": [
+        "SRC-IN-022",
+        "SRC-IN-024"
+      ]
+    },
+    {
+      "id": "ENT-IN-045",
+      "name": "Town of Ajax",
+      "entity_type": "municipality_gov",
+      "lifespan_or_active": "1941–present (incorporated 1955)",
+      "role": "Planned wartime munitions community that grew out of DIL Pickering Works",
+      "biography_or_summary": "Named in 1941 after the Royal Navy cruiser HMS Ajax (victor of the 1939 Battle of the River Plate), the settlement began as federally built housing and civic infrastructure for DIL shell-filling workers. Retained after WWII as a University of Toronto engineering annex (1946–1949) and CMHC planned town, Ajax achieved municipal self-government in 1955.",
+      "corridor_connection": "Represents the most direct case in the GENGTA corridor of a modern Durham Region municipality literally created by World War II industrial mobilization.",
+      "source_ids": [
+        "SRC-IN-034"
+      ]
+    }
+  ]
+}

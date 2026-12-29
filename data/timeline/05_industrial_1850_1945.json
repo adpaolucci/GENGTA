@@ -1,0 +1,1778 @@
+{
+  "schema_version": "1.0",
+  "shard": "05_industrial_1850_1945",
+  "records": [
+    {
+      "id": "EVT-IN-001",
+      "title": "Expansion of Lake Simcoe Steamship Navigation (Beaver 1845 and Morning 1849)",
+      "era": "industrial_rail",
+      "date_start": "1845",
+      "date_end": "1849",
+      "date_display": "1845–1849",
+      "date_precision": "year",
+      "sort_year": 1849,
+      "summary": "Building on the pioneering 1832 launch of Sir John Colborne (rebuilt as Simcoe in 1838), side-wheel steamers Beaver (launched 1845 at Point Mara) and rival Morning (launched 1849) established scheduled freight and passenger crossings between Holland Landing, Bradford, Barrie, Beaverton, and Orillia.",
+      "significance": "Transformed Lake Simcoe from a canoe and schooner frontier into a mechanized inland maritime link directly feeding Yonge Street stagecoaches prior to the railway era.",
+      "themes": [
+        "transportation",
+        "trade",
+        "settlement"
+      ],
+      "place_names": [
+        "Lake Simcoe",
+        "Holland Landing",
+        "Bradford",
+        "Barrie",
+        "Roches Point"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-021"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-017",
+        "SRC-IN-020"
+      ]
+    },
+    {
+      "id": "EVT-IN-002",
+      "title": "Sod-Turning of the Ontario, Simcoe and Huron Union Railroad in Toronto",
+      "era": "industrial_rail",
+      "date_start": "1851-10-15",
+      "date_end": null,
+      "date_display": "October 15, 1851",
+      "date_precision": "exact_day",
+      "sort_year": 1851.79,
+      "summary": "Lady Elgin turned the ceremonial first sod on Front Street in Toronto for the Ontario, Simcoe and Huron Union Railroad, chartered in 1849 to link Lake Ontario with Lake Simcoe and Georgian Bay using Canada's 5 ft 6 in provincial broad gauge.",
+      "significance": "Initiated construction of the first steam railway to operate in Ontario (Canada West), inaugurating the industrialization of the Yonge Street–Lake Simcoe corridor.",
+      "themes": [
+        "railways",
+        "transportation",
+        "infrastructure",
+        "industry"
+      ],
+      "place_names": [
+        "Toronto",
+        "York County"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-001"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-001",
+        "SRC-IN-002",
+        "SRC-IN-003"
+      ]
+    },
+    {
+      "id": "EVT-IN-003",
+      "title": "Inaugural Run of Locomotive Toronto: Ontario's First Operating Steam Train (Toronto to Aurora)",
+      "era": "industrial_rail",
+      "date_start": "1853-05-16",
+      "date_end": null,
+      "date_display": "May 16, 1853",
+      "date_precision": "exact_day",
+      "sort_year": 1853.37,
+      "summary": "The broad-gauge 4-4-0 locomotive Toronto (Engine No. 2), built by James Good at his Toronto Locomotive Works—the first steam locomotive manufactured in Canada—hauled the inaugural Ontario, Simcoe and Huron passenger train 30 miles north from Toronto to Machell's Corners (Aurora).",
+      "significance": "Marked the dawn of railway operations in Ontario and proved domestic Canadian heavy-machinery capability while immediately propelling Aurora and Newmarket into booming rail towns.",
+      "themes": [
+        "railways",
+        "transportation",
+        "industry",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Toronto",
+        "Machell's Corners (Aurora)",
+        "Newmarket"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-001",
+        "ENT-IN-015"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-002",
+        "SRC-IN-003",
+        "SRC-IN-008",
+        "SRC-IN-009"
+      ]
+    },
+    {
+      "id": "EVT-IN-004",
+      "title": "Ontario, Simcoe and Huron Railroad Reaches Bradford",
+      "era": "industrial_rail",
+      "date_start": "1853-06-13",
+      "date_end": null,
+      "date_display": "June 13, 1853",
+      "date_precision": "exact_day",
+      "sort_year": 1853.45,
+      "summary": "Less than a month after opening to Aurora, the OS&H pushed across the Oak Ridges Moraine and down the Holland River valley past Newmarket and Holland Landing to reach Bradford in Simcoe County.",
+      "significance": "Turned Bradford into a major lumber and grain railhead at the edge of the Holland Marsh while bypassing off-rail Yonge Street stagecoach hamlets.",
+      "themes": [
+        "railways",
+        "transportation",
+        "trade",
+        "settlement"
+      ],
+      "place_names": [
+        "Newmarket",
+        "Holland Landing",
+        "Bradford",
+        "Holland River"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-001"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-003",
+        "SRC-IN-024"
+      ]
+    },
+    {
+      "id": "EVT-IN-005",
+      "title": "Ontario, Simcoe and Huron Railroad Reaches Allandale (Barrie)",
+      "era": "industrial_rail",
+      "date_start": "1853-10-11",
+      "date_end": null,
+      "date_display": "October 11, 1853",
+      "date_precision": "exact_day",
+      "sort_year": 1853.78,
+      "summary": "Tracks reached Allandale on the southern shore of Kempenfelt Bay across from Barrie, establishing a permanent locomotive division point and steamboat connection on Lake Simcoe.",
+      "significance": "Completed the direct steam-rail link between Lake Ontario and Lake Simcoe, collapsing travel time from multiple days by stagecoach to a few hours.",
+      "themes": [
+        "railways",
+        "transportation",
+        "settlement",
+        "trade"
+      ],
+      "place_names": [
+        "Allandale",
+        "Barrie",
+        "Kempenfelt Bay",
+        "Lake Simcoe"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-001"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-003",
+        "SRC-IN-008"
+      ]
+    },
+    {
+      "id": "EVT-IN-006",
+      "title": "Opening of the Belle Ewart Branch and Lake Simcoe Rail-Steamer Transfer Hub",
+      "era": "industrial_rail",
+      "date_start": "1854-05",
+      "date_end": null,
+      "date_display": "May 1854",
+      "date_precision": "month",
+      "sort_year": 1854.35,
+      "summary": "The OS&H opened a short spur from Lefroy to Belle Ewart on the west shore of Cook's Bay, constructing wharves, shipyards, and sawmills to transfer passengers and timber directly between trains and Lake Simcoe steamers such as the J.C. Morrison.",
+      "significance": "Established Belle Ewart as Lake Simcoe's premier 19th-century shipbuilding, lumber-forwarding, and later commercial winter ice-harvesting rail depot.",
+      "themes": [
+        "railways",
+        "transportation",
+        "industry",
+        "trade"
+      ],
+      "place_names": [
+        "Belle Ewart",
+        "Lefroy",
+        "Cook's Bay",
+        "Lake Simcoe"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-001"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-003",
+        "SRC-IN-017"
+      ]
+    },
+    {
+      "id": "EVT-IN-007",
+      "title": "Completion of the Ontario, Simcoe and Huron Mainline to Collingwood",
+      "era": "industrial_rail",
+      "date_start": "1855-01",
+      "date_end": "1855-06",
+      "date_display": "January 1855 (regular service mid-1855)",
+      "date_precision": "month",
+      "sort_year": 1855.05,
+      "summary": "The OS&H completed trackage north from Allandale to its Georgian Bay port at Collingwood in January 1855 (followed by formal mid-year celebrations), creating a 94-mile overland shortcut from Lake Ontario to the upper Great Lakes.",
+      "significance": "Realized the centuries-old Portage/Carrying-Place dream in iron, channeling upper-lakes grain and Simcoe white-pine lumber straight into Toronto's harbour.",
+      "themes": [
+        "railways",
+        "transportation",
+        "trade",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Collingwood",
+        "Allandale",
+        "Toronto"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-001"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-002",
+        "SRC-IN-003",
+        "SRC-IN-008"
+      ]
+    },
+    {
+      "id": "EVT-IN-008",
+      "title": "Grand Trunk Railway Completes Montreal–Toronto Mainline (Extended to Sarnia 1859)",
+      "era": "industrial_rail",
+      "date_start": "1856-10-27",
+      "date_end": "1859-11",
+      "date_display": "October 1856 – November 1859",
+      "date_precision": "month",
+      "sort_year": 1856.82,
+      "summary": "The Grand Trunk Railway inaugurated through-train service between Montreal and Toronto in October 1856 along the Lake Ontario shoreline through Oshawa, Whitby, Pickering, and Scarborough, pushing west through Brampton and Guelph to Sarnia by 1859.",
+      "significance": "Gave Toronto a year-round east–west continental rail artery bypassing winter freeze-up on the St. Lawrence and anchoring the future Lakeshore and Kitchener corridors.",
+      "themes": [
+        "railways",
+        "transportation",
+        "trade",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Toronto",
+        "Scarborough",
+        "Pickering",
+        "Whitby",
+        "Oshawa",
+        "Brampton"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-002"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-002",
+        "SRC-IN-003",
+        "SRC-IN-008"
+      ]
+    },
+    {
+      "id": "EVT-IN-009",
+      "title": "Burning and Sinking of the Lake Simcoe Steamer J.C. Morrison off Barrie",
+      "era": "industrial_rail",
+      "date_start": "1857-08-05",
+      "date_end": null,
+      "date_display": "August 5, 1857",
+      "date_precision": "exact_day",
+      "sort_year": 1857.59,
+      "summary": "Built at Belle Ewart for the OS&H in 1854–1855, the lavish 150-foot side-wheel paddle steamer J.C. Morrison caught fire and burned to the waterline off the Barrie wharf on Kempenfelt Bay without loss of life.",
+      "significance": "Highlighted the hazards of wooden steamboat navigation during Lake Simcoe's early rail-steamer era; the wreck remains a preserved underwater heritage site.",
+      "themes": [
+        "transportation",
+        "culture"
+      ],
+      "place_names": [
+        "Barrie",
+        "Kempenfelt Bay",
+        "Belle Ewart",
+        "Lake Simcoe"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-001"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-017"
+      ]
+    },
+    {
+      "id": "EVT-IN-010",
+      "title": "Opening of Toronto's First Union Station and Reorganization of the Northern Railway of Canada",
+      "era": "industrial_rail",
+      "date_start": "1858-06-21",
+      "date_end": null,
+      "date_display": "June 21, 1858",
+      "date_precision": "exact_day",
+      "sort_year": 1858.47,
+      "summary": "Constructed by the Grand Trunk Railway on Front Street West between York and Simcoe Streets, Canada's first Union Station opened on June 21, 1858 to serve the GTR, Great Western, and Northern Railway—which reorganized out of the financially strained OS&H that same year.",
+      "significance": "Consolidated Toronto's converging waterfront rail traffic into a shared passenger hub and stabilized the Northern Railway's corporate structure for thirty years of growth.",
+      "themes": [
+        "railways",
+        "infrastructure",
+        "urbanization"
+      ],
+      "place_names": [
+        "Toronto",
+        "Front Street West"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-001",
+        "ENT-IN-002"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-001",
+        "SRC-IN-002",
+        "SRC-IN-003",
+        "SRC-IN-008"
+      ]
+    },
+    {
+      "id": "EVT-IN-011",
+      "title": "Construction of the Gooderham and Worts Stone Distillery Complex",
+      "era": "industrial_rail",
+      "date_start": "1859",
+      "date_end": "1861",
+      "date_display": "1859–1861",
+      "date_precision": "year",
+      "sort_year": 1861,
+      "summary": "Expanding from its 1832 gristmill and 1837 still near the mouth of the Don River, Gooderham & Worts built a massive five-storey limestone distillery and Victorian brick complex tied directly to Grand Trunk rail spurs and harbour wharves.",
+      "significance": "Made Toronto home to the largest distillery in the British Empire and generated immense merchant capital subsequently invested in regional railways and banks.",
+      "themes": [
+        "industry",
+        "trade",
+        "urbanization"
+      ],
+      "place_names": [
+        "Toronto",
+        "Don River",
+        "Distillery District"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-031"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-008",
+        "SRC-IN-025",
+        "SRC-IN-026"
+      ]
+    },
+    {
+      "id": "EVT-IN-012",
+      "title": "Inaugural Voyage of the Emily May, 'Queen of the Lake Simcoe Steamers'",
+      "era": "industrial_rail",
+      "date_start": "1861-07-12",
+      "date_end": null,
+      "date_display": "July 12, 1861",
+      "date_precision": "exact_day",
+      "sort_year": 1861.53,
+      "summary": "Built at Belle Ewart by Captain Hugh Chisholm, the 154-foot side-wheel steamer Emily May entered service as Lake Simcoe's largest and fastest vessel; purchased by the Northern Railway in 1872 and renamed Lady of the Lakes, she anchored luxury excursion tourism to Barrie, Jackson's Point, and Orillia.",
+      "significance": "Marked the golden age of Lake Simcoe steamboating and the rise of summer resort culture alongside estates like Eildon Hall and The Briars.",
+      "themes": [
+        "transportation",
+        "culture",
+        "trade"
+      ],
+      "place_names": [
+        "Belle Ewart",
+        "Lake Simcoe",
+        "Barrie",
+        "Jackson's Point",
+        "Orillia"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-001",
+        "ENT-IN-021"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-017",
+        "SRC-IN-019"
+      ]
+    },
+    {
+      "id": "EVT-IN-013",
+      "title": "Timothy Eaton Opens Fixed-Price Dry-Goods Store on Yonge Street",
+      "era": "industrial_rail",
+      "date_start": "1869-12-08",
+      "date_end": null,
+      "date_display": "December 8, 1869",
+      "date_precision": "exact_day",
+      "sort_year": 1869.94,
+      "summary": "Timothy Eaton opened his shop at 178 Yonge Street introducing cash-only, fixed-price retailing and a money-back guarantee, launching Canada's dominant department store and—from 1884—national mail-order catalogue.",
+      "significance": "Transformed Yonge Street into Canada's premier retail spine and tethered rural York and Simcoe consumers directly to Toronto's rail-distributed consumer economy.",
+      "themes": [
+        "trade",
+        "urbanization",
+        "culture",
+        "industry"
+      ],
+      "place_names": [
+        "Toronto",
+        "Yonge Street"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-026",
+        "ENT-IN-033"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-008",
+        "SRC-IN-009",
+        "SRC-IN-025"
+      ]
+    },
+    {
+      "id": "EVT-IN-014",
+      "title": "Toronto and Nipissing Railway Opens to Uxbridge (Coboconk 1872)",
+      "era": "industrial_rail",
+      "date_start": "1871-07-12",
+      "date_end": "1872-12",
+      "date_display": "July 12, 1871 – December 1872",
+      "date_precision": "exact_day",
+      "sort_year": 1871.53,
+      "summary": "Promoted by George Laidlaw on Norwegian engineer Carl Pihl's economical 3 ft 6 in narrow-gauge standard, the Toronto and Nipissing Railway opened from Scarborough Junction through Unionville, Markham, and Stouffville to Uxbridge in July 1871 and reached Coboconk by December 1872.",
+      "significance": "Became North America's first public narrow-gauge common carrier, channeling lumber, firewood, and grain from eastern York County into Toronto and laying the alignment of today's Stouffville GO corridor.",
+      "themes": [
+        "railways",
+        "transportation",
+        "trade",
+        "settlement"
+      ],
+      "place_names": [
+        "Scarborough",
+        "Unionville",
+        "Markham",
+        "Stouffville",
+        "Uxbridge",
+        "Coboconk"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-003",
+        "ENT-IN-016",
+        "ENT-IN-031"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-003",
+        "SRC-IN-004",
+        "SRC-IN-007"
+      ]
+    },
+    {
+      "id": "EVT-IN-015",
+      "title": "Toronto, Grey and Bruce Narrow-Gauge Railway Opens to Orangeville",
+      "era": "industrial_rail",
+      "date_start": "1871-11",
+      "date_end": null,
+      "date_display": "November 1871",
+      "date_precision": "month",
+      "sort_year": 1871.87,
+      "summary": "George Laidlaw's second 3 ft 6 in narrow-gauge railway opened from Toronto northwest through Weston, Woodbridge, Kleinburg, and Bolton to Orangeville, later extending to Owen Sound (1873) and Teeswater (1874).",
+      "significance": "Opened northwestern York and Peel counties to Toronto markets before gauge-interchange problems forced conversion to standard gauge and CPR takeover in 1884.",
+      "themes": [
+        "railways",
+        "transportation",
+        "trade"
+      ],
+      "place_names": [
+        "Toronto",
+        "Weston",
+        "Woodbridge",
+        "Bolton",
+        "Orangeville"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-004",
+        "ENT-IN-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-003",
+        "SRC-IN-005",
+        "SRC-IN-006"
+      ]
+    },
+    {
+      "id": "EVT-IN-016",
+      "title": "Opening of Toronto's Second Union Station",
+      "era": "industrial_rail",
+      "date_start": "1873-07-01",
+      "date_end": null,
+      "date_display": "July 1, 1873",
+      "date_precision": "exact_day",
+      "sort_year": 1873.5,
+      "summary": "Built by the Grand Trunk Railway along Front Street West, Toronto's grand Second Empire brick-and-stone Union Station opened on July 1, 1873 (later expanded in the 1890s) to handle surging intercity and commuter traffic.",
+      "significance": "Served as Toronto's civic gateway through five decades of explosive immigration and industrial expansion until replaced by the Beaux-Arts terminal in 1927.",
+      "themes": [
+        "railways",
+        "infrastructure",
+        "urbanization"
+      ],
+      "place_names": [
+        "Toronto",
+        "Front Street West"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-002"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-002",
+        "SRC-IN-003",
+        "SRC-IN-008"
+      ]
+    },
+    {
+      "id": "EVT-IN-017",
+      "title": "Credit Valley Railway Opens and Massey Manufacturing Relocates to Toronto",
+      "era": "industrial_rail",
+      "date_start": "1879",
+      "date_end": null,
+      "date_display": "1879",
+      "date_precision": "year",
+      "sort_year": 1879,
+      "summary": "George Laidlaw's standard-gauge Credit Valley Railway began operations westward from Toronto through Peel and Halton to Milton, Galt, and Orangeville (reaching St. Thomas in 1881), the same year Hart Massey moved his agricultural implement works from Newcastle to King Street West in Toronto.",
+      "significance": "Signaled Toronto's decisive emergence as Ontario's industrial metropolis, drawing both regional factories and competitive standard-gauge rail trunks into the city's western waterfront.",
+      "themes": [
+        "railways",
+        "industry",
+        "urbanization",
+        "trade"
+      ],
+      "place_names": [
+        "Toronto",
+        "Mississauga",
+        "Milton",
+        "King Street West"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-005",
+        "ENT-IN-016",
+        "ENT-IN-027"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-003",
+        "SRC-IN-005",
+        "SRC-IN-025"
+      ]
+    },
+    {
+      "id": "EVT-IN-018",
+      "title": "Northern Railway Converts Broad Gauge to Standard Gauge",
+      "era": "industrial_rail",
+      "date_start": "1881-06",
+      "date_end": null,
+      "date_display": "1881",
+      "date_precision": "year",
+      "sort_year": 1881.45,
+      "summary": "In a coordinated corridor-wide engineering blitz, the Northern Railway of Canada shifted its entire Lake Ontario–Lake Simcoe–Georgian Bay network from 5 ft 6 in provincial broad gauge to North American standard gauge (4 ft 8.5 in).",
+      "significance": "Eliminated costly freight transshipment at Toronto and integrated Lake Simcoe's lumber, grain, and winter ice shipments seamlessly into continental rail networks.",
+      "themes": [
+        "railways",
+        "infrastructure",
+        "trade"
+      ],
+      "place_names": [
+        "Toronto",
+        "Aurora",
+        "Newmarket",
+        "Bradford",
+        "Allandale",
+        "Collingwood"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-001"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-003",
+        "SRC-IN-005"
+      ]
+    },
+    {
+      "id": "EVT-IN-019",
+      "title": "Toronto Annexes the Village of Yorkville (Launching the 1883–1912 Annexation Wave)",
+      "era": "industrial_rail",
+      "date_start": "1883-02-01",
+      "date_end": "1884",
+      "date_display": "1883–1884 (Yorkville & Brockton)",
+      "date_precision": "exact_day",
+      "sort_year": 1883.09,
+      "summary": "Struggling to finance water, sewer, and fire protection for rapid suburban growth north of Bloor Street, Yorkville voted to join the City of Toronto on February 1, 1883, followed by the western Village of Brockton in 1884.",
+      "significance": "Inaugurated three decades of aggressive municipal annexations driven by the fiscal gap between suburban population booms and modern urban utility costs.",
+      "themes": [
+        "urbanization",
+        "governance",
+        "infrastructure",
+        "demographics"
+      ],
+      "place_names": [
+        "Toronto",
+        "Yorkville",
+        "Brockton"
+      ],
+      "place_ids": [],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-025",
+        "SRC-IN-026",
+        "SRC-IN-028"
+      ]
+    },
+    {
+      "id": "EVT-IN-020",
+      "title": "Canadian Pacific Railway Secures Toronto Access via Ontario and Quebec Railway & GTR Leases Midland/T&N",
+      "era": "industrial_rail",
+      "date_start": "1884-01-01",
+      "date_end": "1884-08",
+      "date_display": "1884",
+      "date_precision": "year",
+      "sort_year": 1884.3,
+      "summary": "On January 1, 1884, the Grand Trunk leased the Midland Railway (including the recently standard-gauged Toronto & Nipissing line); that same year, the Canadian Pacific Railway consolidated the Credit Valley and Toronto, Grey & Bruce lines via the Ontario and Quebec Railway and opened its midtown line across North Toronto and the Don Valley.",
+      "significance": "Locked in the two-giant CPR/GTR duopoly across the Toronto–Lake Simcoe corridor and created the permanent North Toronto midtown freight spine.",
+      "themes": [
+        "railways",
+        "transportation",
+        "trade",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Toronto",
+        "North Toronto",
+        "Don Valley",
+        "Markham",
+        "Uxbridge"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-002",
+        "ENT-IN-003",
+        "ENT-IN-004",
+        "ENT-IN-005",
+        "ENT-IN-006"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-002",
+        "SRC-IN-003",
+        "SRC-IN-004",
+        "SRC-IN-005"
+      ]
+    },
+    {
+      "id": "EVT-IN-021",
+      "title": "Metropolitan Street Railway Launches Yonge Street Suburban Service (Electrified 1890)",
+      "era": "industrial_rail",
+      "date_start": "1885",
+      "date_end": "1890",
+      "date_display": "1885 (electrified 1890)",
+      "date_precision": "year",
+      "sort_year": 1885,
+      "summary": "Beginning as a horsecar line running up Yonge Street from the CPR tracks in North Toronto to Eglinton in 1885, the Metropolitan Street Railway converted to overhead electric trolley traction in 1890, becoming one of Canada's earliest suburban electric railways.",
+      "significance": "Proved electric interurban transit could climb Yonge Street's steep Hogg's Hollow and Oak Ridges grades, sparking real-estate subdivision north of Toronto.",
+      "themes": [
+        "transit",
+        "railways",
+        "urbanization",
+        "transportation"
+      ],
+      "place_names": [
+        "Toronto",
+        "North Toronto",
+        "Yonge Street",
+        "Eglinton"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-009"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-011",
+        "SRC-IN-012",
+        "SRC-IN-013"
+      ]
+    },
+    {
+      "id": "EVT-IN-022",
+      "title": "Don River Improvement Project Straightens and Channelizes the Lower Don",
+      "era": "industrial_rail",
+      "date_start": "1886-09",
+      "date_end": "1891",
+      "date_display": "1886–1891",
+      "date_precision": "year",
+      "sort_year": 1886.7,
+      "summary": "Approved by Toronto ratepayers in September 1886 and completed in 1891, the Don Improvement Project cut a straight, cribbed channel for the lower Don River from Winchester Street to the harbour, reclaiming flood-prone meanders for industrial yards and rail tracks.",
+      "significance": "Radically remade Toronto's eastern river mouth as an engineered industrial and railway corridor while accelerating the long-term ecological degradation of Ashbridges Bay.",
+      "themes": [
+        "infrastructure",
+        "watersheds",
+        "environment",
+        "urbanization",
+        "industry"
+      ],
+      "place_names": [
+        "Don River",
+        "Toronto",
+        "Ashbridges Bay"
+      ],
+      "place_ids": [],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-027",
+        "SRC-IN-028"
+      ]
+    },
+    {
+      "id": "EVT-IN-023",
+      "title": "Late Lake Simcoe Excursion Fleet: Enterprise (1883), Longford (1887), and Islay (1885/1895)",
+      "era": "industrial_rail",
+      "date_start": "1883",
+      "date_end": "1895",
+      "date_display": "1883–1895",
+      "date_precision": "year",
+      "sort_year": 1887,
+      "summary": "As freight shifted to rail, Lake Simcoe steam navigation pivoted to summer resorts and excursions via twin-screw steamer Enterprise (converted 1883 from the 1868 schooner Couchiching), William Thomson's Longford (1887), and Captain Charles McInnes's Orillia (1885, lengthened and renamed Islay in 1895).",
+      "significance": "Sustained Lake Simcoe's cottage economy across Big Bay Point, Roches Point, Jackson's Point, Barrie, and Orillia alongside a booming winter lake-ice harvesting trade shipped south to Toronto by rail.",
+      "themes": [
+        "transportation",
+        "culture",
+        "trade"
+      ],
+      "place_names": [
+        "Lake Simcoe",
+        "Barrie",
+        "Orillia",
+        "Big Bay Point",
+        "Roches Point",
+        "Jackson's Point"
+      ],
+      "place_ids": [],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-017",
+        "SRC-IN-020"
+      ]
+    },
+    {
+      "id": "EVT-IN-024",
+      "title": "Grand Trunk Absorbs Northern Railway (1888) and Toronto Annexes Parkdale (1889)",
+      "era": "industrial_rail",
+      "date_start": "1888-01-24",
+      "date_end": "1889-03-23",
+      "date_display": "1888–1889",
+      "date_precision": "year",
+      "sort_year": 1888.5,
+      "summary": "The Grand Trunk Railway formally absorbed the Northern and North Western Railway system in 1888, consolidating control of the Lake Simcoe and Georgian Bay rail lines; in 1889, Toronto annexed the affluent western town of Parkdale following protracted disputes over waterworks and tax rates.",
+      "significance": "Ended independent operation of Ontario's oldest railway while pushing Toronto's western municipal border to High Park and Sunnyside.",
+      "themes": [
+        "railways",
+        "urbanization",
+        "governance"
+      ],
+      "place_names": [
+        "Toronto",
+        "Parkdale",
+        "Barrie",
+        "Collingwood"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-001",
+        "ENT-IN-002"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-003",
+        "SRC-IN-008",
+        "SRC-IN-025",
+        "SRC-IN-028"
+      ]
+    },
+    {
+      "id": "EVT-IN-025",
+      "title": "Formation of Massey-Harris Company Limited on King Street West",
+      "era": "industrial_rail",
+      "date_start": "1891-05-06",
+      "date_end": null,
+      "date_display": "May 6, 1891",
+      "date_precision": "exact_day",
+      "sort_year": 1891.34,
+      "summary": "Hart Massey's Toronto implement works merged with rival A. Harris, Son & Co. of Brantford on May 6, 1891, consolidating headquarters at E.J. Lennox's 915 King Street West building and expanding a sprawling South Plant factory district.",
+      "significance": "Created the largest farm-machinery manufacturer in the British Empire and cemented Toronto's stature as Canada's industrial engineering capital.",
+      "themes": [
+        "industry",
+        "agriculture",
+        "trade",
+        "urbanization"
+      ],
+      "place_names": [
+        "Toronto",
+        "King Street West"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-027",
+        "ENT-IN-032"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-009",
+        "SRC-IN-025",
+        "SRC-IN-026"
+      ]
+    },
+    {
+      "id": "EVT-IN-026",
+      "title": "Opening of the Mimico and Scarboro Electric Radial Streetcar Lines",
+      "era": "industrial_rail",
+      "date_start": "1892",
+      "date_end": "1893",
+      "date_display": "1892–1893",
+      "date_precision": "year",
+      "sort_year": 1892.5,
+      "summary": "Electric interurban lines opened westward along Lake Shore Road through Mimico, New Toronto, and Long Branch toward Port Credit (1892) and eastward along Kingston Road into Scarborough toward West Hill (1892–1893).",
+      "significance": "Extended electric suburban commuting across Toronto's eastern and western Lake Ontario flanks, stimulating lakeside resort strips and early industrial suburbs.",
+      "themes": [
+        "transit",
+        "railways",
+        "urbanization",
+        "transportation"
+      ],
+      "place_names": [
+        "Mimico",
+        "New Toronto",
+        "Long Branch",
+        "Port Credit",
+        "Scarborough",
+        "West Hill"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-010"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-011",
+        "SRC-IN-013"
+      ]
+    },
+    {
+      "id": "EVT-IN-027",
+      "title": "Metropolitan Electric Radial Climbs to Richmond Hill, Bond Lake Park, Aurora, and Newmarket",
+      "era": "industrial_rail",
+      "date_start": "1896",
+      "date_end": "1899",
+      "date_display": "1896–1899",
+      "date_precision": "year",
+      "sort_year": 1899,
+      "summary": "The Metropolitan Street Railway pushed north along Yonge Street through Willowdale and Thornhill to Richmond Hill (late 1896), constructed a coal-fired powerhouse and popular weekend amusement park on Bond Lake atop the Oak Ridges Moraine, and reached Aurora and Newmarket in 1899.",
+      "significance": "Recast York County's agricultural market towns into Toronto's weekend playground and daily electric commuter belt, shipping fresh dairy and greenhouse flowers south to the city.",
+      "themes": [
+        "transit",
+        "railways",
+        "culture",
+        "urbanization",
+        "agriculture"
+      ],
+      "place_names": [
+        "Thornhill",
+        "Richmond Hill",
+        "Bond Lake",
+        "Aurora",
+        "Newmarket",
+        "Yonge Street"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-009"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-011",
+        "SRC-IN-012",
+        "SRC-IN-013"
+      ]
+    },
+    {
+      "id": "EVT-IN-028",
+      "title": "Opening of the Schomberg and Aurora Railway",
+      "era": "industrial_rail",
+      "date_start": "1902-08",
+      "date_end": null,
+      "date_display": "August 1902",
+      "date_precision": "month",
+      "sort_year": 1902.6,
+      "summary": "Opened initially with steam locomotives in August 1902 (and electrified in 1916), the 14.4-mile (23.2 km) Schomberg and Aurora Railway branched west from the Metropolitan radial at Bond Lake/Oak Ridges across King Township to Schomberg.",
+      "significance": "Connected remote Oak Ridges Moraine farms and villages to Toronto's radial express network until automotive trucking drove its abandonment in 1927.",
+      "themes": [
+        "railways",
+        "transit",
+        "agriculture",
+        "transportation"
+      ],
+      "place_names": [
+        "Schomberg",
+        "Oak Ridges",
+        "Bond Lake",
+        "King Township"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-011",
+        "ENT-IN-010"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-006",
+        "SRC-IN-011",
+        "SRC-IN-013"
+      ]
+    },
+    {
+      "id": "EVT-IN-029",
+      "title": "The Great Toronto Fire Destroys Downtown's Wholesale and Industrial Core",
+      "era": "industrial_rail",
+      "date_start": "1904-04-19",
+      "date_end": "1904-04-20",
+      "date_display": "April 19–20, 1904",
+      "date_precision": "exact_day",
+      "sort_year": 1904.3,
+      "summary": "Starting at 8:04 p.m. on April 19, 1904 near Wellington and Bay Streets, a wind-whipped inferno burned for over nine hours across 20 downtown acres, destroying over 100 buildings and causing roughly $10 million in damage while sparing Toronto through mutual-aid fire crews rushed in by rail from Hamilton and Buffalo.",
+      "significance": "Prompted strict fireproof brick-and-steel building codes, a dedicated high-pressure downtown water-main system, and modernization of Toronto's professional fire department.",
+      "themes": [
+        "urbanization",
+        "infrastructure",
+        "industry",
+        "governance"
+      ],
+      "place_names": [
+        "Toronto",
+        "Bay Street",
+        "Wellington Street"
+      ],
+      "place_ids": [],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-008",
+        "SRC-IN-025",
+        "SRC-IN-028"
+      ]
+    },
+    {
+      "id": "EVT-IN-030",
+      "title": "Formation of the Toronto and York Radial Railway (T&YRR)",
+      "era": "industrial_rail",
+      "date_start": "1904",
+      "date_end": null,
+      "date_display": "1904",
+      "date_precision": "year",
+      "sort_year": 1904.5,
+      "summary": "Sir William Mackenzie and Sir Donald Mann's Toronto Railway Company consolidated the Metropolitan, Mimico, and Scarboro electric interurbans into the Toronto and York Radial Railway, standardizing operations and funding major northward expansion toward Lake Simcoe.",
+      "significance": "Created Ontario's largest metropolitan electric interurban system, binding York County's northern, eastern, and western corridors to downtown Toronto.",
+      "themes": [
+        "transit",
+        "railways",
+        "transportation"
+      ],
+      "place_names": [
+        "Toronto",
+        "York County",
+        "Yonge Street"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-010",
+        "ENT-IN-017"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-011",
+        "SRC-IN-012",
+        "SRC-IN-013"
+      ]
+    },
+    {
+      "id": "EVT-IN-031",
+      "title": "Creation of the Hydro-Electric Power Commission of Ontario Under Sir Adam Beck",
+      "era": "industrial_rail",
+      "date_start": "1906-05-14",
+      "date_end": null,
+      "date_display": "May 14, 1906",
+      "date_precision": "exact_day",
+      "sort_year": 1906.37,
+      "summary": "Following relentless municipal campaigning led by Adam Beck against private electrical monopolies, Ontario enacted the Power Commission Act establishing North America's pioneering publicly owned provincial electricity transmission authority.",
+      "significance": "Laid the institutional and physical blueprint for Ontario's public 'Power at Cost' grid, accelerating manufacturing electrification throughout the Lake Ontario–Lake Simcoe corridor.",
+      "themes": [
+        "infrastructure",
+        "governance",
+        "industry"
+      ],
+      "place_names": [
+        "Toronto",
+        "Ontario"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-024",
+        "ENT-IN-034"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-009",
+        "SRC-IN-021",
+        "SRC-IN-029"
+      ]
+    },
+    {
+      "id": "EVT-IN-032",
+      "title": "Canadian Northern Ontario (James Bay) Railway Opens Through Richmond Hill and Beaverton",
+      "era": "industrial_rail",
+      "date_start": "1906-11",
+      "date_end": null,
+      "date_display": "November 1906",
+      "date_precision": "month",
+      "sort_year": 1906.88,
+      "summary": "Renamed from the James Bay Railway in June 1906, Mackenzie and Mann's Canadian Northern Ontario Railway opened its northern trunk from Toronto up the Don Valley through Richmond Hill (station opened November 1906), Gormley, Zephyr, Pefferlaw, and Beaverton toward Parry Sound.",
+      "significance": "Built the central-eastern corridor spine that today serves as CN's transcontinental Bala Subdivision and GO Transit's Richmond Hill commuter line.",
+      "themes": [
+        "railways",
+        "transportation",
+        "infrastructure",
+        "trade"
+      ],
+      "place_names": [
+        "Toronto",
+        "Don Valley",
+        "Richmond Hill",
+        "Gormley",
+        "Beaverton"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-007",
+        "ENT-IN-017",
+        "ENT-IN-018"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-003",
+        "SRC-IN-005",
+        "SRC-IN-008"
+      ]
+    },
+    {
+      "id": "EVT-IN-033",
+      "title": "Opening of the Kirkfield Hydraulic Lift Lock and Launch of the Newmarket 'Ghost Canal'",
+      "era": "industrial_rail",
+      "date_start": "1906",
+      "date_end": "1908",
+      "date_display": "1906–1908 (Kirkfield Lift Lock 1907)",
+      "date_precision": "year",
+      "sort_year": 1907,
+      "summary": "As the Trent-Severn Waterway's Kirkfield Hydraulic Lift Lock opened in July 1907 linking the Kawarthas to Lake Simcoe, federal Liberal patronage led by Sir William Mulock and Sir Allen Aylesworth initiated the 16-kilometre Holland River / Newmarket Canal (1906–1908) featuring three concrete pound locks climbing 14 metres from Holland Landing to Newmarket.",
+      "significance": "Connected Lake Simcoe directly to the Trent-Severn system while launching one of Canadian history's most notorious patronage-driven engineering fiascos on the shallow East Holland River.",
+      "themes": [
+        "infrastructure",
+        "transportation",
+        "watersheds",
+        "governance"
+      ],
+      "place_names": [
+        "Kirkfield",
+        "Lake Simcoe",
+        "Holland Landing",
+        "Newmarket",
+        "East Holland River"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-019",
+        "ENT-IN-020"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-016",
+        "SRC-IN-018"
+      ]
+    },
+    {
+      "id": "EVT-IN-034",
+      "title": "Metropolitan Electric Radial Reaches Jackson's Point (1907) and Sutton (1909) on Lake Simcoe",
+      "era": "industrial_rail",
+      "date_start": "1907-06",
+      "date_end": "1909",
+      "date_display": "1907–1909",
+      "date_precision": "year",
+      "sort_year": 1909,
+      "summary": "Extending north from Newmarket past Holland Landing and along the eastern shore of Cook's Bay through Keswick and Roches Point, the T&YRR Metropolitan Division reached Jackson's Point in 1907 and achieved its maximum northern terminus at Sutton in 1909.",
+      "significance": "Linked downtown Toronto directly to Lake Simcoe's cottage and resort shoreline by fast electric interurban rail, triggering a boom in Georgina summer tourism.",
+      "themes": [
+        "transit",
+        "railways",
+        "culture",
+        "transportation"
+      ],
+      "place_names": [
+        "Newmarket",
+        "Holland Landing",
+        "Keswick",
+        "Roches Point",
+        "Jackson's Point",
+        "Sutton",
+        "Lake Simcoe"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-010",
+        "ENT-IN-017"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-011",
+        "SRC-IN-013"
+      ]
+    },
+    {
+      "id": "EVT-IN-035",
+      "title": "Toronto Annexes East Toronto (1908), West Toronto (1909), and North Toronto (1912)",
+      "era": "industrial_rail",
+      "date_start": "1908",
+      "date_end": "1912-12-15",
+      "date_display": "1908–1912",
+      "date_precision": "year",
+      "sort_year": 1912,
+      "summary": "Completing its early 20th-century boundary expansion, Toronto absorbed the railway towns of East Toronto (1908) and West Toronto Junction (1909), Earlscourt (1910), and the Town of North Toronto around Yonge and Eglinton (December 15, 1912).",
+      "significance": "Established the municipal footprint of the pre-amalgamation City of Toronto for the next eight decades, absorbing crucial railway junctions and the southern Yonge radial corridor.",
+      "themes": [
+        "urbanization",
+        "governance",
+        "demographics",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Toronto",
+        "East Toronto",
+        "West Toronto",
+        "North Toronto",
+        "Yonge and Eglinton"
+      ],
+      "place_ids": [],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-025",
+        "SRC-IN-026",
+        "SRC-IN-028"
+      ]
+    },
+    {
+      "id": "EVT-IN-036",
+      "title": "Arrival of Public Niagara Hydroelectric Power in Toronto and Creation of the Toronto Harbour Commissioners",
+      "era": "industrial_rail",
+      "date_start": "1911-02-24",
+      "date_end": "1911-05-19",
+      "date_display": "February–May 1911",
+      "date_precision": "exact_day",
+      "sort_year": 1911.34,
+      "summary": "Niagara power first reached Toronto over Ontario's high-voltage transmission line on February 24, 1911, followed by Sir Adam Beck's ceremonial illumination of City Hall on May 2, 1911; that same month, federal legislation established the Toronto Harbour Commissioners.",
+      "significance": "Lowered industrial energy costs across Toronto while empowering a unified harbour authority to re-engineer the city's Lake Ontario waterfront.",
+      "themes": [
+        "infrastructure",
+        "industry",
+        "governance",
+        "urbanization"
+      ],
+      "place_names": [
+        "Toronto",
+        "Toronto Harbour"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-024",
+        "ENT-IN-034",
+        "ENT-IN-035"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-021",
+        "SRC-IN-028",
+        "SRC-IN-029"
+      ]
+    },
+    {
+      "id": "EVT-IN-037",
+      "title": "Borden Government Cancels the Newmarket 'Ghost Canal' and THC Unveils the 1912 Waterfront Plan",
+      "era": "industrial_rail",
+      "date_start": "1912",
+      "date_end": null,
+      "date_display": "1912",
+      "date_precision": "year",
+      "sort_year": 1912.4,
+      "summary": "Following the 1911 Conservative victory, Prime Minister Robert Borden's government permanently cancelled the Newmarket Canal—roughly 80–85% complete with three concrete locks, no gates, and insufficient summer stream flow—after hundreds of thousands of dollars spent; simultaneously, the Toronto Harbour Commissioners unveiled their 1912 plan to dredge and fill ~1,000 acres of Ashbridges Bay into the Port Lands.",
+      "significance": "Contrasted rural federal waterway failure on the East Holland River with monumental urban maritime reclamation on Lake Ontario; the Newmarket locks remain standing as a heritage ruin.",
+      "themes": [
+        "infrastructure",
+        "watersheds",
+        "governance",
+        "environment",
+        "transportation"
+      ],
+      "place_names": [
+        "Newmarket",
+        "Holland Landing",
+        "Ashbridges Bay",
+        "Port Lands",
+        "Toronto"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-019",
+        "ENT-IN-020",
+        "ENT-IN-035"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-016",
+        "SRC-IN-018",
+        "SRC-IN-027",
+        "SRC-IN-028"
+      ]
+    },
+    {
+      "id": "EVT-IN-038",
+      "title": "Canadian National Exhibition Grounds Mobilized as WWI Exhibition Camp",
+      "era": "industrial_rail",
+      "date_start": "1914-09",
+      "date_end": "1918-11",
+      "date_display": "September 1914 – November 1918",
+      "date_precision": "month",
+      "sort_year": 1914.7,
+      "summary": "Following the outbreak of World War I, Military District No. 2 requisitioned Toronto's CNE grounds in September 1914 to house, drill, and mobilize thousands of Canadian Expeditionary Force volunteers in converted exhibition halls.",
+      "significance": "Turned Toronto's waterfront exhibition park into the primary urban staging depot for southern Ontario's First World War regiments (a role repeated throughout 1939–1945).",
+      "themes": [
+        "war_conflict",
+        "urbanization",
+        "governance"
+      ],
+      "place_names": [
+        "Toronto",
+        "Exhibition Place"
+      ],
+      "place_ids": [],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-025",
+        "SRC-IN-037"
+      ]
+    },
+    {
+      "id": "EVT-IN-039",
+      "title": "Opening of Camp Borden (1916), CPR North Toronto Station (1916), and Arrival of the Royal Flying Corps (1917)",
+      "era": "industrial_rail",
+      "date_start": "1916-06-14",
+      "date_end": "1917-03",
+      "date_display": "June 1916 – March 1917",
+      "date_precision": "exact_day",
+      "sort_year": 1916.53,
+      "summary": "On July 11, 1916, Sir Sam Hughes officially opened Camp Borden on Simcoe County's sandy plains to train up to 30,000 CEF troops, weeks after CPR inaugurated its Beaux-Arts North Toronto Station (June 1916); in March 1917, the Royal Flying Corps established a flying school at Camp Borden, birthing Canadian military aviation and the RCAF (1924).",
+      "significance": "Established Simcoe County as Canada's permanent military training and aviation heartland while CPR's North Toronto Station gave the corridor's midtown rail spine an architectural monument.",
+      "themes": [
+        "war_conflict",
+        "railways",
+        "infrastructure",
+        "transportation"
+      ],
+      "place_names": [
+        "Camp Borden",
+        "Simcoe County",
+        "North Toronto",
+        "Toronto"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-006",
+        "ENT-IN-042"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-002",
+        "SRC-IN-003",
+        "SRC-IN-020",
+        "SRC-IN-032"
+      ]
+    },
+    {
+      "id": "EVT-IN-040",
+      "title": "Creation of Canadian National Railways (1919–1923) and Full Opening of the Trent-Severn Waterway (1920)",
+      "era": "industrial_rail",
+      "date_start": "1919-06-06",
+      "date_end": "1923-01-30",
+      "date_display": "1919–1923",
+      "date_precision": "year",
+      "sort_year": 1920,
+      "summary": "To avert bankruptcy across overbuilt private lines, Ottawa chartered Canadian National Railways in June 1919 and completed amalgamation of the Canadian Northern and Grand Trunk systems by January 1923; in July 1920, the Trent-Severn Waterway formally opened through to Georgian Bay via Lake Simcoe and the Severn River.",
+      "significance": "Unified almost all corridor steam lines under one publicly owned transcontinental carrier (CN) just as the Trent-Severn finally realized its recreational navigation link between Lake Ontario, Lake Simcoe, and Georgian Bay.",
+      "themes": [
+        "railways",
+        "transportation",
+        "governance",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Toronto",
+        "Lake Simcoe",
+        "Trent-Severn Waterway"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-002",
+        "ENT-IN-007",
+        "ENT-IN-008"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-008",
+        "SRC-IN-010",
+        "SRC-IN-016"
+      ]
+    },
+    {
+      "id": "EVT-IN-041",
+      "title": "Toronto Transportation Commission (TTC) Assumes Unified Public Streetcar Operations",
+      "era": "industrial_rail",
+      "date_start": "1921-09-01",
+      "date_end": null,
+      "date_display": "September 1, 1921",
+      "date_precision": "exact_day",
+      "sort_year": 1921.67,
+      "summary": "Upon expiration of the private Toronto Railway Company's 30-year franchise, the newly created public Toronto Transportation Commission took over streetcar operations on September 1, 1921, launching massive fleet modernization, track rebuilding, and later radial management (1927).",
+      "significance": "Created one of North America's strongest publicly owned urban transit agencies, laying the institutional groundwork for Toronto's 1954 Yonge Subway.",
+      "themes": [
+        "transit",
+        "governance",
+        "urbanization",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Toronto"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-012"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-013",
+        "SRC-IN-014",
+        "SRC-IN-015"
+      ]
+    },
+    {
+      "id": "EVT-IN-042",
+      "title": "Holland Marsh Reclamation Project Drains 7,000+ Acres of Organic Peatland",
+      "era": "industrial_rail",
+      "date_start": "1925",
+      "date_end": "1930",
+      "date_display": "1925–1930",
+      "date_precision": "year",
+      "sort_year": 1925,
+      "summary": "Executing Ontario Agricultural College professor William H. Day's polder engineering scheme across King and West Gwillimbury townships, contractors excavated a 28-kilometre perimeter diversion canal and dyke system with mechanical pumps to drain over 7,000 acres of Holland River marshland.",
+      "significance": "Engineered 'Ontario's Salad Bowl' at the foot of Lake Simcoe, transforming an impassable wetland into one of Canada's highest-value vegetable-farming districts.",
+      "themes": [
+        "agriculture",
+        "infrastructure",
+        "watersheds",
+        "environment"
+      ],
+      "place_names": [
+        "Holland Marsh",
+        "Bradford",
+        "King Township",
+        "Holland River"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-022"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-008",
+        "SRC-IN-020",
+        "SRC-IN-022",
+        "SRC-IN-023"
+      ]
+    },
+    {
+      "id": "EVT-IN-043",
+      "title": "Opening of Toronto's Beaux-Arts Union Station and Abandonment of the Schomberg and Aurora Railway",
+      "era": "industrial_rail",
+      "date_start": "1927-08-06",
+      "date_end": "1927-08-11",
+      "date_display": "August 6–11, 1927 (Schomberg & Aurora closed June 1927)",
+      "date_precision": "exact_day",
+      "sort_year": 1927.6,
+      "summary": "Edward, Prince of Wales, formally inaugurated Toronto's monumental Beaux-Arts Union Station (designed by Ross and Macdonald, Hugh G. Jones, and John M. Lyle) on August 6, 1927, with passenger trains beginning August 11; two months earlier, motor-road competition ended the Schomberg and Aurora branch radial.",
+      "significance": "Juxtaposed the architectural apex of heavy intercity rail at Union Station with the accelerating automotive decline of rural electric branch lines.",
+      "themes": [
+        "railways",
+        "transit",
+        "infrastructure",
+        "urbanization"
+      ],
+      "place_names": [
+        "Toronto",
+        "Union Station",
+        "Schomberg",
+        "Oak Ridges"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-006",
+        "ENT-IN-008",
+        "ENT-IN-011",
+        "ENT-IN-012"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-002",
+        "SRC-IN-006",
+        "SRC-IN-007",
+        "SRC-IN-011",
+        "SRC-IN-013"
+      ]
+    },
+    {
+      "id": "EVT-IN-044",
+      "title": "de Havilland Canada Establishes Downsview Aircraft Factory and Airfield",
+      "era": "industrial_rail",
+      "date_start": "1929",
+      "date_end": null,
+      "date_display": "1929",
+      "date_precision": "year",
+      "sort_year": 1929,
+      "summary": "Relocating from Mount Dennis, the British subsidiary de Havilland Aircraft of Canada opened its permanent assembly plant and grass airfield on farmland in Downsview along the CN Newmarket rail corridor.",
+      "significance": "Planted the nucleus of Toronto's century-long aerospace industry, which scaled massively in WWII to build Tiger Moths and Mosquitos before postwar STOL aircraft leadership.",
+      "themes": [
+        "industry",
+        "transportation",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Downsview",
+        "North York",
+        "Toronto"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-036"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-036",
+        "SRC-IN-041"
+      ]
+    },
+    {
+      "id": "EVT-IN-045",
+      "title": "Abandonment of the Lake Simcoe Radial Line and Launch of North Yonge Railways",
+      "era": "industrial_rail",
+      "date_start": "1930-03-15",
+      "date_end": "1930-07-17",
+      "date_display": "March 15 – July 17, 1930 (operated until October 9, 1948)",
+      "date_precision": "exact_day",
+      "sort_year": 1930.2,
+      "summary": "Citing steep deficits, deteriorating track, and Yonge Street automobile competition, the TTC permanently abandoned the former Metropolitan radial line to Lake Simcoe on March 15, 1930; four York County municipalities revived the southern segment to Richmond Hill as North Yonge Railways on July 17, 1930, running until October 9, 1948.",
+      "significance": "Ended direct electric passenger rail between Toronto and Lake Simcoe, marking the triumph of paved highways and motorbuses along the Yonge corridor until modern GO Transit and subway extensions.",
+      "themes": [
+        "transit",
+        "railways",
+        "transportation",
+        "governance"
+      ],
+      "place_names": [
+        "Yonge Street",
+        "Richmond Hill",
+        "Aurora",
+        "Newmarket",
+        "Jackson's Point",
+        "Sutton"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-010",
+        "ENT-IN-012",
+        "ENT-IN-013"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-011",
+        "SRC-IN-012",
+        "SRC-IN-013",
+        "SRC-IN-014"
+      ]
+    },
+    {
+      "id": "EVT-IN-046",
+      "title": "Dutch Reformed Pioneers Found Ansnorveldt in the Holland Marsh",
+      "era": "industrial_rail",
+      "date_start": "1934",
+      "date_end": null,
+      "date_display": "1934",
+      "date_precision": "year",
+      "sort_year": 1934,
+      "summary": "Organized by John Snor of the Netherlands Emigration Foundation during the Great Depression, 15 to 18 unemployed Dutch immigrant families settled on 5-acre muck-soil plots in King Township, founding the hamlet of Ansnorveldt and establishing the Holland Marsh Christian Reformed Church (later joined by Springdale, Eastern European, Italian, and Portuguese farming communities).",
+      "significance": "Applied centuries of Dutch polder-farming skill to make the reclaimed marsh commercially viable, creating one of Canada's most distinctive multi-ethnic agricultural landscapes.",
+      "themes": [
+        "agriculture",
+        "settlement",
+        "demographics",
+        "culture"
+      ],
+      "place_names": [
+        "Ansnorveldt",
+        "Holland Marsh",
+        "Springdale",
+        "King Township",
+        "Bradford"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-023",
+        "ENT-IN-044"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-022",
+        "SRC-IN-024"
+      ]
+    },
+    {
+      "id": "EVT-IN-047",
+      "title": "Opening of the David Dunlap Observatory in Richmond Hill",
+      "era": "industrial_rail",
+      "date_start": "1935-05-31",
+      "date_end": null,
+      "date_display": "May 31, 1935",
+      "date_precision": "exact_day",
+      "sort_year": 1935.41,
+      "summary": "Championed by University of Toronto astronomer Clarence Chant and funded by Jessie Donalda Dunlap in memory of her husband, the David Dunlap Observatory opened in Richmond Hill with a 74-inch reflecting telescope—then the second-largest in the world and still Canada's largest.",
+      "significance": "Elevated the Yonge Street corridor to international scientific prominence, later supporting landmark astrophysical research including confirmation of the Cygnus X-1 black hole.",
+      "themes": [
+        "culture",
+        "infrastructure",
+        "urbanization"
+      ],
+      "place_names": [
+        "Richmond Hill",
+        "York County"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-029"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-020",
+        "SRC-IN-030"
+      ]
+    },
+    {
+      "id": "EVT-IN-048",
+      "title": "Founding of Malton (Pearson) and Island Airports, QEW Inauguration, and Construction of Eaton Hall",
+      "era": "industrial_rail",
+      "date_start": "1937",
+      "date_end": "1939-06-09",
+      "date_display": "1937–1939",
+      "date_precision": "year",
+      "sort_year": 1939.44,
+      "summary": "Between 1937 and 1939, the Toronto Harbour Commissioners established Malton Airport (1937, future Pearson International) and Port George VI Toronto Island Airport (1939); King George VI inaugurated North America's first intercity divided highway, the Queen Elizabeth Way, on June 9, 1939; and Lady Flora Eaton completed the 72-room Eaton Hall near Sir Henry Pellatt's Mary Lake estate in King City (1938–1939).",
+      "significance": "Ushered the corridor into the age of commercial aviation and controlled-access expressways on the very eve of World War II.",
+      "themes": [
+        "transportation",
+        "infrastructure",
+        "culture",
+        "urbanization"
+      ],
+      "place_names": [
+        "Malton",
+        "Toronto Islands",
+        "King City",
+        "Mary Lake",
+        "Toronto"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-028",
+        "ENT-IN-035"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-030",
+        "SRC-IN-039",
+        "SRC-IN-041"
+      ]
+    },
+    {
+      "id": "EVT-IN-049",
+      "title": "WWII Mobilization Across the Corridor: POW Camp 20, Newmarket Military Camp, and Small Arms Limited",
+      "era": "industrial_rail",
+      "date_start": "1940-06-30",
+      "date_end": "1940-10",
+      "date_display": "June–October 1940",
+      "date_precision": "exact_day",
+      "sort_year": 1940.5,
+      "summary": "On June 30, 1940, captured German officers arrived at high-security POW Camp 20 (former Calydor sanatorium) in Gravenhurst; in October 1940, Canadian Basic Training Centre #23 opened at the Newmarket Military Camp; and Crown-owned Small Arms Limited began building its Long Branch rifle factory on the Etobicoke shore (producing over 906,800 Lee-Enfield rifles and 126,703 Sten guns).",
+      "significance": "Extended total-war mobilization from Lake Ontario's urban factories all the way past Lake Simcoe into Muskoka, reconfiguring local labour, housing, and rail traffic.",
+      "themes": [
+        "war_conflict",
+        "industry",
+        "governance"
+      ],
+      "place_names": [
+        "Gravenhurst",
+        "Newmarket",
+        "Long Branch",
+        "Etobicoke"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-036",
+        "SRC-IN-037"
+      ]
+    },
+    {
+      "id": "EVT-IN-050",
+      "title": "DIL Ajax and GECO Scarborough Launch Mass Wartime Munitions Production ('Bomb Girls')",
+      "era": "industrial_rail",
+      "date_start": "1941-07",
+      "date_end": "1945-07",
+      "date_display": "July 1941 – July 1945",
+      "date_precision": "month",
+      "sort_year": 1941.55,
+      "summary": "Two colossal Crown-owned munitions complexes went into round-the-clock operation east of Toronto: Defence Industries Limited (DIL) Pickering Works in Ajax (peak ~9,000 workers, ~75–80% women, filling >40 million shells and components) and GECO Project 24 in Scarborough (peak ~5,300–5,400 workers, ~21,000 cumulative, filling >256 million fuses and boosters without a catastrophic explosion).",
+      "significance": "Reshaped women's industrial labour in Canada, spawned the planned postwar Town of Ajax, and seeded Scarborough's postwar Golden Mile industrial district.",
+      "themes": [
+        "war_conflict",
+        "industry",
+        "demographics",
+        "urbanization"
+      ],
+      "place_names": [
+        "Ajax",
+        "Pickering Township",
+        "Scarborough"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-038",
+        "ENT-IN-039",
+        "ENT-IN-045"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-034",
+        "SRC-IN-035"
+      ]
+    },
+    {
+      "id": "EVT-IN-051",
+      "title": "Commissioning of the R.C. Harris Water Treatment Plant and Opening of Camp X (STS 103)",
+      "era": "industrial_rail",
+      "date_start": "1941-11-01",
+      "date_end": "1941-12-06",
+      "date_display": "November 1 & December 6, 1941",
+      "date_precision": "exact_day",
+      "sort_year": 1941.88,
+      "summary": "On November 1, 1941, Toronto commissioned Works Commissioner R.C. Harris's monumental Art Deco filtration plant at Victoria Park ('The Palace of Purification'); five weeks later, on December 6, 1941—the eve of Pearl Harbor—British Security Co-ordination opened Special Training School 103 (Camp X) and the Hydra signals station on the Whitby–Oshawa lakeshore.",
+      "significance": "Simultaneously secured Toronto's modern public-health drinking-water supply and placed the eastern Lake Ontario shoreline at the heart of Allied clandestine intelligence warfare.",
+      "themes": [
+        "infrastructure",
+        "war_conflict",
+        "urbanization",
+        "culture"
+      ],
+      "place_names": [
+        "Toronto",
+        "Scarborough",
+        "Whitby",
+        "Oshawa"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-025",
+        "ENT-IN-030",
+        "ENT-IN-043"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-008",
+        "SRC-IN-020",
+        "SRC-IN-028",
+        "SRC-IN-033"
+      ]
+    },
+    {
+      "id": "EVT-IN-052",
+      "title": "Peak of the Corridor's WWII Arsenal: Victory Aircraft Lancasters, de Havilland Mosquitos, John Inglis Bren Guns, and Sunnybrook Hospital Founding",
+      "era": "industrial_rail",
+      "date_start": "1942-11",
+      "date_end": "1945-08",
+      "date_display": "1942–1945 (Sunnybrook founded 1943, opened 1948)",
+      "date_precision": "year",
+      "sort_year": 1943.5,
+      "summary": "Between 1942 and 1945, nationalized Victory Aircraft at Malton (~9,700 workers) turned out 430 Avro Lancaster Mk. X heavy bombers, de Havilland Canada at Downsview (~7,000 plant workers) built ~1,134 Mosquito combat aircraft alongside 1,959 Tiger Moths, and John Inglis on Strachan Avenue (~15,000–17,800 workers) produced approximately 186,000 Bren light machine guns (passing 100,000 on August 20, 1943); to care for returning veterans, Ottawa received the Kilgour farm in 1943 to build Sunnybrook Hospital (opened June 12, 1948).",
+      "significance": "Completed the corridor's transformation into an advanced, high-precision manufacturing metropolis poised for explosive postwar suburban, highway, and subway expansion.",
+      "themes": [
+        "war_conflict",
+        "industry",
+        "infrastructure",
+        "transportation",
+        "urbanization"
+      ],
+      "place_names": [
+        "Malton",
+        "Downsview",
+        "Toronto",
+        "Sunnybrook"
+      ],
+      "place_ids": [],
+      "entity_ids": [
+        "ENT-IN-036",
+        "ENT-IN-037",
+        "ENT-IN-040"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-031",
+        "SRC-IN-036"
+      ]
+    }
+  ]
+}

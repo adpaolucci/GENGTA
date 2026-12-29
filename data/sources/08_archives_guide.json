@@ -1,0 +1,563 @@
+{
+  "schema_version": "1.0",
+  "shard": "08_archives_guide",
+  "records": [
+    {
+      "id": "SRC-AR-001",
+      "title": "Archives of Ontario — RG 1: Ministry of Natural Resources / Crown Land Papers (Land Patent Books, Patent Plans, Ontario Land Records Index, and Aerial Photography RG 1-429-7)",
+      "authors": [
+        "Archives of Ontario",
+        "Government of Ontario"
+      ],
+      "year": "1780s-1999",
+      "publisher": "Archives of Ontario (Toronto)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "AO RG 1; RG 1-429-7 (Aerial Photography); OLRI",
+      "notes": "Foundational provincial land-grant and survey archive covering Crown land petitions, patent books (1793-1984), hand-drawn township patent plans (1780s-1978), the Ontario Land Records Index (OLRI), and historical forestry/survey aerial photography (1920s-1999, RG 1-429-7)."
+    },
+    {
+      "id": "SRC-AR-002",
+      "title": "Archives of Ontario — F 47: Simcoe Family Fonds (1665-ca. 1950)",
+      "authors": [
+        "John Graves Simcoe",
+        "Elizabeth Posthuma Simcoe",
+        "Archives of Ontario"
+      ],
+      "year": "1665-1950",
+      "publisher": "Archives of Ontario (Toronto)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "AO F 47 (Simcoe Family Fonds)",
+      "notes": "Private manuscript fonds documenting Upper Canada's first Lieutenant-Governor John Graves Simcoe, Elizabeth Posthuma Simcoe, and their family; includes official correspondence, journals, early corridor maps, and hundreds of original drawings and watercolours."
+    },
+    {
+      "id": "SRC-AR-003",
+      "title": "Archives of Ontario — RG 21 (Municipal Records, Early 1800s-1970s) and RG 22 (Courts of Justice / Home District Local Court and Estate Records)",
+      "authors": [
+        "Archives of Ontario",
+        "Government of Ontario"
+      ],
+      "year": "1800-1970s",
+      "publisher": "Archives of Ontario (Toronto)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "AO RG 21; AO RG 22 (Home District)",
+      "notes": "Provincial government record groups preserving early Ontario township, county, and town council minutes, bylaws, and assessment rolls (RG 21), alongside Home District judicial, Quarter Sessions, and surrogate/estate files (RG 22) essential for Yonge Street and York/Simcoe research."
+    },
+    {
+      "id": "SRC-AR-004",
+      "title": "Archives of Ontario — RG 37: Ontario Municipal Board Records (Including Predecessor Ontario Railway and Municipal Board, est. 1906)",
+      "authors": [
+        "Ontario Municipal Board",
+        "Archives of Ontario"
+      ],
+      "year": "1906-2021",
+      "publisher": "Archives of Ontario (Toronto)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "AO RG 37 (OMB / ORMB)",
+      "notes": "Administrative, procedure-book, appeal, and hearing files for the Ontario Railway and Municipal Board (1906-1932) and Ontario Municipal Board (1932-2018; succeeded by the Local Planning Appeal Tribunal 2018-2021 and reorganized as the Ontario Land Tribunal in 2021), crucial for verifying municipal annexations, boundary adjustments, and infrastructure disputes."
+    },
+    {
+      "id": "SRC-AR-005",
+      "title": "OnLand — Ontario Land Registry Access Portal (Historical Abstract Index Books, Crown Patent Plans, and Registered Instruments)",
+      "authors": [
+        "Teranet Inc.",
+        "Ontario Ministry of Public and Business Service Delivery"
+      ],
+      "year": "1793-present",
+      "publisher": "Province of Ontario / Teranet Inc.",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "Ontario Land Registry Historical Books (OnLand)",
+      "notes": "Authoritative provincial online portal providing access to digitized county historical abstract index books (arranged by township, concession, and lot), registered deeds/mortgages, and Crown patent plans needed to trace parcel chains of title back to initial Crown grants."
+    },
+    {
+      "id": "SRC-AR-006",
+      "title": "Library and Archives Canada — RG 10: Records Relating to Indian Affairs (Including Treaties, Surrenders, and Band Administration Files)",
+      "authors": [
+        "Library and Archives Canada",
+        "Department of Indian Affairs"
+      ],
+      "year": "18th-20th centuries",
+      "publisher": "Library and Archives Canada (Ottawa)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "LAC RG 10 (Indian Affairs)",
+      "notes": "Primary federal archival record group documenting Crown-Indigenous relations, Indian Department correspondence, original treaty and surrender instruments (such as Treaty 13, Treaty 48, and the 1923 Williams Treaties), agency files, and reserve administration."
+    },
+    {
+      "id": "SRC-AR-007",
+      "title": "Library and Archives Canada — RG 5, Series A1 (Upper Canada Sundries, 1766-1841) and RG 1, L1 / L3 (Executive Council Land Books and Upper Canada Land Petitions)",
+      "authors": [
+        "Library and Archives Canada",
+        "Executive Council of Upper Canada"
+      ],
+      "year": "1766-1867",
+      "publisher": "Library and Archives Canada (Ottawa)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "LAC RG 5 A1; LAC RG 1 L1 / L3",
+      "notes": "Core pre-Confederation federal manuscript collections: RG 5 A1 (Civil Secretary's correspondence, >140,000 pages of petitions, war-loss claims, reports, and pardons) paired with RG 1 L1/L3 Executive Council minutes and individual Upper Canada land petitions."
+    },
+    {
+      "id": "SRC-AR-008",
+      "title": "Library and Archives Canada — MG 21 (Haldimand Papers) and RG 8, Series I ('C' Series: British Military and Naval Records)",
+      "authors": [
+        "Frederick Haldimand",
+        "British Army",
+        "Library and Archives Canada"
+      ],
+      "year": "1757-1906",
+      "publisher": "Library and Archives Canada (Ottawa)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "LAC MG 21 (Haldimand Papers); LAC RG 8 Series I ('C' Series, 1757-1906)",
+      "notes": "Essential military and diplomatic archives covering Sir Frederick Haldimand's Revolutionary-era administration and early Crown-Indigenous diplomacy (MG 21) alongside British garrison, militia, War of 1812, and 1837 Rebellion correspondence in the 'C' Series (RG 8)."
+    },
+    {
+      "id": "SRC-AR-009",
+      "title": "Library and Archives Canada — Pre-Confederation and Decennial Censuses of Canada (1842, 1851/1852-1921, and 1931 Census)",
+      "authors": [
+        "Library and Archives Canada",
+        "Statistics Canada"
+      ],
+      "year": "1842-1931",
+      "publisher": "Library and Archives Canada (Ottawa)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "LAC Census Collection (1842-1931; 1931 released June 1, 2023)",
+      "notes": "Primary demographic schedules for Canada West and Ontario, including partial 1842 head-of-household returns, 1851/1852-1921 nominal censuses, and the digitized 1931 Census (>234,000 images released online June 1, 2023 under the 92-year statutory privacy rule)."
+    },
+    {
+      "id": "SRC-AR-010",
+      "title": "City of Toronto Archives — Fonds 200: Former City of Toronto Fonds (1834-1997)",
+      "authors": [
+        "City of Toronto Archives"
+      ],
+      "year": "1834-1997",
+      "publisher": "City of Toronto Archives (Toronto)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "CTA Fonds 200 (Former City of Toronto)",
+      "notes": "Core municipal governance archive spanning Toronto's 1834 incorporation through 1997 amalgamation, preserving City Council minutes, standing committee proceedings, bylaws, assessment rolls, and civic works records."
+    },
+    {
+      "id": "SRC-AR-011",
+      "title": "City of Toronto Archives — Fonds 220: Municipality of Metropolitan Toronto Fonds (Including Series 12 Aerial Photographs, 1947-1992, and Series 36 Planning Registers)",
+      "authors": [
+        "Municipality of Metropolitan Toronto",
+        "City of Toronto Archives"
+      ],
+      "year": "1947-1997",
+      "publisher": "City of Toronto Archives (Toronto)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "CTA Fonds 220; Series 12 (Aerials 1947-1992); Series 36",
+      "notes": "Administrative, planning, transit, and infrastructure archive for the Municipality of Metropolitan Toronto (incorporated 1953, effective January 1, 1954), anchored by Series 12's fully digitized vertical aerial photography survey (1947-1992) and Series 36 planning registers."
+    },
+    {
+      "id": "SRC-AR-012",
+      "title": "City of Toronto Archives — Fonds 1244 (William James Family Fonds) and James Victor Salmon Photographic Collections",
+      "authors": [
+        "William James",
+        "James Victor Salmon",
+        "City of Toronto Archives"
+      ],
+      "year": "1906-1958",
+      "publisher": "City of Toronto Archives / Toronto Public Library",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "CTA Fonds 1244 (William James); J. V. Salmon Collection",
+      "notes": "Landmark documentary photography of Toronto streetscapes, public works, and street railways: William James's photojournalism in CTA Fonds 1244 and electrical designer/transit historian James Victor Salmon's (1911-1958) images divided between TPL's Baldwin Collection and CTA."
+    },
+    {
+      "id": "SRC-AR-013",
+      "title": "Toronto Public Library — Baldwin Collection of Canadiana (Marilyn & Charles Baillie Special Collections, Toronto Reference Library)",
+      "authors": [
+        "Toronto Public Library",
+        "John Ross Robertson"
+      ],
+      "year": "1790s-present",
+      "publisher": "Toronto Public Library (Toronto)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "TPL Baldwin Collection of Canadiana; John Ross Robertson Collection",
+      "notes": "Premier Canadiana research collection preserving rare books, early York newspapers, historical maps, Elizabeth Simcoe manuscripts and watercolours, Henry Scadding materials, and publisher John Ross Robertson's massive visual archive and Landmarks of Toronto corpus."
+    },
+    {
+      "id": "SRC-AR-014",
+      "title": "York Region Archives — Documentary Heritage Holdings (Regional Municipality of York, Newmarket)",
+      "authors": [
+        "Regional Municipality of York"
+      ],
+      "year": "1790s-present",
+      "publisher": "York Region Archives (Newmarket)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "York Region Archives (Formal Mandate Sept. 24, 2015)",
+      "notes": "Official regional archives for York Region (mandated September 24, 2015), holding 19th-century county council minutes, bylaws, warden commissions, assessment rolls, land records from the 1790s, maps (1850s-1980s), vital registers, and historical aerial photography."
+    },
+    {
+      "id": "SRC-AR-015",
+      "title": "Simcoe County Archives — Regional Municipal and Community Archival Holdings (Midhurst)",
+      "authors": [
+        "County of Simcoe"
+      ],
+      "year": "1820s-present",
+      "publisher": "Simcoe County Archives (Midhurst)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "Simcoe County Archives (Opened Nov. 22, 1966)",
+      "notes": "Regional archives opened November 22, 1966 as a Centennial project, managing permanent records of Simcoe County and constituent municipalities (including Oro, Barrie, Bradford, and Innisfil), plus maps, diaries, newspapers, land/school files, business records, and Women's Institute Tweedsmuir histories."
+    },
+    {
+      "id": "SRC-AR-016",
+      "title": "Peel Art Gallery, Museum and Archives (PAMA) — Regional Archival Holdings (Brampton)",
+      "authors": [
+        "Regional Municipality of Peel"
+      ],
+      "year": "1790s-present",
+      "publisher": "Peel Art Gallery, Museum and Archives (Brampton)",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "PAMA (Founded Nov. 1968; Reopened 2012)",
+      "notes": "Combined regional archives, museum, and gallery for Peel Region (Brampton, Mississauga, Caledon), founded November 1968 as the Peel Heritage Complex and reopened as PAMA in 2012; holds late-18th-century-onward municipal records, assessment rolls, school files, maps, photographs, and private manuscripts."
+    },
+    {
+      "id": "SRC-AR-017",
+      "title": "York Region Local Municipal Archives, Museums, and Public Library Local History Collections (Vaughan, Markham, Aurora, Newmarket, Richmond Hill, King, and Georgina)",
+      "authors": [
+        "City of Vaughan Archives",
+        "Markham Museum",
+        "Aurora Museum & Archives",
+        "Elman W. Campbell Museum",
+        "Richmond Hill Public Library",
+        "King Heritage & Cultural Centre",
+        "Georgina Pioneer Village & Archives"
+      ],
+      "year": "1800s-present",
+      "publisher": "York Region Local Municipal Heritage Repositories",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "York Region Local Heritage Network",
+      "notes": "Lower-tier York Region repositories: City of Vaughan Archives (est. 1988, >600 collections back to 1860s), Markham Museum & Lunau Digital Archive, Aurora Museum & Archives (Aurora Town Square, 50 Victoria St., 20,000-30,000 items), Newmarket's Elman W. Campbell Museum (1884 North York Registry Office) & Historical Society, Richmond Hill Public Library Local History, King Heritage & Cultural Centre / King Township Archives, and Georgina Pioneer Village & Archives."
+    },
+    {
+      "id": "SRC-AR-018",
+      "title": "Durham Region Local Archives and Museums — Durham Region Area Archives Group (DRAAG: Oshawa, Whitby, Pickering, Uxbridge, and Scugog)",
+      "authors": [
+        "Durham Region Area Archives Group",
+        "Oshawa Museum",
+        "Whitby Public Library",
+        "Pickering Public Library",
+        "Uxbridge Historical Centre",
+        "Scugog Shores Museum"
+      ],
+      "year": "1800s-present",
+      "publisher": "Durham Region Local Heritage Repositories",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "Durham Region Area Archives Group (DRAAG)",
+      "notes": "Eastern corridor repositories collaborating via DRAAG: Oshawa Museum Archives (Oshawa Historical Society, Lakeview Park, >50,000 items), Whitby Public Library Archives (Historic Photographs Collection), Pickering Local History Collection (Greenwood Heritage Library) & Pickering Museum Village, Uxbridge Historical Centre (>10,000 artifacts/documents for Uxbridge & former Scott Township), and Scugog Shores Museum."
+    },
+    {
+      "id": "SRC-AR-019",
+      "title": "Mississaugas of the Credit First Nation (MCFN) — Department of Consultation and Accommodation (DOCA) and Historical/Archaeology Unit",
+      "authors": [
+        "Mississaugas of the Credit First Nation"
+      ],
+      "year": 2015,
+      "publisher": "Mississaugas of the Credit First Nation (Hagersville, Ontario)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "MCFN DOCA (Established Jan. 2015)",
+      "notes": "First Nation consultation, treaty-research, and heritage protection office established by MCFN Chief and Council in January 2015, operating a dedicated Archaeology Unit protecting ancestral sites and cultural heritage across MCFN's Lake Ontario–Lake Simcoe traditional and treaty territories."
+    },
+    {
+      "id": "SRC-AR-020",
+      "title": "Chippewas of Georgina Island First Nation and Chippewas of Rama First Nation — Community Archives, Cultural Heritage, and Lands Stewardship Offices",
+      "authors": [
+        "Chippewas of Georgina Island First Nation",
+        "Chippewas of Rama First Nation"
+      ],
+      "year": "2000s-present",
+      "publisher": "Chippewas of Georgina Island / Chippewas of Rama First Nation",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "Lake Simcoe Anishinaabe First Nations Heritage Offices",
+      "notes": "Community-governed cultural history, oral-tradition, and treaty-lands archives maintained by the Anishinaabe First Nations of Lake Simcoe and Atherley Narrows (Mnjikaning)."
+    },
+    {
+      "id": "SRC-AR-021",
+      "title": "Nation Huronne-Wendat — Bureau du Nionwentsïo and Huron-Wendat Museum (Musée Huron-Wendat, Wendake, Quebec)",
+      "authors": [
+        "Conseil de la Nation huronne-wendat",
+        "Musée Huron-Wendat"
+      ],
+      "year": 2008,
+      "publisher": "Nation Huronne-Wendat (Wendake, Quebec)",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "Bureau du Nionwentsïo; Musée Huron-Wendat (Inaugurated 2008)",
+      "notes": "Historical, anthropological, and archaeological research office of the Huron-Wendat Nation Council (Bureau du Nionwentsïo) alongside the Huron-Wendat Museum (inaugurated 2008, preserving >2,000 artifacts and archival fonds including the Anne-Marie-Sioui and Tsawenhohi House fonds)."
+    },
+    {
+      "id": "SRC-AR-022",
+      "title": "Native Canadian Centre of Toronto (NCCT) — Community Heritage and Cultural Archive Holdings",
+      "authors": [
+        "Native Canadian Centre of Toronto"
+      ],
+      "year": 1962,
+      "publisher": "Native Canadian Centre of Toronto (Toronto)",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "NCCT (Incorporated April 4, 1962 as Canadian Indian Centre of Toronto)",
+      "notes": "Toronto's oldest urban Indigenous community organization—evolving out of the grassroots 1950s North American Indian Club, formally incorporated on April 4, 1962 as the Canadian Indian Centre of Toronto, and renamed the Native Canadian Centre of Toronto in February 1972—preserving urban Indigenous history, cultural programming, and community memory."
+    },
+    {
+      "id": "SRC-AR-023",
+      "title": "The First Nations Principles of OCAP® (Ownership, Control, Access, and Possession)",
+      "authors": [
+        "First Nations Information Governance Centre (FNIGC)"
+      ],
+      "year": 1998,
+      "publisher": "First Nations Information Governance Centre (Ottawa / Akwesasne)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "FNIGC OCAP® Principles (Coined 1998; FNIGC Inc. 2010)",
+      "notes": "Foundational Canadian First Nations data-sovereignty standard (coined 1998 by the National Steering Committee formed in 1996; trademarked by FNIGC, incorporated 2010) governing collective ownership, research control, access governance, and physical possession of First Nations knowledge and oral history."
+    },
+    {
+      "id": "SRC-AR-024",
+      "title": "Funeral, Burial and Cremation Services Act, 2002 (S.O. 2002, c. 33; O. Reg. 30/11) and Standards and Guidelines for Consultant Archaeologists (2011)",
+      "authors": [
+        "Legislative Assembly of Ontario",
+        "Ontario Ministry of Tourism, Culture and Sport"
+      ],
+      "year": "2002; 2011",
+      "publisher": "Government of Ontario (Toronto)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "S.O. 2002, c. 33 (ss. 94-100, s. 105); O. Reg. 30/11 (s. 174(2)-(3)); 2011 S&Gs",
+      "notes": "Statutory and regulatory framework governing unmarked burial sites and Indigenous human remains in Ontario: FBCSA s. 105 prevails over Part VI of the Ontario Heritage Act, mandating immediate coroner/police notification, Registrar oversight, five-day notification to the Registrar of possible cultural origins (O. Reg. 30/11, s. 174(3)), a full written burial-site investigation report (s. 174(2)), and First Nation Site Disposition Agreements alongside the 2011 S&Gs."
+    },
+    {
+      "id": "SRC-AR-025",
+      "title": "Ontario Archaeological Sites Database (OASDB) and Ontario's Past Portal (PastPort)",
+      "authors": [
+        "Ontario Ministry of Citizenship and Multiculturalism"
+      ],
+      "year": "1975-present",
+      "publisher": "Government of Ontario (Toronto)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "OASDB / PastPort (Ontario Heritage Act, Part VI)",
+      "notes": "Provincial registry of registered archaeological sites (indexed by Borden numbers) and the Public Register of Archaeological Reports administered under Part VI of the Ontario Heritage Act; exact site coordinates are legally restricted to licensed archaeologists to prevent looting and disturbance."
+    },
+    {
+      "id": "SRC-AR-026",
+      "title": "Ontario Archaeological Material Repositories: Royal Ontario Museum (ROM), Museum of Ontario Archaeology (London), and Sustainable Archaeology (McMaster / Western)",
+      "authors": [
+        "Royal Ontario Museum",
+        "Museum of Ontario Archaeology",
+        "Sustainable Archaeology (McMaster University & Western University)"
+      ],
+      "year": "1914-present",
+      "publisher": "ROM / MOA / Sustainable Archaeology",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "ROM; MOA (London); Sustainable Archaeology",
+      "notes": "Core physical and digital curation institutions housing excavated Ontario Indigenous and historic-period artifact assemblages, including CRM collections managed collaboratively through Sustainable Archaeology (McMaster and Western Universities), the Museum of Ontario Archaeology, and the Royal Ontario Museum."
+    },
+    {
+      "id": "SRC-AR-027",
+      "title": "Ontario Geological Survey (OGS Earth & GeologyOntario) and Ontario GeoHub / Geospatial Ontario",
+      "authors": [
+        "Ontario Geological Survey",
+        "Ontario Ministry of Mines",
+        "Ontario Ministry of Natural Resources"
+      ],
+      "year": "2000s-present",
+      "publisher": "Government of Ontario (Sudbury / Toronto)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "OGS Earth (KML); GeologyOntario; Ontario GeoHub",
+      "notes": "Authoritative provincial geoscience and spatial data portals delivering bedrock and Quaternary/surficial geology maps, aggregate and mineral layers (OGS Earth / GeologyOntario), and provincial Digital Elevation Models, soils, and watershed mapping (Ontario GeoHub)."
+    },
+    {
+      "id": "SRC-AR-028",
+      "title": "Corridor Conservation Authorities Environmental Monitoring & Open Data Portals (TRCA, LSRCA, CVC, and CLOCA)",
+      "authors": [
+        "Toronto and Region Conservation Authority (TRCA)",
+        "Lake Simcoe Region Conservation Authority (LSRCA)",
+        "Credit Valley Conservation (CVC)",
+        "Central Lake Ontario Conservation Authority (CLOCA)"
+      ],
+      "year": "1950s-present",
+      "publisher": "Ontario Conservation Authorities",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "TRCA; LSRCA (O. Reg. 41/24); CVC; CLOCA Open Data",
+      "notes": "Watershed-level hydrological, ecological, floodplain-regulation (e.g., O. Reg. 41/24), and historical environmental monitoring archives spanning Lake Ontario tributaries (Credit, Humber, Don, Rouge, Duffins, Oshawa/Lynde creeks) and the Lake Simcoe basin."
+    },
+    {
+      "id": "SRC-AR-029",
+      "title": "Early Upper Canada and Toronto Newspapers: Upper Canada Gazette (1793), Colonial Advocate (1824), and The Globe (1844)",
+      "authors": [
+        "Upper Canada Gazette",
+        "William Lyon Mackenzie",
+        "George Brown"
+      ],
+      "year": "1793-1867",
+      "publisher": "Newark / York / Toronto (Microfilmed and Digitized via LAC, AO, TPL)",
+      "source_type": "news_contemporary",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Upper Canada Gazette (1793); Colonial Advocate (1824); The Globe (1844)",
+      "notes": "Foundational provincial and metropolitan newspapers documenting statutory proclamations, land notices, parliamentary debates, and civic life across Upper Canada and Canada West."
+    },
+    {
+      "id": "SRC-AR-030",
+      "title": "Corridor Community Newspapers and OurDigitalWorld / VITA Digital Collections: Barrie Magnet / Northern Advance (1847/1852), Newmarket Era (1852), Markham Economist (1856), and Aurora Banner (1862)",
+      "authors": [
+        "Thomas Fox Davies",
+        "George S. Porter",
+        "Erastus Jackson",
+        "David Reesor",
+        "Lundy Family",
+        "OurDigitalWorld"
+      ],
+      "year": "1847-present",
+      "publisher": "Barrie / Newmarket / Markham / Aurora (Digitized via OurDigitalWorld & Local Libraries)",
+      "source_type": "news_contemporary",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Northern Advance (1847/1852); Newmarket Era (1852); Markham Economist (1856); Aurora Banner (1862)",
+      "notes": "Primary small-town weekly newspapers essential for York and Simcoe county genealogy, legal notices, and municipal politics: Barrie Magnet (Aug. 1847, renamed Northern Advance 1852 under Richard Oliver), Newmarket Era (founded Feb. 5, 1852 by George S. Porter; bought June 1853 by Erastus Jackson & E. R. Henderson), Markham Economist (1856, David Reesor), and Aurora Banner (1862, Lundy family), many indexed via OurDigitalWorld's VITA toolkit."
+    },
+    {
+      "id": "SRC-AR-031",
+      "title": "Historical Toronto and York/Peel Directories (1833-2001): Walton (1833-34), Brown (1846-47), Mitchell & Co. (1866), Fisher & Taylor (1874-76), and Might's City Directories",
+      "authors": [
+        "George Walton",
+        "George Brown",
+        "Mitchell & Co.",
+        "Fisher & Taylor",
+        "Might Directories Ltd."
+      ],
+      "year": "1833-2001",
+      "publisher": "Toronto (Digitized via Toronto Public Library & Internet Archive)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Toronto & Home District / York County Directories (1833-2001)",
+      "notes": "Serial alphabetical and street-by-street residential/commercial directories linking personal names to exact street numbers, occupations, and rural concession/lot locations—including Walton's 1833-34 York Commercial Directory, Brown's 1846-47 Home District Directory, Mitchell's 1866 York & Peel Gazetteer, Fisher & Taylor (1874-76), and Might's long-running Toronto City Directories."
+    },
+    {
+      "id": "SRC-AR-032",
+      "title": "Map of the County of York, Canada West (1860)",
+      "authors": [
+        "George R. Tremaine"
+      ],
+      "year": 1860,
+      "publisher": "Geo. C. Tremaine (Toronto)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Tremaine's Map of the County of York (1860)",
+      "notes": "Large-scale mid-19th-century wall map compiled from actual surveys showing rural land ownership by lot and concession across York County, residences, schools, churches, subscriber directories, and an early Toronto urban inset."
+    },
+    {
+      "id": "SRC-AR-033",
+      "title": "Late-19th-Century Illustrated Historical County Atlases (1871-1881) and McGill University's Canadian County Atlas Digital Project",
+      "authors": [
+        "John Hogg",
+        "J. H. Beers & Co.",
+        "Walker & Miles",
+        "Miles & Co.",
+        "H. Belden & Co.",
+        "McGill University Library"
+      ],
+      "year": "1871-1881",
+      "publisher": "Toronto / Montreal (Digitized via McGill Canadian County Atlas Digital Project)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Hogg (Simcoe 1871); Beers (Ontario 1877); Walker & Miles (Peel 1877); Miles (York 1878); Belden (Simcoe 1881)",
+      "notes": "Core corridor landowner maps and subscription county atlases (1871-1881), searchable by name and township through McGill University's Canadian County Atlas Digital Project; must be read critically for subscriber-list selection bias."
+    },
+    {
+      "id": "SRC-AR-034",
+      "title": "Toronto Fire Insurance Plans (1880+) and Atlas of the City of Toronto and Vicinity (1884-1924)",
+      "authors": [
+        "Charles E. Goad"
+      ],
+      "year": "1880-1924",
+      "publisher": "Chas. E. Goad Co. (Montreal / Toronto / London)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Goad's Fire Insurance Plans of Toronto (1880+; Atlases 1884, 1890, 1903, 1910, 1913, 1924)",
+      "notes": "Large-scale urban fire-underwriting plans (begun in Toronto in 1880, with bound Atlas of the City of Toronto and Vicinity editions spanning 1884-1924) recording exact building footprints, construction materials (brick, stone, wood frame), storeys, street renumberings, water mains, and industrial hazards."
+    },
+    {
+      "id": "SRC-AR-035",
+      "title": "National Air Photo Library (NAPL, Natural Resources Canada, est. 1925) and University of Toronto Map and Data Library (1954 GTA Historical Aerial Imagery)",
+      "authors": [
+        "Natural Resources Canada (National Air Photo Library)",
+        "University of Toronto Map and Data Library"
+      ],
+      "year": "1925-present",
+      "publisher": "Natural Resources Canada (Ottawa) / University of Toronto Robarts Library",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "NAPL / EODMS (est. 1925); U of T MDL 1954 Air Photos",
+      "notes": "Federal central archive of millions of vertical aerial photographs dating back to the 1920s (searchable via EODMS) paired with University of Toronto Robarts Library's digitized and georeferenced 1954 Southern Ontario / GTA aerial flight lines."
+    },
+    {
+      "id": "SRC-AR-036",
+      "title": "Archeion — Ontario's Archival Information Network",
+      "authors": [
+        "Archives Association of Ontario (AAO)"
+      ],
+      "year": "2000s-present",
+      "publisher": "Archives Association of Ontario (Toronto)",
+      "source_type": "reference_encyclopedia",
+      "tier": "tier4_reference",
+      "url": "https://www.archeion.ca/",
+      "identifier": "AAO Archeion Union Archival Portal",
+      "notes": "Province-wide online union catalogue maintained by the Archives Association of Ontario enabling cross-repository discovery of fonds, series, and item descriptions held across Ontario municipal, university, religious, and museum archives."
+    }
+  ]
+}

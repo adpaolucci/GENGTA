@@ -6,6 +6,7 @@ Stdlib-only (Python 3.13+). Run via: python -m unittest discover -s tests -v
 
 from __future__ import annotations
 
+import csv
 import io
 import json
 import re
@@ -27,6 +28,7 @@ if str(SCRIPTS_DIR) not in sys.path:
 import audit_corpus  # noqa: E402
 import build_db  # noqa: E402
 import build_site  # noqa: E402
+import export_kb  # noqa: E402
 import query_kb  # noqa: E402
 import validate_kb  # noqa: E402
 
@@ -787,6 +789,115 @@ console.log("JS_HELPERS_OK");
             self.assertEqual(rc, 0)
             parsed = json.loads(buf.getvalue())
             self.assertIn("link_suggestions", parsed)
+
+    def test_export_kb_geojson_bibtex_csv_and_almanac(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = _create_synthetic_repo(Path(tmp) / "gengta_export")
+
+            # Add a source with special BibTeX characters ($ & _ % \) and an underscore URL/DOI
+            _write_json(
+                root / "data" / "sources" / "bib_edge.json",
+                {
+                    "schema_version": "1.0",
+                    "shard": "bib_edge",
+                    "records": [
+                        {
+                            "id": "SRC-EX-001",
+                            "title": "Greenbelt $145M Plan & Review_2025 (100% A\\B)",
+                            "authors": ["Province of Ontario"],
+                            "year": 2025,
+                            "publisher": "Ontario Ministry of Municipal Affairs",
+                            "source_type": "government_official",
+                            "tier": "tier3_official",
+                            "url": "https://example.org/files/Greenbelt_en.pdf?a=1&b=2#top",
+                            "identifier": "DOI:10.1000/greenbelt_2025",
+                            "notes": "Exercises single-pass BibTeX escaping and verbatim url/doi.",
+                        }
+                    ],
+                },
+            )
+
+            out_dir = root / "dist" / "exports"
+            buf = io.StringIO()
+            with redirect_stdout(buf):
+                rc = export_kb.main(["--root", str(root), "--out-dir", str(out_dir), "--json"])
+            self.assertEqual(rc, 0)
+            manifest = json.loads(buf.getvalue())
+
+            # 1. RFC 7946 GeoJSON: [lon, lat], exact place count, zero ARC-* leakage
+            geojson_path = out_dir / "places.geojson"
+            self.assertTrue(geojson_path.is_file())
+            self.assertFalse(geojson_path.read_bytes().startswith(b"\xef\xbb\xbf"))
+            fc = json.loads(geojson_path.read_text(encoding="utf-8"))
+            self.assertEqual(fc["type"], "FeatureCollection")
+            self.assertEqual(len(fc["features"]), 3)
+            for feat in fc["features"]:
+                self.assertEqual(feat["type"], "Feature")
+                self.assertFalse(str(feat["id"]).startswith("ARC-"))
+                self.assertTrue(str(feat["id"]).startswith("PLC-"))
+                self.assertEqual(feat["geometry"]["type"], "Point")
+                lon, lat = feat["geometry"]["coordinates"]
+                self.assertTrue(-80.20 <= lon <= -78.50, f"Invalid GeoJSON lon (check [lon,lat] order!): {lon}")
+                self.assertTrue(43.40 <= lat <= 44.75, f"Invalid GeoJSON lat (check [lon,lat] order!): {lat}")
+            self.assertNotIn("AlGt-334", geojson_path.read_text(encoding="utf-8"))
+            self.assertNotIn("ARC-001", geojson_path.read_text(encoding="utf-8"))
+
+            # 2. BibTeX: single-pass LaTeX escaping, verbatim url/doi, zero double-escaping
+            bib_path = out_dir / "bibliography.bib"
+            self.assertTrue(bib_path.is_file())
+            bib_text = bib_path.read_text(encoding="utf-8")
+            self.assertEqual(manifest["bibtex"]["entries"], 3)
+            self.assertIn(
+                r"title = {{Greenbelt \$145M Plan \& Review\_2025 (100\% A\textbackslash{}B)}}",
+                bib_text,
+            )
+            self.assertNotIn(r"\textbackslash\{\}", bib_text)
+            self.assertIn("url = {https://example.org/files/Greenbelt_en.pdf?a=1&b=2#top}", bib_text)
+            self.assertIn("doi = {10.1000/greenbelt_2025}", bib_text)
+
+            # 3. RFC 4180 UTF-8 BOM-free CSVs with exact row counts & no archaeology coords
+            expected_csv_counts = {
+                "timeline": 2,
+                "places": 3,
+                "treaties": 1,
+                "archaeology": 1,
+                "entities": 1,
+                "demographics": 2,
+                "disputes": 1,
+                "sources": 3,
+            }
+            for domain, exp_rows in expected_csv_counts.items():
+                csv_path = out_dir / "csv" / f"{domain}.csv"
+                self.assertTrue(csv_path.is_file(), f"Missing {domain}.csv")
+                raw = csv_path.read_bytes()
+                self.assertFalse(raw.startswith(b"\xef\xbb\xbf"), f"BOM found in {domain}.csv")
+                self.assertIn(b"\r\n", raw, f"RFC 4180 CRLF missing in {domain}.csv")
+                with csv_path.open("r", encoding="utf-8", newline="") as fh:
+                    rows = list(csv.reader(fh))
+                self.assertEqual(len(rows) - 1, exp_rows, f"Row count mismatch in {domain}.csv")
+                if domain == "archaeology":
+                    self.assertNotIn("lat", rows[0])
+                    self.assertNotIn("lon", rows[0])
+
+            # 4. Chronology Almanac Markdown
+            almanac_path = out_dir / "GENGTA-Chronology-Almanac.md"
+            self.assertTrue(almanac_path.is_file())
+            almanac_text = almanac_path.read_text(encoding="utf-8")
+            self.assertEqual(manifest["almanac"]["events"], 2)
+            for marker in (
+                "# GENGTA Chronological Almanac",
+                "## Era 1: Deep Time & Glaciation",
+                "## Era 4: Treaties, Upper Canada & Settlement",
+                "EVT-GEO-001",
+                "EVT-UPC-001",
+                "Holland Landing (`PLC-UPC-001`)",
+                "Étienne Brûlé (`ENT-CON-001`)",
+                "[SRC-TRT-001]",
+            ):
+                self.assertIn(marker, almanac_text)
+            # Ensure no unescaped $ currency traps in generated Almanac
+            _, _, traps = validate_kb._scan_markdown_file(almanac_path, check_citations=False)
+            self.assertEqual(traps, [], f"Unescaped $ trap in Almanac: {traps}")
 
     def test_regression_nan_url_scheme_arch_coords_and_md_bom(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

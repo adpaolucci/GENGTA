@@ -41,7 +41,12 @@ COMPILED_NAMES = {
 HEADING_RE = re.compile(r"^(#{1,6})\s+(.*)$")
 BRACKET_SRC_RE = re.compile(r"\[[^\]]*SRC-[^\]]*\]")
 SRC_TOKEN_RE = re.compile(r"SRC-[A-Z]{2,4}-\d{3}")
-FENCE_RE = re.compile(r"^\s*(```|~~~)")
+FENCE_OPEN_RE = re.compile(r"^\s{0,3}(`{3,}|~{3,})")
+INLINE_CODE_RE = re.compile(r"(`+)(?!`)(.*?)(?<!`)\1(?!`)")
+
+
+def _reject_json_constant(token: str) -> Any:
+    raise ValueError(f"Non-standard JSON numeric constant not allowed: {token}")
 
 
 def _git_info(root: Path) -> tuple[str | None, str | None]:
@@ -88,7 +93,9 @@ def parse_markdown_doc(root: Path, md_path: Path) -> dict[str, Any]:
     cur_lines: list[str] = []
     found_first_h1 = False
     in_fence = False
-    fence_marker = ""
+    fence_char = ""
+    fence_len = 0
+    cited_sources: set[str] = set()
 
     def flush_section() -> None:
         body = "\n".join(cur_lines).strip()
@@ -103,19 +110,30 @@ def parse_markdown_doc(root: Path, md_path: Path) -> dict[str, Any]:
             )
 
     for line in lines:
-        fm = FENCE_RE.match(line)
+        fm = FENCE_OPEN_RE.match(line)
         if fm:
-            marker = fm.group(1)
+            run = fm.group(1)
+            ch = run[0]
+            ln = len(run)
             if not in_fence:
                 in_fence = True
-                fence_marker = marker
-            elif marker == fence_marker:
+                fence_char = ch
+                fence_len = ln
+                cur_lines.append(line)
+                continue
+            elif ch == fence_char and ln >= fence_len and line[fm.end() :].strip() == "":
                 in_fence = False
-                fence_marker = ""
-            cur_lines.append(line)
-            continue
+                fence_char = ""
+                fence_len = 0
+                cur_lines.append(line)
+                continue
 
         if not in_fence:
+            stripped_code = INLINE_CODE_RE.sub("", line)
+            for bmatch in BRACKET_SRC_RE.finditer(stripped_code):
+                for tok in SRC_TOKEN_RE.findall(bmatch.group(0)):
+                    cited_sources.add(tok)
+
             hm = HEADING_RE.match(line)
             if hm:
                 level = len(hm.group(1))
@@ -147,11 +165,6 @@ def parse_markdown_doc(root: Path, md_path: Path) -> dict[str, Any]:
             }
         )
 
-    cited_sources: set[str] = set()
-    for bmatch in BRACKET_SRC_RE.finditer(text):
-        for tok in SRC_TOKEN_RE.findall(bmatch.group(0)):
-            cited_sources.add(tok)
-
     word_count = len(re.findall(r"\b\w+\b", text))
     return {
         "slug": slug,
@@ -175,7 +188,10 @@ def load_corpus(root: Path) -> dict[str, Any]:
         if not domain_dir.is_dir():
             continue
         for shard_path in sorted(domain_dir.glob("*.json")):
-            payload = json.loads(shard_path.read_bytes().decode("utf-8-sig"))
+            payload = json.loads(
+                shard_path.read_bytes().decode("utf-8-sig"),
+                parse_constant=_reject_json_constant,
+            )
             shard_name = str(payload.get("shard", shard_path.stem))
             shards_loaded[domain].append(shard_path.relative_to(root).as_posix())
             for rec in payload.get("records", []):
@@ -904,8 +920,6 @@ def build_database(
     finally:
         conn.close()
 
-    if out_db.exists():
-        out_db.unlink()
     tmp_db.replace(out_db)
     return corpus["manifest"]
 

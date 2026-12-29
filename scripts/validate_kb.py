@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import re
 import subprocess
 import sys
@@ -29,6 +30,7 @@ DOMAIN_SPECS: dict[str, tuple[str, str, re.Pattern[str]]] = {
 SRC_ID_RE = re.compile(r"^SRC-[A-Z]{2,4}-\d{3}$")
 PLC_ID_RE = re.compile(r"^PLC-[A-Z]{2,4}-\d{3}$")
 ENT_ID_RE = re.compile(r"^ENT-[A-Z]{2,4}-\d{3}$")
+HTTP_URL_RE = re.compile(r"^https?://\S+$", re.IGNORECASE)
 
 SOURCE_TYPES = {
     "primary_archive",
@@ -159,8 +161,17 @@ LON_MIN, LON_MAX = -80.20, -78.50
 BRACKET_SRC_RE = re.compile(r"\[[^\]]*SRC-[^\]]*\]")
 SRC_TOKEN_RE = re.compile(r"SRC-[A-Za-z0-9-]+")
 UNESCAPED_CURRENCY_RE = re.compile(r"(?<!\\)\$\s?\d")
-INLINE_CODE_RE = re.compile(r"`[^`]*`")
-FENCE_RE = re.compile(r"^\s*(```|~~~)")
+# CommonMark-style inline code spans: `...`, ``...``, ```...```
+INLINE_CODE_RE = re.compile(r"(`+)(?!`)(.*?)(?<!`)\1(?!`)")
+FENCE_OPEN_RE = re.compile(r"^\s{0,3}(`{3,}|~{3,})")
+
+
+def _reject_json_constant(token: str) -> Any:
+    raise ValueError(f"Non-standard JSON numeric constant not allowed: {token}")
+
+
+def _loads_strict_json(text: str) -> Any:
+    return json.loads(text, parse_constant=_reject_json_constant)
 
 
 def _is_int(value: Any) -> bool:
@@ -168,7 +179,11 @@ def _is_int(value: Any) -> bool:
 
 
 def _is_number(value: Any) -> bool:
-    return isinstance(value, (int, float)) and not isinstance(value, bool)
+    return (
+        isinstance(value, (int, float))
+        and not isinstance(value, bool)
+        and math.isfinite(float(value))
+    )
 
 
 def _is_nonempty_str(value: Any) -> bool:
@@ -240,14 +255,24 @@ def _check_keys(
     optional: set[str],
     ctx: str,
     errors: list[str],
-    warnings: list[str],
+    *,
+    forbid_coords: bool = False,
 ) -> None:
     missing = sorted(required - rec.keys())
     if missing:
         errors.append(f"{ctx}: missing required field(s): {', '.join(missing)}")
     extra = sorted(rec.keys() - (required | optional))
     if extra:
-        warnings.append(f"{ctx}: unexpected extra field(s): {', '.join(extra)}")
+        if forbid_coords and ({"lat", "lon", "latitude", "longitude"} & set(extra)):
+            errors.append(
+                f"{ctx}: coordinates are strictly forbidden on archaeological records "
+                f"(METHODOLOGY.md §4 site protection); found extra field(s): {', '.join(extra)}"
+            )
+        else:
+            errors.append(
+                f"{ctx}: unexpected extra field(s) forbidden by schema additionalProperties=false: "
+                f"{', '.join(extra)}"
+            )
 
 
 def _validate_record(
@@ -255,7 +280,6 @@ def _validate_record(
     rec: Any,
     ctx: str,
     errors: list[str],
-    warnings: list[str],
 ) -> tuple[str | None, list[str], list[str], list[str]]:
     """Validate one record.
 
@@ -291,7 +315,7 @@ def _validate_record(
             "identifier",
             "notes",
         }
-        _check_keys(rec, req, set(), ctx, errors, warnings)
+        _check_keys(rec, req, set(), ctx, errors)
         if "title" in rec and not _is_nonempty_str(rec["title"]):
             errors.append(f"{ctx}: 'title' must be a non-empty string")
         if "authors" in rec and not _is_str_list(rec["authors"], non_empty_items=True):
@@ -306,8 +330,11 @@ def _validate_record(
             errors.append(f"{ctx}: invalid source_type {rec['source_type']!r}")
         if "tier" in rec and rec["tier"] not in SOURCE_TIERS:
             errors.append(f"{ctx}: invalid tier {rec['tier']!r}")
-        if "url" in rec and rec["url"] is not None and not isinstance(rec["url"], str):
-            errors.append(f"{ctx}: 'url' must be a string or null")
+        if "url" in rec and rec["url"] is not None:
+            if not isinstance(rec["url"], str) or not HTTP_URL_RE.match(rec["url"]):
+                errors.append(
+                    f"{ctx}: 'url' must be null or a valid http:// / https:// URL (found {rec['url']!r})"
+                )
         if (
             "identifier" in rec
             and rec["identifier"] is not None
@@ -335,7 +362,7 @@ def _validate_record(
             "source_ids",
         }
         opt = {"place_ids", "entity_ids"}
-        _check_keys(rec, req, opt, ctx, errors, warnings)
+        _check_keys(rec, req, opt, ctx, errors)
         for field in ("title", "date_start", "date_display", "summary", "significance"):
             if field in rec and not _is_nonempty_str(rec[field]):
                 errors.append(f"{ctx}: '{field}' must be a non-empty string")
@@ -346,7 +373,7 @@ def _validate_record(
         if "date_precision" in rec and rec["date_precision"] not in DATE_PRECISIONS:
             errors.append(f"{ctx}: invalid date_precision {rec['date_precision']!r}")
         if "sort_year" in rec and not _is_number(rec["sort_year"]):
-            errors.append(f"{ctx}: 'sort_year' must be a number")
+            errors.append(f"{ctx}: 'sort_year' must be a finite number")
         if "themes" in rec:
             themes = rec["themes"]
             if not isinstance(themes, list) or len(themes) == 0:
@@ -357,7 +384,7 @@ def _validate_record(
                     if not isinstance(t, str) or t not in EVENT_THEMES:
                         errors.append(f"{ctx}: invalid theme {t!r}")
                     elif t in seen_themes:
-                        warnings.append(f"{ctx}: duplicate theme {t!r}")
+                        errors.append(f"{ctx}: duplicate theme {t!r} violates uniqueItems")
                     else:
                         seen_themes.add(t)
         if "place_names" in rec and not _is_str_list(rec["place_names"], non_empty_items=True):
@@ -403,18 +430,20 @@ def _validate_record(
             "description",
             "source_ids",
         }
-        _check_keys(rec, req, set(), ctx, errors, warnings)
+        _check_keys(rec, req, set(), ctx, errors)
         for field in ("name", "description"):
             if field in rec and not _is_nonempty_str(rec[field]):
                 errors.append(f"{ctx}: '{field}' must be a non-empty string")
-        if "alternate_names" in rec and not _is_str_list(rec["alternate_names"]):
-            errors.append(f"{ctx}: 'alternate_names' must be a list of strings")
+        if "alternate_names" in rec and not _is_str_list(
+            rec["alternate_names"], non_empty_items=True
+        ):
+            errors.append(f"{ctx}: 'alternate_names' must be a list of non-empty strings")
         if "place_type" in rec and rec["place_type"] not in PLACE_TYPES:
             errors.append(f"{ctx}: invalid place_type {rec['place_type']!r}")
         if "lat" in rec:
             lat = rec["lat"]
             if not _is_number(lat):
-                errors.append(f"{ctx}: 'lat' must be a number")
+                errors.append(f"{ctx}: 'lat' must be a finite number")
             elif not (LAT_MIN <= float(lat) <= LAT_MAX):
                 errors.append(
                     f"{ctx}: lat {lat} out of corridor bounds [{LAT_MIN}, {LAT_MAX}]"
@@ -422,7 +451,7 @@ def _validate_record(
         if "lon" in rec:
             lon = rec["lon"]
             if not _is_number(lon):
-                errors.append(f"{ctx}: 'lon' must be a number")
+                errors.append(f"{ctx}: 'lon' must be a finite number")
             elif not (LON_MIN <= float(lon) <= LON_MAX):
                 errors.append(
                     f"{ctx}: lon {lon} out of corridor bounds [{LON_MIN}, {LON_MAX}]"
@@ -451,7 +480,7 @@ def _validate_record(
             "status",
             "source_ids",
         }
-        _check_keys(rec, req, set(), ctx, errors, warnings)
+        _check_keys(rec, req, set(), ctx, errors)
         for field in ("name", "date_signed", "geographic_scope"):
             if field in rec and not _is_nonempty_str(rec[field]):
                 errors.append(f"{ctx}: '{field}' must be a non-empty string")
@@ -462,7 +491,7 @@ def _validate_record(
         ):
             errors.append(f"{ctx}: 'official_number' must be a string or null")
         if "sort_year" in rec and not _is_number(rec["sort_year"]):
-            errors.append(f"{ctx}: 'sort_year' must be a number")
+            errors.append(f"{ctx}: 'sort_year' must be a finite number")
         for field in ("parties_indigenous", "parties_crown"):
             if field in rec and not _is_str_list(rec[field], non_empty_items=True):
                 errors.append(f"{ctx}: '{field}' must be a list of non-empty strings")
@@ -492,12 +521,14 @@ def _validate_record(
             "heritage_status",
             "source_ids",
         }
-        _check_keys(rec, req, set(), ctx, errors, warnings)
+        _check_keys(rec, req, set(), ctx, errors, forbid_coords=True)
         for field in ("name", "date_range_display", "key_findings"):
             if field in rec and not _is_nonempty_str(rec[field]):
                 errors.append(f"{ctx}: '{field}' must be a non-empty string")
-        if "alternate_names" in rec and not _is_str_list(rec["alternate_names"]):
-            errors.append(f"{ctx}: 'alternate_names' must be a list of strings")
+        if "alternate_names" in rec and not _is_str_list(
+            rec["alternate_names"], non_empty_items=True
+        ):
+            errors.append(f"{ctx}: 'alternate_names' must be a list of non-empty strings")
         if (
             "borden_number" in rec
             and rec["borden_number"] is not None
@@ -507,7 +538,7 @@ def _validate_record(
         if "period" in rec and rec["period"] not in ARCHAEOLOGY_PERIODS:
             errors.append(f"{ctx}: invalid period {rec['period']!r}")
         if "sort_year" in rec and not _is_number(rec["sort_year"]):
-            errors.append(f"{ctx}: 'sort_year' must be a number")
+            errors.append(f"{ctx}: 'sort_year' must be a finite number")
         for field in (
             "cultural_affiliation",
             "watershed",
@@ -532,7 +563,7 @@ def _validate_record(
             "corridor_connection",
             "source_ids",
         }
-        _check_keys(rec, req, set(), ctx, errors, warnings)
+        _check_keys(rec, req, set(), ctx, errors)
         for field in ("name", "biography_or_summary"):
             if field in rec and not _is_nonempty_str(rec[field]):
                 errors.append(f"{ctx}: '{field}' must be a non-empty string")
@@ -554,7 +585,7 @@ def _validate_record(
             "source_type",
             "source_ids",
         }
-        _check_keys(rec, req, set(), ctx, errors, warnings)
+        _check_keys(rec, req, set(), ctx, errors)
         if "jurisdiction" in rec and not _is_nonempty_str(rec["jurisdiction"]):
             errors.append(f"{ctx}: 'jurisdiction' must be a non-empty string")
         if "year" in rec and not _is_int(rec["year"]):
@@ -582,7 +613,7 @@ def _validate_record(
             "open_questions",
             "source_ids",
         }
-        _check_keys(rec, req, set(), ctx, errors, warnings)
+        _check_keys(rec, req, set(), ctx, errors)
         for field in ("title", "claim_or_question", "current_scholarly_consensus"):
             if field in rec and not _is_nonempty_str(rec[field]):
                 errors.append(f"{ctx}: '{field}' must be a non-empty string")
@@ -606,7 +637,6 @@ def _validate_record(
                         set(),
                         f"{ctx}.competing_positions[{cp_idx}]",
                         errors,
-                        warnings,
                     )
                     for sub in ("position", "evidence", "proponents"):
                         if sub in cp and not _is_nonempty_str(cp[sub]):
@@ -620,34 +650,41 @@ def _validate_record(
 
 
 def _scan_markdown_file(
-    root: Path,
     md_path: Path,
     check_citations: bool,
-) -> tuple[list[tuple[int, str]], list[tuple[int, str]]]:
-    """Scan a Markdown file outside code blocks/inline code.
+) -> tuple[bool, list[tuple[int, str]], list[tuple[int, str]]]:
+    """Scan a Markdown file outside fenced code blocks and inline code spans.
 
     Returns:
+      has_bom: whether raw bytes start with UTF-8 BOM
       citations: list of (line_no, source_id) found inside [SRC-...] brackets
       currency_traps: list of (line_no, line_snippet) with unescaped $ + digit
     """
     raw = md_path.read_bytes()
+    has_bom = raw.startswith(b"\xef\xbb\xbf")
     text = raw.decode("utf-8-sig")
     citations: list[tuple[int, str]] = []
     currency_traps: list[tuple[int, str]] = []
 
     in_fence = False
-    fence_marker = ""
+    fence_char = ""
+    fence_len = 0
     for line_no, line in enumerate(text.splitlines(), start=1):
-        fence_match = FENCE_RE.match(line)
+        fence_match = FENCE_OPEN_RE.match(line)
         if fence_match:
-            marker = fence_match.group(1)
+            run = fence_match.group(1)
+            ch = run[0]
+            ln = len(run)
             if not in_fence:
                 in_fence = True
-                fence_marker = marker
-            elif marker == fence_marker:
+                fence_char = ch
+                fence_len = ln
+                continue
+            elif ch == fence_char and ln >= fence_len and line[fence_match.end() :].strip() == "":
                 in_fence = False
-                fence_marker = ""
-            continue
+                fence_char = ""
+                fence_len = 0
+                continue
         if in_fence:
             continue
 
@@ -664,7 +701,7 @@ def _scan_markdown_file(
                 snippet = snippet[:97] + "..."
             currency_traps.append((line_no, snippet))
 
-    return citations, currency_traps
+    return has_bom, citations, currency_traps
 
 
 def validate_repository(
@@ -691,7 +728,7 @@ def validate_repository(
             errors.append(f"Missing required schema file: {_rel(root, sp)}")
             continue
         try:
-            json.loads(sp.read_text(encoding="utf-8"))
+            _loads_strict_json(sp.read_text(encoding="utf-8"))
         except Exception as exc:
             errors.append(f"Invalid JSON in schema {_rel(root, sp)}: {exc}")
 
@@ -721,7 +758,7 @@ def validate_repository(
             if raw_bytes.startswith(b"\xef\xbb\xbf"):
                 warnings.append(f"{rel_path}: file has UTF-8 BOM (prefer BOM-free UTF-8)")
             try:
-                payload = json.loads(raw_bytes.decode("utf-8-sig"))
+                payload = _loads_strict_json(raw_bytes.decode("utf-8-sig"))
             except Exception as exc:
                 errors.append(f"{rel_path}: JSON parse error: {exc}")
                 continue
@@ -738,7 +775,9 @@ def validate_repository(
                 errors.append(f"{rel_path}: 'shard' must be a non-empty string")
             extra_top = sorted(set(payload.keys()) - {"schema_version", "shard", "records"})
             if extra_top:
-                warnings.append(f"{rel_path}: unexpected top-level key(s): {', '.join(extra_top)}")
+                errors.append(
+                    f"{rel_path}: unexpected top-level key(s) forbidden by schema: {', '.join(extra_top)}"
+                )
 
             records = payload.get("records")
             if not isinstance(records, list):
@@ -749,7 +788,7 @@ def validate_repository(
             for idx, rec in enumerate(records):
                 rec_ctx = f"{rel_path}#records[{idx}]"
                 rec_id, ref_srcs, ref_plcs, ref_ents = _validate_record(
-                    domain, rec, rec_ctx, errors, warnings
+                    domain, rec, rec_ctx, errors
                 )
                 if rec_id is not None:
                     if rec_id in global_ids:
@@ -789,7 +828,7 @@ def validate_repository(
         if eid not in entity_ids_defined:
             errors.append(f"{ctx}: unresolved entity_id '{eid}'")
 
-    # Scan docs/**/*.md for [SRC-...] citations and unescaped $ currency traps
+    # Scan docs/**/*.md for BOM, [SRC-...] citations, and unescaped $ currency traps
     docs_dir = root / "docs"
     doc_files_scanned = 0
     doc_citations_checked = 0
@@ -797,7 +836,9 @@ def validate_repository(
         for md_path in sorted(docs_dir.rglob("*.md")):
             doc_files_scanned += 1
             rel_md = _rel(root, md_path)
-            cites, traps = _scan_markdown_file(root, md_path, check_citations=True)
+            has_bom, cites, traps = _scan_markdown_file(md_path, check_citations=True)
+            if has_bom:
+                warnings.append(f"{rel_md}: file has UTF-8 BOM (prefer BOM-free UTF-8)")
             for line_no, sid in cites:
                 doc_citations_checked += 1
                 if not SRC_ID_RE.match(sid) or sid not in source_ids_defined:
@@ -809,11 +850,13 @@ def validate_repository(
                     f"{rel_md}:{line_no}: unescaped '$' currency trap in Markdown -> {snippet}"
                 )
 
-    # Also check root docs for unescaped $ currency traps (not live citations)
+    # Also check root docs for BOM and unescaped $ currency traps (not live citations)
     for root_md_name in ("README.md", "METHODOLOGY.md", "CITATIONS.md"):
         root_md = root / root_md_name
         if root_md.is_file():
-            _, traps = _scan_markdown_file(root, root_md, check_citations=False)
+            has_bom, _, traps = _scan_markdown_file(root_md, check_citations=False)
+            if has_bom:
+                warnings.append(f"{root_md_name}: file has UTF-8 BOM (prefer BOM-free UTF-8)")
             for line_no, snippet in traps:
                 warnings.append(
                     f"{root_md_name}:{line_no}: unescaped '$' currency trap in Markdown -> {snippet}"

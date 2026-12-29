@@ -54,7 +54,10 @@
           }
         },
         "year": {
-          "type": ["integer", "string"]
+          "oneOf": [
+            { "type": "integer" },
+            { "type": "string", "minLength": 1 }
+          ]
         },
         "publisher": {
           "type": "string"

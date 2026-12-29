@@ -23,53 +23,91 @@ from build_db import load_corpus  # noqa: E402
 
 SRC_CITE_INLINE_RE = re.compile(r"\[([^\]]*SRC-[A-Z]{2,4}-\d{3}[^\]]*)\]")
 SRC_ID_FIND_RE = re.compile(r"SRC-[A-Z]{2,4}-\d{3}")
+INLINE_CODE_RE = re.compile(r"(`+)(?!`)(.*?)(?<!`)\1(?!`)")
+FENCE_OPEN_RE = re.compile(r"^\s{0,3}(`{3,}|~{3,})")
+TABLE_SEP_RE = re.compile(r"^\s*\|?[\s:-]+\|[\s|:-]*$")
+
+
+def _format_emphasis(text: str) -> str:
+    """Format **bold** (including nested *italic*) and *italic* on already-escaped text."""
+    text = re.sub(r"\*\*((?:[^*]|\*(?!\*))+?)\*\*", r"<strong>\1</strong>", text)
+    text = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", r"<em>\1</em>", text)
+    return text
 
 
 def _render_inline_md(text: str) -> str:
-    """Render inline Markdown (code, bold, italic, links, escaped $, [SRC-...]) safely."""
-    # Preserve inline code spans first
-    code_tokens: list[str] = []
+    """Render inline Markdown (code, links, [SRC-...] with locators, bold, italic, escaped $) safely."""
+    stashed: list[str] = []
 
+    def _stash(html_fragment: str) -> str:
+        idx = len(stashed)
+        stashed.append(html_fragment)
+        return f"\x00TOK{idx}\x00"
+
+    # 1. Preserve inline code spans (supporting `, ``, ```) before any escaping or replacement
     def _stash_code(match: re.Match[str]) -> str:
-        idx = len(code_tokens)
-        code_tokens.append(f"<code>{html.escape(match.group(1))}</code>")
-        return f"\x00CODE{idx}\x00"
+        code_inner = match.group(2)
+        if len(code_inner) >= 2 and code_inner.startswith(" ") and code_inner.endswith(" ") and code_inner.strip():
+            code_inner = code_inner[1:-1]
+        return _stash(f"<code>{html.escape(code_inner)}</code>")
 
-    work = re.sub(r"`([^`]+)`", _stash_code, text)
-    # Unescape Markdown currency escape \$ -> $ for display
+    work = INLINE_CODE_RE.sub(_stash_code, text)
+
+    # 2. Unescape Markdown currency escape \$ -> $ for display, then HTML-escape
     work = work.replace(r"\$", "$")
     work = html.escape(work)
 
-    # Interactive [SRC-...] badges
-    def _cite_badge(match: re.Match[str]) -> str:
-        inner = match.group(1)
-        ids = SRC_ID_FIND_RE.findall(inner)
-        if not ids:
-            return match.group(0)
-        buttons = "".join(
-            f'<button type="button" class="cite-chip" data-src="{sid}" title="Inspect {sid}">{sid}</button>'
-            for sid in ids
-        )
-        return f'<span class="cite-group">{buttons}</span>'
-
-    work = SRC_CITE_INLINE_RE.sub(_cite_badge, work)
-
-    # Markdown links [label](https://...)
+    # 3. Stash Markdown links [label](href) BEFORE bold/italic, validating scheme strictly
     def _link_repl(match: re.Match[str]) -> str:
-        label = match.group(1)
-        href = match.group(2)
-        if href.startswith(("http://", "https://", "#")):
-            return f'<a href="{href}" target="_blank" rel="noopener noreferrer">{label}</a>'
+        label = _format_emphasis(match.group(1))
+        href = match.group(2).strip()
+        if re.match(r"^(https?://|#)", href, re.IGNORECASE):
+            return _stash(f'<a href="{href}" target="_blank" rel="noopener noreferrer">{label}</a>')
         return label
 
     work = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", _link_repl, work)
-    # Bold & italic
-    work = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", work)
-    work = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", r"<em>\1</em>", work)
 
-    for idx, code_html in enumerate(code_tokens):
-        work = work.replace(f"\x00CODE{idx}\x00", code_html)
+    # 4. Interactive [SRC-...] badges, preserving page/section locators like [SRC-UPC-003, pp. 42-45]
+    def _cite_badge(match: re.Match[str]) -> str:
+        inner = match.group(1)
+        if not SRC_ID_FIND_RE.search(inner):
+            return match.group(0)
+        rendered_inner = SRC_ID_FIND_RE.sub(
+            lambda m: (
+                f'<button type="button" class="cite-chip" data-src="{m.group(0)}" '
+                f'title="Inspect {m.group(0)}">{m.group(0)}</button>'
+            ),
+            inner,
+        )
+        # Check if anything besides IDs, whitespace, semicolons, and commas exists (e.g. ", pp. 42-45")
+        residual = SRC_ID_FIND_RE.sub("", inner).strip(" ,;")
+        if residual:
+            return _stash(f'<span class="cite-group">[{rendered_inner}]</span>')
+        # Pure ID list: render clean chip group
+        ids = SRC_ID_FIND_RE.findall(inner)
+        chips = "".join(
+            f'<button type="button" class="cite-chip" data-src="{sid}" title="Inspect {sid}">{sid}</button>'
+            for sid in ids
+        )
+        return _stash(f'<span class="cite-group">{chips}</span>')
+
+    work = SRC_CITE_INLINE_RE.sub(_cite_badge, work)
+
+    # 5. Bold (including nested italic) and italic
+    work = _format_emphasis(work)
+
+    # 6. Restore stashed tokens (in reverse order in case of nesting)
+    for idx in range(len(stashed) - 1, -1, -1):
+        work = work.replace(f"\x00TOK{idx}\x00", stashed[idx])
     return work
+
+
+def _starts_table(lines: list[str], idx: int) -> bool:
+    return (
+        idx + 1 < len(lines)
+        and "|" in lines[idx]
+        and bool(TABLE_SEP_RE.match(lines[idx + 1]))
+    )
 
 
 def render_markdown_to_html(md_text: str) -> str:
@@ -87,15 +125,25 @@ def render_markdown_to_html(md_text: str) -> str:
             i += 1
             continue
 
-        # Fenced code block
-        if stripped.startswith(("```", "~~~")):
-            fence = stripped[:3]
+        # Fenced code block (CommonMark 3+ backticks or tildes)
+        fm = FENCE_OPEN_RE.match(line)
+        if fm:
+            run = fm.group(1)
+            fchar, flen = run[0], len(run)
             i += 1
             code_lines: list[str] = []
-            while i < n and not lines[i].strip().startswith(fence):
+            while i < n:
+                close_m = FENCE_OPEN_RE.match(lines[i])
+                if (
+                    close_m
+                    and close_m.group(1)[0] == fchar
+                    and len(close_m.group(1)) >= flen
+                    and lines[i][close_m.end() :].strip() == ""
+                ):
+                    i += 1
+                    break
                 code_lines.append(lines[i])
                 i += 1
-            i += 1
             out.append(f"<pre><code>{html.escape(chr(10).join(code_lines))}</code></pre>")
             continue
 
@@ -123,7 +171,7 @@ def render_markdown_to_html(md_text: str) -> str:
             continue
 
         # Markdown Table
-        if "|" in stripped and i + 1 < n and re.match(r"^\s*\|?[\s:-]+\|[\s|:-]*$", lines[i + 1]):
+        if _starts_table(lines, i):
             def _split_row(row_str: str) -> list[str]:
                 s = row_str.strip()
                 if s.startswith("|"):
@@ -169,13 +217,15 @@ def render_markdown_to_html(md_text: str) -> str:
             out.append("<ol>" + "".join(items) + "</ol>")
             continue
 
-        # Paragraph
+        # Paragraph (stops cleanly before headings, fences, lists, blockquotes, HRs, or tables)
         para_lines: list[str] = []
         while (
             i < n
             and lines[i].strip()
-            and not re.match(r"^(#{1,6}\s|```|~~~|\s*[-*+]\s|\s*\d+\.\s|\s*>)", lines[i])
+            and not re.match(r"^(#{1,6}\s|\s*[-*+]\s|\s*\d+\.\s|\s*>)", lines[i])
+            and not FENCE_OPEN_RE.match(lines[i])
             and not re.match(r"^(\*{3,}|-{3,}|_{3,})$", lines[i].strip())
+            and not _starts_table(lines, i)
         ):
             para_lines.append(lines[i].strip())
             i += 1
@@ -185,8 +235,15 @@ def render_markdown_to_html(md_text: str) -> str:
 
 
 def _safe_embed_json(obj: Any) -> str:
-    raw = json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
-    return raw.replace("</", "<\\/").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
+    """Serialize JSON safely for embedding inside an HTML <script> block."""
+    raw = json.dumps(obj, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+    return (
+        raw.replace("&", "\\u0026")
+        .replace("<", "\\u003c")
+        .replace(">", "\\u003e")
+        .replace("\u2028", "\\u2028")
+        .replace("\u2029", "\\u2029")
+    )
 
 
 def _strip_internal(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -842,7 +899,7 @@ footer {
       <div class="map-layout">
         <div>
           <div class="map-stage" id="map-stage">
-            <svg id="corridor-svg" viewBox="0 0 880 760" role="img" aria-label="Interactive Geographic Map of the Lake Ontario to Lake Simcoe Corridor"></svg>
+            <svg id="corridor-svg" viewBox="0 0 720 770" role="img" aria-label="Interactive Geographic Map of the Lake Ontario to Lake Simcoe Corridor"></svg>
             <div class="map-tooltip" id="map-tooltip"></div>
           </div>
           <div class="legend-pills" id="map-legend"></div>
@@ -959,6 +1016,7 @@ footer {
         </label>
       </div>
       <div class="jur-chips" id="dem-chips"></div>
+      <div id="dem-legend" class="legend-pills" style="margin:0 0 10px;"></div>
       <div class="map-stage" style="background:#ffffff;padding:8px;">
         <svg id="dem-svg" viewBox="0 0 880 340" style="width:100%;height:auto;display:block;"></svg>
       </div>
@@ -1127,6 +1185,24 @@ function esc(str) {
     .replace(/'/g, "&#39;");
 }
 
+function norm(str) {
+  return String(str == null ? "" : str)
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+}
+
+function safeHref(url) {
+  if (typeof url !== "string") return null;
+  const trimmed = url.trim();
+  return /^https?:\/\/\S+$/i.test(trimmed) ? trimmed : null;
+}
+
+function fmtCoords(lat, lon) {
+  const la = Number(lat), lo = Number(lon);
+  return `${Math.abs(la).toFixed(4)}° ${la >= 0 ? "N" : "S"}, ${Math.abs(lo).toFixed(4)}° ${lo >= 0 ? "E" : "W"}`;
+}
+
 function citeButtons(ids) {
   if (!ids || !ids.length) return "";
   return ids.map(id => `<button type="button" class="cite-chip" data-src="${esc(id)}">${esc(id)}</button>`).join("");
@@ -1155,9 +1231,10 @@ function openSourceModal(id) {
     bodyEl.innerHTML = "<p>Source metadata not found in compiled index.</p>";
   } else {
     titleEl.textContent = `${s.id}: ${s.title}`;
-    const urlLine = s.url
-      ? `<p><strong>URL:</strong> <a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.url)}</a></p>`
-      : "";
+    const href = safeHref(s.url);
+    const urlLine = href
+      ? `<p><strong>URL:</strong> <a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(href)}</a></p>`
+      : (s.url ? `<p><strong>URL:</strong> <code>${esc(s.url)}</code></p>` : "");
     const idLine = s.identifier
       ? `<p><strong>Identifier:</strong> <code>${esc(s.identifier)}</code></p>`
       : "";
@@ -1175,7 +1252,9 @@ function openSourceModal(id) {
 }
 
 /* Tab switching */
+let lastNonSearchTab = "overview";
 function switchTab(tabName) {
+  if (tabName !== "search") lastNonSearchTab = tabName;
   document.querySelectorAll("nav.tabs button").forEach(b => {
     b.classList.toggle("active", b.dataset.tab === tabName);
   });
@@ -1246,9 +1325,9 @@ function renderOverview() {
   renderBars("placetype-bars", Object.entries(ptMap).sort((a, b) => b[1] - a[1]));
 }
 
-/* 2. INTERACTIVE SVG CORRIDOR MAP */
+/* 2. INTERACTIVE SVG CORRIDOR MAP (cos(44.075°) aspect-true: plotW/plotH = 640/706 = 0.9065) */
 const MAP_BOUNDS = { latMin: 43.40, latMax: 44.75, lonMin: -80.20, lonMax: -78.50 };
-const SVG_W = 880, SVG_H = 760, PAD_L = 58, PAD_R = 24, PAD_T = 26, PAD_B = 42;
+const SVG_W = 720, SVG_H = 770, PAD_L = 56, PAD_R = 24, PAD_T = 24, PAD_B = 40;
 function proj(lat, lon) {
   const x = PAD_L + ((lon - MAP_BOUNDS.lonMin) / (MAP_BOUNDS.lonMax - MAP_BOUNDS.lonMin)) * (SVG_W - PAD_L - PAD_R);
   const y = PAD_T + ((MAP_BOUNDS.latMax - lat) / (MAP_BOUNDS.latMax - MAP_BOUNDS.latMin)) * (SVG_H - PAD_T - PAD_B);
@@ -1355,7 +1434,9 @@ function initMapControls() {
 
 function renderMap() {
   const svg = document.getElementById("corridor-svg");
-  const q = document.getElementById("map-search").value.trim().toLowerCase();
+  const tooltip = document.getElementById("map-tooltip");
+  tooltip.style.display = "none";
+  const q = norm(document.getElementById("map-search").value.trim());
   const ws = document.getElementById("map-watershed").value;
   const showMoraine = document.getElementById("layer-moraine").checked;
   const showRivers = document.getElementById("layer-rivers").checked;
@@ -1366,7 +1447,7 @@ function renderMap() {
     if (!activePlaceTypes.has(p.place_type)) return false;
     if (ws && p.watershed !== ws) return false;
     if (q) {
-      const hay = `${p.name} ${(p.alternate_names || []).join(" ")} ${p.watershed} ${p.municipality_modern} ${p.description}`.toLowerCase();
+      const hay = norm(`${p.name} ${(p.alternate_names || []).join(" ")} ${p.watershed} ${p.municipality_modern} ${p.historic_jurisdiction} ${p.description}`);
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -1402,18 +1483,18 @@ function renderMap() {
   if (showMoraine) {
     parts.push(`<path d="${ptsToPath(OAK_RIDGES_MORAINE, true)}" fill="#d9dfc8" fill-opacity="0.72" stroke="#859668" stroke-width="1.2" />`);
     const [mx, my] = proj(44.01, -79.22);
-    parts.push(`<text x="${mx}" y="${my}" text-anchor="middle" font-size="11" font-weight="600" fill="#4f6036" letter-spacing="1.2">OAK RIDGES MORAINE</text>`);
+    parts.push(`<text x="${mx}" y="${my}" text-anchor="middle" font-size="10.5" font-weight="600" fill="#4f6036" letter-spacing="1">OAK RIDGES MORAINE</text>`);
   }
 
   // Lakes
   parts.push(`<path d="${ptsToPath(LAKE_ONTARIO, true)}" fill="#c8e1f0" stroke="#5a90b5" stroke-width="1.4" />`);
   const [ox, oy] = proj(43.52, -79.10);
-  parts.push(`<text x="${ox}" y="${oy}" text-anchor="middle" font-size="15" font-family="Georgia,serif" font-style="italic" fill="#2a5c7d" letter-spacing="2">LAKE ONTARIO</text>`);
+  parts.push(`<text x="${ox}" y="${oy}" text-anchor="middle" font-size="14" font-family="Georgia,serif" font-style="italic" fill="#2a5c7d" letter-spacing="2">LAKE ONTARIO</text>`);
 
   parts.push(`<path d="${ptsToPath(LAKE_SIMCOE, true)}" fill="#c8e1f0" stroke="#5a90b5" stroke-width="1.4" />`);
   parts.push(`<path d="${ptsToPath(GEORGINA_ISLAND, true)}" fill="#e5e2d5" stroke="#5a90b5" stroke-width="1" />`);
   const [sx, sy] = proj(44.44, -79.35);
-  parts.push(`<text x="${sx}" y="${sy}" text-anchor="middle" font-size="13" font-family="Georgia,serif" font-style="italic" fill="#2a5c7d" letter-spacing="1.5">LAKE SIMCOE</text>`);
+  parts.push(`<text x="${sx}" y="${sy}" text-anchor="middle" font-size="12.5" font-family="Georgia,serif" font-style="italic" fill="#2a5c7d" letter-spacing="1.4">LAKE SIMCOE</text>`);
 
   // Rivers
   if (showRivers) {
@@ -1428,8 +1509,12 @@ function renderMap() {
     parts.push(`<path d="${ptsToPath(YONGE_AXIS)}" fill="none" stroke="#7f1d1d" stroke-width="1.8" stroke-dasharray="2,3" opacity="0.78"><title>Yonge Street Historic Corridor Axis</title></path>`);
   }
 
-  // Plotted Places
-  for (const p of filtered) {
+  // Plotted Places: draw non-selected pins first, then selected pin + label LAST on top
+  const orderedPins = [
+    ...filtered.filter(p => p.id !== selectedPlaceId),
+    ...filtered.filter(p => p.id === selectedPlaceId)
+  ];
+  for (const p of orderedPins) {
     const [x, y] = proj(p.lat, p.lon);
     const color = PLACE_COLORS[p.place_type] || "#13293d";
     const isSel = p.id === selectedPlaceId;
@@ -1438,31 +1523,31 @@ function renderMap() {
       `<circle class="map-pin" data-pid="${esc(p.id)}" cx="${x}" cy="${y}" r="${r}" fill="${color}" stroke="${isSel ? "#f59e0b" : "#ffffff"}" stroke-width="${isSel ? 2.5 : 1.4}" style="cursor:pointer;" />`
     );
     if (showLabels || isSel) {
-      parts.push(`<text x="${x + 8}" y="${y + 3}" font-size="10.5" font-weight="${isSel ? "700" : "500"}" fill="#1a2430" pointer-events="none">${esc(p.name)}</text>`);
+      parts.push(`<text x="${x + 8}" y="${y + 3}" font-size="10.5" font-weight="${isSel ? "700" : "500"}" fill="#1a2430" stroke="#f5f3ec" stroke-width="2.5" paint-order="stroke" pointer-events="none">${esc(p.name)}</text>`);
     }
   }
   parts.push(`</g>`);
 
-  // North arrow & ~20km scale bar
-  const sbX = SVG_W - 148, sbY = SVG_H - 64;
-  const [p0] = proj(44.0, -79.50);
-  const [p1] = proj(44.0, -79.25); // ~20 km at 44 deg N
-  const barW = Math.max(40, Math.round(p1 - p0));
+  // North arrow & 20 km scale bar (true horizontal & vertical scale: 20 km = 94.1 px)
+  const [p0] = proj(44.075, -79.50);
+  const [p1] = proj(44.075, -79.50 + (20 / (111.32 * Math.cos(44.075 * Math.PI / 180))));
+  const barW = Math.round(p1 - p0);
+  const sbX = SVG_W - PAD_R - barW - 22;
+  const sbY = SVG_H - PAD_B - 24;
   parts.push(`<g transform="translate(${sbX}, ${sbY})">`);
-  parts.push(`<rect x="-8" y="-16" width="${barW + 18}" height="32" rx="5" fill="rgba(255,255,255,0.88)" stroke="#d9d3c7" />`);
-  parts.push(`<line x1="0" y1="0" x2="${barW}" y2="0" stroke="#1a2430" stroke-width="2.5" />`);
-  parts.push(`<line x1="0" y1="-4" x2="0" y2="4" stroke="#1a2430" stroke-width="1.5" />`);
-  parts.push(`<line x1="${barW}" y1="-4" x2="${barW}" y2="4" stroke="#1a2430" stroke-width="1.5" />`);
-  parts.push(`<text x="${barW / 2}" y="-5" text-anchor="middle" font-size="9.5" fill="#1a2430">~20 km</text>`);
+  parts.push(`<rect x="-10" y="-17" width="${barW + 20}" height="32" rx="5" fill="rgba(255,255,255,0.9)" stroke="#d9d3c7" />`);
+  parts.push(`<line x1="0" y1="2" x2="${barW}" y2="2" stroke="#1a2430" stroke-width="2.4" />`);
+  parts.push(`<line x1="0" y1="-2" x2="0" y2="6" stroke="#1a2430" stroke-width="1.5" />`);
+  parts.push(`<line x1="${barW}" y1="-2" x2="${barW}" y2="6" stroke="#1a2430" stroke-width="1.5" />`);
+  parts.push(`<text x="${barW / 2}" y="-4" text-anchor="middle" font-size="9.5" fill="#1a2430">20 km</text>`);
   parts.push(`</g>`);
-  parts.push(`<g transform="translate(${SVG_W - 56}, ${PAD_T + 30})">`);
+  parts.push(`<g transform="translate(${SVG_W - PAD_R - 24}, ${PAD_T + 28})">`);
   parts.push(`<polygon points="0,-16 6,4 0,0 -6,4" fill="#13293d" />`);
   parts.push(`<text x="0" y="16" text-anchor="middle" font-size="10" font-weight="700" fill="#13293d">N</text>`);
   parts.push(`</g>`);
 
   svg.innerHTML = parts.join("");
 
-  const tooltip = document.getElementById("map-tooltip");
   const stage = document.getElementById("map-stage");
   svg.querySelectorAll(".map-pin").forEach(pin => {
     const pid = pin.getAttribute("data-pid");
@@ -1476,6 +1561,7 @@ function renderMap() {
     });
     pin.addEventListener("mouseleave", () => { tooltip.style.display = "none"; });
     pin.addEventListener("click", () => {
+      tooltip.style.display = "none";
       selectedPlaceId = pid;
       inspectPlace(place);
       renderMap();
@@ -1499,7 +1585,7 @@ function inspectPlace(p) {
     <span class="pill">${esc(p.coord_precision)}</span>
     <h3 style="margin:8px 0 6px;">${esc(p.name)}</h3>
     ${alts}
-    <p class="muted" style="font-family:var(--font-mono);font-size:0.8rem;">${Number(p.lat).toFixed(4)}° N, ${Number(p.lon).toFixed(4)}° W</p>
+    <p class="muted" style="font-family:var(--font-mono);font-size:0.8rem;">${esc(fmtCoords(p.lat, p.lon))}</p>
     <p><strong>Watershed:</strong> ${esc(p.watershed)}<br/>
        <strong>Modern Municipality:</strong> ${esc(p.municipality_modern)}<br/>
        <strong>Historic Jurisdiction:</strong> ${esc(p.historic_jurisdiction)}<br/>
@@ -1535,7 +1621,7 @@ function renderTimeline() {
   const fromV = document.getElementById("tl-from").value;
   const toV = document.getElementById("tl-to").value;
   const order = document.getElementById("tl-order").value;
-  const q = document.getElementById("tl-text").value.trim().toLowerCase();
+  const q = norm(document.getElementById("tl-text").value.trim());
 
   let list = KB.events.filter(ev => {
     if (era && ev.era !== era) return false;
@@ -1544,7 +1630,7 @@ function renderTimeline() {
     if (fromV !== "" && Number(ev.sort_year) < Number(fromV)) return false;
     if (toV !== "" && Number(ev.sort_year) > Number(toV)) return false;
     if (q) {
-      const hay = `${ev.id} ${ev.title} ${ev.date_display} ${ev.summary} ${ev.significance} ${(ev.place_names || []).join(" ")} ${(ev.themes || []).join(" ")}`.toLowerCase();
+      const hay = norm(`${ev.id} ${ev.title} ${ev.date_display} ${ev.summary} ${ev.significance} ${(ev.place_names || []).join(" ")} ${(ev.themes || []).join(" ")}`);
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -1592,11 +1678,11 @@ function initTreaties() {
 }
 function renderTreaties() {
   const st = document.getElementById("trt-status").value;
-  const q = document.getElementById("trt-text").value.trim().toLowerCase();
+  const q = norm(document.getElementById("trt-text").value.trim());
   const rows = KB.treaties.filter(t => {
     if (st && t.status !== st) return false;
     if (q) {
-      const hay = `${t.id} ${t.name} ${t.official_number || ""} ${(t.parties_indigenous || []).join(" ")} ${(t.parties_crown || []).join(" ")} ${t.geographic_scope} ${t.disputes_and_settlements}`.toLowerCase();
+      const hay = norm(`${t.id} ${t.name} ${t.official_number || ""} ${(t.parties_indigenous || []).join(" ")} ${(t.parties_crown || []).join(" ")} ${t.geographic_scope} ${t.area_reported} ${t.consideration_terms} ${t.disputes_and_settlements}`);
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -1637,12 +1723,12 @@ function initArchaeology() {
 function renderArchaeology() {
   const per = document.getElementById("arc-period").value;
   const ws = document.getElementById("arc-watershed").value;
-  const q = document.getElementById("arc-text").value.trim().toLowerCase();
+  const q = norm(document.getElementById("arc-text").value.trim());
   const list = KB.archaeology.filter(a => {
     if (per && a.period !== per) return false;
     if (ws && a.watershed !== ws) return false;
     if (q) {
-      const hay = `${a.id} ${a.name} ${(a.alternate_names || []).join(" ")} ${a.borden_number || ""} ${a.cultural_affiliation} ${a.watershed} ${a.general_location} ${a.key_findings} ${a.chronology_notes}`.toLowerCase();
+      const hay = norm(`${a.id} ${a.name} ${(a.alternate_names || []).join(" ")} ${a.borden_number || ""} ${a.cultural_affiliation} ${a.watershed} ${a.general_location} ${a.key_findings} ${a.excavation_history} ${a.chronology_notes} ${a.heritage_status}`);
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -1716,10 +1802,10 @@ function initDemographics() {
 function renderDemographics() {
   const st = document.getElementById("dem-type").value;
   const scale = document.getElementById("dem-scale").value;
-  const q = document.getElementById("dem-text").value.trim().toLowerCase();
+  const q = norm(document.getElementById("dem-text").value.trim());
   const rows = KB.demographics.filter(d => {
     if (st && d.source_type !== st) return false;
-    if (q && !`${d.jurisdiction} ${d.year} ${d.boundary_note}`.toLowerCase().includes(q)) return false;
+    if (q && !norm(`${d.jurisdiction} ${d.year} ${d.boundary_note}`).includes(q)) return false;
     return true;
   });
 
@@ -1739,16 +1825,24 @@ function renderDemographics() {
     `).join("")
     : '<tr><td colspan="7"><div class="empty-state">No demographic records match.</div></td></tr>';
 
-  // SVG Chart
+  // SVG Chart + Legend
   const svg = document.getElementById("dem-svg");
+  const legendEl = document.getElementById("dem-legend");
   const jursAll = [...new Set(KB.demographics.map(d => d.jurisdiction))].sort();
-  const chartRows = rows.filter(d => selectedJurisdictions.size === 0 || selectedJurisdictions.has(d.jurisdiction));
+  if (selectedJurisdictions.size === 0) {
+    legendEl.innerHTML = "";
+    svg.innerHTML = `<text x="440" y="170" text-anchor="middle" fill="#64748b" font-size="14">Select one or more jurisdictions above to compare population trajectories.</text>`;
+    return;
+  }
+  const chartRows = rows.filter(d => selectedJurisdictions.has(d.jurisdiction));
   if (!chartRows.length) {
-    svg.innerHTML = `<text x="440" y="170" text-anchor="middle" fill="#64748b" font-size="14">Select one or more jurisdictions with data to render the comparison chart.</text>`;
+    legendEl.innerHTML = "";
+    svg.innerHTML = `<text x="440" y="170" text-anchor="middle" fill="#64748b" font-size="14">No matching census records for the selected jurisdiction(s).</text>`;
     return;
   }
   const minY = Math.min(...chartRows.map(r => r.year));
   const maxY = Math.max(...chartRows.map(r => r.year));
+  const singleYear = minY === maxY;
   const spanY = Math.max(1, maxY - minY);
   const maxPop = Math.max(10, ...chartRows.map(r => r.population));
   const W = 880, H = 340, PL = 78, PR = 24, PT = 22, PB = 44;
@@ -1759,7 +1853,7 @@ function renderDemographics() {
       : pop / maxPop;
     return PT + (1 - ratio) * (H - PT - PB);
   };
-  const xVal = yr => PL + ((yr - minY) / spanY) * (W - PL - PR);
+  const xVal = yr => singleYear ? (PL + (W - PL - PR) / 2) : (PL + ((yr - minY) / spanY) * (W - PL - PR));
 
   const parts = [];
   for (let i = 0; i <= 4; i++) {
@@ -1770,27 +1864,41 @@ function renderDemographics() {
     parts.push(`<line x1="${PL}" y1="${y}" x2="${W - PR}" y2="${y}" stroke="#e6e1d6" />`);
     parts.push(`<text x="${PL - 8}" y="${y + 4}" text-anchor="end" font-size="10.5" fill="#52606d">${fmtNum(val)}</text>`);
   }
-  const ticks = 6;
-  for (let i = 0; i <= ticks; i++) {
-    const yr = Math.round(minY + (i / ticks) * spanY);
-    const x = xVal(yr);
+  if (singleYear) {
+    const x = xVal(minY);
     parts.push(`<line x1="${x}" y1="${PT}" x2="${x}" y2="${H - PB}" stroke="#f0ece3" />`);
-    parts.push(`<text x="${x}" y="${H - PB + 18}" text-anchor="middle" font-size="10.5" fill="#52606d">${yr}</text>`);
+    parts.push(`<text x="${x}" y="${H - PB + 18}" text-anchor="middle" font-size="10.5" fill="#52606d">${minY}</text>`);
+  } else {
+    const tickYears = new Set();
+    const ticks = Math.min(6, maxY - minY);
+    for (let i = 0; i <= ticks; i++) {
+      tickYears.add(Math.round(minY + (i / ticks) * spanY));
+    }
+    for (const yr of [...tickYears].sort((a, b) => a - b)) {
+      const x = xVal(yr);
+      parts.push(`<line x1="${x}" y1="${PT}" x2="${x}" y2="${H - PB}" stroke="#f0ece3" />`);
+      parts.push(`<text x="${x}" y="${H - PB + 18}" text-anchor="middle" font-size="10.5" fill="#52606d">${yr}</text>`);
+    }
   }
 
   const byJur = {};
   for (const r of chartRows) {
     (byJur[r.jurisdiction] = byJur[r.jurisdiction] || []).push(r);
   }
+  const legendItems = [];
   for (const [jur, pts] of Object.entries(byJur)) {
     pts.sort((a, b) => a.year - b.year);
     const col = CHART_COLORS[Math.max(0, jursAll.indexOf(jur)) % CHART_COLORS.length];
-    const pathD = pts.map((p, i) => `${i === 0 ? "M" : "L"}${xVal(p.year).toFixed(1)},${yVal(p.population).toFixed(1)}`).join(" ");
-    parts.push(`<path d="${pathD}" fill="none" stroke="${col}" stroke-width="2.4" />`);
+    legendItems.push(`<span class="legend-pill" style="cursor:default;"><span class="legend-dot" style="background:${col}"></span>${esc(jur)}</span>`);
+    if (pts.length > 1) {
+      const pathD = pts.map((p, i) => `${i === 0 ? "M" : "L"}${xVal(p.year).toFixed(1)},${yVal(p.population).toFixed(1)}`).join(" ");
+      parts.push(`<path d="${pathD}" fill="none" stroke="${col}" stroke-width="2.4" />`);
+    }
     for (const p of pts) {
-      parts.push(`<circle cx="${xVal(p.year).toFixed(1)}" cy="${yVal(p.population).toFixed(1)}" r="4" fill="${col}" stroke="#fff" stroke-width="1.2"><title>${esc(jur)} (${p.year}): ${fmtNum(p.population)}</title></circle>`);
+      parts.push(`<circle cx="${xVal(p.year).toFixed(1)}" cy="${yVal(p.population).toFixed(1)}" r="4.5" fill="${col}" stroke="#fff" stroke-width="1.2"><title>${esc(jur)} (${p.year}): ${fmtNum(p.population)}</title></circle>`);
     }
   }
+  legendEl.innerHTML = legendItems.join("");
   svg.innerHTML = parts.join("");
 }
 
@@ -1808,11 +1916,12 @@ function initDisputes() {
 }
 function renderDisputes() {
   const cat = document.getElementById("dsp-cat").value;
-  const q = document.getElementById("dsp-text").value.trim().toLowerCase();
+  const q = norm(document.getElementById("dsp-text").value.trim());
   const list = KB.disputes.filter(d => {
     if (cat && d.category !== cat) return false;
     if (q) {
-      const hay = `${d.id} ${d.title} ${d.era} ${d.claim_or_question} ${d.current_scholarly_consensus} ${d.open_questions}`.toLowerCase();
+      const cpText = (d.competing_positions || []).map(p => `${p.position} ${p.evidence} ${p.proponents}`).join(" ");
+      const hay = norm(`${d.id} ${d.title} ${d.era} ${d.claim_or_question} ${cpText} ${d.current_scholarly_consensus} ${d.open_questions}`);
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -1859,11 +1968,11 @@ function initEntities() {
 }
 function renderEntities() {
   const et = document.getElementById("ent-type").value;
-  const q = document.getElementById("ent-text").value.trim().toLowerCase();
+  const q = norm(document.getElementById("ent-text").value.trim());
   const list = KB.entities.filter(e => {
     if (et && e.entity_type !== et) return false;
     if (q) {
-      const hay = `${e.id} ${e.name} ${e.role} ${e.lifespan_or_active} ${e.biography_or_summary} ${e.corridor_connection}`.toLowerCase();
+      const hay = norm(`${e.id} ${e.name} ${e.role} ${e.lifespan_or_active} ${e.biography_or_summary} ${e.corridor_connection}`);
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -1943,12 +2052,12 @@ function initBibliography() {
 function renderBibliography() {
   const tier = document.getElementById("bib-tier").value;
   const st = document.getElementById("bib-type").value;
-  const q = document.getElementById("bib-text").value.trim().toLowerCase();
+  const q = norm(document.getElementById("bib-text").value.trim());
   const list = KB.sources.filter(s => {
     if (tier && s.tier !== tier) return false;
     if (st && s.source_type !== st) return false;
     if (q) {
-      const hay = `${s.id} ${s.title} ${(s.authors || []).join(" ")} ${s.year} ${s.publisher} ${s.identifier || ""} ${s.notes}`.toLowerCase();
+      const hay = norm(`${s.id} ${s.title} ${(s.authors || []).join(" ")} ${s.year} ${s.publisher} ${s.identifier || ""} ${s.notes}`);
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -1959,7 +2068,12 @@ function renderBibliography() {
     el.innerHTML = '<div class="empty-state">No sources match.</div>';
     return;
   }
-  el.innerHTML = list.map(s => `
+  el.innerHTML = list.map(s => {
+    const href = safeHref(s.url);
+    const linkHtml = href
+      ? ` <a href="${esc(href)}" target="_blank" rel="noopener noreferrer">Link</a>`
+      : (s.url ? ` <code>${esc(s.url)}</code>` : "");
+    return `
     <article class="card" style="padding:14px 16px;" id="rec-${esc(s.id)}">
       <div class="event-head">
         <strong>${esc(s.id)} &mdash; ${esc(s.title)}</strong>
@@ -1972,28 +2086,61 @@ function renderBibliography() {
       <p class="muted" style="margin:4px 0;">
         ${esc((s.authors || []).join("; "))} (${esc(s.year)}). <em>${esc(s.publisher)}</em>.
         ${s.identifier ? ` Identifier: <code>${esc(s.identifier)}</code>.` : ""}
-        ${s.url ? ` <a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">Link</a>` : ""}
+        ${linkHtml}
       </p>
       <p style="margin:4px 0 0;font-size:0.88rem;">${esc(s.notes)}</p>
     </article>
-  `).join("");
+  `;
+  }).join("");
 }
 
 /* 11. INSTANT GLOBAL SEARCH */
 const SEARCH_INDEX = [];
 function buildSearchIndex() {
-  for (const e of KB.events) SEARCH_INDEX.push({ type: "Event", tab: "timeline", id: e.id, title: `${e.date_display} — ${e.title}`, body: `${e.summary} ${e.significance} ${(e.place_names || []).join(" ")} ${(e.themes || []).join(" ")}` });
-  for (const p of KB.places) SEARCH_INDEX.push({ type: "Place", tab: "map", id: p.id, title: `${p.name} (${p.place_type})`, body: `${(p.alternate_names || []).join(" ")} ${p.watershed} ${p.municipality_modern} ${p.description}` });
-  for (const t of KB.treaties) SEARCH_INDEX.push({ type: "Treaty", tab: "treaties", id: t.id, title: `${t.name} (${t.date_signed})`, body: `${t.geographic_scope} ${t.consideration_terms} ${t.disputes_and_settlements}` });
-  for (const a of KB.archaeology) SEARCH_INDEX.push({ type: "Archaeology", tab: "archaeology", id: a.id, title: `${a.name} (${a.period})`, body: `${a.borden_number || ""} ${a.cultural_affiliation} ${a.watershed} ${a.key_findings} ${a.chronology_notes}` });
-  for (const e of KB.entities) SEARCH_INDEX.push({ type: "Entity", tab: "entities", id: e.id, title: `${e.name} (${e.entity_type})`, body: `${e.role} ${e.biography_or_summary} ${e.corridor_connection}` });
-  for (const d of KB.demographics) SEARCH_INDEX.push({ type: "Demographics", tab: "demographics", id: d.id, title: `${d.jurisdiction} (${d.year}): ${fmtNum(d.population)}`, body: d.boundary_note });
-  for (const d of KB.disputes) SEARCH_INDEX.push({ type: "Dispute", tab: "disputes", id: d.id, title: d.title, body: `${d.claim_or_question} ${d.current_scholarly_consensus} ${d.open_questions}` });
-  for (const s of KB.sources) SEARCH_INDEX.push({ type: "Source", tab: "bibliography", id: s.id, title: `${s.id} — ${s.title}`, body: `${(s.authors || []).join(" ")} ${s.publisher} ${s.notes}` });
+  const push = item => {
+    item.normHay = norm(`${item.id} ${item.title} ${item.body}`);
+    SEARCH_INDEX.push(item);
+  };
+  for (const e of KB.events) push({ type: "Event", tab: "timeline", id: e.id, title: `${e.date_display} — ${e.title}`, body: `${e.summary} ${e.significance} ${(e.place_names || []).join(" ")} ${(e.themes || []).join(" ")}` });
+  for (const p of KB.places) push({ type: "Place", tab: "map", id: p.id, title: `${p.name} (${p.place_type})`, body: `${(p.alternate_names || []).join(" ")} ${p.watershed} ${p.municipality_modern} ${p.historic_jurisdiction} ${p.era_active} ${p.description}` });
+  for (const t of KB.treaties) push({ type: "Treaty", tab: "treaties", id: t.id, title: `${t.name} (${t.date_signed})`, body: `${t.official_number || ""} ${(t.parties_indigenous || []).join(" ")} ${(t.parties_crown || []).join(" ")} ${t.geographic_scope} ${t.area_reported} ${t.consideration_terms} ${t.disputes_and_settlements}` });
+  for (const a of KB.archaeology) push({ type: "Archaeology", tab: "archaeology", id: a.id, title: `${a.name} (${a.period})`, body: `${(a.alternate_names || []).join(" ")} ${a.borden_number || ""} ${a.cultural_affiliation} ${a.watershed} ${a.general_location} ${a.key_findings} ${a.excavation_history} ${a.chronology_notes} ${a.heritage_status}` });
+  for (const e of KB.entities) push({ type: "Entity", tab: "entities", id: e.id, title: `${e.name} (${e.entity_type})`, body: `${e.lifespan_or_active} ${e.role} ${e.biography_or_summary} ${e.corridor_connection}` });
+  for (const d of KB.demographics) push({ type: "Demographics", tab: "demographics", id: d.id, title: `${d.jurisdiction} (${d.year}): ${fmtNum(d.population)}`, body: `${d.source_type} ${d.boundary_note}` });
+  for (const d of KB.disputes) {
+    const posText = (d.competing_positions || []).map(p => `${p.position} ${p.evidence} ${p.proponents}`).join(" ");
+    push({ type: "Dispute", tab: "disputes", id: d.id, title: d.title, body: `${d.era} ${d.claim_or_question} ${posText} ${d.current_scholarly_consensus} ${d.open_questions}` });
+  }
+  for (const s of KB.sources) push({ type: "Source", tab: "bibliography", id: s.id, title: `${s.id} — ${s.title}`, body: `${(s.authors || []).join(" ")} ${s.year} ${s.publisher} ${s.identifier || ""} ${s.source_type} ${s.tier} ${s.notes}` });
   for (const doc of KB.docs) {
     for (const sec of (doc.sections || [])) {
-      SEARCH_INDEX.push({ type: "Chapter", tab: "chapters", id: doc.slug, title: `${doc.title} — ${sec.heading}`, body: sec.search_text, excerpt: sec.excerpt });
+      push({ type: "Chapter", tab: "chapters", id: doc.slug, title: `${doc.title} — ${sec.heading}`, body: sec.search_text, excerpt: sec.excerpt });
     }
+  }
+}
+
+function resetTabFilters(tab) {
+  if (tab === "timeline") {
+    ["tl-era", "tl-theme", "tl-conf", "tl-from", "tl-to", "tl-text"].forEach(id => { document.getElementById(id).value = ""; });
+    renderTimeline();
+  } else if (tab === "treaties") {
+    ["trt-status", "trt-text"].forEach(id => { document.getElementById(id).value = ""; });
+    renderTreaties();
+  } else if (tab === "archaeology") {
+    ["arc-period", "arc-watershed", "arc-text"].forEach(id => { document.getElementById(id).value = ""; });
+    renderArchaeology();
+  } else if (tab === "demographics") {
+    ["dem-type", "dem-text"].forEach(id => { document.getElementById(id).value = ""; });
+    renderDemographics();
+  } else if (tab === "disputes") {
+    ["dsp-cat", "dsp-text"].forEach(id => { document.getElementById(id).value = ""; });
+    renderDisputes();
+  } else if (tab === "entities") {
+    ["ent-type", "ent-text"].forEach(id => { document.getElementById(id).value = ""; });
+    renderEntities();
+  } else if (tab === "bibliography") {
+    ["bib-tier", "bib-type", "bib-text"].forEach(id => { document.getElementById(id).value = ""; });
+    renderBibliography();
   }
 }
 
@@ -2010,13 +2157,14 @@ searchInput.addEventListener("input", () => {
   const raw = searchInput.value.trim();
   if (!raw) {
     searchTabBtn.style.display = "none";
+    const searchPanel = document.getElementById("panel-search");
+    if (searchPanel.classList.contains("active")) {
+      switchTab(lastNonSearchTab || "overview");
+    }
     return;
   }
-  const terms = raw.toLowerCase().split(/\s+/).filter(Boolean);
-  const hits = SEARCH_INDEX.filter(item => {
-    const hay = `${item.id} ${item.title} ${item.body}`.toLowerCase();
-    return terms.every(t => hay.includes(t));
-  }).slice(0, 80);
+  const terms = norm(raw).split(/\s+/).filter(Boolean);
+  const hits = SEARCH_INDEX.filter(item => terms.every(t => item.normHay.includes(t))).slice(0, 80);
 
   searchTabBtn.style.display = "";
   searchTabBtn.textContent = `Search (${hits.length})`;
@@ -2042,11 +2190,25 @@ searchInput.addEventListener("input", () => {
       switchTab(hit.tab);
       if (hit.tab === "map") {
         const place = KB.places.find(x => x.id === hit.id);
-        if (place) { selectedPlaceId = place.id; inspectPlace(place); renderMap(); }
+        if (place) {
+          activePlaceTypes.add(place.place_type);
+          document.querySelectorAll(".legend-pill").forEach(pill => {
+            if (pill.dataset.ptype === place.place_type) pill.classList.remove("off");
+          });
+          document.getElementById("map-search").value = "";
+          document.getElementById("map-watershed").value = "";
+          selectedPlaceId = place.id;
+          inspectPlace(place);
+          renderMap();
+        }
       } else if (hit.tab === "chapters" && window._openChapter) {
         window._openChapter(hit.id);
       } else {
-        const target = document.getElementById(`rec-${hit.id}`);
+        let target = document.getElementById(`rec-${hit.id}`);
+        if (!target) {
+          resetTabFilters(hit.tab);
+          target = document.getElementById(`rec-${hit.id}`);
+        }
         if (target) target.scrollIntoView({ behavior: "smooth", block: "center" });
       }
     });

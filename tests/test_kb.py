@@ -75,7 +75,7 @@ def _create_synthetic_repo(base: Path, *, object_format: str = "sha256") -> Path
                     "tier": "tier1_primary",
                     "url": None,
                     "identifier": "RG10, Vol. 1840, Treaty 13",
-                    "notes": "Primary treaty instrument confirming the 1787/1805 surrender; includes </script> safety test.",
+                    "notes": "Primary treaty instrument confirming the 1787/1805 surrender; includes </script> and <!-- safety test.",
                 },
             ],
         },
@@ -115,6 +115,21 @@ def _create_synthetic_repo(base: Path, *, object_format: str = "sha256") -> Path
                     "historic_jurisdiction": "East Gwillimbury Township, York County",
                     "era_active": "Late 18th century to present",
                     "description": "Northern terminus of Yonge Street and historic canoe portage access to Lake Simcoe.",
+                    "source_ids": ["SRC-TRT-001"],
+                },
+                {
+                    "id": "PLC-CON-001",
+                    "name": "Fort Rouillé",
+                    "alternate_names": ["Étienne Brûlé Park", "Fort Toronto"],
+                    "place_type": "fort_post",
+                    "lat": 43.6311,
+                    "lon": -79.4233,
+                    "coord_precision": "exact",
+                    "watershed": "Humber / Lake Ontario Waterfront",
+                    "municipality_modern": "Toronto",
+                    "historic_jurisdiction": "New France / York Township",
+                    "era_active": "1750–1759",
+                    "description": "French trading fort on the north shore of Lake Ontario near the Toronto Carrying-Place.",
                     "source_ids": ["SRC-TRT-001"],
                 },
             ],
@@ -302,9 +317,18 @@ def _create_synthetic_repo(base: Path, *, object_format: str = "sha256") -> Path
     doc_path.parent.mkdir(parents=True, exist_ok=True)
     doc_path.write_text(
         "# Corridor Overview\n\n"
-        "The Oak Ridges Moraine forms the hydrological spine [SRC-GEO-001].\n\n"
+        "The **Oak Ridges *Moraine* spine** forms the hydrological divide [SRC-GEO-001].\n\n"
         "## Treaty Settlement\n\n"
-        "The 2010 settlement totalled \\$145 million [SRC-TRT-001].\n",
+        "The 2010 settlement totalled \\$145 million [SRC-TRT-001, pp. 42-45]. "
+        "Inline code `` $500 [SRC-FAKE-999] `` must not trigger traps or citations.\n"
+        "| Treaty | Year |\n"
+        "| --- | --- |\n"
+        "| Treaty 13 | 1805 |\n\n"
+        "````markdown\n"
+        "```text\n"
+        "Nested $999 and [SRC-FAKE-888] inside 4-backtick outer fence\n"
+        "```\n"
+        "````\n",
         encoding="utf-8",
     )
     return base
@@ -451,7 +475,7 @@ class TestSyntheticPipeline(unittest.TestCase):
             manifest = build_db.build_database(root, out_db=out_db, out_compiled=out_compiled)
             self.assertTrue(out_db.is_file())
             self.assertEqual(manifest["counts"]["events"], 2)
-            self.assertEqual(manifest["counts"]["places"], 2)
+            self.assertEqual(manifest["counts"]["places"], 3)
             self.assertEqual(manifest["counts"]["doc_chapters"], 1)
             for fname in (
                 "sources.json",
@@ -468,14 +492,30 @@ class TestSyntheticPipeline(unittest.TestCase):
                 self.assertTrue((out_compiled / fname).is_file(), f"Missing compiled {fname}")
 
             # Direct FTS5 diacritic-insensitive search check ("Brule" matches "Étienne Brûlé")
+            # and verify code-span/fenced [SRC-FAKE-999]/[SRC-FAKE-888] did NOT leak into record_sources
             conn = sqlite3.connect(str(out_db))
             try:
                 hits = conn.execute(
                     "SELECT doc_type, doc_id FROM fts_documents WHERE fts_documents MATCH '\"Brule\"'"
                 ).fetchall()
                 self.assertTrue(any(h[1] == "ENT-CON-001" for h in hits))
+                leaked = conn.execute(
+                    "SELECT source_id FROM record_sources WHERE source_id LIKE 'SRC-FAKE-%'"
+                ).fetchall()
+                self.assertEqual(leaked, [], "Citations inside code spans/fences leaked into record_sources")
             finally:
                 conn.close()
+
+            # Verify diacritic & non-ASCII case folding in query_kb place lookup AND no double-negative lon
+            for q_term in ("Rouille", "rouillé", "etienne", "étienne", "Brule"):
+                buf = io.StringIO()
+                with redirect_stdout(buf):
+                    rc = query_kb.main(["--db", str(out_db), "place", q_term])
+                self.assertEqual(rc, 0)
+                out_place = buf.getvalue()
+                self.assertIn("Fort Rouillé", out_place, f"place {q_term!r} missed Fort Rouillé")
+                self.assertIn("43.6311° N, 79.4233° W", out_place)
+                self.assertNotIn("-79.4233", out_place)
 
             # Exercise EVERY query_kb.py subcommand (both text and --json)
             commands = [
@@ -524,13 +564,29 @@ class TestSyntheticPipeline(unittest.TestCase):
             self.assertIsNone(re.search(r'<link[^>]+href\s*=\s*["\']https?://', content, re.I))
             self.assertIsNone(re.search(r'@import\s+url\(["\']?https?://', content, re.I))
 
-            # Verify </script> inside source notes was safely escaped
-            self.assertIn(r"<\/script>", content)
+            # Verify </script> and <!-- inside source notes were safely escaped as \u003c / \u003e
+            self.assertIn(r"\u003c/script\u003e", content)
+            self.assertIn(r"\u003c!--", content)
             self.assertEqual(content.count("</script>"), 1)
 
-            # Verify core interactive sections & SVG map exist
+            # Parse embedded KB JSON back out to verify valid JSON + rendered chapter HTML
+            kb_match = re.search(r"const KB = (\{.*?\});\n", content)
+            self.assertIsNotNone(kb_match, "Embedded KB JSON assignment not found")
+            kb_payload = json.loads(kb_match.group(1))
+            chapter_html = kb_payload["docs"][0]["html"]
+            for ch_marker in (
+                "cite-chip",
+                "$145 million",
+                "pp. 42-45",
+                "<strong>Oak Ridges <em>Moraine</em> spine</strong>",
+                '<table class="md-table">',
+                "<code>$500 [SRC-FAKE-999]</code>",
+            ):
+                self.assertIn(ch_marker, chapter_html, f"Missing rendered chapter HTML: {ch_marker}")
+
+            # Verify core interactive sections, aspect-true SVG map, diacritic/XSS helpers
             for marker in (
-                'id="corridor-svg"',
+                'id="corridor-svg" viewBox="0 0 720 770"',
                 'id="panel-timeline"',
                 'id="panel-treaties"',
                 'id="panel-archaeology"',
@@ -539,12 +595,99 @@ class TestSyntheticPipeline(unittest.TestCase):
                 'id="panel-chapters"',
                 'id="panel-bibliography"',
                 'id="global-search"',
+                "function safeHref(",
+                "function norm(",
+                "function fmtCoords(",
                 "Oak Ridges Moraine",
                 "Mantle Site",
-                "cite-chip",
-                "$145 million",
             ):
                 self.assertIn(marker, content, f"Missing expected site marker: {marker}")
+
+    def test_regression_nan_url_scheme_arch_coords_and_md_bom(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = _create_synthetic_repo(Path(tmp) / "gengta_reg")
+
+            # 1. NaN numeric constant in JSON must fail parsing
+            nan_ev = root / "data" / "timeline" / "nan.json"
+            nan_ev.write_text(
+                '{"schema_version":"1.0","shard":"nan","records":[{"id":"EVT-NN-001",'
+                '"title":"Bad","era":"deep_time","date_start":"0","date_end":null,'
+                '"date_display":"0","date_precision":"year","sort_year":NaN,'
+                '"summary":"x","significance":"y","themes":["geology"],"place_names":[],'
+                '"confidence":"verified","source_ids":["SRC-GEO-001"]}]}',
+                encoding="utf-8",
+            )
+
+            # 2. javascript: URL scheme in source must fail validation
+            _write_json(
+                root / "data" / "sources" / "badurl.json",
+                {
+                    "schema_version": "1.0",
+                    "shard": "badurl",
+                    "records": [
+                        {
+                            "id": "SRC-XSS-001",
+                            "title": "Bad Scheme",
+                            "authors": ["Tester"],
+                            "year": 2026,
+                            "publisher": "Test",
+                            "source_type": "reference_encyclopedia",
+                            "tier": "tier4_reference",
+                            "url": "javascript:alert(1)",
+                            "identifier": None,
+                            "notes": "Should fail URL scheme check.",
+                        }
+                    ],
+                },
+            )
+
+            # 3. lat/lon on archaeology record + empty alternate_name must be hard errors (even non-strict)
+            _write_json(
+                root / "data" / "archaeology" / "bad_coords.json",
+                {
+                    "schema_version": "1.0",
+                    "shard": "bad_coords",
+                    "records": [
+                        {
+                            "id": "ARC-099",
+                            "name": "Leaky Site",
+                            "alternate_names": [""],
+                            "borden_number": None,
+                            "period": "Archaic",
+                            "cultural_affiliation": "Archaic",
+                            "date_range_display": "5000 BCE",
+                            "sort_year": -5000,
+                            "watershed": "Humber",
+                            "general_location": "York",
+                            "key_findings": "Test",
+                            "excavation_history": "Test",
+                            "chronology_notes": "Test",
+                            "heritage_status": "Test",
+                            "lat": 43.9,
+                            "lon": -79.5,
+                            "source_ids": ["SRC-GEO-001"],
+                        }
+                    ],
+                },
+            )
+
+            # 4. UTF-8 BOM in Markdown doc produces warning
+            bom_md = root / "docs" / "eras" / "03_bom.md"
+            bom_md.write_bytes(b"\xef\xbb\xbf# BOM Chapter\n\nCited [SRC-GEO-001].\n")
+
+            report = validate_kb.validate_repository(root, strict=False, check_git=True)
+            self.assertFalse(report["ok"])
+            joined_err = "\n".join(report["errors"])
+            joined_warn = "\n".join(report["warnings"])
+            self.assertIn("Non-standard JSON numeric constant", joined_err)
+            self.assertIn("valid http:// / https:// URL", joined_err)
+            self.assertIn("coordinates are strictly forbidden on archaeological records", joined_err)
+            self.assertIn("'alternate_names' must be a list of non-empty strings", joined_err)
+            self.assertIn("03_bom.md: file has UTF-8 BOM", joined_warn)
+
+            # 5. _safe_embed_json rejects NaN via allow_nan=False
+            with self.assertRaises(ValueError):
+                build_site._safe_embed_json({"x": float("nan")})
 
 
 if __name__ == "__main__":

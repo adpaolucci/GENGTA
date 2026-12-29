@@ -11,12 +11,27 @@ import json
 import re
 import sqlite3
 import sys
+import unicodedata
 from pathlib import Path
 from typing import Any
 
 DEFAULT_DB = Path(__file__).resolve().parent.parent / "dist" / "gengta.sqlite"
 
 FTS_OPERATOR_RE = re.compile(r'\b(AND|OR|NOT|NEAR)\b|["*]')
+
+
+def _norm_text(value: str | None) -> str:
+    if value is None:
+        return ""
+    decomposed = unicodedata.normalize("NFKD", str(value))
+    stripped = "".join(ch for ch in decomposed if not unicodedata.combining(ch))
+    return stripped.casefold()
+
+
+def _fmt_coords(lat: float, lon: float) -> str:
+    ns = "N" if lat >= 0 else "S"
+    ew = "E" if lon >= 0 else "W"
+    return f"{abs(lat):.4f}° {ns}, {abs(lon):.4f}° {ew}"
 
 
 def _connect(db_path: Path) -> sqlite3.Connection:
@@ -26,6 +41,7 @@ def _connect(db_path: Path) -> sqlite3.Connection:
         )
     conn = sqlite3.connect(str(db_path))
     conn.row_factory = sqlite3.Row
+    conn.create_function("norm_text", 1, _norm_text)
     return conn
 
 
@@ -243,18 +259,19 @@ def cmd_timeline(
 
 
 def cmd_place(conn: sqlite3.Connection, name: str, as_json: bool) -> int:
-    like = f"%{name.strip()}%"
+    norm_q = _norm_text(name.strip())
+    like = f"%{norm_q}%"
     rows = conn.execute(
         """
         SELECT * FROM places
-        WHERE name LIKE ?
-           OR alternate_names_text LIKE ?
-           OR watershed LIKE ?
-           OR municipality_modern LIKE ?
-           OR id = ?
-        ORDER BY CASE WHEN lower(name) = lower(?) THEN 0 ELSE 1 END, name ASC
+        WHERE norm_text(name) LIKE ?
+           OR norm_text(alternate_names_text) LIKE ?
+           OR norm_text(watershed) LIKE ?
+           OR norm_text(municipality_modern) LIKE ?
+           OR upper(id) = upper(?)
+        ORDER BY CASE WHEN norm_text(name) = ? THEN 0 ELSE 1 END, name ASC
         """,
-        (like, like, like, like, name.strip(), name.strip()),
+        (like, like, like, like, name.strip(), norm_q),
     ).fetchall()
 
     places: list[dict[str, Any]] = []
@@ -287,7 +304,7 @@ def cmd_place(conn: sqlite3.Connection, name: str, as_json: bool) -> int:
         print(f"\n[{p['id']}] {p['name']} ({p['place_type']})")
         if p["alternate_names"]:
             print(f"  Alternate names: {', '.join(p['alternate_names'])}")
-        print(f"  Coordinates:     {p['lat']:.4f} N, {p['lon']:.4f} W ({p['coord_precision']})")
+        print(f"  Coordinates:     {_fmt_coords(float(p['lat']), float(p['lon']))} ({p['coord_precision']})")
         print(f"  Watershed:       {p['watershed']}")
         print(f"  Modern Muni:     {p['municipality_modern']}")
         print(f"  Historic Juris:  {p['historic_jurisdiction']}")
@@ -349,8 +366,8 @@ def cmd_archaeology(
         clauses.append("period = ?")
         params.append(period)
     if watershed:
-        clauses.append("watershed LIKE ?")
-        params.append(f"%{watershed}%")
+        clauses.append("norm_text(watershed) LIKE ?")
+        params.append(f"%{_norm_text(watershed)}%")
 
     sql = "SELECT * FROM archaeology"
     if clauses:
@@ -432,8 +449,8 @@ def cmd_demographics(
     clauses: list[str] = []
     params: list[Any] = []
     if jurisdiction:
-        clauses.append("jurisdiction LIKE ?")
-        params.append(f"%{jurisdiction}%")
+        clauses.append("norm_text(jurisdiction) LIKE ?")
+        params.append(f"%{_norm_text(jurisdiction)}%")
     if source_type:
         clauses.append("source_type = ?")
         params.append(source_type)

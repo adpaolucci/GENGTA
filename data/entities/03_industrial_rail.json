@@ -38,7 +38,7 @@
       "entity_type": "railway_transit",
       "lifespan_or_active": "1868–1882",
       "role": "North America's first public 3 ft 6 in narrow-gauge common-carrier railway",
-      "biography_or_summary": "Chartered March 4, 1868 under promoter George Laidlaw and inspired by Norwegian engineer Carl Pihl's low-cost narrow-gauge designs, the Toronto and Nipissing opened from Scarborough Junction through Markham and Stouffville to Uxbridge in July 1871 and reached Coboconk by December 1872. Halted by the Panic of 1873, it merged into the Midland Railway in 1882, was converted to standard gauge, and entered the Grand Trunk in 1884.",
+      "biography_or_summary": "Chartered March 4, 1868 under promoter George Laidlaw and inspired by Norwegian engineer Carl Pihl's low-cost narrow-gauge designs, the Toronto and Nipissing opened from Scarborough Junction through Markham and Stouffville to Uxbridge in July 1871 and reached Coboconk by December 1872. Halted by the Panic of 1873, it merged into the Midland Railway on April 1, 1882, operated a third-rail transition in 1881–1882 before completing full standard-gauge conversion in 1883, and entered the Grand Trunk in 1884.",
       "corridor_connection": "Opened eastern York County (Unionville, Markham, Stouffville) and Uxbridge to rail commerce; its southern corridor survives today as the Metrolinx Uxbridge Subdivision (Stouffville GO line).",
       "source_ids": [
         "SRC-IN-003",
@@ -161,12 +161,12 @@
     },
     {
       "id": "ENT-IN-012",
-      "name": "Toronto Transportation Commission / Toronto Transit Commission (TTC)",
+      "name": "Toronto Transportation Commission (1921–1953)",
       "entity_type": "railway_transit",
-      "lifespan_or_active": "1921–present",
-      "role": "Public municipal transit operator unifying Toronto streetcars (1921), managing late radials, and operating Toronto's subway and LRT network",
-      "biography_or_summary": "Established on September 1, 1921 to take over the private Toronto Railway Company and civic lines, the TTC assumed operation of the former T&YRR radials in 1927, abandoned the Lake Simcoe Line in March 1930, operated the North Yonge Railways under municipal contract (1930–1948), and inaugurated Canada's first subway under Yonge Street on March 30, 1954.",
-      "corridor_connection": "Transformed Yonge Street and the urban Toronto core from private streetcars and interurban radials into a high-capacity rapid transit network extending to Vaughan (2017) and prospectively Richmond Hill (YNSE).",
+      "lifespan_or_active": "1921–1953 (pre-Metro era; reorganized as Metro-wide Toronto Transit Commission on January 1, 1954)",
+      "role": "Pre-Metro City of Toronto public transit operator unifying streetcars (1921), managing late radials (1927–1948), and constructing Canada's first subway",
+      "biography_or_summary": "Established on September 1, 1921 to take over the private Toronto Railway Company and civic lines, the pre-Metro Toronto Transportation Commission modernized the streetcar fleet, assumed operation of the former T&YRR radials in 1927, abandoned the Lake Simcoe Line on March 15, 1930, operated the North Yonge Railways under municipal contract (1930–1948), and built the Yonge Subway before reorganizing into the Metro-wide Toronto Transit Commission on January 1, 1954.",
+      "corridor_connection": "Transformed Yonge Street and the pre-1954 City of Toronto core from private streetcars and interurban radials into publicly owned rapid transit (succeeded in the Metro era by ENT-MD-007).",
       "source_ids": [
         "SRC-IN-013",
         "SRC-IN-014",
@@ -189,12 +189,12 @@
     },
     {
       "id": "ENT-IN-014",
-      "name": "GO Transit / Metrolinx",
+      "name": "GO Transit / Metrolinx Historic Rail-Corridor Reuse Lineage",
       "entity_type": "railway_transit",
       "lifespan_or_active": "1967–present",
-      "role": "Provincial regional commuter rail and rapid transit agency serving the Greater Golden Horseshoe",
-      "biography_or_summary": "Launched by the Province of Ontario on May 23, 1967 as a Lakeshore commuter rail pilot, GO Transit expanded onto historic 19th- and early 20th-century steam railway corridors (Kitchener 1974, Richmond Hill 1978, Milton 1981, Barrie and Stouffville 1982). Integrated into Metrolinx (founded 2006), it operates UP Express (2015) and leads GO Expansion, the Ontario Line, and the Yonge North Subway Extension.",
-      "corridor_connection": "Revived passenger rail along all major 1853–1906 steam corridors connecting Lake Ontario and Lake Simcoe into a unified metropolitan commuter network.",
+      "role": "Longitudinal post-1967 provincial commuter rail lineage repurposing the corridor's 1853–1906 steam railway subdivisions",
+      "biography_or_summary": "Launched by the Province of Ontario on May 23, 1967 as a Lakeshore commuter rail pilot, GO Transit (later merged into Metrolinx in 2009) systematically restored passenger rail onto the corridor's 19th- and early 20th-century steam railway alignments: Grand Trunk (Lakeshore 1967, Kitchener 1974), Canadian Northern Bala Subdivision (Richmond Hill 1978), Credit Valley (Milton 1981), Northern Railway Newmarket Subdivision (Barrie 1982), and Toronto & Nipissing Uxbridge Subdivision (Stouffville 1982).",
+      "corridor_connection": "Bridges the 1853–1906 steam railway era to modern regional commuter transit across every Lake Ontario–Lake Simcoe rail spine (distinct from post-1967 institutional profiles ENT-MD-008 GO Transit and ENT-MD-009 Metrolinx).",
       "source_ids": [
         "SRC-IN-013",
         "SRC-IN-040"

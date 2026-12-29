@@ -4,17 +4,17 @@
   "records": [
     {
       "id": "SRC-CM-001",
-      "title": "Unfinished 1616 Engraved Plate ('faict par le Sr de Champlain -1616-') and Carte de la Nouvelle France (1632)",
+      "title": "Carte de la Nouvelle France",
       "authors": [
         "Samuel de Champlain"
       ],
-      "year": "1616; 1632",
-      "publisher": "John Carter Brown Library (unique 1616 copperplate proof; altered and issued 1653 by Pierre Du Val) / Paris (1632 engraved edition; reproduced in H. P. Biggar, The Works of Samuel de Champlain, Champlain Society, 1922-1936)",
+      "year": 1632,
+      "publisher": "Paris (1632 engraved edition; reproduced in H. P. Biggar, The Works of Samuel de Champlain, Champlain Society, 1922-1936)",
       "source_type": "primary_archive",
       "tier": "tier1_primary",
       "url": null,
-      "identifier": "Champlain 1616 JCB Proof; 1632 Carte de la Nouvelle France",
-      "notes": "Earliest European cartographic depictions of the Lake Simcoe (Wendat Ouentaronk) and Lake Ontario region—comprising the unfinished, unpublished 1616 engraved copperplate (unique proof at the John Carter Brown Library, later completed/issued by Pierre Du Val in 1653) and the 1632 Carte de la Nouvelle France."
+      "identifier": "Champlain 1632 Carte de la Nouvelle France",
+      "notes": "Monumental engraved synthesis of Samuel de Champlain's North American explorations—building upon his unfinished, unpublished 1616 engraved copperplate ('faict par le Sr de Champlain -1616-', unique surviving proof at the John Carter Brown Library, later altered and issued in 1653 by Pierre Du Val)—providing the earliest European cartographic depictions of the Lake Simcoe (Wendat Ouentaronk) and Lake Ontario region."
     },
     {
       "id": "SRC-CM-002",
@@ -32,17 +32,17 @@
     },
     {
       "id": "SRC-CM-003",
-      "title": "Amérique Septentrionale (1650) and Le Canada, ou Nouvelle France (1656)",
+      "title": "Le Canada, ou Nouvelle France",
       "authors": [
         "Nicolas Sanson"
       ],
-      "year": "1650; 1656",
+      "year": 1656,
       "publisher": "Pierre Mariette (Paris)",
       "source_type": "primary_archive",
       "tier": "tier1_primary",
       "url": null,
-      "identifier": "Sanson Maps (1650; 1656)",
-      "notes": "Mid-17th-century royal French printed maps integrating Jesuit Relations intelligence to delineate all five Great Lakes, labeling Lake Ontario 'Ontario ou Lac de St. Louis'."
+      "identifier": "Sanson 1656 Map (Le Canada, ou Nouvelle France)",
+      "notes": "Landmark mid-17th-century royal French printed map (expanding upon Sanson's 1650 Amérique Septentrionale) integrating Jesuit Relations intelligence to delineate all five Great Lakes, labeling Lake Ontario 'Ontario ou Lac de St. Louis'."
     },
     {
       "id": "SRC-CM-004",
@@ -74,17 +74,17 @@
     },
     {
       "id": "SRC-CM-006",
-      "title": "Carte pour servir à l'éclaircissement du papier terrier de la Nouvelle-France (1678, Tarontos Lac) and Carte de l'Amérique Septentrionale (1688)",
+      "title": "Carte pour servir à l'éclaircissement du papier terrier de la Nouvelle-France (Tarontos Lac)",
       "authors": [
         "Jean-Baptiste-Louis Franquelin"
       ],
-      "year": "1678; 1688",
+      "year": 1678,
       "publisher": "Bibliothèque nationale de France (Cartes et Plans, Paris)",
       "source_type": "primary_archive",
       "tier": "tier1_primary",
       "url": null,
-      "identifier": "BnF Franquelin Manuscript Maps (1678; 1688)",
-      "notes": "Landmark manuscript maps by New France's first Royal Hydrographer; the 1678 map labels modern Lake Simcoe 'Tarontos Lac', anchoring the southward migration of the toponym Tkaronto down the Humber-Holland Carrying-Place Trail."
+      "identifier": "BnF 1678 Franquelin Manuscript Map (Tarontos Lac)",
+      "notes": "Landmark manuscript map by New France's first Royal Hydrographer labeling modern Lake Simcoe 'Tarontos Lac' and anchoring the southward migration of the toponym Tkaronto down the Humber-Holland Carrying-Place Trail (subsequently synthesized in Franquelin's 1688 Carte de l'Amérique Septentrionale)."
     },
     {
       "id": "SRC-CM-007",
@@ -102,32 +102,31 @@
     },
     {
       "id": "SRC-CM-008",
-      "title": "Carte des Lacs du Canada (1744) and Carte de la Partie Occidentale de la Nouvelle France (1755)",
+      "title": "Carte de la Partie Occidentale de la Nouvelle France ou du Canada",
       "authors": [
         "Jacques-Nicolas Bellin"
       ],
-      "year": "1744; 1755",
+      "year": 1755,
       "publisher": "Dépôt des Cartes et Plans de la Marine (Paris)",
       "source_type": "primary_archive",
       "tier": "tier1_primary",
       "url": null,
-      "identifier": "Bellin Maps (1744 in Charlevoix; 1755)",
-      "notes": "Standardized mid-18th-century French naval cartography by the chief Ingénieur de la Marine refining Lake Ontario's hydrography and highlighting the strategic prominence of Toronto Bay."
+      "identifier": "Bellin 1755 Map (Partie Occidentale de la Nouvelle France)",
+      "notes": "Standardized mid-18th-century French naval cartography by the chief Ingénieur de la Marine refining Lake Ontario's hydrography and highlighting the strategic prominence of Toronto Bay (building upon Bellin's earlier 1744 Carte des Lacs du Canada accompanying Charlevoix's history)."
     },
     {
       "id": "SRC-CM-009",
-      "title": "French Military Fortification Plans of Fort Rouillé / Toronto Bay (1750-1759) and Mémoires sur la dernière guerre de l'Amérique septentrionale (1781)",
+      "title": "French Military Fortification Plans of Fort Rouillé and Toronto Bay",
       "authors": [
-        "Gaspard-Joseph Chaussegros de Léry",
-        "Pierre Pouchot"
+        "Gaspard-Joseph Chaussegros de Léry"
       ],
-      "year": "1750-1781",
-      "publisher": "Archives nationales d'outre-mer (France) / Yverdon (Pouchot 1781)",
+      "year": "1750-1759",
+      "publisher": "Archives nationales d'outre-mer (France) / Library and Archives Canada",
       "source_type": "primary_archive",
       "tier": "tier1_primary",
       "url": null,
-      "identifier": "Léry Fortification Plans; Pouchot Mémoires & Map (1781)",
-      "notes": "Seven Years' War military engineering cartography documenting French defenses around Lake Ontario, Toronto Bay, the Humber mouth, and Fort Rouillé (established 1750-1751, burned 1759)."
+      "identifier": "ANOM / LAC Chaussegros de Léry Fort Rouillé Plans (1750-1759)",
+      "notes": "Seven Years' War military engineering fortification plans by the Chaussegros de Léry engineering office documenting Fort Rouillé (Fort Toronto, established 1750-1751, burned July 1759), Toronto Bay, and the Humber mouth (complemented by Pierre Pouchot's 1781 theatre maps, SRC-CM-035)."
     },
     {
       "id": "SRC-CM-010",
@@ -146,32 +145,31 @@
     },
     {
       "id": "SRC-CM-011",
-      "title": "Plan of Toronto Harbour, with the Rocks, Shoals & Soundings Thereof (1792-1793 Manuscript) and Plan of York Harbour (August 12, 1815 Engraved Plate)",
+      "title": "Plan of Toronto Harbour, with the Rocks, Shoals & Soundings Thereof",
       "authors": [
         "Joseph Bouchette"
       ],
-      "year": "1792-1793; 1815",
-      "publisher": "City of Toronto Archives (MT101) / LAC; engraved plate by John Walker for W. Faden (London, in Bouchette's A Topographical Description of the Province of Lower Canada, Aug. 12, 1815)",
+      "year": "1792-1793",
+      "publisher": "City of Toronto Archives (MT101) / Library and Archives Canada",
       "source_type": "primary_archive",
       "tier": "tier1_primary",
       "url": null,
-      "identifier": "CTA MT101 (Bouchette 1792-1793); Plan of York Harbour (W. Faden, Aug. 12, 1815)",
-      "notes": "Foundational hydrographic chart recording detailed bathymetric soundings, rocks, shoals, the natural Toronto Peninsula sandbar, marshes, and pre-urban shoreline surveyed by 19-year-old Joseph Bouchette under Simcoe's direction."
+      "identifier": "CTA MT101 (Bouchette 1792-1793 Manuscript Harbour Plan)",
+      "notes": "Foundational manuscript hydrographic chart recording detailed bathymetric soundings, rocks, shoals, the intact Toronto Peninsula sandbar, marshes, and pre-urban shoreline surveyed by 19-year-old Joseph Bouchette under Simcoe's direction (later engraved by John Walker and published by W. Faden in London on August 12, 1815 as Plan of York Harbour in Bouchette's A Topographical Description of the Province of Lower Canada)."
     },
     {
       "id": "SRC-CM-012",
-      "title": "Plan of York Harbour Surveyed by Order of Lt. Govr. Simcoe (1793) and Augustus Jones's Lakeshore (1791-1793) & Yonge Street (1794) Surveys",
+      "title": "Plan of York Harbour Surveyed by Order of Lt. Govr. Simcoe",
       "authors": [
-        "Alexander Aitken",
-        "Augustus Jones"
+        "Alexander Aitken"
       ],
-      "year": "1791-1796",
+      "year": 1793,
       "publisher": "Surveyor General's Office of Upper Canada (Archives of Ontario RG 1 / LAC)",
       "source_type": "primary_archive",
       "tier": "tier1_primary",
       "url": null,
-      "identifier": "Aitken 1793 York Plan; Augustus Jones Surveys (1791-1793 Lakeshore; Feb.-Mar. 1794 Yonge St.)",
-      "notes": "Foundational British cadastral surveys establishing the original ten-block Town of York grid (Front, George, Adelaide, Berkeley), the Toronto Park Lots, Jones's 1791-1793 Lake Ontario shoreline townships (Pickering, Whitby, Scarborough), and his Feb.-March 1794 Yonge Street survey (begun Feb. 26, 1794; road cut by the Queen's Rangers Jan.-Feb. 1796)."
+      "identifier": "Aitken 1793 Plan of York Harbour",
+      "notes": "Foundational British cadastral townsite plan establishing the original ten-block Town of York grid (Front, George, Adelaide, and Berkeley streets) and flanking 100-acre Toronto Park Lots (paired across the wider corridor with Augustus Jones's lakeshore township and Yonge Street surveys, SRC-CM-036)."
     },
     {
       "id": "SRC-CM-013",
@@ -189,18 +187,17 @@
     },
     {
       "id": "SRC-CM-014",
-      "title": "A Short Topographical Description of His Majesty's Province of Upper Canada in North America (1799; 2nd ed. 1813) and Surveyor General's Office Maps",
+      "title": "A Short Topographical Description of His Majesty's Province of Upper Canada in North America",
       "authors": [
-        "David William Smith (D. W. Smyth)",
-        "William Chewett"
+        "David William Smith (D. W. Smyth)"
       ],
-      "year": "1799; 1813",
-      "publisher": "W. Faden (London) / Surveyor General's Office of Upper Canada",
+      "year": 1799,
+      "publisher": "W. Faden (London)",
       "source_type": "primary_archive",
       "tier": "tier1_primary",
       "url": null,
-      "identifier": "Smith Topographical Description (1799; 1813); Chewett Plans",
-      "notes": "First official printed provincial gazetteer and accompanying provincial map compiled by Surveyor-General D. W. Smith alongside Chief Draftsman William Chewett's (1753-1849) manuscript plans of York and Upper Canada."
+      "identifier": "Smith 1799 Short Topographical Description of Upper Canada",
+      "notes": "First official printed provincial gazetteer and accompanying provincial map compiled by Surveyor-General D. W. Smith (expanded 2nd edition published in London in 1813), supported within the Surveyor General's Office by Senior Surveyor and Chief Draftsman William Chewett's (1753-1849) manuscript plans of York and Upper Canada."
     },
     {
       "id": "SRC-CM-015",
@@ -304,35 +301,31 @@
     },
     {
       "id": "SRC-CM-022",
-      "title": "Map of the County of Simcoe (1871) and Illustrated Atlas of the County of Simcoe (1881)",
+      "title": "Map of the County of Simcoe",
       "authors": [
-        "John Hogg",
-        "H. Belden & Co."
+        "John Hogg"
       ],
-      "year": "1871; 1881",
-      "publisher": "John Hogg (Collingwood, 1871) / H. Belden & Co. (Toronto, 1881)",
+      "year": 1871,
+      "publisher": "John Hogg (Collingwood)",
       "source_type": "primary_archive",
       "tier": "tier1_primary",
       "url": null,
-      "identifier": "Hogg 1871 Simcoe Map; Belden 1881 Simcoe Atlas",
-      "notes": "Twin late-19th-century cartographic benchmarks for Simcoe County documenting Barrie, Bradford, Innisfil, Oro, colonization roads, railways, lot owners, and biographical subscriber directories."
+      "identifier": "Hogg 1871 Map of the County of Simcoe",
+      "notes": "Large-scale commercial subscription wall map of Simcoe County published in Collingwood documenting Barrie, Bradford, Innisfil, Oro, colonization roads, rail lines, and property holders a decade before H. Belden & Co.'s 1881 atlas (SRC-CM-037)."
     },
     {
       "id": "SRC-CM-023",
-      "title": "Illustrated Historical County Atlases of Ontario (1877), Peel (1877), and York (1878)",
+      "title": "Illustrated Historical Atlas of the County of Ontario",
       "authors": [
-        "J. H. Beers & Co.",
-        "Walker & Miles",
-        "J. H. Pope",
-        "Miles & Co."
+        "J. H. Beers & Co."
       ],
-      "year": "1877-1878",
-      "publisher": "J. H. Beers & Co. / Walker & Miles / Miles & Co. (Toronto; digitized via McGill University)",
+      "year": 1877,
+      "publisher": "J. H. Beers & Co. (Toronto; digitized via McGill University Canadian County Atlas Digital Project)",
       "source_type": "primary_archive",
       "tier": "tier1_primary",
       "url": null,
-      "identifier": "Beers (Ontario 1877); Walker & Miles (Peel 1877); Miles (York 1878)",
-      "notes": "Subscription-funded county atlases mapping rural landowners, village plans, rail lines, and biographical sketches across Ontario, Peel, and York counties (with Miles 1878 also covering West Gwillimbury & Bradford)."
+      "identifier": "Beers 1877 Illustrated Historical Atlas of the County of Ontario",
+      "notes": "Subscription-funded historical county atlas mapping rural landowners, village plans, rail lines, and lithographed farmsteads across Pickering, Whitby, Oshawa, Uxbridge, Scott, Reach, and Scugog townships (paired with Peel 1877, SRC-CM-038, and York 1878, SRC-CM-039)."
     },
     {
       "id": "SRC-CM-024",
@@ -365,17 +358,17 @@
     },
     {
       "id": "SRC-CM-026",
-      "title": "The Pleistocene of the Toronto Region (1933) and Lake Iroquois (1937)",
+      "title": "The Pleistocene of the Toronto Region (Including the Toronto Interglacial Formation)",
       "authors": [
         "Arthur Philemon Coleman"
       ],
-      "year": "1933; 1937",
-      "publisher": "Ontario Department of Mines (41st Annual Report, Vol. XLI, Pt. VII, 1932 [pub. 1933]; 45th Annual Report, Vol. XLV, Pt. VII, 1936 [pub. 1937])",
+      "year": 1933,
+      "publisher": "Ontario Department of Mines (41st Annual Report, Vol. XLI, Part VII, 1932, published 1933)",
       "source_type": "peer_reviewed",
       "tier": "tier2_scholarly",
       "url": null,
-      "identifier": "ODM Vol. XLI Pt. VII (1933); ODM Vol. XLV Pt. VII (1937)",
-      "notes": "Foundational Pleistocene geological reports and surficial maps charting the Don Valley / Scarborough Bluffs interglacial deposits, glacial Lake Iroquois shoreline bluffs, and post-glacial isostatic rebound across the Toronto basin."
+      "identifier": "ODM Vol. XLI, Pt. VII (1933)",
+      "notes": "Foundational Pleistocene geological report and surficial map charting the Don Valley and Scarborough Bluffs interglacial deposits and glacial stratigraphy across the Toronto basin (followed by Coleman's companion 1937 Lake Iroquois monograph, SRC-CM-040)."
     },
     {
       "id": "SRC-CM-027",
@@ -500,6 +493,91 @@
       "url": null,
       "identifier": "R.S.O. 1990, c. O.18 (Part VI); S.O. 2002, c. 33; OASDB / PastPort",
       "notes": "Provincial statutory and professional standards restricting public disclosure of precise archaeological and ancestral burial coordinates in GIS portals, requiring watershed-level generalization in public heritage mapping."
+    },
+    {
+      "id": "SRC-CM-035",
+      "title": "Mémoires sur la dernière guerre de l'Amérique septentrionale, entre la France et l'Angleterre",
+      "authors": [
+        "Pierre Pouchot"
+      ],
+      "year": 1781,
+      "publisher": "Yverdon (Switzerland)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Pouchot Mémoires & Great Lakes Theatre Map (1781)",
+      "notes": "Posthumously published Seven Years' War military memoirs and theatre maps by French engineer and frontier commandant Captain Pierre Pouchot, documenting Lake Ontario strategic corridors, Toronto Bay, and French forts prior to 1759."
+    },
+    {
+      "id": "SRC-CM-036",
+      "title": "Lakeshore Township (1791-1793) and Yonge Street (1794) Field Surveys",
+      "authors": [
+        "Augustus Jones"
+      ],
+      "year": "1791-1794",
+      "publisher": "Surveyor General's Office of Upper Canada (Archives of Ontario RG 1 / LAC)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Augustus Jones Field Surveys (1791-1793 Lakeshore; Feb.-Mar. 1794 Yonge St.)",
+      "notes": "Primary Upper Canada field notebooks and township plans by Deputy Provincial Surveyor Augustus Jones covering Lake Ontario shoreline townships (Pickering, Whitby, Scarborough, 1791-1793), the initial Yonge Street military line (begun Feb. 26, 1794; road cut by the Queen's Rangers Jan.-Feb. 1796), and baseline concessions across York, Vaughan, Markham, King, and Whitchurch."
+    },
+    {
+      "id": "SRC-CM-037",
+      "title": "Illustrated Atlas of the County of Simcoe",
+      "authors": [
+        "H. Belden & Co."
+      ],
+      "year": 1881,
+      "publisher": "H. Belden & Co. (Toronto; digitized via McGill University Canadian County Atlas Digital Project)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Belden 1881 Illustrated Atlas of the County of Simcoe",
+      "notes": "Late-19th-century subscription county atlas closing the Ontario illustrated-atlas boom, pairing Simcoe County township landowner plates with village insets and a biographical subscriber directory (subject to commercial subscriber-selection bias)."
+    },
+    {
+      "id": "SRC-CM-038",
+      "title": "Illustrated Historical Atlas of the County of Peel",
+      "authors": [
+        "Walker & Miles",
+        "J. H. Pope"
+      ],
+      "year": 1877,
+      "publisher": "Walker & Miles (Toronto; digitized via McGill University Canadian County Atlas Digital Project)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Walker & Miles / Pope 1877 Illustrated Historical Atlas of the County of Peel",
+      "notes": "Subscription-funded historical atlas compiled by J. H. Pope mapping Toronto Township (Mississauga), Chinguacousy (Brampton), Albion, and Caledon lot owners, villages, railways, and lithographed farmsteads."
+    },
+    {
+      "id": "SRC-CM-039",
+      "title": "Illustrated Historical Atlas of the County of York",
+      "authors": [
+        "Miles & Co."
+      ],
+      "year": 1878,
+      "publisher": "Miles & Co. (Toronto; digitized via McGill University Canadian County Atlas Digital Project)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Miles & Co. 1878 Illustrated Historical Atlas of the County of York",
+      "notes": "Subscription-funded historical county atlas mapping every York County township plus West Gwillimbury and Bradford in southern Simcoe County along Yonge Street and the Holland River at peak rural density."
+    },
+    {
+      "id": "SRC-CM-040",
+      "title": "Lake Iroquois",
+      "authors": [
+        "Arthur Philemon Coleman"
+      ],
+      "year": 1937,
+      "publisher": "Ontario Department of Mines (45th Annual Report, Vol. XLV, Part VII, 1936, published 1937)",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ODM Vol. XLV, Pt. VII (1937)",
+      "notes": "Classic Pleistocene geology monograph and shoreline map tracing the ancient Glacial Lake Iroquois wave-cut bluff (Davenport Road escarpment and Scarborough Bluffs), gravel barrier bars, and post-glacial isostatic rebound tilting abandoned beaches northeastward."
     }
   ]
 }

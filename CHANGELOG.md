@@ -1,0 +1,37 @@
+# Changelog
+
+All notable construction waves, adversarial verification audits, tooling milestones, and release changes to **GENGTA** (*Historical Reference & Knowledge Base for the Lake Ontario–Lake Simcoe Corridor*) are documented here.
+
+## [1.0.0] — 2026-12-29
+
+### Wave 0–1: SHA-256 Repository Initialization, Core Schemas & Foundational Six-Era Corpus
+
+- **Native SHA-256 Git Architecture**: Initialized `main` from commit zero with `git init --object-format=sha256 -b main`, establishing cryptographic SHA-256 integrity across every commit, tree, and blob.
+- **Draft 2020-12 JSON Schemas & Governance**: Authored 8 strict schemas under `data/schemas/` (`source`, `event`, `place`, `treaty`, `archaeology`, `entity`, `demographic`, `dispute`) alongside `METHODOLOGY.md`, `CITATIONS.md`, and `.gitignore` (excluding reproducible `dist/` builds).
+- **Stdlib-Only Core Pipeline**: Built `scripts/validate_kb.py`, `scripts/build_db.py` (SQLite + `unicode61 remove_diacritics 2` FTS5 index + unified JSON export), `scripts/query_kb.py` (diacritic-aware CLI), `scripts/build_site.py` (offline zero-CDN HTML explorer), and `tests/test_kb.py`.
+- **Foundational 6 Era Volumes & 6 Core Gazetteers**: Completed deep-researched, source-cited narratives and structured shards spanning Precambrian deep time (~1.3–1.0 Ga), Pleistocene glaciation and Oak Ridges Moraine genesis, 12 millennia of Indigenous presence and Ancestral Wendat archaeology (incorporating Manning & Birch 2018–2021 Bayesian AMS radiocarbon revisions), Contact/Fur Trade/Haudenosaunee & Anishinaabe sovereignty, Crown treaties and 2010–2026 Specific Claims settlements, Upper Canada surveys/settlement/War of 1812/1837 Rebellion, 1850–1945 industrialization/railways/radials/canals/World Wars, 1945–2026 suburbanization/metropolitan governance/Greenbelt/transit, longitudinal census series (1793–2021), and historiographical disputes/debunked myths.
+
+### Wave 2: Technical Hardening, Diagnostics, Explorer v2 & Reproducible Research Exports
+
+- **Security, Diacritic & Strictness Hardening**: Hardened JSON embedding (`\u003c`/`\u003e`/`\u0026` escaping, `allow_nan=False`), gated external links on `^https?://`, enforced `parse_constant` / `math.isfinite()` rejection of `NaN`/`Infinity`, elevated archaeological coordinate prohibitions and schema `additionalProperties: false` to hard validation errors, added `NFKD` diacritic-folding in SQLite CLI queries and browser filters, corrected coordinate `N`/`W` formatting, and calibrated the SVG corridor map to true `cos(44.075°)` aspect ratio (`viewBox="0 0 720 770"`).
+- **Thematic Monographs Support (`docs/themes/`)**: Extended `validate_kb.py`, `build_db.py`, `query_kb.py` (adding `docs --category`), and `build_site.py` (adding a dedicated **Thematic Monographs** tab and Global Search indexing).
+- **Corpus Diagnostics (`scripts/audit_corpus.py`)**: Added read-only stdlib auditor reporting source-tier distributions by shard and era, per-chapter word counts and citation densities, post-1790 temporal gap detection, cross-shard place/entity/source overlap analysis, `--suggest-links` cross-shard enrichment matching, and extended Markdown hygiene checks (including backtick-wrapped literal backslash traps).
+- **Offline Explorer v2 (`scripts/build_site.py`)**: Upgraded the interactive SVG corridor map with drag-to-pan, wheel/button zoom (`1.0×`–`6.0×`), dynamic scale bar, 8 toggleable historical/geographic overlay layers (Oak Ridges Moraine, Glacial Lake Iroquois Shoreline, Niagara Escarpment, Rivers, Western & Eastern Carrying-Place Trails, Yonge Street, 1853 Northern Railway, Highways 400/401/404/407), click-to-open **Place Dossiers** and **Entity Dossiers** with cross-era timeline jumps, and offline **Chicago 17th / BibTeX** citation export with `file://`-safe clipboard fallback.
+- **Reproducible Research Exporter (`scripts/export_kb.py`)**: Added stdlib exporter producing RFC 7946 `dist/exports/places.geojson` (WGS84 `[lon, lat]`, strictly excluding `ARC-*` sites), single-pass LaTeX-escaped `dist/exports/bibliography.bib` (with verbatim `url`/`doi`/`isbn` and ISBN-10/13 prefix extraction), 8 UTF-8 BOM-free RFC 4180 CSV tables under `dist/exports/csv/`, and `dist/exports/GENGTA-Chronology-Almanac.md`.
+
+### Wave 3: Seven Thematic Monographs, Regional Glossary & Expanded Gazetteer
+
+- **7 Deep-Dive Thematic Monographs (`docs/themes/`)**: Added verified, primary-source-backed monographs covering (1) Archival Collections & Primary-Source Repositories, (2) Environmental, Ecological & Agricultural History, (3) Architecture, Built Heritage & Cultural Landscapes, (4) Economic, Industrial, Aerospace & Labour History, (5) Local Histories & Lost Villages (adding 62 georeferenced hamlets and expropriated/absorbed communities in `data/places/05_hamlets_lost_villages.json`), (6) Historical Cartography & Spatial Evolution, and (7) Public Health, Education, Science, Media & Cultural Institutions, plus two additional timeline shards (`07_economy_labour_milestones.json`, `08_civic_health_culture.json`) and 7 new source shards (`08`–`14`).
+- **Regional Historical Glossary (`docs/gazetteer/glossary-and-terminology.md`)**: Added a 15,388-prose-word authoritative corridor terminology reference cross-cited against 277 unique corpus sources.
+
+### Wave 4: Adversarial Verification, Cross-Era Knowledge Graph Enrichment & Cross-Corpus Consistency Sweep
+
+- **Independent Adversarial Verification**: Every narrative volume, JSON shard, Borden number, radiocarbon HPD interval, statutory/regulatory citation, Supreme Court citation, census return, geographic coordinate, ISBN/DOI/URL, and pipeline script underwent independent read-only adversarial verification across dedicated historical and technical verifiers. All identified `[CRITICAL]`, `[MAJOR]`, and `[MINOR]` errata were resolved and re-verified before integration.
+- **Cross-Era Knowledge Graph Linking**: Enriched all 8 timeline shards using `audit_corpus.py --suggest-links` and manual historical review to **2,195** verified cross-era graph links (**1,655** `place_ids` across 323/324 events and **540** `entity_ids` across 244/324 events) with zero anachronistic links.
+- **Final Cross-Corpus Contradiction & BibTeX Sweep**: Harmonized dates, statutory citations, population figures, settlement totals, radiocarbon calibrations, and BibTeX identifier formats across all 20 volumes and 35 JSON shards, achieving **0 validation errors**, **0 warnings** (`validate_kb.py --strict`), **0 Markdown hygiene issues** (`audit_corpus.py`), and **100% passing unit and JS runtime tests**.
+
+### Final v1.0.0 Verified Totals
+
+- **20 Volumes**: 141,635 prose words (143,427 total words), 5,902 inline citations (`41.7` per 1,000 words).
+- **1,510 Structured Records across 35 JSON Shards**: 532 sources (67.5% Tier 1+2), 324 events, 232 places, 159 entities, 33 protected archaeology sites, 22 treaties/claims, 186 census rows, 22 historiographical disputes/myths.
+- **2,195 Cross-Era Links**: 1,655 event-to-place links + 540 event-to-entity links.

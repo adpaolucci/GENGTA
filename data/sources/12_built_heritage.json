@@ -156,7 +156,7 @@
       "tier": "tier2_scholarly",
       "url": null,
       "identifier": "AltaMira Press (2013)",
-      "notes": "Detailed archaeological reconstruction of the coalescent ancestral Wendat community on Stouffville Creek, documenting ~95 elm-bark longhouses, multi-row defensive palisades, earthwork ramparts, and spatial planning."
+      "notes": "Detailed archaeological reconstruction of the coalescent ancestral Wendat community on Stouffville Creek (AlGt-334), documenting ~98 elm-bark longhouses, multi-row defensive palisades, earthwork ramparts, and spatial planning."
     },
     {
       "id": "SRC-BH-014",
@@ -304,15 +304,15 @@
     },
     {
       "id": "SRC-BH-026",
-      "title": "Interwar Institutional and Estate Landmarks: David Dunlap Observatory (1935) and Eaton Hall (1939)",
-      "authors": ["City of Richmond Hill Heritage Services", "Township of King / Seneca Polytechnic"],
+      "title": "David Dunlap Observatory Architectural and Heritage Record (1935)",
+      "authors": ["City of Richmond Hill Heritage Services"],
       "year": 2024,
-      "publisher": "City of Richmond Hill / Township of King",
+      "publisher": "City of Richmond Hill",
       "source_type": "government_official",
       "tier": "tier3_official",
       "url": "https://www.richmondhill.ca/",
-      "identifier": "DDO (Mathers & Haldenby, 1935); Eaton Hall (Allward & Gouinlock, 1939)",
-      "notes": "Municipal heritage documentation of the Art Deco/Beaux-Arts David Dunlap Observatory in Richmond Hill (Mathers & Haldenby, opened May 31, 1935) and Lady Flora Eaton's Norman-chateau estate Eaton Hall in King City (Hugh L. Allward & George Roper Gouinlock, 1937-1939)."
+      "identifier": "David Dunlap Observatory (Mathers & Haldenby, opened May 31, 1935)",
+      "notes": "Municipal heritage documentation of the Beaux-Arts / Stripped Classical David Dunlap Observatory Administration Building and 61-foot steel telescope dome in Richmond Hill designed by Mathers & Haldenby."
     },
     {
       "id": "SRC-BH-027",
@@ -352,15 +352,15 @@
     },
     {
       "id": "SRC-BH-030",
-      "title": "Postwar Brutalist University Campuses: Scarborough College (1964) and York University Keele Campus (1965-1969)",
-      "authors": ["University of Toronto Scarborough", "York University Archives"],
+      "title": "Scarborough College Brutalist Architecture: The Andrews Building (1964-1966)",
+      "authors": ["University of Toronto Scarborough"],
       "year": 2024,
-      "publisher": "University of Toronto / York University",
+      "publisher": "University of Toronto",
       "source_type": "primary_archive",
       "tier": "tier1_primary",
       "url": "https://www.utoronto.ca/",
-      "identifier": "UTSC Andrews Building (John Andrews, 1964-1966); York Ross Building (UPACE, 1969)",
-      "notes": "University archival records of John Andrews' iconic cliff-hugging Brutalist megastructure at Scarborough College and UPACE's (Parkin, Shore & Moffat, Adamson) Brutalist academic core at York University."
+      "identifier": "UTSC Andrews Building (John Andrews with Page + Steele, 1964-1966)",
+      "notes": "University archival record of John Andrews' iconic cliff-hugging Brutalist megastructure at Scarborough College overlooking the Highland Creek valley."
     },
     {
       "id": "SRC-BH-031",
@@ -433,6 +433,30 @@
       "url": "https://www.vaughan.ca/",
       "identifier": "VMC Subway Station (opened December 17, 2017, Grimshaw); Cornell Secondary Plan (DPZ)",
       "notes": "Municipal planning and architectural records tracking the shift from conventional auto-oriented subdivisions to Duany Plater-Zyberk New Urbanism in Markham Cornell and high-rise transit-oriented downtown intensification at VMC and Markham Centre."
+    },
+    {
+      "id": "SRC-BH-037",
+      "title": "Eaton Hall Architectural and Estate History at King Campus (1938-1939)",
+      "authors": ["Seneca Polytechnic"],
+      "year": 2024,
+      "publisher": "Seneca Polytechnic",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://www.senecapolytechnic.ca/",
+      "identifier": "Eaton Hall, King Campus (Allward & Gouinlock, 1938-1939)",
+      "notes": "Institutional heritage record of Lady Flora Eaton's Norman-Gothic country estate Eaton Hall overlooking Lake Seneca (originally Lake Jonda), constructed 1938-1939 by Hugh L. Allward and George Roper Gouinlock in Humber Valley limestone and acquired by Seneca in 1971."
+    },
+    {
+      "id": "SRC-BH-038",
+      "title": "York University Keele Campus Master Plan and Ross Building Architectural Archives (1965-1969)",
+      "authors": ["York University Archives"],
+      "year": 2024,
+      "publisher": "York University",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": "https://www.yorku.ca/",
+      "identifier": "York University Ross Building (UPACE: Parkin, Shore & Moffat, Adamson, 1969)",
+      "notes": "University archival record of the UPACE (University Planners, Architects and Consulting Engineers) Brutalist master plan for York University's Keele Campus, anchored by the elevated concrete Ross Building completed in 1969."
     }
   ]
 }

@@ -354,18 +354,17 @@
     },
     {
       "id": "SRC-AR-024",
-      "title": "Funeral, Burial and Cremation Services Act, 2002 (S.O. 2002, c. 33; O. Reg. 30/11) and Standards and Guidelines for Consultant Archaeologists (2011)",
+      "title": "Funeral, Burial and Cremation Services Act, 2002 (S.O. 2002, c. 33; O. Reg. 30/11)",
       "authors": [
-        "Legislative Assembly of Ontario",
-        "Ontario Ministry of Tourism, Culture and Sport"
+        "Legislative Assembly of Ontario"
       ],
-      "year": "2002; 2011",
+      "year": 2002,
       "publisher": "Government of Ontario (Toronto)",
       "source_type": "treaty_legal",
       "tier": "tier1_primary",
       "url": null,
-      "identifier": "S.O. 2002, c. 33 (ss. 94-100, s. 105); O. Reg. 30/11 (s. 174(2)-(3)); 2011 S&Gs",
-      "notes": "Statutory and regulatory framework governing unmarked burial sites and Indigenous human remains in Ontario: FBCSA s. 105 prevails over Part VI of the Ontario Heritage Act, mandating immediate coroner/police notification, Registrar oversight, five-day notification to the Registrar of possible cultural origins (O. Reg. 30/11, s. 174(3)), a full written burial-site investigation report (s. 174(2)), and First Nation Site Disposition Agreements alongside the 2011 S&Gs."
+      "identifier": "S.O. 2002, c. 33 (ss. 94-100, s. 105); O. Reg. 30/11 (s. 174(2)-(3))",
+      "notes": "Statutory and regulatory framework governing unmarked burial sites and Indigenous human remains in Ontario: FBCSA s. 105 prevails over Part VI of the Ontario Heritage Act, mandating immediate coroner/police notification, Registrar oversight, five-day notification to the Registrar of possible cultural origins (O. Reg. 30/11, s. 174(3)), a full written burial-site investigation report (s. 174(2)), and First Nation Site Disposition Agreements (complemented professionally by the 2011 Standards and Guidelines, SRC-AR-037)."
     },
     {
       "id": "SRC-AR-025",
@@ -558,6 +557,20 @@
       "url": "https://www.archeion.ca/",
       "identifier": "AAO Archeion Union Archival Portal",
       "notes": "Province-wide online union catalogue maintained by the Archives Association of Ontario enabling cross-repository discovery of fonds, series, and item descriptions held across Ontario municipal, university, religious, and museum archives."
+    },
+    {
+      "id": "SRC-AR-037",
+      "title": "Standards and Guidelines for Consultant Archaeologists",
+      "authors": [
+        "Ontario Ministry of Tourism and Culture"
+      ],
+      "year": 2011,
+      "publisher": "Queen's Printer for Ontario (Toronto)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "Ontario Standards and Guidelines for Consultant Archaeologists (2011)",
+      "notes": "Provincial technical and professional regulatory standards governing Stage 1-4 archaeological fieldwork, Indigenous engagement, artifact documentation, and unmarked burial-site protocols under Part VI of the Ontario Heritage Act (issued in 2011 by the Ministry of Tourism and Culture; subsequently administered by the Ministry of Tourism, Culture and Sport and Ministry of Citizenship and Multiculturalism)."
     }
   ]
 }

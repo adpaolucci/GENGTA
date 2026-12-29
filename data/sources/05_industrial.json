@@ -245,33 +245,32 @@
     },
     {
       "id": "SRC-IN-018",
-      "title": "Stories of Newmarket: An Old Ontario Town and Local Archival Studies of the Newmarket Canal",
+      "title": "Stories of Newmarket: An Old Ontario Town",
       "authors": [
-        "Robert Terence Carter",
-        "Elman W. Campbell Museum"
+        "Robert Terence Carter"
       ],
       "year": 1994,
-      "publisher": "Town of Newmarket / Elman W. Campbell Museum",
+      "publisher": "Town of Newmarket",
       "source_type": "museum_heritage",
       "tier": "tier3_official",
       "url": null,
       "identifier": null,
-      "notes": "Municipal heritage documentation detailing the three concrete locks, turning basin, Rogers Reservoir, cost escalations, and 1912 abandonment of the Newmarket Ghost Canal."
+      "notes": "Municipal local history (supplemented by Elman W. Campbell Museum archival studies of the Newmarket Canal) detailing the three concrete locks, turning basin, Rogers Reservoir, cost escalations, and 1912 abandonment of the Newmarket Ghost Canal."
     },
     {
       "id": "SRC-IN-019",
-      "title": "The Memoirs of Susan Sibbald (1783–1812) and Eildon Hall / Sibbald Point Heritage Collection",
+      "title": "The Memoirs of Susan Sibbald (1783–1812)",
       "authors": [
         "Susan Sibbald",
         "Francis Paget Hett"
       ],
       "year": 1926,
-      "publisher": "John Lane / Ontario Parks Heritage Archives",
+      "publisher": "John Lane",
       "source_type": "primary_archive",
       "tier": "tier1_primary",
       "url": null,
       "identifier": null,
-      "notes": "Primary pioneer memoir and archival estate papers documenting Susan Sibbald's settlement at Eildon Hall, the Sibbald family's acquisition of The Briars, and Lake Simcoe's 19th-century resort culture."
+      "notes": "Primary pioneer memoir edited by Francis Paget Hett (complemented by Ontario Parks Eildon Hall / Sibbald Point Provincial Park heritage files) documenting Susan Sibbald's settlement on Lake Simcoe, the Sibbald family's acquisition of The Briars, and 19th-century Lake Simcoe resort culture."
     },
     {
       "id": "SRC-IN-020",

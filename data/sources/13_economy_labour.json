@@ -1,0 +1,508 @@
+{
+  "schema_version": "1.0",
+  "shard": "13_economy_labour",
+  "records": [
+    {
+      "id": "SRC-EL-001",
+      "title": "The Bank of Upper Canada: A Collection of Documents",
+      "authors": [
+        "Peter Baskerville"
+      ],
+      "year": 1987,
+      "publisher": "Champlain Society / Carleton University Press",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "ISBN 978-0-88629-061-0",
+      "notes": "Documentary collection covering the Bank of Upper Canada's 1819 charter legislation (Royal Assent April 21, 1821), July 1822 launch in York, Family Compact governance, railway overexposure, and September 18, 1866 failure."
+    },
+    {
+      "id": "SRC-EL-002",
+      "title": "An Act to Incorporate the Board of Trade of the City of Toronto (8 Vict., c. 24)",
+      "authors": [
+        "Province of Canada Legislative Assembly"
+      ],
+      "year": 1845,
+      "publisher": "Queen's Printer, Province of Canada",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "8 Vict., c. 24 (March 29, 1845)",
+      "notes": "Founding incorporation statute of the Board of Trade of the City of Toronto, establishing institutional merchant representation for Toronto's grain, timber, and mercantile classes."
+    },
+    {
+      "id": "SRC-EL-003",
+      "title": "An Act to Incorporate the Toronto Stock Exchange (41 Vict., c. 65)",
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
+      "year": 1878,
+      "publisher": "Queen's Printer, Ontario",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "41 Vict., c. 65 (1878)",
+      "notes": "Special Ontario statute granting corporate status to the Toronto Stock Exchange, formalizing the exchange organized by brokers on July 26, 1852 and October 25, 1861."
+    },
+    {
+      "id": "SRC-EL-004",
+      "title": "An Act Respecting Trade Unions (Trade Unions Act, 1872)",
+      "authors": [
+        "Parliament of Canada"
+      ],
+      "year": 1872,
+      "publisher": "Queen's Printer, Ottawa",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "35 Vict., c. 30 (June 14, 1872)",
+      "notes": "Federal statute introduced by Sir John A. Macdonald in direct response to the 1872 Toronto Printers' Strike, decriminalizing trade unions under Canadian law."
+    },
+    {
+      "id": "SRC-EL-005",
+      "title": "An Act to Amend the Law Relating to Holidays (Labour Day Act, 1894)",
+      "authors": [
+        "Parliament of Canada"
+      ],
+      "year": 1894,
+      "publisher": "Queen's Printer, Ottawa",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "57-58 Vict., c. 55 (July 23, 1894)",
+      "notes": "Dominion statute proclaiming the first Monday in September as Canada's statutory Labour Day, rooted in the April 15, 1872 Toronto Nine-Hour Movement parade."
+    },
+    {
+      "id": "SRC-EL-006",
+      "title": "Agreement Concerning Automotive Products Between the Government of Canada and the Government of the United States of America (Auto Pact)",
+      "authors": [
+        "Government of Canada",
+        "Government of the United States"
+      ],
+      "year": 1965,
+      "publisher": "Canada Treaty Series 1966/14",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Signed January 16, 1965",
+      "notes": "Bilateral sectoral trade pact signed by Prime Minister Lester B. Pearson and President Lyndon B. Johnson creating an integrated tariff-free North American automotive manufacturing corridor."
+    },
+    {
+      "id": "SRC-EL-007",
+      "title": "Digital Platform Workers' Rights Act, 2022 (S.O. 2022, c. 7, Sched. 1)",
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
+      "year": 2022,
+      "publisher": "King's Printer for Ontario",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": "https://www.ontario.ca/",
+      "identifier": "S.O. 2022, c. 7, Sched. 1 (in force July 1, 2025)",
+      "notes": "Ontario statute establishing minimum wage for active engaged time, pay transparency, and algorithmic-deactivation notice protections for app-based ride-share and delivery gig workers across the GTA."
+    },
+    {
+      "id": "SRC-EL-008",
+      "title": "Great Britain's Woodyard: British America and the Timber Trade, 1763–1867",
+      "authors": [
+        "Arthur R. M. Lower"
+      ],
+      "year": 1973,
+      "publisher": "McGill-Queen's University Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-7735-0096-9",
+      "notes": "Classic staples-history synthesis of British North American timber extraction, including the Lake Simcoe and Georgian Bay white-pine lumber boom feeding Toronto mills and export markets."
+    },
+    {
+      "id": "SRC-EL-009",
+      "title": "Northern Enterprise: Five Centuries of Canadian Business",
+      "authors": [
+        "Michael Bliss"
+      ],
+      "year": 1987,
+      "publisher": "McClelland and Stewart",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-7710-1577-9",
+      "notes": "Comprehensive Canadian business history tracing Upper Canadian milling, early banking, Toronto industrial capitalism (Gooderham & Worts, Massey-Harris, Eaton's, Simpson's), and Toronto's rise over Montreal."
+    },
+    {
+      "id": "SRC-EL-010",
+      "title": "Blue Skies and Boiler Rooms: Buying and Selling Securities in Canada, 1870–1940",
+      "authors": [
+        "Christopher Armstrong"
+      ],
+      "year": 1997,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-4184-5",
+      "notes": "Scholarly history of Canadian capital markets detailing the 1878 Toronto Stock Exchange incorporation, Northern Ontario mining speculation, and the 1934 TSX–Standard Stock & Mining Exchange merger."
+    },
+    {
+      "id": "SRC-EL-011",
+      "title": "Timothy Eaton and the Rise of His Department Store",
+      "authors": [
+        "Joy L. Santink"
+      ],
+      "year": 1990,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-2720-7",
+      "notes": "Business history analyzing Eaton's Yonge Street retail revolution, vertical garment manufacturing integration, catalogue logistics, and rivalry with Robert Simpson's 1872 Toronto store."
+    },
+    {
+      "id": "SRC-EL-012",
+      "title": "Toronto Workers Respond to Industrial Capitalism, 1867–1892",
+      "authors": [
+        "Gregory S. Kealey"
+      ],
+      "year": 1980,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-6883-5",
+      "notes": "Landmark Canadian labour history (1991 University of Toronto Press paperback reprint of the 1980 first edition) detailing Toronto's 1872 Printers' Strike, George Brown's conspiracy arrests, the Nine-Hour Movement, Knights of Labor, and industrial factory transformation."
+    },
+    {
+      "id": "SRC-EL-013",
+      "title": "The Canadian Labour Movement: A Short History",
+      "authors": [
+        "Craig Heron"
+      ],
+      "year": 1989,
+      "publisher": "James Lorimer and Company",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-55028-191-0",
+      "notes": "Authoritative synthesis of Canadian working-class organization from 1872 craft unions through the 1937 CIO/UAW breakthrough, postwar collective bargaining, and late-20th-century restructuring."
+    },
+    {
+      "id": "SRC-EL-014",
+      "title": "Sweatshop Strife: Class, Ethnicity, and Gender in the Jewish Labour Movement of Toronto, 1900–1939",
+      "authors": [
+        "Ruth A. Frager"
+      ],
+      "year": 1992,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-6895-8",
+      "notes": "Definitive study of Toronto's Spadina garment district, Jewish immigrant needle-trades organizing, the ILGWU, and the February–May 1912 Eaton's sewing-machine operators' strike."
+    },
+    {
+      "id": "SRC-EL-015",
+      "title": "Nationalism, Communism, and Canadian Labour: The CIO, the Communist Party, and the Canadian Congress of Labour, 1935–1956",
+      "authors": [
+        "Irving M. Abella"
+      ],
+      "year": 1973,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-1893-9",
+      "notes": "Classic scholarly account of the April 8–23, 1937 Oshawa General Motors strike, UAW Local 222, Charlie Millard, Premier Mitchell Hepburn's 'Hussars', and the birth of CIO industrial unionism in Canada."
+    },
+    {
+      "id": "SRC-EL-016",
+      "title": "The de Havilland Canada Story",
+      "authors": [
+        "Fred W. Hotson"
+      ],
+      "year": 1983,
+      "publisher": "CANAV Books",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-9690703-2-0",
+      "notes": "Standard aviation history of de Havilland Canada at Downsview from 1928–1929 founding through WWII Mosquitos and the global postwar STOL lineage (DHC-2 Beaver, DHC-3 Otter, DHC-6 Twin Otter, Dash 7, Dash 8)."
+    },
+    {
+      "id": "SRC-EL-017",
+      "title": "Shutting Down the National Dream: A.V. Roe and the Tragedy of the Avro Arrow",
+      "authors": [
+        "Greig Stewart"
+      ],
+      "year": 1988,
+      "publisher": "McGraw-Hill Ryerson",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-07-549675-5",
+      "notes": "Detailed corporate and political history of Avro Canada and Orenda Engines at Malton (1945–1962), covering the C-102 Jetliner, CF-100 Canuck, CF-105 Arrow, and the February 20, 1959 Black Friday cancellation."
+    },
+    {
+      "id": "SRC-EL-018",
+      "title": "Storms of Controversy: The Secret Avro Arrow Files Revealed",
+      "authors": [
+        "Palmiro Campagna"
+      ],
+      "year": 1992,
+      "publisher": "Stoddart Publishing",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-7737-2649-9",
+      "notes": "Archival investigation of the Avro Arrow program, Diefenbaker cabinet procurement deliberations, the layoff of ~14,000–14,500 direct Avro/Orenda workers, and the subsequent NASA Space Task Group recruitment of Arrow engineers."
+    },
+    {
+      "id": "SRC-EL-019",
+      "title": "Driving Force: The McLaughlin Family and the Age of the Car",
+      "authors": [
+        "Heather Robertson"
+      ],
+      "year": 1995,
+      "publisher": "McClelland and Stewart",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-7710-7556-8",
+      "notes": "Historical study of Robert McLaughlin's 1867 farm driving-shed beginnings near Tyrone (Darlington Township), 1869 move to Enniskillen, 1876–1877 relocation to Oshawa, R. S. McLaughlin's 1907 McLaughlin Motor Car Co., and the 1918 creation of General Motors of Canada."
+    },
+    {
+      "id": "SRC-EL-020",
+      "title": "Auto Pact: Creating a Borderless North American Auto Industry, 1960–1971",
+      "authors": [
+        "Dimitry Anastakis"
+      ],
+      "year": 2005,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-3821-0",
+      "notes": "Scholarly history of the January 16, 1965 Canada–US Auto Pact and how production safeguards transformed Oshawa and southern Ontario into a high-volume continental vehicle assembly belt."
+    },
+    {
+      "id": "SRC-EL-021",
+      "title": "Autonomous State: The Epic Struggle for a Canadian Car Industry from OPEC to Free Trade",
+      "authors": [
+        "Dimitry Anastakis"
+      ],
+      "year": 2013,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-4426-4504-2",
+      "notes": "Economic history tracking Ontario automotive industrial policy from the 1970s through the 1985 UAW–CAW split, AMC's 1986 Bramalea plant (Chrysler 1987), and continental free trade."
+    },
+    {
+      "id": "SRC-EL-022",
+      "title": "Unplanned Suburbs: Toronto's American Tragedy, 1900 to 1950",
+      "authors": [
+        "Richard Harris"
+      ],
+      "year": 1996,
+      "publisher": "Johns Hopkins University Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8018-5142-1",
+      "notes": "Urban economic geography examining working-class self-built housing, industrial decentralization, and commuter patterns across Toronto and York Township in the first half of the 20th century."
+    },
+    {
+      "id": "SRC-EL-023",
+      "title": "Clusters from the Inside and Out: Local Dynamics and Global Linkages",
+      "authors": [
+        "David A. Wolfe",
+        "Meric S. Gertler"
+      ],
+      "year": 2004,
+      "publisher": "Urban Studies (Vol. 41, Nos. 5–6, pp. 1071–1093)",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": "https://doi.org/10.1080/00420980410001675832",
+      "identifier": "DOI 10.1080/00420980410001675832",
+      "notes": "Peer-reviewed economic-geography analysis of Canadian innovation clusters, including the Greater Toronto–Markham information technology and biomedical ecosystems."
+    },
+    {
+      "id": "SRC-EL-024",
+      "title": "Entrepreneurs and Cluster Evolution: The Transformation of Toronto's ICT Cluster",
+      "authors": [
+        "Steven Denney",
+        "Travis Southin",
+        "David A. Wolfe"
+      ],
+      "year": 2021,
+      "publisher": "Regional Studies (Vol. 55, No. 2, pp. 196–207)",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "DOI 10.1080/00343404.2020.1762854",
+      "notes": "Peer-reviewed study documenting how the Toronto–Markham ICT corridor evolved from branch-plant hardware manufacturing (IBM, telecommunications) toward semiconductor R&D and software scale-ups."
+    },
+    {
+      "id": "SRC-EL-025",
+      "title": "TMX Group and Toronto Stock Exchange Corporate Historical Archive (1852–2026)",
+      "authors": [
+        "TMX Group Limited"
+      ],
+      "year": "1852–2026",
+      "publisher": "TMX Group",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://www.tmx.com/",
+      "identifier": null,
+      "notes": "Corporate chronology verifying TSX's 1852/1861 origins, 1878 incorporation, 1934 merger with the Standard Stock & Mining Exchange, 1977 Computer Assisted Trading System (CATS) launch, 1999 Canadian exchange realignment (TSX senior equities, Canadian Venture Exchange CDNX junior equities, Montreal derivatives), and 2000 demutualization."
+    },
+    {
+      "id": "SRC-EL-026",
+      "title": "Toronto Region Board of Trade Historical Archive and Bay Street Financial District Records",
+      "authors": [
+        "Toronto Region Board of Trade"
+      ],
+      "year": "1845–2026",
+      "publisher": "Toronto Region Board of Trade",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://bot.com/",
+      "identifier": null,
+      "notes": "Institutional records documenting Toronto's 1845 Board of Trade charter, Bay Street tower wave (TD Centre 1967, Commerce Court West 1972, First Canadian Place 1975, Royal Bank Plaza 1976, Scotia Plaza 1988), and executive bank relocations from Montreal."
+    },
+    {
+      "id": "SRC-EL-027",
+      "title": "Canadian Labour Congress, Unifor, and UAW/CAW Local 222 Oshawa Historical Archives",
+      "authors": [
+        "Canadian Labour Congress",
+        "Unifor"
+      ],
+      "year": "1872–2026",
+      "publisher": "Canadian Labour Congress / Unifor",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://canadianlabour.ca/",
+      "identifier": null,
+      "notes": "Union historical records covering the 1872 Printers' Strike, 1937 Oshawa GM strike, March 17, 1960 Hogg's Hollow tunnel disaster and 1960–1961 Italian construction workers' strikes, September 1985 CAW split under Bob White, and August 31, 2013 founding of Unifor in Toronto."
+    },
+    {
+      "id": "SRC-EL-028",
+      "title": "Ontario Heritage Trust Provincial Plaques and City of Toronto Economic & Labour Heritage Collections",
+      "authors": [
+        "Ontario Heritage Trust"
+      ],
+      "year": "1956–2026",
+      "publisher": "Ontario Heritage Trust, Government of Ontario",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.heritagetrust.on.ca/",
+      "identifier": null,
+      "notes": "Official heritage records verifying Bank of Upper Canada (1821–1866), Robert Simpson's 1872 Toronto store, 1872 Printers' Strike, 1912 Eaton's strike, Hogg's Hollow disaster (1960), and Ontario Food Terminal (opened July 21, 1954)."
+    },
+    {
+      "id": "SRC-EL-029",
+      "title": "De Havilland Aircraft of Canada, Bombardier, and Pratt & Whitney Canada Corporate Milestones (1928–2026)",
+      "authors": [
+        "De Havilland Aircraft of Canada Limited",
+        "Bombardier Inc.",
+        "Pratt & Whitney Canada"
+      ],
+      "year": "1928–2026",
+      "publisher": "Canadian Aerospace Industry Press Archives",
+      "source_type": "news_contemporary",
+      "tier": "tier4_reference",
+      "url": "https://dehavilland.com/",
+      "identifier": null,
+      "notes": "Corporate milestone releases verifying DHC-2 (1947) through Q400 (1998) maiden flights, 1986 Boeing sale, March 1992 Bombardier acquisition, June 3, 2019 Longview Aviation brand revival, June 6, 2024 Bombardier Pearson Global Manufacturing Centre opening, and Pratt & Whitney Canada's Mississauga aerospace operations."
+    },
+    {
+      "id": "SRC-EL-030",
+      "title": "Unifor, General Motors of Canada, and Stellantis Assembly Plant Restructuring Releases (2019–2026)",
+      "authors": [
+        "Unifor",
+        "General Motors of Canada",
+        "Stellantis N.V."
+      ],
+      "year": "2019–2026",
+      "publisher": "Unifor / Automotive Industry Releases",
+      "source_type": "news_contemporary",
+      "tier": "tier4_reference",
+      "url": "https://www.unifor.org/",
+      "identifier": null,
+      "notes": "Contemporary labour and corporate documentation of GM Oshawa's December 18, 2019 closure, November 2021 $1.3B Silverado restart, and January 30, 2026 third-shift elimination, plus Brampton Assembly's December 2023 idling, February 2025 EV retooling pause, and 2025–2026 Belvidere shift/transitional framework."
+    },
+    {
+      "id": "SRC-EL-031",
+      "title": "Old Time Trains & Ontario Rail Freight Infrastructure Archive: CN MacMillan Yard (1965) and CP Vaughan Intermodal Terminal (1991)",
+      "authors": [
+        "R. L. Kennedy"
+      ],
+      "year": "1965–2026",
+      "publisher": "Old Time Trains Digital Archive",
+      "source_type": "reference_encyclopedia",
+      "tier": "tier4_reference",
+      "url": "https://www.trainweb.us/oldtimetrains/",
+      "identifier": null,
+      "notes": "Technical railway logistics records documenting the May 17, 1965 inauguration of CN Toronto/MacMillan Yard and September 20, 1991 opening of CP's Vaughan Intermodal Terminal."
+    },
+    {
+      "id": "SRC-EL-032",
+      "title": "Markham and York Region High-Tech & Semiconductor Corridor Corporate Records (1951–2026)",
+      "authors": [
+        "City of Markham Economic Development",
+        "Advanced Micro Devices (AMD)",
+        "ATI Technologies Inc.",
+        "IBM Canada"
+      ],
+      "year": "1951–2026",
+      "publisher": "York Region & Corporate Technology Archives",
+      "source_type": "news_contemporary",
+      "tier": "tier4_reference",
+      "url": null,
+      "identifier": null,
+      "notes": "Corporate chronology documenting IBM Canada's 1951 Don Mills HQ and 1980s transition to Markham (3500/3600 Steeles Ave. E.), ATI Technologies' August 20, 1985 founding by Kwok Yuen Ho, Lee Lau, and Benny Lau and October 25, 2006 US$5.4B acquisition by AMD, Huawei Canada's January 27, 2011 Markham HQ opening, and Qualcomm Canada's Markham R&D expansion."
+    },
+    {
+      "id": "SRC-EL-033",
+      "title": "2021 Census of Population: Labour Force, Industry Profiles, and Commuting Duration & Mode (Table 98-10-0504-01) for Toronto CMA, York Region, and Barrie/Simcoe County",
+      "authors": [
+        "Statistics Canada"
+      ],
+      "year": 2022,
+      "publisher": "Statistics Canada, Government of Canada",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.statcan.gc.ca/",
+      "identifier": "Statistics Canada Table 98-10-0504-01",
+      "notes": "Official federal census microdata tracking sectoral concentration (FIRE, ICT, professional services vs. manufacturing/logistics) and long-distance commuting flows across Barrie, Simcoe County, York Region, and Toronto."
+    },
+    {
+      "id": "SRC-EL-034",
+      "title": "Greater Toronto Housing Market and Affordability Reports (2021–2026)",
+      "authors": [
+        "Canada Mortgage and Housing Corporation"
+      ],
+      "year": "2021–2026",
+      "publisher": "Canada Mortgage and Housing Corporation (CMHC)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.cmhc-schl.gc.ca/",
+      "identifier": null,
+      "notes": "Federal housing supply and affordability analyses documenting GTA price-to-income pressures and outward household migration into York Region, Barrie, and Simcoe County (2021–2026)."
+    },
+    {
+      "id": "SRC-EL-035",
+      "title": "Ontario Food Terminal Board Historical and Wholesale Produce Operations Records (1954–2026)",
+      "authors": [
+        "Ontario Food Terminal Board"
+      ],
+      "year": "1954–2026",
+      "publisher": "Ontario Food Terminal Board, Government of Ontario",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.oftb.com/",
+      "identifier": null,
+      "notes": "Official provincial agency records documenting the July 21, 1954 inauguration and ongoing wholesale fruit and vegetable distribution linking Holland Marsh growers and global produce suppliers to GTA markets."
+    }
+  ]
+}

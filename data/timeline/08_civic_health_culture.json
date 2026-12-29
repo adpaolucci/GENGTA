@@ -1,0 +1,1066 @@
+{
+  "schema_version": "1.0",
+  "shard": "08_civic_health_culture",
+  "records": [
+    {
+      "id": "EVT-CH-001",
+      "title": "Royal Charter Granted for King's College at York",
+      "era": "upper_canada",
+      "date_start": "1827-03-15",
+      "date_end": null,
+      "date_display": "March 15, 1827",
+      "date_precision": "exact_day",
+      "sort_year": 1827.2,
+      "summary": "Secured in London by Archdeacon John Strachan, King George IV granted a royal charter on March 15, 1827 establishing King's College at York under Anglican governance as Upper Canada's first university-level institution (beginning instruction in 1843).",
+      "significance": "Laid the institutional and endowment foundation for the University of Toronto while igniting two decades of fierce Reform opposition to sectarian Church of England control over public higher education.",
+      "themes": [
+        "culture",
+        "governance",
+        "settlement"
+      ],
+      "place_names": [
+        "Town of York",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-UC-029"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-018",
+        "SRC-CH-019"
+      ]
+    },
+    {
+      "id": "EVT-CH-002",
+      "title": "1832 and 1834 Cholera Epidemics Strike York and Newly Incorporated Toronto",
+      "era": "upper_canada",
+      "date_start": "1832-06",
+      "date_end": "1834-09",
+      "date_display": "Summer 1832 and Summer 1834",
+      "date_precision": "month",
+      "sort_year": 1832.45,
+      "summary": "Carried up the St. Lawrence by Atlantic immigrant ships during the second global cholera pandemic, Asiatic cholera struck York in summer 1832—killing roughly 200 residents (about 5% of the town's population)—and returned in summer 1834 just months after Toronto's municipal incorporation.",
+      "significance": "Exposed the lethal consequences of unfiltered Lake Ontario drinking water and unsewered streets, prompting Upper Canada's earliest municipal boards of health, quarantine regulations, and sanitary campaigns.",
+      "themes": [
+        "demographics",
+        "governance",
+        "urbanization",
+        "environment"
+      ],
+      "place_names": [
+        "Town of York",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-PH-028",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-UC-032",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-001",
+        "SRC-CH-003"
+      ]
+    },
+    {
+      "id": "EVT-CH-003",
+      "title": "Egerton Ryerson's Common School Acts (1846 and 1850) Build Ontario's Public School System",
+      "era": "upper_canada",
+      "date_start": "1846",
+      "date_end": "1850",
+      "date_display": "1846 (9 Vict., c. 20) and 1850 (13 & 14 Vict., c. 48)",
+      "date_precision": "year",
+      "sort_year": 1846.4,
+      "summary": "Drafted by Chief Superintendent Egerton Ryerson following his international inspection tour, the Common School Acts of 1846 and 1850 created centralized provincial school inspection, standardized textbooks, elected local trustee boards empowered to levy property taxes for free schooling, and separate-school provisions across Canada West.",
+      "significance": "Transformed scattered subscription classrooms across York, Peel, Ontario, and Simcoe townships into a unified, tax-supported public educational state headquartered in Toronto.",
+      "themes": [
+        "governance",
+        "culture",
+        "settlement"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "York Township",
+        "Simcoe County"
+      ],
+      "place_ids": [
+        "PLC-MN-005",
+        "PLC-ST-001",
+        "PLC-ST-017"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-011",
+        "SRC-CH-012",
+        "SRC-CH-013",
+        "SRC-CH-014"
+      ]
+    },
+    {
+      "id": "EVT-CH-004",
+      "title": "Egerton Ryerson's 1847 Report on Indian Industrial Schools",
+      "era": "upper_canada",
+      "date_start": "1847-05-26",
+      "date_end": null,
+      "date_display": "May 26, 1847",
+      "date_precision": "exact_day",
+      "sort_year": 1847.4,
+      "summary": "Responding to Assistant Superintendent General of Indian Affairs George Vardon, Egerton Ryerson authored an advisory report recommending residential, church-run manual-labour 'industrial schools' emphasizing agriculture and English Christian assimilation for Indigenous children separated from their communities.",
+      "significance": "Cited by the Truth and Reconciliation Commission (2015) as an influential policy blueprint behind Mount Elgin Industrial Institution and Canada's later federal Indian Residential School system—ultimately catalyzing Ryerson University's 2022 renaming to Toronto Metropolitan University.",
+      "themes": [
+        "indigenous",
+        "governance",
+        "culture"
+      ],
+      "place_names": [
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-015",
+        "SRC-CH-023",
+        "SRC-CH-037"
+      ]
+    },
+    {
+      "id": "EVT-CH-005",
+      "title": "Opening of the Toronto Normal School for Teacher Training",
+      "era": "upper_canada",
+      "date_start": "1847-11-01",
+      "date_end": null,
+      "date_display": "November 1, 1847",
+      "date_precision": "exact_day",
+      "sort_year": 1847.83,
+      "summary": "Authorized under the 1846 Common School Act, the Toronto Normal School opened on November 1, 1847 inside Old Government House (moving in 1852 to its purpose-built St. James Square campus on Gould Street) as Upper Canada's first professional teacher-training college.",
+      "significance": "Professionalized elementary instruction across Ontario while establishing the Gould Street civic education campus that a century later became Ryerson Institute of Technology and Toronto Metropolitan University.",
+      "themes": [
+        "culture",
+        "governance",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-011",
+        "SRC-CH-013",
+        "SRC-CH-024"
+      ]
+    },
+    {
+      "id": "EVT-CH-006",
+      "title": "Secularization of King's College into the University of Toronto",
+      "era": "industrial_rail",
+      "date_start": "1850-01-01",
+      "date_end": null,
+      "date_display": "January 1, 1850 (under University Act, 1849)",
+      "date_precision": "exact_day",
+      "sort_year": 1850.0,
+      "summary": "Enacted by Robert Baldwin's Reform ministry under the University Act, 1849 (12 Vict., c. 82) and taking effect January 1, 1850, King's College was stripped of exclusive Anglican governance and reconstituted as the non-denominational provincial University of Toronto.",
+      "significance": "Created Canada's premier research university—eventually federating Trinity, Victoria, and St. Michael's colleges and anchoring corridor breakthroughs in medicine, science, and the humanities.",
+      "themes": [
+        "culture",
+        "governance"
+      ],
+      "place_names": [
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-UC-040"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-018",
+        "SRC-CH-019"
+      ]
+    },
+    {
+      "id": "EVT-CH-007",
+      "title": "Corridor First Nations Children Removed to Ontario Indian Residential Schools (1831–1970)",
+      "era": "industrial_rail",
+      "date_start": "1851",
+      "date_end": "1970",
+      "date_display": "1831–1970 (Mohawk Institute, Mount Elgin, Shingwauk, Spanish)",
+      "date_precision": "decade",
+      "sort_year": 1851.0,
+      "summary": "Across the 19th and 20th centuries, Anishinaabe children from Georgina Island, Rama, Scugog Island, and Mississaugas of the Credit were removed from their families and sent to distant church-and-state residential schools, notably the Mohawk Institute in Brantford (1831–1970), Mount Elgin Industrial Institution in Muncey (1851–1946), Shingwauk Home in Sault Ste. Marie (founded 1873 by Rev. Edward Francis Wilson with Chief Shingwauk; closed 1970), and the Jesuit/Daughters of the Heart of Mary schools at Spanish (St. Peter Claver 1913–1958; St. Joseph's 1913–1962).",
+      "significance": "Inflicted documented generational trauma, language suppression, and cultural disruption across corridor First Nations communities, as formally established by the 2015 Truth and Reconciliation Commission.",
+      "themes": [
+        "indigenous",
+        "governance",
+        "culture"
+      ],
+      "place_names": [
+        "Chippewas of Georgina Island",
+        "Chippewas of Rama",
+        "Mississaugas of the Credit"
+      ],
+      "place_ids": [
+        "PLC-IC-014",
+        "PLC-IC-015",
+        "PLC-PH-029"
+      ],
+      "entity_ids": [
+        "ENT-IC-006",
+        "ENT-IC-007",
+        "ENT-IC-008"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-015",
+        "SRC-CH-017"
+      ]
+    },
+    {
+      "id": "EVT-CH-008",
+      "title": "Operation of Georgina Island and Rama Federal Indian Day Schools on Lake Simcoe",
+      "era": "industrial_rail",
+      "date_start": "1868",
+      "date_end": "1980-09-01",
+      "date_display": "1868–1964 (Rama); 1868–1980 (Georgina Island)",
+      "date_precision": "year",
+      "sort_year": 1868.0,
+      "summary": "Federally funded Indian Day Schools operated directly on Lake Simcoe's Anishinaabe reserves—Rama Indian Day School from 1868 to September 1, 1964, and Georgina Island Indian Day School from 1868 to September 1, 1980—enforcing English-only assimilationist curricula while children returned home each evening.",
+      "significance": "Although distinct from residential boarding schools, day schools were chronic instruments of linguistic and cultural suppression and were later recognized under the 2019 McLean Federal Indian Day Schools class-action settlement.",
+      "themes": [
+        "indigenous",
+        "governance",
+        "culture"
+      ],
+      "place_names": [
+        "Chippewas of Georgina Island",
+        "Chippewas of Rama"
+      ],
+      "place_ids": [
+        "PLC-IC-014",
+        "PLC-IC-015",
+        "PLC-PH-029"
+      ],
+      "entity_ids": [
+        "ENT-IC-007",
+        "ENT-IC-008"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-016",
+        "SRC-CH-017"
+      ]
+    },
+    {
+      "id": "EVT-CH-009",
+      "title": "Founding of the Ontario School of Art (Predecessor to OCAD University)",
+      "era": "industrial_rail",
+      "date_start": "1876",
+      "date_end": null,
+      "date_display": "1876 (OCAD University 2010)",
+      "date_precision": "year",
+      "sort_year": 1876.0,
+      "summary": "Founded in Toronto in 1876 by the Ontario Society of Artists, the Ontario School of Art evolved into the Ontario College of Art (1912), Ontario College of Art & Design (1996), and OCAD University (2010).",
+      "significance": "Established Canada's oldest and largest specialized institution of art and design education, nurturing generations of painters, commercial designers, and Group of Seven instructors beside The Grange.",
+      "themes": [
+        "culture",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-025",
+        "SRC-CH-031"
+      ]
+    },
+    {
+      "id": "EVT-CH-010",
+      "title": "Inauguration of the Toronto Industrial Exhibition (Canadian National Exhibition)",
+      "era": "industrial_rail",
+      "date_start": "1879-09-02",
+      "date_end": "1879-09-19",
+      "date_display": "September 1879 (renamed CNE 1912)",
+      "date_precision": "month",
+      "sort_year": 1879.67,
+      "summary": "After Toronto broke away from the rotating Provincial Agricultural Exhibition, the city launched the permanent Toronto Industrial Exhibition on its western garrison waterfront in September 1879 (renamed the Canadian National Exhibition in 1912).",
+      "significance": "Became Canada's premier annual showcase of agricultural progress, electrical innovation (including early electric streetcars), industrial modernity, and civic spectacle drawing visitors from across Ontario.",
+      "themes": [
+        "culture",
+        "industry",
+        "agriculture",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "Fort York"
+      ],
+      "place_ids": [
+        "PLC-PH-028",
+        "PLC-ST-001",
+        "PLC-ST-002"
+      ],
+      "entity_ids": [
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-026"
+      ]
+    },
+    {
+      "id": "EVT-CH-011",
+      "title": "Opening of Massey Hall on Shuter Street",
+      "era": "industrial_rail",
+      "date_start": "1894-06-14",
+      "date_end": null,
+      "date_display": "June 14, 1894",
+      "date_precision": "exact_day",
+      "sort_year": 1894.45,
+      "summary": "Gifted to the citizens of Toronto by agricultural-implement industrialist Hart Massey in memory of his son Charles, Massey Music Hall opened on June 14, 1894 with a performance of Handel's Messiah.",
+      "significance": "Anchored Toronto's musical and civic speaking life for more than 130 years—hosting the Toronto Symphony Orchestra until 1982, iconic jazz and folk recordings, and reopening after a $184 million restoration on November 25, 2021.",
+      "themes": [
+        "culture",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-IN-027"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-027",
+        "SRC-CH-036"
+      ]
+    },
+    {
+      "id": "EVT-CH-012",
+      "title": "Incorporation of the Art Museum of Toronto (Art Gallery of Ontario) and Bequest of The Grange",
+      "era": "industrial_rail",
+      "date_start": "1900",
+      "date_end": "1911",
+      "date_display": "1900 (founded); 1911 (The Grange bequest); 1966 (AGO)",
+      "date_precision": "year",
+      "sort_year": 1900.0,
+      "summary": "Civic patrons incorporated the Art Museum of Toronto in 1900 and secured its permanent site in 1911 through Harriet Boulton and Goldwin Smith's bequest of the 1817 Georgian manor The Grange; renamed the Art Gallery of Toronto in 1919 and the Art Gallery of Ontario (AGO) in 1966.",
+      "significance": "Built one of North America's major public art museums, hosting the landmark 1920 Group of Seven debut and stewarding major Canadian, Indigenous, and international collections.",
+      "themes": [
+        "culture",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-028",
+        "SRC-CH-031"
+      ]
+    },
+    {
+      "id": "EVT-CH-013",
+      "title": "Dr. Charles Hastings Leads Toronto's Modern Public Health Revolution (1910–1929)",
+      "era": "industrial_rail",
+      "date_start": "1910-10",
+      "date_end": "1929",
+      "date_display": "October 1910 – 1929 (compulsory milk pasteurization 1914)",
+      "date_precision": "month",
+      "sort_year": 1910.75,
+      "summary": "Appointed Medical Officer of Health in October 1910 after losing a daughter to typhoid-tainted milk, Dr. Charles Hastings transformed Toronto Public Health through Lake Ontario water filtration and chlorination, compulsory milk pasteurization (1914), public health nursing, school medical inspections, and well-baby clinics.",
+      "significance": "Collapsed Toronto's typhoid fever mortality from over 40 deaths per 100,000 to near zero and established Toronto as a North American model of municipal preventative medicine.",
+      "themes": [
+        "governance",
+        "urbanization",
+        "demographics",
+        "infrastructure"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "Toronto Islands"
+      ],
+      "place_ids": [
+        "PLC-PH-028",
+        "PLC-PH-038",
+        "PLC-ST-001",
+        "PLC-ST-014"
+      ],
+      "entity_ids": [
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-002",
+        "SRC-CH-003"
+      ]
+    },
+    {
+      "id": "EVT-CH-014",
+      "title": "Opening of the Royal Ontario Museum on Bloor Street",
+      "era": "industrial_rail",
+      "date_start": "1914-03-19",
+      "date_end": null,
+      "date_display": "March 19, 1914 (established April 16, 1912)",
+      "date_precision": "exact_day",
+      "sort_year": 1914.21,
+      "summary": "Established under the Royal Ontario Museum Act (S.O. 1912, c. 80) through the leadership of Sir Edmund Walker and archaeologist Charles Trick Currelly, the Royal Ontario Museum was formally opened by Governor General the Duke of Connaught on March 19, 1914.",
+      "significance": "Created Canada's largest museum of natural history and world cultures, housing essential geological, palaeontological, and Indigenous archaeological collections spanning Ontario and the globe.",
+      "themes": [
+        "culture",
+        "archaeology",
+        "geology"
+      ],
+      "place_names": [
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-029",
+        "SRC-CH-030"
+      ]
+    },
+    {
+      "id": "EVT-CH-015",
+      "title": "Founding of Connaught Antitoxin Laboratories (1914) and North York Farm Expansion (1917)",
+      "era": "industrial_rail",
+      "date_start": "1914-05-01",
+      "date_end": "1917-10-25",
+      "date_display": "1914 (founded); October 1917 (North York farm opened)",
+      "date_precision": "year",
+      "sort_year": 1914.33,
+      "summary": "University of Toronto bacteriologist Dr. John G. FitzGerald launched the self-supporting Antitoxin Laboratory in 1914 to produce affordable diphtheria antitoxin and tetanus serum for wartime troops; in 1917 philanthropist Col. Albert E. Gooderham endowed a 58-acre farm at Dufferin Street and Steeles Avenue in North York—named Connaught Antitoxin Laboratories and University Farm.",
+      "significance": "Created Canada's premier public-interest vaccine and biologics hub, laying the physical campus (today Sanofi Toronto) that scaled up insulin in 1922–1923 and the Salk polio vaccine in 1954–1955.",
+      "themes": [
+        "industry",
+        "governance",
+        "war_conflict",
+        "infrastructure"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "North York"
+      ],
+      "place_ids": [
+        "PLC-ST-001",
+        "PLC-ST-017"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-003",
+        "SRC-CH-007"
+      ]
+    },
+    {
+      "id": "EVT-CH-016",
+      "title": "1918–1919 Influenza Pandemic Sweeps Toronto, York, Peel, and Camp Borden",
+      "era": "industrial_rail",
+      "date_start": "1918-09",
+      "date_end": "1919-04",
+      "date_display": "September 1918 – Spring 1919",
+      "date_precision": "month",
+      "sort_year": 1918.73,
+      "summary": "Arriving in late September 1918 alongside wartime troop movements, the H1N1 influenza pandemic swept rapidly through Toronto, Camp Borden near Barrie, and surrounding York, Peel, and Simcoe towns, prompting Dr. Charles Hastings to close theatres, schools, and public gatherings and open emergency hospitals.",
+      "significance": "Claimed approximately 1,600–1,800 direct influenza deaths in Toronto (over 2,700 including related pneumonia across 1918–1919) and 8,705 deaths province-wide out of ~300,000 Ontario cases, exposing gaps in inter-governmental pandemic coordination.",
+      "themes": [
+        "demographics",
+        "war_conflict",
+        "governance"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "Township of Essa",
+        "County of Simcoe"
+      ],
+      "place_ids": [
+        "PLC-MN-005",
+        "PLC-ST-001",
+        "PLC-ST-037"
+      ],
+      "entity_ids": [
+        "ENT-IN-042",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-002",
+        "SRC-CH-003"
+      ]
+    },
+    {
+      "id": "EVT-CH-017",
+      "title": "First Exhibition of the Group of Seven at the Art Gallery of Toronto",
+      "era": "industrial_rail",
+      "date_start": "1920-05-07",
+      "date_end": "1920-05-27",
+      "date_display": "May 7–27, 1920 (Studio Building opened 1914)",
+      "date_precision": "exact_day",
+      "sort_year": 1920.35,
+      "summary": "Working from Toronto's purpose-built Studio Building at 25 Severn Street (financed by Lawren Harris and Dr. James MacCallum in 1914), Franklin Carmichael, Lawren Harris, A. Y. Jackson, Frank Johnston, Arthur Lismer, J. E. H. MacDonald, and Frederick Varley mounted the inaugural Group of Seven exhibition at the Art Gallery of Toronto on May 7, 1920.",
+      "significance": "Forged a modernist Canadian landscape idiom anchored by Toronto patrons and later institutionalized north of the city at the McMichael Canadian Art Collection in Kleinburg (1965).",
+      "themes": [
+        "culture",
+        "environment"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "McMichael Canadian Art Collection"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-028",
+        "SRC-CH-031",
+        "SRC-CH-040"
+      ]
+    },
+    {
+      "id": "EVT-CH-018",
+      "title": "Discovery of Insulin at the University of Toronto (1921–1922) and 1923 Nobel Prize",
+      "era": "industrial_rail",
+      "date_start": "1921-05",
+      "date_end": "1923-10",
+      "date_display": "1921–1922 (Leonard Thompson Jan 11 & 23, 1922); Nobel Prize 1923",
+      "date_precision": "exact_day",
+      "sort_year": 1922.03,
+      "summary": "Working in J. J. R. Macleod's University of Toronto laboratory in 1921, Frederick Banting and Charles Best isolated an active pancreatic extract that biochemist James Collip purified for clinical use; after an impure initial injection on January 11, 1922, Collip's purified insulin saved 14-year-old Leonard Thompson at Toronto General Hospital on January 23, 1922, leading to the 1923 Nobel Prize for Banting and Macleod (shared with Best and Collip).",
+      "significance": "Transformed Type 1 diabetes from a swift death sentence into a manageable chronic condition worldwide while establishing Toronto's University Avenue–Connaught biomedical corridor as a global medical research powerhouse.",
+      "themes": [
+        "culture",
+        "industry",
+        "demographics"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "North York"
+      ],
+      "place_ids": [
+        "PLC-MN-006",
+        "PLC-ST-001",
+        "PLC-ST-017"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-004",
+        "SRC-CH-005"
+      ]
+    },
+    {
+      "id": "EVT-CH-019",
+      "title": "Founding of the New Symphony Orchestra (Toronto Symphony Orchestra)",
+      "era": "industrial_rail",
+      "date_start": "1922",
+      "date_end": "1923-04-23",
+      "date_display": "1922 (organized); April 23, 1923 (inaugural Massey Hall concert)",
+      "date_precision": "exact_day",
+      "sort_year": 1923.31,
+      "summary": "Organized in late 1922 by Toronto musicians led by Austrian-born violinist and conductor Luigi von Kunits, the New Symphony Orchestra performed its inaugural concert at Massey Hall on April 23, 1923 and adopted the name Toronto Symphony Orchestra in 1927.",
+      "significance": "Anchored symphonic music in Toronto for over a century, performing for nearly sixty years at Massey Hall before moving to Roy Thomson Hall in September 1982.",
+      "themes": [
+        "culture"
+      ],
+      "place_names": [
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-027",
+        "SRC-CH-032"
+      ]
+    },
+    {
+      "id": "EVT-CH-020",
+      "title": "Opening of Maple Leaf Gardens on Carlton Street",
+      "era": "industrial_rail",
+      "date_start": "1931-11-12",
+      "date_end": null,
+      "date_display": "November 12, 1931",
+      "date_precision": "exact_day",
+      "sort_year": 1931.86,
+      "summary": "Built in just five months during the Great Depression under Conn Smythe and architects Ross and Macdonald, Maple Leaf Gardens opened on November 12, 1931 as home of the Toronto Maple Leafs and Toronto's flagship indoor civic arena.",
+      "significance": "Served for 68 years as the cathedral of Canadian hockey (broadcast nationwide on CBC's Hockey Night in Canada) as well as a venue for concerts, political rallies, and boxing before adaptive reuse as a supermarket and TMU's Mattamy Athletic Centre.",
+      "themes": [
+        "culture",
+        "urbanization",
+        "infrastructure"
+      ],
+      "place_names": [
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-036"
+      ]
+    },
+    {
+      "id": "EVT-CH-021",
+      "title": "Creation of the Canadian Broadcasting Corporation (CBC) Radio Network",
+      "era": "industrial_rail",
+      "date_start": "1936-11-02",
+      "date_end": null,
+      "date_display": "November 2, 1936 (Canadian Broadcasting Act, 1936)",
+      "date_precision": "exact_day",
+      "sort_year": 1936.84,
+      "summary": "Established by Parliament under the Canadian Broadcasting Act, 1936 (1 Edw. VIII, c. 24) and launching operations on November 2, 1936 to succeed the CRBC, the CBC centralized English-language national radio production in Toronto.",
+      "significance": "Turned Toronto into the media, drama, news, and sports broadcasting nerve centre of English-speaking Canada, linking urban and rural households from Lake Ontario to Lake Simcoe and coast to coast.",
+      "themes": [
+        "culture",
+        "governance",
+        "infrastructure"
+      ],
+      "place_names": [
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-PH-028",
+        "PLC-PH-029",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-033",
+        "SRC-CH-034"
+      ]
+    },
+    {
+      "id": "EVT-CH-022",
+      "title": "Founding of Ryerson Institute of Technology (Later Toronto Metropolitan University)",
+      "era": "modern_corridor",
+      "date_start": "1948-09-16",
+      "date_end": "2022-12-08",
+      "date_display": "September 16, 1948 (founded); June 1993 (university); 2022 (renamed TMU)",
+      "date_precision": "exact_day",
+      "sort_year": 1948.71,
+      "summary": "Opening on September 16, 1948 on the historic Toronto Normal School grounds at Gould Street to train postwar technical and media specialists, Ryerson Institute of Technology attained university status in June 1993 and was renamed Toronto Metropolitan University on April 26, 2022 (statutorily confirmed December 8, 2022 under S.O. 2022, c. 22) following TRC-driven reckoning with Egerton Ryerson's role in Indigenous industrial schooling.",
+      "significance": "Evolved into a flagship downtown polytechnic-research university expanding westward in 2025 with the GTA's first new medical school in over a century in Brampton.",
+      "themes": [
+        "culture",
+        "governance",
+        "indigenous",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "City of Brampton"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-015",
+        "SRC-CH-023",
+        "SRC-CH-024"
+      ]
+    },
+    {
+      "id": "EVT-CH-023",
+      "title": "Connaught's Medium 199, the 'Toronto Method,' and Global Mass Production of the 1955 Salk Polio Vaccine",
+      "era": "modern_corridor",
+      "date_start": "1950",
+      "date_end": "1955-04-12",
+      "date_display": "1950 (Medium 199); 1953 (Toronto Method); April 12, 1955 (Salk vaccine)",
+      "date_precision": "exact_day",
+      "sort_year": 1955.28,
+      "summary": "Building on Medium 199 developed at Connaught Laboratories by Joseph Morgan, Helen Morton, and Raymond Parker (published 1950) and Dr. Leone Farrell's 1953 deep-culture rocking-bottle 'Toronto Method,' Connaught's North York facility mass-produced thousands of litres of safe poliovirus fluid for the 1954 Francis Field Trial and Canada's safe national rollout announced April 12, 1955.",
+      "significance": "Prevented Canada from suffering the US Cutter Incident tragedy, protected millions of children from paralytic poliomyelitis, and cemented North York's Steeles–Dufferin site as a cornerstone of global vaccine manufacturing.",
+      "themes": [
+        "industry",
+        "culture",
+        "demographics"
+      ],
+      "place_names": [
+        "North York",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-006"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-003",
+        "SRC-CH-006",
+        "SRC-CH-007"
+      ]
+    },
+    {
+      "id": "EVT-CH-024",
+      "title": "CBLT Toronto Launches English-Speaking Canada's First Television Broadcasts",
+      "era": "modern_corridor",
+      "date_start": "1952-09-08",
+      "date_end": null,
+      "date_display": "September 8, 1952",
+      "date_precision": "exact_day",
+      "sort_year": 1952.69,
+      "summary": "Two days after CBFT Montreal launched Canada's first television station on September 6, 1952, CBC's flagship station CBLT went on the air from Jarvis Street in Toronto on September 8, 1952 as English-speaking Canada's first television broadcaster.",
+      "significance": "Launched Toronto's postwar television production industry, beaming national news, variety, drama, and Hockey Night in Canada across the rapidly suburbanizing Lake Ontario–Lake Simcoe corridor.",
+      "themes": [
+        "culture",
+        "infrastructure",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-PH-028",
+        "PLC-PH-029",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-033",
+        "SRC-CH-034"
+      ]
+    },
+    {
+      "id": "EVT-CH-025",
+      "title": "Suburban University Expansion: U of T Scarborough (1964), Glendon College (1966), and U of T Mississauga (1967)",
+      "era": "modern_corridor",
+      "date_start": "1964",
+      "date_end": "1967",
+      "date_display": "1964 (UTSC); 1966 (York Glendon); 1967 (UTM / Erindale)",
+      "date_precision": "year",
+      "sort_year": 1964.5,
+      "summary": "To absorb baby-boom suburban demand beyond downtown St. George Street, the University of Toronto established Scarborough College in 1964 (opening in 1966) and Erindale College in Mississauga in 1967, complementing York University's bilingual Glendon College (1966) and Keele Campus (1965).",
+      "significance": "Decentralized higher education across Metro Toronto and Peel Region, anchoring eastern and western intellectual and employment hubs.",
+      "themes": [
+        "culture",
+        "urbanization",
+        "demographics"
+      ],
+      "place_names": [
+        "Scarborough",
+        "City of Mississauga",
+        "North York"
+      ],
+      "place_ids": [
+        "PLC-MN-006",
+        "PLC-MN-007",
+        "PLC-ST-031"
+      ],
+      "entity_ids": [
+        "ENT-MD-027"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-019",
+        "SRC-CH-020"
+      ]
+    },
+    {
+      "id": "EVT-CH-026",
+      "title": "Enactment of Ontario's CAAT System (Bill 153) and Opening of Centennial College",
+      "era": "modern_corridor",
+      "date_start": "1965-05-21",
+      "date_end": "1966-10",
+      "date_display": "May–June 1965 (Bill 153, S.O. 1965, c. 28); October 1966 (Centennial College)",
+      "date_precision": "exact_day",
+      "sort_year": 1965.45,
+      "summary": "Introduced by Education Minister William G. Davis on May 21, 1965 (Royal Assent June 1965 as S.O. 1965, c. 28), Ontario created the Colleges of Applied Arts and Technology (CAAT) system; Scarborough's Centennial College opened in October 1966 as Ontario's first public community college, followed in 1967–1968 by Seneca, Humber, George Brown, Sheridan, Durham, and Barrie's Georgian College.",
+      "significance": "Created a regionally distributed vocational, health-sciences, and applied-technology college network serving every tier of the corridor from Lake Ontario to Barrie.",
+      "themes": [
+        "culture",
+        "governance",
+        "industry"
+      ],
+      "place_names": [
+        "Scarborough",
+        "City of Toronto",
+        "City of Barrie",
+        "City of Oshawa"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-006",
+        "PLC-MN-007",
+        "PLC-MN-008",
+        "PLC-MN-026",
+        "PLC-MN-032",
+        "PLC-ST-022"
+      ],
+      "entity_ids": [
+        "ENT-MD-010",
+        "ENT-MD-028",
+        "ENT-MD-029"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-021",
+        "SRC-CH-039"
+      ]
+    },
+    {
+      "id": "EVT-CH-027",
+      "title": "Inauguration of Toronto's 'Festival of Festivals' (Toronto International Film Festival)",
+      "era": "modern_corridor",
+      "date_start": "1976-10-18",
+      "date_end": null,
+      "date_display": "October 18, 1976 (renamed TIFF 1994)",
+      "date_precision": "exact_day",
+      "sort_year": 1976.8,
+      "summary": "Founded by William Marshall, Henk Van der Kolk, and Dusty Cohl, the 'Festival of Festivals' opened at Ontario Place Cinesphere on October 18, 1976, evolving into the Toronto International Film Festival (renamed 1994) and opening year-round headquarters at TIFF Bell Lightbox in 2010.",
+      "significance": "Positioned Toronto as one of the world's largest public film festivals and catalyzed the corridor's multi-billion-dollar film and screen-production sector.",
+      "themes": [
+        "culture",
+        "industry",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-PH-028"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-035"
+      ]
+    },
+    {
+      "id": "EVT-CH-028",
+      "title": "Opening of SkyDome (Now Rogers Centre) on Downtown Railway Lands",
+      "era": "modern_corridor",
+      "date_start": "1989-06-03",
+      "date_end": null,
+      "date_display": "June 3, 1989 (renamed Rogers Centre 2005)",
+      "date_precision": "exact_day",
+      "sort_year": 1989.42,
+      "summary": "Constructed beside the CN Tower on former downtown railway yards, SkyDome opened on June 3, 1989 as the world's first major stadium with a fully retractable motorized roof, hosting the Toronto Blue Jays' 1992 and 1993 World Series championships and large-scale civic concerts.",
+      "significance": "Catalyzed the transformation of Toronto's post-industrial central railway corridor into a dense entertainment, sports, and residential waterfront district.",
+      "themes": [
+        "culture",
+        "infrastructure",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-PH-028"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-040"
+      ]
+    },
+    {
+      "id": "EVT-CH-029",
+      "title": "2003 SARS Outbreak in Toronto and Justice Archie Campbell's SARS Commission",
+      "era": "modern_corridor",
+      "date_start": "2003-02-23",
+      "date_end": "2006-12",
+      "date_display": "February–July 2003 (outbreak); December 2006 / January 2007 (Spring of Fear report)",
+      "date_precision": "exact_day",
+      "sort_year": 2003.15,
+      "summary": "Introduced to Toronto on February 23, 2003 and amplifying across Scarborough Grace Hospital and later North York General Hospital in a severe second wave, Severe Acute Respiratory Syndrome (SARS) caused ~375–438 probable/suspect cases and 44 deaths in Ontario (heavily affecting healthcare workers). Justice Archie Campbell's SARS Commission final report, 'Spring of Fear,' called Ontario's public health system broken and championed the precautionary principle.",
+      "significance": "Directly drove the creation of the Public Health Agency of Canada (2004) and Public Health Ontario (2008), shaping the institutional framework later tested by COVID-19.",
+      "themes": [
+        "governance",
+        "demographics",
+        "urbanization"
+      ],
+      "place_names": [
+        "Scarborough",
+        "North York",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-006",
+        "PLC-MN-007"
+      ],
+      "entity_ids": [
+        "ENT-MD-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-003",
+        "SRC-CH-009"
+      ]
+    },
+    {
+      "id": "EVT-CH-030",
+      "title": "Truth and Reconciliation Commission Final Report (2015) and McLean Indian Day Schools Settlement (2019)",
+      "era": "modern_corridor",
+      "date_start": "2015-06-02",
+      "date_end": "2019-08-19",
+      "date_display": "2015 (TRC Final Report); August 19, 2019 (McLean Day Schools Settlement)",
+      "date_precision": "exact_day",
+      "sort_year": 2015.42,
+      "summary": "The Truth and Reconciliation Commission published its multi-volume Final Report and 94 Calls to Action in 2015 documenting Canada's residential schools; on August 19, 2019, Federal Court Justice Michael L. Phelan approved the McLean v. Canada settlement (2019 FC 1075) compensating survivors of Federal Indian Day Schools including Georgina Island and Rama.",
+      "significance": "Reshaped public historical memory, school curricula, museum repatriation, and university governance across the entire corridor.",
+      "themes": [
+        "indigenous",
+        "governance",
+        "culture"
+      ],
+      "place_names": [
+        "Chippewas of Georgina Island",
+        "Chippewas of Rama",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-IC-026",
+        "PLC-MN-001",
+        "PLC-MN-037",
+        "PLC-MN-038"
+      ],
+      "entity_ids": [
+        "ENT-IC-036",
+        "ENT-IC-037",
+        "ENT-MD-024",
+        "ENT-MD-025",
+        "ENT-MD-026"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-015",
+        "SRC-CH-016",
+        "SRC-CH-017"
+      ]
+    },
+    {
+      "id": "EVT-CH-031",
+      "title": "COVID-19 Pandemic Across the Toronto–Peel–York–Durham–Simcoe Corridor (2020–2023)",
+      "era": "modern_corridor",
+      "date_start": "2020-01-25",
+      "date_end": "2023-05-05",
+      "date_display": "January 25, 2020 – May 5, 2023",
+      "date_precision": "exact_day",
+      "sort_year": 2020.07,
+      "summary": "Canada's first presumptive COVID-19 case was announced in Toronto on January 25, 2020 (treated at Sunnybrook), followed by Ontario's State of Emergency on March 17, 2020 and Ontario's first vaccine administered to PSW Anita Quidangen at University Health Network on December 14, 2020. Essential-worker neighbourhoods across Toronto, Peel (Brampton/Mississauga), and York bore disproportionate infection waves before WHO ended the global emergency in May 2023.",
+      "significance": "Tested every post-SARS hospital, public health, long-term care, and supply-chain institution across the corridor while accelerating remote work, suburban housing migration toward Lake Simcoe, and domestic vaccine manufacturing.",
+      "themes": [
+        "demographics",
+        "governance",
+        "urbanization",
+        "industry"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "Regional Municipality of Peel",
+        "Regional Municipality of York",
+        "Regional Municipality of Durham",
+        "County of Simcoe"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-002",
+        "PLC-MN-003",
+        "PLC-MN-004",
+        "PLC-MN-005",
+        "PLC-MN-011",
+        "PLC-MN-012",
+        "PLC-MN-020",
+        "PLC-MN-021",
+        "PLC-PH-029"
+      ],
+      "entity_ids": [
+        "ENT-MD-013",
+        "ENT-MD-014",
+        "ENT-MD-015",
+        "ENT-MD-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-009",
+        "SRC-CH-010"
+      ]
+    },
+    {
+      "id": "EVT-CH-032",
+      "title": "2021–2026 Civic, Biomanufacturing, and Medical-Education Expansion Across the Corridor",
+      "era": "modern_corridor",
+      "date_start": "2021-11-25",
+      "date_end": "2026",
+      "date_display": "November 2021 – 2026",
+      "date_precision": "year",
+      "sort_year": 2024.4,
+      "summary": "Post-pandemic reinvestment revitalized corridor civic, biomedical, and medical-education infrastructure: Massey Hall reopened on November 25, 2021 after its $184M restoration; Sanofi opened an $800M vaccine facility in May 2024 and advanced its $925M Charles Best high-dose influenza facility on the historic Connaught North York campus; Toronto Metropolitan University launched the Brampton School of Medicine; and U of T Scarborough advanced the Scarborough Academy of Medicine and Integrated Health (SAMIH).",
+      "significance": "Extended major medical education and biomanufacturing beyond downtown University Avenue directly into the rapidly growing racialized suburbs of Brampton, North York, and Scarborough.",
+      "themes": [
+        "culture",
+        "industry",
+        "infrastructure",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "North York",
+        "City of Brampton",
+        "Scarborough"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-006",
+        "PLC-MN-007",
+        "PLC-MN-021"
+      ],
+      "entity_ids": [
+        "ENT-MD-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-008",
+        "SRC-CH-024",
+        "SRC-CH-036",
+        "SRC-CH-038"
+      ]
+    }
+  ]
+}

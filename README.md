@@ -1,124 +1,222 @@
-# GENGTA — Lake Ontario to Lake Simcoe Historical Knowledge Base
+# GENGTA — Historical Reference & Knowledge Base for the Lake Ontario–Lake Simcoe Corridor
 
-**GENGTA** is a structured, source-cited historical reference, gazetteer, and queryable knowledge base for the geographic corridor between **Lake Ontario** and **Lake Simcoe** in south-central Ontario, spanning deep geological time (~1.1 Ga) through 2026.
+**GENGTA** (*Greater & Historic Ontario–Simcoe Corridor Knowledge Base*) is an offline, source-cited historical encyclopedia, gazetteer, structured knowledge graph, and interactive atlas for the lands and waters between **Lake Ontario** and **Lake Simcoe** in south-central Ontario, spanning deep Precambrian time (~1.3–1.0 Ga) through **2026**.
+
+Every factual claim across GENGTA's **20 narrative volumes** and **1,510 structured records** is cryptographically versioned in a native **SHA-256 Git repository** and traced to **532 independently verified bibliographic sources** with automated schema, coordinate-ethics, referential-integrity, and Markdown-hygiene enforcement.
+
+---
 
 ## Geographic Scope of the Corridor
 
-The GENGTA corridor encompasses the land bridge, physiographic ridges, watersheds, portage routes, Indigenous territories, treaties, settlements, and modern transport axes linking the north shore of Lake Ontario with the south shore of Lake Simcoe:
+The GENGTA corridor encompasses the physiographic land bridge, moraine divide, watersheds, portage routes, Indigenous territories, treaty tracts, colonial surveys, railways, and modern metropolitan infrastructure linking the north shore of Lake Ontario with the south shore of Lake Simcoe:
 
-- **Bounding Box**: Latitude `43.40° N` to `44.75° N`, Longitude `80.20° W` to `78.50° W`.
-- **Key Landforms**: Oak Ridges Moraine, Niagara Escarpment (western flank), Iroquois Shore Bluff, Peel Plain, South Slope, Simcoe Lowlands, and Holland Marsh.
-- **Primary Watersheds**: Humber, Don, Rouge, Credit, Etobicoke, Mimico, Highland, Duffins, Lynde, and Oshawa creeks draining south to Lake Ontario; Holland, Schomberg, Maskinonge, Black, and Pefferlaw rivers draining north to Lake Simcoe.
-- **Core Jurisdictions**: Toronto, York Region, Simcoe County (southern corridor), Peel Region, Durham Region, and historic Home District / York County / Simcoe County / Ontario County / Peel County boundaries, alongside the treaty and traditional territories of the Anishinaabeg (Mississaugas, Chippewas), Wendat (Huron-Wendat), and Haudenosaunee nations.
+- **Corridor Bounding Box**: Latitude `43.40° N` to `44.75° N`, Longitude `80.20° W` to `78.50° W`.
+- **Physiographic Spine**: Oak Ridges Moraine, Niagara Escarpment (western flank), Glacial Lake Iroquois Shoreline Bluff, Peel Plain, South Slope, Schomberg Clay Plain, Simcoe Lowlands, Simcoe Uplands, and Holland Marsh.
+- **Primary Watersheds**: Credit, Etobicoke, Mimico, Humber, Don, Highland, Rouge, Duffins, Lynde, and Oshawa drainages flowing south to Lake Ontario; West/East Holland, Schomberg, Maskinonge, Black, Pefferlaw, and Lovers Creek drainages flowing north to Lake Simcoe.
+- **Sovereignty & Jurisdictions**: Traditional and treaty territories of the Wendat (Huron-Wendat), Haudenosaunee (Seneca, Cayuga), and Anishinaabeg (Mississaugas of the Credit, Chippewas of Georgina Island, Chippewas of Rama, Beausoleil First Nation, and Williams Treaties First Nations), alongside Toronto, York Region, Peel Region, Durham Region, and southern/central Simcoe County (historic Home District and York, Simcoe, Peel, and Ontario counties).
 
-## Repository Architecture
+---
+
+## Live-Verified Corpus Inventory (v1.0.0)
+
+*All metrics verified directly via `python scripts/validate_kb.py --strict --json-report` (`Errors: 0 | Warnings: 0`) and `python scripts/audit_corpus.py --json` (`Markdown Hygiene Issues: 0`).*
+
+| Corpus Dimension | Verified Count | Scope & Quality Notes |
+| :--- | ---: | :--- |
+| **Narrative Volumes** | **20** | 6 Era Volumes + 7 Gazetteers & Reference Guides + 7 Thematic Monographs |
+| **Narrative Prose Length** | **141,635 words** | 143,427 total words (20 Markdown volumes across `docs/eras/`, `docs/gazetteer/`, `docs/themes/`) |
+| **Inline Narrative Citations** | **5,902** | `41.7` verified `[SRC-...]` citations per 1,000 prose words; 100% resolved, `0` orphans |
+| **Verified Bibliographic Sources** | **532** | 14 shards: **174** `tier1_primary` + **185** `tier2_scholarly` (**67.5% Tier 1+2**), **152** `tier3_official`, **21** `tier4_reference` |
+| **Chronological Timeline Events** | **324** | 8 shards spanning Precambrian Grenville Orogeny (~1.3–1.0 Ga) through November 2026 |
+| **Cross-Era Knowledge Graph Links** | **2,195** | **1,655** `place_ids` (323/324 events) + **540** `entity_ids` (244/324 events), 100% resolved |
+| **Georeferenced Corridor Places** | **232** | 5 shards strictly inside `[43.40, 44.75]` N × `[-80.20, -78.50]` W; sensitive sites `watershed_generalized` |
+| **Structured Entities** | **159** | 4 shards covering people, Indigenous nations, governments, railways/transit, institutions, military & religious communities |
+| **Protected Archaeological Sites** | **33** | 1 shard (`ARC-001`–`ARC-033`); verified Borden numbers; **zero lootable coordinates** |
+| **Treaties, Covenants & Claims** | **22** | 1 shard (`TRT-001`–`TRT-022`, 1701–2026), including 2010–2026 Specific Claims settlements |
+| **Census & Population Series** | **186** | 1 shard (`DEM-001`–`DEM-186`, 1793–2021) with explicit boundary-discontinuity notes |
+| **Historiographical Disputes & Myths** | **22** | 1 shard (`DSP-001`–`DSP-022`): chronology revisions, etymologies, legal disputes, archival gaps, debunked myths |
+| **Total Structured JSON Records** | **1,510** | Across **35** UTF-8 BOM-free JSON shards validated against **8** Draft 2020-12 JSON Schemas |
+
+---
+
+## Complete Directory of Volumes & Reference Docs
+
+### Era Volumes (`docs/eras/` — 6 Volumes)
+
+1. [Era 1: Deep Time, Bedrock Geology, Pleistocene Glaciation, and Pre-Contact Ecology](docs/eras/01-deep-time-geology-and-glaciation.md) — 5,828 prose words, 259 citations
+2. [Era 2: Twelve Millennia of Indigenous Presence and Pre-Contact Archaeology (ca. 11,000 BCE – 1615 CE)](docs/eras/02-indigenous-pre-contact-archaeology.md) — 6,762 prose words, 244 citations
+3. [Era 3: Contact, Fur Trade, Haudenosaunee & Anishinaabe Sovereignty (1600–1791)](docs/eras/03-contact-fur-trade-haudenosaunee-anishinaabe.md) — 7,229 prose words, 352 citations
+4. [Era 4: Treaties, Upper Canada, Survey, Settlement, War & Rebellion (1787–1849)](docs/eras/04-treaties-upper-canada-and-settlement.md) — 11,138 prose words, 549 citations
+5. [Era 5: Railways, Industrialization, Radials, Waterways, and the World Wars (1850–1945)](docs/eras/05-railways-industrialization-and-radials.md) — 7,884 prose words, 301 citations
+6. [Era 6: Suburbanization, Metropolitan Governance, and the Modern Corridor (1945–2026)](docs/eras/06-suburbanization-metropolitan-and-modern-corridor.md) — 6,834 prose words, 251 citations
+
+### Gazetteers & Reference Guides (`docs/gazetteer/` — 7 Volumes)
+
+1. [Physiographic Regions, Watersheds, and Waterbodies of the Lake Ontario–Lake Simcoe Corridor](docs/gazetteer/watersheds-and-physiography.md) — 3,903 prose words, 190 citations
+2. [Indigenous Nations, Crown Treaties, Land Claims, and Heritage Sites (1701–2026)](docs/gazetteer/indigenous-nations-treaties-and-sites.md) — 6,151 prose words, 259 citations
+3. [Municipalities, Historic Townships, and First Nations Jurisdictions](docs/gazetteer/municipalities-and-historic-townships.md) — 5,302 prose words, 272 citations
+4. [Longitudinal Transportation Corridors and Trunk Infrastructure (Pre-Contact to 2026)](docs/gazetteer/transportation-corridors-and-infrastructure.md) — 5,267 prose words, 176 citations
+5. [Demographics, Settlement Waves, and Cultural Geography (Pre-Contact–2026)](docs/gazetteer/demographics-settlement-and-culture.md) — 3,381 prose words, 171 citations
+6. [Historiography, Contested Facts, Myth-Busting, and Archival Gaps](docs/gazetteer/historiography-disputes-and-gaps.md) — 10,259 prose words, 381 citations
+7. [Regional Historical Glossary and Terminology Reference](docs/gazetteer/glossary-and-terminology.md) — 15,388 prose words, 661 citations
+
+### Thematic Monographs (`docs/themes/` — 7 Volumes)
+
+1. [Archival Collections, Primary-Source Repositories, and Research Guide](docs/themes/01-archival-collections-and-research-guide.md) — 6,622 prose words, 283 citations
+2. [Environmental, Ecological, and Agricultural History of the Corridor](docs/themes/02-agriculture-ecology-and-environmental-history.md) — 6,414 prose words, 199 citations
+3. [Architecture, Built Heritage, and Cultural Landscapes](docs/themes/03-architecture-heritage-and-built-environment.md) — 6,009 prose words, 231 citations
+4. [Economic, Industrial, Aerospace, and Labour History (1793–2026)](docs/themes/04-economy-industry-and-labour-history.md) — 5,872 prose words, 208 citations
+5. [Local Histories & Lost Villages of the Lake Ontario–Lake Simcoe Corridor](docs/themes/05-local-histories-and-lost-villages.md) — 8,485 prose words, 390 citations
+6. [Historical Cartography and Spatial Evolution (1616–2026)](docs/themes/06-historical-cartography-and-spatial-evolution.md) — 6,144 prose words, 275 citations
+7. [Public Health, Education, Science, Media, and Cultural Institutions (1827–2026)](docs/themes/07-civic-institutions-public-health-and-culture.md) — 6,763 prose words, 250 citations
+
+### Governance, Schemas & Release History
+
+- [METHODOLOGY.md](METHODOLOGY.md) — Source tiers, radiocarbon & geological chronology, archaeological site-protection ethics, Indigenous protocols, and verification workflow.
+- [CITATIONS.md](CITATIONS.md) — Canonical `[SRC-...]` traceability, Markdown currency escaping rules, and SHA-256 commit citation format.
+- [CHANGELOG.md](CHANGELOG.md) — Multi-wave build history, adversarial verification log, cross-era graph enrichment, and v1.0.0 release summary.
+- Draft 2020-12 JSON Schemas (`data/schemas/`):
+  [source.schema.json](data/schemas/source.schema.json) |
+  [event.schema.json](data/schemas/event.schema.json) |
+  [place.schema.json](data/schemas/place.schema.json) |
+  [treaty.schema.json](data/schemas/treaty.schema.json) |
+  [archaeology.schema.json](data/schemas/archaeology.schema.json) |
+  [entity.schema.json](data/schemas/entity.schema.json) |
+  [demographic.schema.json](data/schemas/demographic.schema.json) |
+  [dispute.schema.json](data/schemas/dispute.schema.json)
+
+---
+
+## Repository Layout
 
 ```text
 GENGTA/
-├── README.md                 # Architectural overview and pipeline usage
-├── METHODOLOGY.md            # Source tiers, chronology, ethics, and verification rules
-├── CITATIONS.md              # Citation format and [SRC-...] traceability
+├── README.md                 # Publication overview, verified inventory & CLI quickstart
+├── METHODOLOGY.md            # Evidentiary tiers, dating conventions & site-protection ethics
+├── CITATIONS.md              # [SRC-...] traceability & repository citation standards
+├── CHANGELOG.md              # v1.0.0 multi-wave construction & verification record
 ├── data/
-│   ├── schemas/              # JSON Schema Draft 2020-12 definitions (8 record types)
-│   ├── sources/              # Master bibliographic shards (SRC-*-NNN)
-│   ├── timeline/             # Chronological event shards (EVT-*-NNN)
-│   ├── places/               # Gazetteer & coordinate shards (PLC-*-NNN)
-│   ├── treaties/             # Treaties, covenants & land claims (TRT-NNN)
-│   ├── archaeology/          # Protected archaeological site summaries (ARC-NNN)
-│   ├── entities/             # People, nations, municipalities & institutions (ENT-*-NNN)
-│   ├── demographics/         # Historical census & population series (DEM-NNN)
-│   └── disputes/             # Historiographical debates & debunked myths (DSP-NNN)
+│   ├── schemas/              # 8 JSON Schema Draft 2020-12 definitions
+│   ├── sources/              # 14 bibliographic shards (532 sources, SRC-*-NNN)
+│   ├── timeline/             # 8 chronological event shards (324 events, EVT-*-NNN)
+│   ├── places/               # 5 georeferenced place shards (232 places, PLC-*-NNN)
+│   ├── treaties/             # 1 treaty & claims shard (22 records, TRT-NNN)
+│   ├── archaeology/          # 1 protected archaeology shard (33 sites, ARC-NNN)
+│   ├── entities/             # 4 entity shards (159 records, ENT-*-NNN)
+│   ├── demographics/         # 1 historical census shard (186 rows, DEM-NNN)
+│   └── disputes/             # 1 historiography & myths shard (22 records, DSP-NNN)
 ├── docs/
-│   ├── eras/                 # Long-form narrative chapters across six historical eras
-│   └── gazetteer/            # Topical & geographic reference guides
+│   ├── eras/                 # 6 Era Volumes (deep time through 2026)
+│   ├── gazetteer/            # 7 Gazetteers, Historiography & Glossary volumes
+│   └── themes/               # 7 Thematic Monographs
 ├── scripts/
-│   ├── validate_kb.py        # Schema, bounds, referential integrity & Markdown linter
-│   ├── build_db.py           # SQLite + FTS5 compiler and unified JSON exporter
-│   ├── query_kb.py           # Command-line search and structured query tool
-│   └── build_site.py         # Standalone, offline, zero-CDN HTML explorer generator
+│   ├── validate_kb.py        # Strict schema, SHA-256, bounds, citation & Markdown validator
+│   ├── audit_corpus.py       # Read-only corpus diagnostics, gap & link-suggestion auditor
+│   ├── build_db.py           # Normalized SQLite + FTS5 compiler & unified JSON exporter
+│   ├── query_kb.py           # Diacritic-aware CLI search and structured query interface
+│   ├── export_kb.py          # Reproducible GeoJSON, BibTeX, RFC 4180 CSV & Almanac exporter
+│   └── build_site.py         # Standalone offline zero-CDN Explorer v2 HTML generator
 ├── tests/
-│   └── test_kb.py            # stdlib unittest suite for pipeline & live corpus
+│   └── test_kb.py            # stdlib unittest + Bun JS runtime verification suite
 └── dist/                     # Reproducible local build artifacts (gitignored)
-    ├── gengta.sqlite         # Normalized SQLite database with FTS5 full-text index
-    ├── compiled/             # Merged JSON tables across all shards
-    └── site/index.html       # Self-contained offline static web explorer
+    ├── gengta.sqlite         # Normalized SQLite database with unicode61 FTS5 index
+    ├── compiled/             # Merged unified JSON tables + manifest.json
+    ├── exports/              # places.geojson, bibliography.bib, csv/*.csv, Almanac .md
+    └── site/index.html       # Self-contained offline Explorer v2 web atlas
 ```
 
-## SHA-256 Git Repository Integrity
+---
 
-GENGTA is initialized natively with Git's **SHA-256 object format** from commit zero (`git init --object-format=sha256 -b main`). Every commit, tree, and blob hash is a 64-character SHA-256 digest.
+## SHA-256 Git Repository Verification
 
-Verify repository format locally:
+GENGTA was initialized natively with Git's **SHA-256 object format** from commit zero (`git init --object-format=sha256 -b main`). Every commit, tree, and blob digest is a 64-character SHA-256 hash (*requires Git 2.29+*).
+
+Verify object format and full cryptographic graph integrity locally:
 
 ```powershell
 git rev-parse --show-object-format
 # Expected output: sha256
+
+git fsck --full
+# Expected exit code: 0
 ```
 
-*Requires Git 2.29+ (verified on Git 2.56.1).*
+---
 
-## Pipeline Usage (Zero External Dependencies)
+## Pipeline Quickstart (Zero External Dependencies)
 
-All pipeline scripts run exclusively on the **Python 3.13 standard library** (`json`, `sqlite3`, `re`, `pathlib`, `argparse`, `unittest`, `html`, `subprocess`). No `pip install`, virtual environment, or network access is required.
+All six pipeline scripts run exclusively on the **Python 3.13 standard library**—zero `pip install`, zero virtual environments, and zero network calls required.
 
-### 1. Validate the Knowledge Base
-
-Checks SHA-256 Git format, envelope structure, field types, enums, regex IDs, global uniqueness, bounding box coordinates, cross-shard referential integrity (`source_ids`, `place_ids`, `entity_ids`), Markdown `[SRC-...]` citations across `docs/**/*.md`, orphan sources, and unescaped currency `$` traps:
+### 1. Strict Validation & Corpus Diagnostics
 
 ```powershell
-python scripts/validate_kb.py
 python scripts/validate_kb.py --strict
-python scripts/validate_kb.py --json-report
+python scripts/validate_kb.py --strict --json-report
+python scripts/audit_corpus.py
+python scripts/audit_corpus.py --suggest-links --json
 ```
 
-### 2. Compile SQLite Database & Unified JSON
-
-Builds `dist/gengta.sqlite` (normalized tables plus an `fts_documents` FTS5 virtual table indexing all structured records and Markdown chapter sections) and writes merged tables to `dist/compiled/`:
+### 2. Compile SQLite + FTS5 Database & Unified JSON
 
 ```powershell
 python scripts/build_db.py
 ```
 
+Builds `dist/gengta.sqlite` (normalized relational tables, cross-era `event_places` / `event_entities` / `record_sources` junctions, and diacritic-insensitive `fts_documents` FTS5 search across all 1,510 structured records and all 20 narrative volumes) plus merged JSON tables in `dist/compiled/`.
+
 ### 3. Query from the Command Line
 
 ```powershell
 python scripts/query_kb.py stats
+python scripts/query_kb.py docs --category themes
 python scripts/query_kb.py search "Oak Ridges Moraine"
+python scripts/query_kb.py search "Brule"
 python scripts/query_kb.py timeline --era upper_canada --from 1790 --to 1840
 python scripts/query_kb.py timeline --theme treaties
+python scripts/query_kb.py place "Fort Rouillé"
 python scripts/query_kb.py place "Holland Landing"
 python scripts/query_kb.py treaties
-python scripts/query_kb.py archaeology
+python scripts/query_kb.py archaeology --watershed Rouge
 python scripts/query_kb.py disputes
 python scripts/query_kb.py demographics --jurisdiction Toronto
-python scripts/query_kb.py source SRC-GEO-001
+python scripts/query_kb.py source SRC-DT-001
+python scripts/query_kb.py source SRC-PC-001
 ```
 
-### 4. Build the Offline Static Explorer
+### 4. Generate Reproducible Research Exports
 
-Generates a single-file, zero-CDN, responsive HTML explorer at `dist/site/index.html` featuring an interactive SVG corridor map, filterable chronological timeline, treaties table, archaeology catalog, demographics comparator, historiography/myths panel, Markdown chapter reader, bibliography browser, and instant client-side search:
+```powershell
+python scripts/export_kb.py
+```
+
+Generates under `dist/exports/`:
+
+- `places.geojson` — RFC 7946 WGS84 `[lon, lat]` FeatureCollection of all 232 places for QGIS/ArcGIS (strictly excluding protected `ARC-*` archaeological records).
+- `bibliography.bib` — Valid BibTeX bibliography of all 532 sources with single-pass LaTeX escaping and verbatim `url`/`doi`/`isbn` fields.
+- `csv/{timeline,places,treaties,archaeology,entities,demographics,disputes,sources}.csv` — UTF-8 BOM-free RFC 4180 CSV tables for pandas, R, or spreadsheets.
+- `GENGTA-Chronology-Almanac.md` — Era-grouped Markdown chronological almanac resolving linked places, entities, and `[SRC-...]` citations.
+
+### 5. Build the Standalone Offline Explorer v2
 
 ```powershell
 python scripts/build_site.py
 ```
 
+Generates a single-file, zero-CDN, responsive HTML web atlas at `dist/site/index.html` featuring:
+
+- **Interactive SVG Corridor Map v2**: True `cos(44.075°)` aspect projection, drag-to-pan, wheel & button zoom (`1.0×`–`6.0×`) with dynamic scale bar, 8 toggleable overlay layers (Oak Ridges Moraine, Glacial Lake Iroquois Shoreline, Niagara Escarpment, Rivers, Western & Eastern Carrying-Place Trails, Yonge Street, 1853 Northern Railway, Highways 400/401/404/407), and click-to-open **Place Dossiers** showing cross-era linked timeline events and citations.
+- **Interactive Entity Dossiers**, **Filterable Chronological Timeline**, **Treaties & Claims Table**, **Protected Archaeology Catalog**, **Demographics Comparator** (linear/log SVG chart), **Historiography & Debunked Myths Panel**, **Era Volumes & Gazetteers Reader**, **Thematic Monographs Reader**, **Bibliography Filter**, **Instant Diacritic-Insensitive Global Search** (`/`), and **Offline Chicago 17th / BibTeX Citation Export** inside every source modal.
+
 Open `dist/site/index.html` directly in any modern browser—no web server or internet connection required.
 
-### 5. Run the Test Suite
+### 6. Run the Automated Test Suite
 
 ```powershell
 python -m unittest discover -s tests -v
 ```
 
+---
+
 ## Build Artifact Policy
 
-Generated outputs under `dist/` (`dist/gengta.sqlite`, `dist/compiled/`, and `dist/site/index.html`) are excluded via `.gitignore` and reproduced deterministically from tracked `data/` shards and `docs/` chapters. This keeps Git history text-only, auditable, and free of binary churn.
-
-## Corpus Status
-
-*v1 Architecture Initialized — corpus statistics will be updated upon completion of the era data and narrative ingestion waves.*
-
-## Governance & Reference
-
-- See [METHODOLOGY.md](METHODOLOGY.md) for source tiers, dating conventions, archaeological site ethics, and Indigenous protocol standards.
-- See [CITATIONS.md](CITATIONS.md) for inline citation rules and how to cite GENGTA snapshots.
+Generated outputs under `dist/` (`dist/gengta.sqlite`, `dist/compiled/`, `dist/exports/`, and `dist/site/index.html`) are excluded via `.gitignore` and reproduced deterministically from tracked `data/` shards and `docs/` volumes, keeping SHA-256 Git history pure text, lightweight, and human-auditable.

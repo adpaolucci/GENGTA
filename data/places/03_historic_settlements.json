@@ -82,14 +82,14 @@
         "Governor's Road"
       ],
       "place_type": "infrastructure",
-      "lat": 43.589,
-      "lon": -79.6441,
+      "lat": 43.5803,
+      "lon": -79.6159,
       "coord_precision": "approximate",
       "watershed": "Credit River / Etobicoke Creek / Humber River",
       "municipality_modern": "Toronto / Mississauga / Oakville",
       "historic_jurisdiction": "York County, Home District, Upper Canada",
       "era_active": "1793-present",
-      "description": "Western military colonization road initiated by Simcoe in 1793 and surveyed by Augustus Jones to link York across the Humber and Credit rivers with Burlington Bay and the Thames River interior, anchoring the Old Survey of Toronto Township (1806).",
+      "description": "Western military colonization road initiated by Simcoe in 1793 and surveyed by Augustus Jones to link York across the Humber and Credit rivers with Burlington Bay and the Thames River interior, anchored at historic Cooksville (Dundas Street and Hurontario Street) across the Old Survey of Toronto Township (1806).",
       "source_ids": [
         "SRC-UC-004",
         "SRC-UC-013",

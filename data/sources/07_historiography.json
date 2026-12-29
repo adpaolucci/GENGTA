@@ -39,8 +39,8 @@
       "publisher": "Radiocarbon (Cambridge University Press), Vol. 62, Issue 6, pp. 1785-1807",
       "source_type": "peer_reviewed",
       "tier": "tier2_scholarly",
-      "url": "https://doi.org/10.1017/RDC.2020.88",
-      "identifier": "doi:10.1017/RDC.2020.88",
+      "url": "https://doi.org/10.1017/RDC.2020.51",
+      "identifier": "doi:10.1017/RDC.2020.51",
       "notes": "Methodological analysis of centennial ambiguities on the AD 1480-1630 radiocarbon calibration plateau and how short-lived samples, wiggle-matching, and Bayesian constraints resolve short-duration Iroquoian village sequences."
     },
     {
@@ -176,18 +176,17 @@
     },
     {
       "id": "SRC-HG-012",
-      "title": "Toronto of Old (1873) and Toronto: Past and Present (1884)",
+      "title": "Toronto of Old: Collections and Recollections Illustrative of the Early Settlement and Social Life of the Capital of Ontario",
       "authors": [
-        "Henry Scadding",
-        "John Charles Dent"
+        "Henry Scadding"
       ],
-      "year": "1873; 1884",
-      "publisher": "Adam, Stevenson & Co. (1873); Hunter, Rose & Co. (1884) (Toronto)",
+      "year": 1873,
+      "publisher": "Adam, Stevenson & Co. (Toronto)",
       "source_type": "primary_archive",
       "tier": "tier1_primary",
       "url": null,
-      "identifier": "Canadiana Historical Monographs (1873; 1884)",
-      "notes": "Nineteenth-century antiquarian histories of Toronto—Toronto of Old (Henry Scadding, Adam, Stevenson & Co., 1873) and Toronto: Past and Present (Henry Scadding and John Charles Dent, Hunter, Rose & Co., 1884)—that popularized the erroneous 'meeting place' translation of the name Toronto from misconstrued 17th-century missionary glosses."
+      "identifier": "Canadiana Historical Monograph (Scadding 1873)",
+      "notes": "Nineteenth-century antiquarian history of Toronto by Rev. Henry Scadding that popularized the erroneous 'meeting place' translation of the name Toronto from misconstrued 17th-century missionary glosses (later echoed in Scadding and John Charles Dent's 1884 Toronto: Past and Present, SRC-HG-046)."
     },
     {
       "id": "SRC-HG-013",
@@ -474,7 +473,7 @@
         "Henry Dearborn",
         "William Wood (ed.)"
       ],
-      "year": "1813",
+      "year": 1813,
       "publisher": "Select British Documents of the Canadian War of 1812 (Champlain Society, 1920-1928) / American State Papers: Military Affairs",
       "source_type": "primary_archive",
       "tier": "tier1_primary",
@@ -542,7 +541,7 @@
     },
     {
       "id": "SRC-HG-037",
-      "title": "Pickering Lands Expropriation (1972), Rouge National Urban Park Transfers (2015-2017), and Federal Cancellation of the Pickering Airport Project (27 January 2025)",
+      "title": "Pickering Lands Announcement (1972) and Expropriation (1973), Rouge National Urban Park Transfers (2015-2017), and Federal Cancellation of the Pickering Airport Project (27 January 2025)",
       "authors": [
         "Transport Canada",
         "Parks Canada"
@@ -553,7 +552,7 @@
       "tier": "tier3_official",
       "url": null,
       "identifier": "Transport Canada Pickering Lands Decision (Jan. 27, 2025)",
-      "notes": "Official federal record spanning the 1972 expropriation of ~18,600 acres of Class 1 farmland, the 1975 provincial withdrawal, the 2015-2017 transfer of >10,000 acres to Rouge National Urban Park, and the January 27, 2025 cancellation of the Pickering Airport project after 53 years of contestation."
+      "notes": "Official federal record spanning the March 2, 1972 joint federal-provincial announcement and January 30, 1973 formal federal expropriation of ~18,600 acres of Class 1 farmland, the 1975 provincial withdrawal, the 2015-2017 transfer of ~9,900 acres (~4,700 acres in 2015 and ~5,200 acres in 2017) to Rouge National Urban Park (leaving ~8,700 airport-footprint / ~9,300 total remaining federal acres), and the January 27, 2025 cancellation of the Pickering Airport project after 53 years of contestation."
     },
     {
       "id": "SRC-HG-038",
@@ -571,33 +570,31 @@
     },
     {
       "id": "SRC-HG-039",
-      "title": "Report Re: The Honourable Steve Clark (30 August 2023) and Greenbelt Statute Law Amendment Act, 2023 (Bill 136)",
+      "title": "Report Re: The Honourable Steve Clark, Member of Provincial Parliament for Leeds-Grenville-Thousand Islands and Rideau Lakes and Minister of Municipal Affairs and Housing",
       "authors": [
-        "Office of the Integrity Commissioner of Ontario (J. David Wake)",
-        "Legislative Assembly of Ontario"
+        "Office of the Integrity Commissioner of Ontario (J. David Wake)"
       ],
       "year": 2023,
-      "publisher": "Government of Ontario (S.O. 2023, c. 22, Royal Assent December 6, 2023)",
-      "source_type": "treaty_legal",
-      "tier": "tier1_primary",
+      "publisher": "Office of the Integrity Commissioner of Ontario (August 30, 2023)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
       "url": null,
-      "identifier": "S.O. 2023, c. 22; Integrity Commissioner Report (Aug. 30, 2023)",
-      "notes": "Primary ethics report finding violations of the Members' Integrity Act, 1994 through inadequate ministerial oversight of chief of staff Ryan Amato, paired with Bill 136 (S.O. 2023, c. 22) legally restoring the 7,400 acres to the Greenbelt and requiring future boundary changes to proceed by statute rather than regulation."
+      "identifier": "Office of the Integrity Commissioner of Ontario Report (Aug. 30, 2023)",
+      "notes": "Independent ethics investigation finding that Minister Steve Clark breached the Members' Integrity Act, 1994 through inadequate ministerial oversight of chief of staff Ryan Amato during the late-2022 Greenbelt land-removal process, precipitating resignations and subsequent statutory reversal under Bill 136 (SRC-HG-047)."
     },
     {
       "id": "SRC-HG-040",
-      "title": "Ontario Heritage Act, 1974 (S.O. 1974, c. 122, proclaimed March 5, 1975; R.S.O. 1990, c. O.18) and Pre-1975 GTA Archaeological Loss Assessments",
+      "title": "Ontario Heritage Act, 1974 (S.O. 1974, c. 122, proclaimed March 5, 1975; R.S.O. 1990, c. O.18)",
       "authors": [
-        "Legislative Assembly of Ontario",
-        "Canadian Archaeological Association"
+        "Legislative Assembly of Ontario"
       ],
       "year": 1975,
-      "publisher": "Government of Ontario / Canadian Archaeological Association",
+      "publisher": "Government of Ontario (Toronto)",
       "source_type": "treaty_legal",
       "tier": "tier1_primary",
       "url": null,
       "identifier": "S.O. 1974, c. 122 / R.S.O. 1990, c. O.18",
-      "notes": "Foundational provincial heritage statute enacted after decades of unregulated post-war suburbanization in which archaeological assessments estimate over 5,000 GTA sites were destroyed between 1951 and 1971 alone; highlights the structural gulf between colonial property archives and Indigenous oral history."
+      "notes": "Foundational provincial heritage statute (passed Feb. 3, 1975; proclaimed March 5, 1975) establishing mandatory archaeological licensing and heritage review after decades of unregulated post-war suburbanization in which Canadian Archaeological Association assessments estimate over 5,000 GTA archaeological sites were destroyed between 1951 and 1971 alone."
     },
     {
       "id": "SRC-HG-041",
@@ -653,7 +650,7 @@
       "tier": "tier2_scholarly",
       "url": null,
       "identifier": "ISBN 978-1-4597-3116-5",
-      "notes": "Archival and oral-history study of the General Engineering Company (Canada) Limited (GECO) fuse-filling factory (Project No. 24, 346 acres) in Scarborough (1941-1945; over 21,000 employees, ~95% women, filling >256 million munitions with tetryl and other high explosives with zero fatal explosions), countering decades of wartime secrecy and post-war historiographical neglect of female industrial workers."
+      "notes": "Archival and oral-history study of the General Engineering Company (Canada) Limited (GECO) fuse-filling factory (Project No. 24, 346 acres) in Scarborough (1941-1945; over 21,000 cumulative wartime employees, with a peak concurrent payroll of ~5,300-5,400 including ~3,400 women or ~63-64% plant-wide, and ~95% women specifically on active fuse-filling and assembly production lines, filling >256 million munitions with tetryl and other high explosives with zero fatal explosions), countering decades of wartime secrecy and post-war historiographical neglect of female industrial workers."
     },
     {
       "id": "SRC-HG-045",
@@ -669,6 +666,35 @@
       "url": null,
       "identifier": "HSMBC Designation 2000 (Oro AME Church NHS)",
       "notes": "Federal designation recognizing the 1846-1849 log Oro African Methodist Episcopal Church as one of Canada's oldest surviving Black churches and a vital material anchor for reconstructing the sparsely archived Wilberforce Street settlement in Simcoe County."
+    },
+    {
+      "id": "SRC-HG-046",
+      "title": "Toronto: Past and Present: Historical and Descriptive",
+      "authors": [
+        "Henry Scadding",
+        "John Charles Dent"
+      ],
+      "year": 1884,
+      "publisher": "Hunter, Rose & Co. (Toronto)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Canadiana Historical Monograph (Scadding & Dent 1884)",
+      "notes": "Semi-centennial civic history of Toronto co-authored by Henry Scadding and John Charles Dent that echoed Scadding's 1873 Toronto of Old (SRC-HG-012) in cementing the debunked 19th-century 'meeting place' folk etymology of 'Toronto'."
+    },
+    {
+      "id": "SRC-HG-047",
+      "title": "Greenbelt Statute Law Amendment Act, 2023 (Bill 136, S.O. 2023, c. 22)",
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
+      "year": 2023,
+      "publisher": "Government of Ontario (Royal Assent December 6, 2023)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "S.O. 2023, c. 22 (Bill 136)",
+      "notes": "Provincial statute legally restoring all 15 removed sites (~7,400 acres) to the Greater Golden Horseshoe Greenbelt following the August 2023 Auditor General (SRC-HG-038) and Integrity Commissioner (SRC-HG-039) reports, and requiring future boundary changes to proceed by legislative statute rather than cabinet regulation."
     }
   ]
 }

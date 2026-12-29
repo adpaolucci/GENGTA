@@ -115,7 +115,8 @@
         "SRC-HG-011",
         "SRC-HG-012",
         "SRC-HG-013",
-        "SRC-HG-014"
+        "SRC-HG-014",
+        "SRC-HG-046"
       ]
     },
     {
@@ -432,24 +433,24 @@
     },
     {
       "id": "DSP-017",
-      "title": "The 1972 Pickering Airport Expropriation vs. Prime Farmland and Rouge National Urban Park (1972-2025)",
+      "title": "The 1972-1973 Pickering Airport Announcement and Expropriation vs. Prime Farmland and Rouge National Urban Park (1972-2025)",
       "category": "historiographical_debate",
       "era": "modern_corridor",
-      "claim_or_question": "Was the 1972 federal expropriation of ~18,600 acres of Class 1 farmland in north Pickering, Markham, and Uxbridge justified by regional aviation growth forecasts, and how did five decades of contestation culminate in cancellation in January 2025?",
+      "claim_or_question": "Was the March 2, 1972 joint federal-provincial announcement and January 30, 1973 formal federal expropriation of ~18,600 acres of Class 1 farmland in north Pickering, Markham, and Uxbridge justified by regional aviation growth forecasts, and how did five decades of contestation culminate in cancellation in January 2025?",
       "competing_positions": [
         {
           "position": "Long-Term Aviation Capacity Reserve Thesis",
-          "evidence": "Federal planners in 1972—and subsequent pro-airport business coalitions and municipal advocates—projected that Toronto Pearson International Airport would reach irreversible saturation, arguing that preserving a federally owned eastern reliever airport site was essential for southern Ontario's long-term trade and passenger growth.",
+          "evidence": "Federal planners in 1972-1973—and subsequent pro-airport business coalitions and municipal advocates—projected that Toronto Pearson International Airport would reach irreversible saturation, arguing that preserving a federally owned eastern reliever airport site was essential for southern Ontario's long-term trade and passenger growth.",
           "proponents": "Transport Canada (1972-2010s), Greater Toronto Airports Authority studies at various intervals, and eastern GTA commercial development lobbies."
         },
         {
           "position": "Flawed Aviation Forecasting, Food-Security Loss, and Watershed Conservation",
-          "evidence": "Grassroots movements (People or Planes in 1972-1975 and Land Over Landings from 2005 onward), agricultural economists, and environmental organizations demonstrated that 1970s passenger-growth forecasts grossly overestimated demand (especially after aircraft capacity increased and Pearson expanded), that short-term Transport Canada leases hollowed out rural communities on some of Canada's rarest Class 1 agricultural soils, and that preserving the Duffins/Rouge headwaters delivered superior public value. Ontario withdrew infrastructure support in 1975; over 10,000 acres were transferred into Rouge National Urban Park in 2015-2017; and on January 27, 2025, the Government of Canada officially cancelled the Pickering Airport project after 53 years.",
+          "evidence": "Grassroots movements (People or Planes in 1972-1975 and Land Over Landings from 2005 onward), agricultural economists, and environmental organizations demonstrated that 1970s passenger-growth forecasts grossly overestimated demand (especially after aircraft capacity increased and Pearson expanded), that short-term Transport Canada leases hollowed out rural communities on some of Canada's rarest Class 1 agricultural soils, and that preserving the Duffins/Rouge headwaters delivered superior public value. Ontario withdrew infrastructure support in 1975; ~9,900 acres (~4,700 acres in 2015 and ~5,200 acres in 2017) were transferred into Rouge National Urban Park, leaving ~8,700 airport-footprint / ~9,300 total remaining federal acres; and on January 27, 2025, the Government of Canada officially cancelled the Pickering Airport project after 53 years.",
           "proponents": "People or Planes, Land Over Landings, National Farmers Union Ontario, Parks Canada, and the January 27, 2025 federal decision."
         }
       ],
-      "current_scholarly_consensus": "The 53-year Pickering Airport saga stands as one of Canada's longest-running planning disputes, illustrating how mid-20th-century technocratic megaproject expropriation collided with ecological, agricultural, and community resistance. The January 27, 2025 federal cancellation formally closed the airport chapter after more than half of the original 18,600 acres had already been folded into Rouge National Urban Park.",
-      "open_questions": "What permanent legal protection and governance model will apply to the remaining ~9,000 acres of federal Pickering Lands following the January 2025 cancellation—full incorporation into Rouge National Urban Park, permanent agricultural easements, or partial divestment for urban/industrial uses?",
+      "current_scholarly_consensus": "The 53-year Pickering Airport saga—from the March 2, 1972 announcement and January 30, 1973 expropriation to the January 27, 2025 cancellation—stands as one of Canada's longest-running planning disputes, illustrating how mid-20th-century technocratic megaproject expropriation collided with ecological, agricultural, and community resistance after roughly ~9,900 acres (~4,700 in 2015 plus ~5,200 in 2017) of the ~18,600 originally expropriated acres had already been folded into Rouge National Urban Park.",
+      "open_questions": "What permanent legal protection and governance model will apply to the remaining ~8,700 airport-footprint / ~9,300 total federal Pickering Lands acres following the January 2025 cancellation—full incorporation into Rouge National Urban Park, permanent agricultural easements, or partial divestment for urban/industrial uses?",
       "source_ids": [
         "SRC-HG-037"
       ]
@@ -476,7 +477,8 @@
       "open_questions": "What long-term legal outcomes will emerge from ongoing RCMP criminal investigations into the land-swap process and potential landowner compensation/litigation claims following Bill 136's statutory reversal?",
       "source_ids": [
         "SRC-HG-038",
-        "SRC-HG-039"
+        "SRC-HG-039",
+        "SRC-HG-047"
       ]
     },
     {
@@ -544,7 +546,7 @@
         },
         {
           "position": "Wartime Secrecy, Corporate Record Gaps, and Oral-History Recovery of the 'Bomb Girls'",
-          "evidence": "Recent peer-reviewed and archival scholarship—including Lisa Tubb's (2019) Ontario History study of Defence Industries Limited (DIL) Pickering Works in Ajax (>9,000 peak workers, >40 million shells, the British Empire's largest shell-filling plant) and Barbara Dickson's (2015) research on General Engineering Company (Canada) Limited (GECO) (Project No. 24, 346 acres) in Scarborough (over 21,000 employees, ~95% women, across 1941-1945 filling >256 million munitions with zero fatal explosions)—demonstrates that strict wartime Official Secrets oaths, dispersed federal/corporate personnel records, and unrecorded occupational toxic-exposure illnesses (notably GECO's signature yellow-staining high explosive tetryl alongside TNT, amatol, and RDX at DIL Ajax, earning workers the 'canary girls' nickname) suppressed public memory until late-life oral histories and local archives (Ajax Public Library, Scarborough Historical Society, LAC) recovered their testimony.",
+          "evidence": "Recent peer-reviewed and archival scholarship—including Lisa Tubb's (2019) Ontario History study of Defence Industries Limited (DIL) Pickering Works in Ajax (>9,000 peak workers, >40 million shells, the British Empire's largest shell-filling plant) and Barbara Dickson's (2015) research on General Engineering Company (Canada) Limited (GECO) (Project No. 24, 346 acres) in Scarborough (over 21,000 cumulative wartime employees across 1941-1945, with a peak concurrent payroll of ~5,300-5,400 including ~3,400 women or ~63-64% plant-wide and ~95% women specifically on active fuse-filling and assembly production lines, filling >256 million munitions with zero fatal explosions)—demonstrates that strict wartime Official Secrets oaths, dispersed federal/corporate personnel records, and unrecorded occupational toxic-exposure illnesses (notably GECO's signature yellow-staining high explosive tetryl alongside TNT, amatol, and RDX at DIL Ajax, earning workers the 'canary girls' nickname) suppressed public memory until late-life oral histories and local archives (Ajax Public Library, Scarborough Historical Society, LAC) recovered their testimony.",
           "proponents": "Lisa Tubb (2019), Barbara Dickson (2015), Heritage Toronto, Parks Canada, and Canadian women's labour historians."
         }
       ],

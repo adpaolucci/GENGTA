@@ -1,6 +1,6 @@
 # Gazetteer: Demographics, Settlement Waves, and Cultural Geography (Pre-Contact–2026)
 
-Few regions in the modern world have undergone a demographic transformation as sweeping as the lands between Lake Ontario and Lake Simcoe [SRC-MD-030, SRC-MD-031, SRC-MD-032]. Over four centuries, this corridor shifted from thriving Indigenous Wendat, Haudenosaunee, and Anishinaabe homelands into a tightly guarded British-colonial Loyalist province, then an industrializing Victorian Anglo-Celtic stronghold, then a postwar European immigrant metropolis, and finally—following the 1967 abolition of racially discriminatory Canadian immigration quotas—one of the most ethnoculturally diverse, polycentric urban regions on Earth [SRC-MD-032, SRC-MD-038, SRC-MD-040, SRC-MD-041].
+Few regions in the modern world have undergone a demographic transformation as sweeping as the lands between Lake Ontario and Lake Simcoe [SRC-MD-030, SRC-MD-031, SRC-MD-032]. Over four centuries, this corridor shifted from thriving Indigenous Wendat, Haudenosaunee, and Anishinaabe homelands into a tightly guarded British-colonial Loyalist province, then an industrializing Victorian Anglo-Celtic stronghold, then a postwar European immigrant metropolis, and finally—following the 1967 abolition of racially discriminatory Canadian immigration quotas—one of the most ethnoculturally diverse, polycentric urban regions on Earth [SRC-MD-032, SRC-MD-038, SRC-MD-040, SRC-MD-048, SRC-MD-049].
 
 Most remarkably, the early 21st century inverted the classical North American urban–suburban demographic pattern: by the **2021 Statistics Canada Census**, the outer "905" suburban municipalities of **Markham (82.1% visible minority)**, **Brampton (80.6%)**, **Richmond Hill (66.4%)**, **Ajax (64.6%)**, and **Mississauga (61.9%)** all surpassed the central **City of Toronto (55.7%)** in racialized population share, establishing globally connected suburban ethnoburbs across the very townships once cleared by 19th-century British, Irish, German, and Quaker farm families [SRC-MD-032, SRC-MD-040].
 
@@ -93,11 +93,11 @@ Toronto's **Jewish community** traced a remarkably linear northward migration di
 
 ## 4. The 1967 Policy Inflection and Global Multicultural Transformation (1967–2026)
 
-Two federal milestones permanently rewrote the human geography of the Lake Ontario–Lake Simcoe corridor [SRC-MD-041]:
-1. **The 1967 Immigration Points System (Order in Council P.C. 1967-1616):** Eliminated race, ethnicity, and national-origin preferences in Canadian immigration law, replacing them with objective selection points for education, occupational skills, language proficiency, and age [SRC-MD-041].
-2. **Official Multiculturalism (October 8, 1971; *Canadian Multiculturalism Act*, 1988):** Formally rejected Anglo-conformity assimilation in favour of cultural pluralism within a bilingual federal framework [SRC-MD-041].
+Two federal milestones permanently rewrote the human geography of the Lake Ontario–Lake Simcoe corridor [SRC-MD-041, SRC-MD-048, SRC-MD-049]:
+1. **The 1967 Immigration Points System (Order in Council P.C. 1967-1616):** Eliminated race, ethnicity, and national-origin preferences in Canadian immigration law, replacing them with objective selection points for education, occupational skills, language proficiency, and age [SRC-MD-048].
+2. **Official Multiculturalism (October 8, 1971; *Canadian Multiculturalism Act*, 1988):** Formally rejected Anglo-conformity assimilation in favour of cultural pluralism within a bilingual federal framework [SRC-MD-049, SRC-MD-041].
 
-Because Toronto had simultaneously overtaken Montreal as Canada's dominant financial and corporate centre, the Toronto CMA became the overwhelming primary destination for post-1967 global immigration from East Asia, South Asia, the Caribbean, Southeast Asia, West Asia/Middle East, Africa, and Latin America [SRC-MD-032, SRC-MD-040, SRC-MD-041].
+Because Toronto had simultaneously overtaken Montreal as Canada's dominant financial and corporate centre, the Toronto CMA became the overwhelming primary destination for post-1967 global immigration from East Asia, South Asia, the Caribbean, Southeast Asia, West Asia/Middle East, Africa, and Latin America [SRC-MD-032, SRC-MD-040, SRC-MD-041, SRC-MD-048, SRC-MD-049].
 
 ### 4.1 2021 Census Diversity Profile Across the Corridor
 

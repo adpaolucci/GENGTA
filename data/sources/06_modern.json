@@ -484,15 +484,15 @@
     },
     {
       "id": "SRC-MD-041",
-      "title": "Immigration Regulations, 1967 (Points System) and Canadian Multiculturalism Policy (1971) / Act (1988)",
-      "authors": ["Government of Canada", "Parliament of Canada"],
-      "year": 1971,
+      "title": "Canadian Multiculturalism Act",
+      "authors": ["Parliament of Canada"],
+      "year": 1988,
       "publisher": "Government of Canada",
       "source_type": "treaty_legal",
       "tier": "tier1_primary",
       "url": "https://laws-lois.justice.gc.ca/eng/acts/c-18.7/",
-      "identifier": "P.C. 1967-1616; R.S.C. 1985, c. 24 (4th Supp.)",
-      "notes": "Eliminated racial and national-origin preferences in Canadian immigration selection (1967) and established official federal multiculturalism (October 8, 1971; codified 1988), transforming corridor demographics."
+      "identifier": "R.S.C., 1985, c. 24 (4th Supp.)",
+      "notes": "Royal Assent July 21, 1988 (S.C. 1988, c. 31); codified Canada's October 8, 1971 multiculturalism policy into federal statute, affirming cultural pluralism and heritage preservation within a bilingual framework."
     },
     {
       "id": "SRC-MD-042",
@@ -565,6 +565,30 @@
       "url": null,
       "identifier": "CJRS-1997-20-49",
       "notes": "Empirical urban-geography study documenting post-1967 Chinese-Canadian direct-to-suburb settlement across Scarborough (Agincourt), Markham, and Richmond Hill."
+    },
+    {
+      "id": "SRC-MD-048",
+      "title": "Immigration Regulations, Part I, amended (Points System)",
+      "authors": ["Government of Canada"],
+      "year": 1967,
+      "publisher": "Queen's Printer for Canada (Canada Gazette, Part II)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "P.C. 1967-1616 (SOR/67-434)",
+      "notes": "Effective October 1, 1967; eliminated racial, ethnic, and national-origin preferences in Canadian immigration admissions, introducing the world's first objective skills- and education-based points system and reshaping postwar Toronto–Simcoe demographics."
+    },
+    {
+      "id": "SRC-MD-049",
+      "title": "Announcement of Implementation of Policy of Multiculturalism within Bilingual Framework",
+      "authors": ["Pierre Elliott Trudeau", "House of Commons of Canada"],
+      "year": 1971,
+      "publisher": "House of Commons Debates, 28th Parliament, 3rd Session, Vol. 8, pp. 8545–8548",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Hansard 28-3, Vol. 8, p. 8545 (Oct. 8, 1971)",
+      "notes": "Prime Minister Pierre Elliott Trudeau's October 8, 1971 parliamentary statement responding to Volume 4 of the Royal Commission on Bilingualism and Biculturalism, formally adopting multiculturalism within a bilingual framework as official Canadian policy (later codified in the 1988 Canadian Multiculturalism Act)."
     }
   ]
 }

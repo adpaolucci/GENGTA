@@ -88,15 +88,15 @@
     },
     {
       "id": "SRC-CT-008",
-      "title": "A New Discovery of a Vast Country in America (1698) and Description of Louisiana (1683)",
+      "title": "A New Discovery of a Vast Country in America",
       "authors": ["Louis Hennepin"],
       "year": 1698,
       "publisher": "M. Bentley, J. Tonson, H. Bonwick, T. Goodwin, and S. Manship (London)",
       "source_type": "primary_archive",
       "tier": "tier1_primary",
       "url": null,
-      "identifier": "Hennepin 1683/1698",
-      "notes": "Primary Recollet travel narrative recording 1678-1679 voyages along Lake Ontario, visits to Seneca communities, and La Salle's Great Lakes operations."
+      "identifier": "Hennepin 1698",
+      "notes": "Primary Recollet travel narrative (building on Hennepin's earlier 1683 Paris Description de la Louisiane) recording 1678-1679 voyages along Lake Ontario, visits to Seneca communities at Teiaiagon, and La Salle's Great Lakes operations."
     },
     {
       "id": "SRC-CT-009",

@@ -13,12 +13,31 @@
       "sort_year": 1610,
       "summary": "Following the 1609 Franco-Wendat-Algonquin military alliance on the St. Lawrence, Samuel de Champlain sends young French interpreter (truchement) Etienne Brule to live among Algonquin and Wendat hosts in the upper Great Lakes to learn Indigenous languages, trade routes, and diplomacy.",
       "significance": "Initiated direct European integration into the Wendat commercial and diplomatic network anchored immediately north of Lake Simcoe.",
-      "themes": ["indigenous", "trade", "governance"],
-      "place_names": ["Wendake (Huronia)", "Lake Simcoe"],
-      "place_ids": ["PLC-IC-009", "PLC-IC-012"],
-      "entity_ids": ["ENT-IC-001", "ENT-IC-015", "ENT-IC-016"],
+      "themes": [
+        "indigenous",
+        "trade",
+        "governance"
+      ],
+      "place_names": [
+        "Wendake (Huronia)",
+        "Lake Simcoe"
+      ],
+      "place_ids": [
+        "PLC-IC-009",
+        "PLC-IC-012",
+        "PLC-PH-029"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-015",
+        "ENT-IC-016"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-001", "SRC-CT-004", "SRC-CT-032"]
+      "source_ids": [
+        "SRC-CT-001",
+        "SRC-CT-004",
+        "SRC-CT-032"
+      ]
     },
     {
       "id": "EVT-CT-002",
@@ -31,12 +50,27 @@
       "sort_year": 1615.58,
       "summary": "Traveling up the Ottawa, Mattawa, and French rivers across Georgian Bay, Samuel de Champlain arrives in Wendake (Huronia) on August 1, 1615, joining Recollet priest Father Joseph Le Caron at the palisaded Bear Nation village of Carhagouha where the first Catholic Mass in Ontario is celebrated on August 12.",
       "significance": "Established the first direct eyewitness European documentation of the Huron-Wendat Confederacy and inaugurated Christian missionary activity in Ontario.",
-      "themes": ["indigenous", "culture", "trade"],
-      "place_names": ["Wendake (Huronia)"],
-      "place_ids": ["PLC-IC-009"],
-      "entity_ids": ["ENT-IC-001", "ENT-IC-016"],
+      "themes": [
+        "indigenous",
+        "culture",
+        "trade"
+      ],
+      "place_names": [
+        "Wendake (Huronia)"
+      ],
+      "place_ids": [
+        "PLC-IC-009"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-016"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-001", "SRC-CT-004", "SRC-CT-005"]
+      "source_ids": [
+        "SRC-CT-001",
+        "SRC-CT-004",
+        "SRC-CT-005"
+      ]
     },
     {
       "id": "EVT-CT-003",
@@ -49,12 +83,30 @@
       "sort_year": 1615.63,
       "summary": "Samuel de Champlain reaches Cahiague (in modern Oro-Medonte near Warminster), the principal capital of the Arendarhonon (Rock Nation) containing roughly 200 longhouses, where Wendat war councils assemble forces for a campaign against the Onondaga.",
       "significance": "Anchored the earliest detailed European urban and demographic description at the northern threshold of the Lake Simcoe-Lake Ontario corridor.",
-      "themes": ["indigenous", "settlement", "war_conflict"],
-      "place_names": ["Cahiague", "Wendake (Huronia)"],
-      "place_ids": ["PLC-IC-009"],
-      "entity_ids": ["ENT-IC-001", "ENT-IC-016"],
+      "themes": [
+        "indigenous",
+        "settlement",
+        "war_conflict"
+      ],
+      "place_names": [
+        "Cahiague",
+        "Wendake (Huronia)"
+      ],
+      "place_ids": [
+        "PLC-IC-009",
+        "PLC-MN-035",
+        "PLC-PH-029"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-016"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-001", "SRC-CT-004", "SRC-CT-005"]
+      "source_ids": [
+        "SRC-CT-001",
+        "SRC-CT-004",
+        "SRC-CT-005"
+      ]
     },
     {
       "id": "EVT-CT-004",
@@ -67,12 +119,36 @@
       "sort_year": 1615.67,
       "summary": "Departing Cahiague with a Wendat war party, Champlain travels through the narrows between Lake Couchiching and Lac Ouentaronk (Lake Simcoe), recording the elaborate wooden stake fish weirs at Mnjikaning (later named Tkaronto by Mohawks) before heading down the Trent-Severn waterway toward Lake Ontario.",
       "significance": "Produced the earliest European textual record of Lake Simcoe and the ancient Mnjikaning Fish Weirs that gave rise to the toponym Toronto.",
-      "themes": ["indigenous", "watersheds", "transportation", "war_conflict"],
-      "place_names": ["Cahiague", "Mnjikaning Fish Weirs", "Lake Simcoe"],
-      "place_ids": ["PLC-IC-009", "PLC-IC-011", "PLC-IC-012"],
-      "entity_ids": ["ENT-IC-001", "ENT-IC-016"],
+      "themes": [
+        "indigenous",
+        "watersheds",
+        "transportation",
+        "war_conflict"
+      ],
+      "place_names": [
+        "Cahiague",
+        "Mnjikaning Fish Weirs",
+        "Lake Simcoe"
+      ],
+      "place_ids": [
+        "PLC-IC-009",
+        "PLC-IC-011",
+        "PLC-IC-012",
+        "PLC-MN-035",
+        "PLC-MN-036",
+        "PLC-PH-029",
+        "PLC-PH-032"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-016"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-001", "SRC-CT-005", "SRC-CT-037"]
+      "source_ids": [
+        "SRC-CT-001",
+        "SRC-CT-005",
+        "SRC-CT-037"
+      ]
     },
     {
       "id": "EVT-CT-005",
@@ -85,12 +161,43 @@
       "sort_year": 1615.69,
       "summary": "Dispatched from Lake Simcoe with twelve Wendat guides to summon 500 Susquehannock (Carantouan) allies, Etienne Brule paddles south into the Holland River, crosses the Oak Ridges Moraine overland portage, and descends the Humber River to reach the north shore of Lake Ontario.",
       "significance": "First documented European traversal of the Humber-Holland Toronto Carrying-Place Trail and first European sighting of Lake Ontario at the site of Toronto.",
-      "themes": ["indigenous", "transportation", "trade"],
-      "place_names": ["Lake Simcoe", "Holland Landing", "Toronto Carrying-Place Trail", "Humber River Mouth"],
-      "place_ids": ["PLC-IC-012", "PLC-IC-024", "PLC-IC-003", "PLC-IC-019"],
-      "entity_ids": ["ENT-IC-001", "ENT-IC-015", "ENT-IC-016"],
+      "themes": [
+        "indigenous",
+        "transportation",
+        "trade"
+      ],
+      "place_names": [
+        "Lake Simcoe",
+        "Holland Landing",
+        "Toronto Carrying-Place Trail",
+        "Humber River Mouth"
+      ],
+      "place_ids": [
+        "PLC-IC-003",
+        "PLC-IC-012",
+        "PLC-IC-019",
+        "PLC-IC-024",
+        "PLC-MN-001",
+        "PLC-MN-018",
+        "PLC-PH-001",
+        "PLC-PH-017",
+        "PLC-PH-024",
+        "PLC-PH-028",
+        "PLC-PH-029",
+        "PLC-PH-039"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-015",
+        "ENT-IC-016"
+      ],
       "confidence": "scholarly_consensus",
-      "source_ids": ["SRC-CT-001", "SRC-CT-006", "SRC-CT-032", "SRC-CT-042"]
+      "source_ids": [
+        "SRC-CT-001",
+        "SRC-CT-006",
+        "SRC-CT-032",
+        "SRC-CT-042"
+      ]
     },
     {
       "id": "EVT-CT-006",
@@ -103,12 +210,32 @@
       "sort_year": 1615.95,
       "summary": "Wounded during the October 1615 siege of the Onondaga palisaded town in central New York, Champlain retreats with Wendat forces and winters at Cahiague and nearby towns, documenting Wendat governance, longhouse life, corn agriculture, and alliances with the Petun and Odawa.",
       "significance": "Created the baseline early-seventeenth-century ethnographic record of Wendake prior to the catastrophic epidemics of the 1630s.",
-      "themes": ["indigenous", "agriculture", "governance", "culture"],
-      "place_names": ["Cahiague", "Wendake (Huronia)"],
-      "place_ids": ["PLC-IC-009", "PLC-IC-012"],
-      "entity_ids": ["ENT-IC-001", "ENT-IC-016"],
+      "themes": [
+        "indigenous",
+        "agriculture",
+        "governance",
+        "culture"
+      ],
+      "place_names": [
+        "Cahiague",
+        "Wendake (Huronia)"
+      ],
+      "place_ids": [
+        "PLC-IC-009",
+        "PLC-IC-012",
+        "PLC-MN-035",
+        "PLC-PH-029"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-016"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-001", "SRC-CT-004", "SRC-CT-005"]
+      "source_ids": [
+        "SRC-CT-001",
+        "SRC-CT-004",
+        "SRC-CT-005"
+      ]
     },
     {
       "id": "EVT-CT-007",
@@ -121,12 +248,28 @@
       "sort_year": 1623,
       "summary": "Recollet lay brother Gabriel Sagard spends ten months living in Wendat villages alongside Fathers Joseph Le Caron and Nicolas Viel, compiling detailed observations of Wendat language, subsistence, trade diplomacy, and ceremonial life later published in Le Grand Voyage du pays des Hurons (1632).",
       "significance": "Preserved an irreplaceable pre-epidemic ethnographic account and Wendat dictionary documenting Indigenous society north of Lake Simcoe.",
-      "themes": ["indigenous", "culture", "trade"],
-      "place_names": ["Wendake (Huronia)"],
-      "place_ids": ["PLC-IC-009"],
-      "entity_ids": ["ENT-IC-001", "ENT-IC-018"],
+      "themes": [
+        "indigenous",
+        "culture",
+        "trade"
+      ],
+      "place_names": [
+        "Wendake (Huronia)"
+      ],
+      "place_ids": [
+        "PLC-IC-009",
+        "PLC-PH-029"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-018"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-003", "SRC-CT-004", "SRC-CT-032"]
+      "source_ids": [
+        "SRC-CT-003",
+        "SRC-CT-004",
+        "SRC-CT-032"
+      ]
     },
     {
       "id": "EVT-CT-008",
@@ -139,12 +282,28 @@
       "sort_year": 1626,
       "summary": "Jesuit priest Jean de Brebeuf joins Recollet missionaries in Wendake, immersing himself in the Wendat language at Toanche until the English Kirke brothers capture Quebec in 1629, temporarily suspending French missions until the Treaty of Saint-Germain-en-Laye (1632).",
       "significance": "Laid the linguistic and diplomatic groundwork for the intensive Jesuit mission phase of 1634-1649.",
-      "themes": ["indigenous", "culture", "governance"],
-      "place_names": ["Wendake (Huronia)"],
-      "place_ids": ["PLC-IC-010"],
-      "entity_ids": ["ENT-IC-001", "ENT-IC-017", "ENT-IC-035"],
+      "themes": [
+        "indigenous",
+        "culture",
+        "governance"
+      ],
+      "place_names": [
+        "Wendake (Huronia)"
+      ],
+      "place_ids": [
+        "PLC-IC-010"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-017",
+        "ENT-IC-035"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-002", "SRC-CT-004", "SRC-CT-032"]
+      "source_ids": [
+        "SRC-CT-002",
+        "SRC-CT-004",
+        "SRC-CT-032"
+      ]
     },
     {
       "id": "EVT-CT-009",
@@ -157,12 +316,27 @@
       "sort_year": 1633.45,
       "summary": "Having broken with Champlain after guiding the English fleet in 1629 and alienated his Bear Nation hosts through suspected dealings with Seneca rivals, Etienne Brule is killed by Wendat warriors at Toanche.",
       "significance": "Ended the first generation of independent French truchements as the Company of One Hundred Associates and the Jesuit order asserted tighter colonial control over the fur trade.",
-      "themes": ["indigenous", "trade", "war_conflict"],
-      "place_names": ["Wendake (Huronia)"],
-      "place_ids": ["PLC-IC-010"],
-      "entity_ids": ["ENT-IC-001", "ENT-IC-015"],
+      "themes": [
+        "indigenous",
+        "trade",
+        "war_conflict"
+      ],
+      "place_names": [
+        "Wendake (Huronia)"
+      ],
+      "place_ids": [
+        "PLC-IC-010"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-015"
+      ],
       "confidence": "scholarly_consensus",
-      "source_ids": ["SRC-CT-002", "SRC-CT-004", "SRC-CT-032"]
+      "source_ids": [
+        "SRC-CT-002",
+        "SRC-CT-004",
+        "SRC-CT-032"
+      ]
     },
     {
       "id": "EVT-CT-010",
@@ -175,12 +349,28 @@
       "sort_year": 1634.6,
       "summary": "With New France restored to France, Cardinal Richelieu grants the Society of Jesus sole missionary jurisdiction in New France; Jean de Brebeuf, Antoine Daniel, and Ambroise Davost return to Wendake, inaugurating continuous annual reporting in the published Jesuit Relations.",
       "significance": "Transformed Wendake into the most intensively documented Indigenous society in seventeenth-century northeastern North America.",
-      "themes": ["indigenous", "culture", "governance"],
-      "place_names": ["Wendake (Huronia)"],
-      "place_ids": ["PLC-IC-010"],
-      "entity_ids": ["ENT-IC-001", "ENT-IC-017", "ENT-IC-035"],
+      "themes": [
+        "indigenous",
+        "culture",
+        "governance"
+      ],
+      "place_names": [
+        "Wendake (Huronia)"
+      ],
+      "place_ids": [
+        "PLC-IC-010"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-017",
+        "ENT-IC-035"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-002", "SRC-CT-004", "SRC-CT-005"]
+      "source_ids": [
+        "SRC-CT-002",
+        "SRC-CT-004",
+        "SRC-CT-005"
+      ]
     },
     {
       "id": "EVT-CT-011",
@@ -193,12 +383,32 @@
       "sort_year": 1634.8,
       "summary": "Successive waves of European-introduced infectious diseases—including measles, influenza (1636-1637), and devastating smallpox (1639-1640)—sweep through Wendat villages along trade corridors, reducing the confederacy's population by roughly half, from approximately 20,000-30,000 to around 10,000-12,000.",
       "significance": "Shattered Wendat demographic resilience, killed experienced elders and military leaders, deepened internal political fractures over Jesuit conversions, and left Wendake acutely vulnerable to Haudenosaunee offensives.",
-      "themes": ["indigenous", "demographics", "culture"],
-      "place_names": ["Wendake (Huronia)", "Lake Simcoe"],
-      "place_ids": ["PLC-IC-009", "PLC-IC-010", "PLC-IC-012"],
-      "entity_ids": ["ENT-IC-001", "ENT-IC-017", "ENT-IC-035"],
+      "themes": [
+        "indigenous",
+        "demographics",
+        "culture"
+      ],
+      "place_names": [
+        "Wendake (Huronia)",
+        "Lake Simcoe"
+      ],
+      "place_ids": [
+        "PLC-IC-009",
+        "PLC-IC-010",
+        "PLC-IC-012",
+        "PLC-PH-029"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-017",
+        "ENT-IC-035"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-002", "SRC-CT-004", "SRC-CT-005"]
+      "source_ids": [
+        "SRC-CT-002",
+        "SRC-CT-004",
+        "SRC-CT-005"
+      ]
     },
     {
       "id": "EVT-CT-012",
@@ -211,12 +421,31 @@
       "sort_year": 1639,
       "summary": "Under Superior Jerome Lalemant and Jean de Brebeuf, the Jesuits construct Sainte-Marie among the Hurons on the Wye River near Georgian Bay as a centralized, self-sufficient European mission headquarters complete with chapel, hospital, residences, blacksmith forge, livestock, and fortified palisade.",
       "significance": "Became Ontario's first permanent European settlement and the logistical nerve centre of French diplomatic and religious operations in the Great Lakes interior for a decade.",
-      "themes": ["settlement", "culture", "indigenous", "agriculture"],
-      "place_names": ["Sainte-Marie among the Hurons", "Wendake (Huronia)"],
-      "place_ids": ["PLC-IC-010"],
-      "entity_ids": ["ENT-IC-001", "ENT-IC-017", "ENT-IC-035"],
+      "themes": [
+        "settlement",
+        "culture",
+        "indigenous",
+        "agriculture"
+      ],
+      "place_names": [
+        "Sainte-Marie among the Hurons",
+        "Wendake (Huronia)"
+      ],
+      "place_ids": [
+        "PLC-IC-010"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-017",
+        "ENT-IC-035"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-002", "SRC-CT-004", "SRC-CT-005", "SRC-CT-037"]
+      "source_ids": [
+        "SRC-CT-002",
+        "SRC-CT-004",
+        "SRC-CT-005",
+        "SRC-CT-037"
+      ]
     },
     {
       "id": "EVT-CT-013",
@@ -229,12 +458,30 @@
       "sort_year": 1641,
       "summary": "Armed with Dutch flintlock muskets acquired at Fort Orange (Albany) as beaver populations decline in their home territories, Haudenosaunee raiding parties intensify ambushes on Wendat fur fleets along the Ottawa and St. Lawrence rivers and penetrate border towns of Wendake.",
       "significance": "Transformed traditional small-scale mourning warfare into strategic geopolitical conflict over Great Lakes fur supply routes and demographic survival.",
-      "themes": ["indigenous", "war_conflict", "trade"],
-      "place_names": ["Wendake (Huronia)", "Lake Simcoe"],
-      "place_ids": ["PLC-IC-009", "PLC-IC-012"],
-      "entity_ids": ["ENT-IC-001", "ENT-IC-002"],
+      "themes": [
+        "indigenous",
+        "war_conflict",
+        "trade"
+      ],
+      "place_names": [
+        "Wendake (Huronia)",
+        "Lake Simcoe"
+      ],
+      "place_ids": [
+        "PLC-IC-009",
+        "PLC-IC-012",
+        "PLC-PH-029"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-002"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-002", "SRC-CT-004", "SRC-CT-005"]
+      "source_ids": [
+        "SRC-CT-002",
+        "SRC-CT-004",
+        "SRC-CT-005"
+      ]
     },
     {
       "id": "EVT-CT-014",
@@ -247,12 +494,28 @@
       "sort_year": 1648.51,
       "summary": "A major Seneca-led Haudenosaunee war party attacks the frontier Attigneenongnahac (Cord Nation) town of Teanaostaiae (Saint-Joseph II) while many Wendat men are away trading; hundreds are killed or captured for adoption alongside Jesuit Father Antoine Daniel.",
       "significance": "Marked the shift from seasonal ambushes to systematic winter and summer campaigns targeting core Wendake towns.",
-      "themes": ["indigenous", "war_conflict"],
-      "place_names": ["Wendake (Huronia)"],
-      "place_ids": ["PLC-IC-010"],
-      "entity_ids": ["ENT-IC-001", "ENT-IC-002", "ENT-IC-003", "ENT-IC-035"],
+      "themes": [
+        "indigenous",
+        "war_conflict"
+      ],
+      "place_names": [
+        "Wendake (Huronia)"
+      ],
+      "place_ids": [
+        "PLC-IC-010"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-002",
+        "ENT-IC-003",
+        "ENT-IC-035"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-002", "SRC-CT-004", "SRC-CT-005"]
+      "source_ids": [
+        "SRC-CT-002",
+        "SRC-CT-004",
+        "SRC-CT-005"
+      ]
     },
     {
       "id": "EVT-CT-015",
@@ -265,12 +528,31 @@
       "sort_year": 1649.21,
       "summary": "An unprecedented winter expedition of roughly 1,000 Mohawk and Seneca warriors strikes Wendake at dawn on March 16, 1649, overrunning Taenhatentaron (Saint-Ignace II) and nearby Saint-Louis. Jesuit priests Jean de Brebeuf and Gabriel Lalemant are captured and killed alongside Wendat defenders; Wendat forces evacuate and burn fifteen towns to deny shelter to the invaders.",
       "significance": "Broke the territorial cohesion of the Huron-Wendat Confederacy in Huronia and precipitated the rapid collapse of the French-Wendat trade hub.",
-      "themes": ["indigenous", "war_conflict", "demographics"],
-      "place_names": ["Wendake (Huronia)", "Sainte-Marie among the Hurons"],
-      "place_ids": ["PLC-IC-010"],
-      "entity_ids": ["ENT-IC-001", "ENT-IC-002", "ENT-IC-017", "ENT-IC-035"],
+      "themes": [
+        "indigenous",
+        "war_conflict",
+        "demographics"
+      ],
+      "place_names": [
+        "Wendake (Huronia)",
+        "Sainte-Marie among the Hurons"
+      ],
+      "place_ids": [
+        "PLC-IC-010"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-002",
+        "ENT-IC-017",
+        "ENT-IC-035"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-002", "SRC-CT-004", "SRC-CT-005", "SRC-CT-032"]
+      "source_ids": [
+        "SRC-CT-002",
+        "SRC-CT-004",
+        "SRC-CT-005",
+        "SRC-CT-032"
+      ]
     },
     {
       "id": "EVT-CT-016",
@@ -283,12 +565,28 @@
       "sort_year": 1649.45,
       "summary": "Recognizing that their mainland headquarters cannot withstand renewed Haudenosaunee attack after the abandonment of surrounding Wendat villages, Jesuit Superior Paul Ragueneau and his staff deliberately burn Sainte-Marie among the Hurons on June 14, 1649 and sail to Gahoendoe (Christian Island) to build Sainte-Marie II.",
       "significance": "Ended the ten-year existence of Ontario's first European settlement and concentrated thousands of Wendat refugees on Gahoendoe.",
-      "themes": ["settlement", "war_conflict", "indigenous"],
-      "place_names": ["Sainte-Marie among the Hurons", "Gahoendoe (Christian Island)"],
-      "place_ids": ["PLC-IC-010"],
-      "entity_ids": ["ENT-IC-001", "ENT-IC-035"],
+      "themes": [
+        "settlement",
+        "war_conflict",
+        "indigenous"
+      ],
+      "place_names": [
+        "Sainte-Marie among the Hurons",
+        "Gahoendoe (Christian Island)"
+      ],
+      "place_ids": [
+        "PLC-IC-010"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-035"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-002", "SRC-CT-004", "SRC-CT-037"]
+      "source_ids": [
+        "SRC-CT-002",
+        "SRC-CT-004",
+        "SRC-CT-037"
+      ]
     },
     {
       "id": "EVT-CT-017",
@@ -301,12 +599,30 @@
       "sort_year": 1650.44,
       "summary": "Thousands of Wendat refugees trapped on Gahoendoe (Christian Island) suffer severe starvation and Haudenosaunee raids on mainland foraging parties. On June 10, 1650, approximately 300 survivors depart with the Jesuits for Quebec—establishing the lineage of modern Wendake (Lorette)—while other bands disperse westward with the Petun/Wyandot or are adopted into Haudenosaunee nations.",
       "significance": "Reshaped the human geography of southern Ontario for over a century while preserving enduring Huron-Wendat nationhood in Quebec and the Great Lakes diaspora.",
-      "themes": ["indigenous", "demographics", "war_conflict", "settlement"],
-      "place_names": ["Gahoendoe (Christian Island)", "Wendake (Huronia)"],
-      "place_ids": ["PLC-IC-010"],
-      "entity_ids": ["ENT-IC-001", "ENT-IC-002", "ENT-IC-035"],
+      "themes": [
+        "indigenous",
+        "demographics",
+        "war_conflict",
+        "settlement"
+      ],
+      "place_names": [
+        "Gahoendoe (Christian Island)",
+        "Wendake (Huronia)"
+      ],
+      "place_ids": [
+        "PLC-IC-010"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-002",
+        "ENT-IC-035"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-002", "SRC-CT-004", "SRC-CT-005"]
+      "source_ids": [
+        "SRC-CT-002",
+        "SRC-CT-004",
+        "SRC-CT-005"
+      ]
     },
     {
       "id": "EVT-CT-018",
@@ -319,12 +635,29 @@
       "sort_year": 1650.9,
       "summary": "Following the collapse of Wendake, Haudenosaunee forces attack Tionontati (Petun) villages south of Nottawasaga Bay in December 1649 and overcome the Attawandaron (Neutral) Confederacy across southwestern Ontario in 1650-1651.",
       "significance": "Removed all remaining rival Iroquoian confederacies across southern Ontario, transforming the Lake Ontario-Lake Simcoe corridor into a Haudenosaunee hunting and strategic zone.",
-      "themes": ["indigenous", "war_conflict", "demographics"],
-      "place_names": ["Southern Ontario", "Lake Simcoe"],
-      "place_ids": ["PLC-IC-012"],
-      "entity_ids": ["ENT-IC-001", "ENT-IC-002"],
+      "themes": [
+        "indigenous",
+        "war_conflict",
+        "demographics"
+      ],
+      "place_names": [
+        "Southern Ontario",
+        "Lake Simcoe"
+      ],
+      "place_ids": [
+        "PLC-IC-012",
+        "PLC-PH-029"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-002"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-002", "SRC-CT-004", "SRC-CT-009"]
+      "source_ids": [
+        "SRC-CT-002",
+        "SRC-CT-004",
+        "SRC-CT-009"
+      ]
     },
     {
       "id": "EVT-CT-019",
@@ -337,12 +670,44 @@
       "sort_year": 1665,
       "summary": "Following temporary truces with New France, Seneca and Cayuga communities (Iroquois du Nord) establish seven strategic villages along the north shore of Lake Ontario—including Seneca towns at Teiaiagon (Humber River), Ganatsekwyagon (Rouge River), and Quinaouatoua (western Lake Ontario), and Cayuga towns at Ganaraske (Port Hope), Kente (Bay of Quinte), Kentsio (Rice Lake), and Ganneious (Napanee).",
       "significance": "Secured direct Haudenosaunee control over both branches of the Lake Ontario-Lake Simcoe Carrying-Place and northern beaver hunting grounds for two decades.",
-      "themes": ["indigenous", "settlement", "trade", "transportation"],
-      "place_names": ["Teiaiagon", "Ganatsekwyagon", "Toronto Carrying-Place Trail", "Rouge-Holland Carrying-Place"],
-      "place_ids": ["PLC-IC-001", "PLC-IC-002", "PLC-IC-003", "PLC-IC-004"],
-      "entity_ids": ["ENT-IC-002", "ENT-IC-003", "ENT-IC-004"],
+      "themes": [
+        "indigenous",
+        "settlement",
+        "trade",
+        "transportation"
+      ],
+      "place_names": [
+        "Teiaiagon",
+        "Ganatsekwyagon",
+        "Toronto Carrying-Place Trail",
+        "Rouge-Holland Carrying-Place"
+      ],
+      "place_ids": [
+        "PLC-IC-001",
+        "PLC-IC-002",
+        "PLC-IC-003",
+        "PLC-IC-004",
+        "PLC-MN-001",
+        "PLC-MN-007",
+        "PLC-PH-017",
+        "PLC-PH-020",
+        "PLC-PH-028",
+        "PLC-PH-029",
+        "PLC-PH-039",
+        "PLC-PH-040"
+      ],
+      "entity_ids": [
+        "ENT-IC-002",
+        "ENT-IC-003",
+        "ENT-IC-004"
+      ],
       "confidence": "scholarly_consensus",
-      "source_ids": ["SRC-CT-006", "SRC-CT-009", "SRC-CT-010", "SRC-CT-036"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-009",
+        "SRC-CT-010",
+        "SRC-CT-036"
+      ]
     },
     {
       "id": "EVT-CT-020",
@@ -355,12 +720,29 @@
       "sort_year": 1668,
       "summary": "Sulpician priests Claude Trouve and Francois de Salignac de la Mothe-Fenelon establish a mission at the Cayuga village of Kente on the Bay of Quinte in 1668, extending French diplomatic and religious outreach across the entire north-shore Iroquois du Nord network.",
       "significance": "Provided an institutional base from which Sulpician missionaries directly documented Ganatsekwyagon, Teiaiagon, and Lake Ontario's north shore.",
-      "themes": ["indigenous", "culture", "governance"],
-      "place_names": ["Kente (Bay of Quinte)", "Ganatsekwyagon"],
-      "place_ids": ["PLC-IC-002"],
-      "entity_ids": ["ENT-IC-003", "ENT-IC-004", "ENT-IC-019"],
+      "themes": [
+        "indigenous",
+        "culture",
+        "governance"
+      ],
+      "place_names": [
+        "Kente (Bay of Quinte)",
+        "Ganatsekwyagon"
+      ],
+      "place_ids": [
+        "PLC-IC-002"
+      ],
+      "entity_ids": [
+        "ENT-IC-003",
+        "ENT-IC-004",
+        "ENT-IC-019"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-006", "SRC-CT-007", "SRC-CT-032"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-007",
+        "SRC-CT-032"
+      ]
     },
     {
       "id": "EVT-CT-021",
@@ -373,12 +755,32 @@
       "sort_year": 1669.73,
       "summary": "At the Seneca village of Quinaouatoua (Tinawatawa) near the western head of Lake Ontario, explorer Louis Jolliet—returning from Lake Superior via the lower lakes—meets Rene-Robert Cavelier de La Salle and Sulpician explorers Francois Dollier de Casson and Rene de Brehant de Galinee, exchanging critical cartographic intelligence.",
       "significance": "Led directly to Galinee's landmark 1670 map of the Great Lakes, which charts Ganatsekwyagon, Teiaiagon, and the north-shore Lake Ontario portages.",
-      "themes": ["trade", "transportation", "indigenous"],
-      "place_names": ["Quinaouatoua", "Lake Ontario North Shore"],
-      "place_ids": ["PLC-IC-023", "PLC-IC-001"],
-      "entity_ids": ["ENT-IC-003", "ENT-IC-020", "ENT-IC-021"],
+      "themes": [
+        "trade",
+        "transportation",
+        "indigenous"
+      ],
+      "place_names": [
+        "Quinaouatoua",
+        "Lake Ontario North Shore"
+      ],
+      "place_ids": [
+        "PLC-IC-001",
+        "PLC-IC-023",
+        "PLC-PH-028"
+      ],
+      "entity_ids": [
+        "ENT-IC-003",
+        "ENT-IC-020",
+        "ENT-IC-021"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-006", "SRC-CT-007", "SRC-CT-032", "SRC-CT-042"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-007",
+        "SRC-CT-032",
+        "SRC-CT-042"
+      ]
     },
     {
       "id": "EVT-CT-022",
@@ -391,12 +793,35 @@
       "sort_year": 1669.85,
       "summary": "Abbe Francois de Salignac de la Mothe-Fenelon travels west from Kente to spend the winter of 1669-1670 at the Seneca village of Ganatsekwyagon (Bead Hill) near the mouth of the Rouge River, preaching and learning Haudenosaunee languages.",
       "significance": "Earliest documented prolonged European residence within the modern boundaries of the City of Toronto, confirming Ganatsekwyagon's stature as a major winter village.",
-      "themes": ["indigenous", "settlement", "culture"],
-      "place_names": ["Ganatsekwyagon", "Rouge River Estuary"],
-      "place_ids": ["PLC-IC-002", "PLC-IC-021"],
-      "entity_ids": ["ENT-IC-003", "ENT-IC-019"],
+      "themes": [
+        "indigenous",
+        "settlement",
+        "culture"
+      ],
+      "place_names": [
+        "Ganatsekwyagon",
+        "Rouge River Estuary"
+      ],
+      "place_ids": [
+        "PLC-IC-002",
+        "PLC-IC-021",
+        "PLC-MN-001",
+        "PLC-MN-007",
+        "PLC-PH-020",
+        "PLC-PH-028",
+        "PLC-PH-040"
+      ],
+      "entity_ids": [
+        "ENT-IC-003",
+        "ENT-IC-019"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-006", "SRC-CT-007", "SRC-CT-032", "SRC-CT-036"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-007",
+        "SRC-CT-032",
+        "SRC-CT-036"
+      ]
     },
     {
       "id": "EVT-CT-023",
@@ -409,12 +834,32 @@
       "sort_year": 1673.54,
       "summary": "Governor Louis de Buade de Frontenac constructs Fort Cataraqui (later Fort Frontenac, modern Kingston) at the outlet of Lake Ontario and grants its command to La Salle, projecting French military and commercial power directly into the north-shore Haudenosaunee zone.",
       "significance": "Placed Seneca villages at Ganatsekwyagon and Teiaiagon within regular sailing range of French barks supplying European trade goods along Lake Ontario.",
-      "themes": ["trade", "governance", "transportation"],
-      "place_names": ["Lake Ontario North Shore", "Teiaiagon", "Ganatsekwyagon"],
-      "place_ids": ["PLC-IC-001", "PLC-IC-002"],
-      "entity_ids": ["ENT-IC-002", "ENT-IC-003", "ENT-IC-021"],
+      "themes": [
+        "trade",
+        "governance",
+        "transportation"
+      ],
+      "place_names": [
+        "Lake Ontario North Shore",
+        "Teiaiagon",
+        "Ganatsekwyagon"
+      ],
+      "place_ids": [
+        "PLC-IC-001",
+        "PLC-IC-002",
+        "PLC-PH-028"
+      ],
+      "entity_ids": [
+        "ENT-IC-002",
+        "ENT-IC-003",
+        "ENT-IC-021"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-006", "SRC-CT-009", "SRC-CT-032"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-009",
+        "SRC-CT-032"
+      ]
     },
     {
       "id": "EVT-CT-024",
@@ -427,12 +872,33 @@
       "sort_year": 1678.9,
       "summary": "Sailing westward from Fort Frontenac aboard La Salle's brigantine en route to Niagara, Recollet friar Louis Hennepin and Sieur de La Motte put in along the north shore of Lake Ontario, stopping at Teiaiagon on the Humber River to barter French trade goods for Seneca corn supplies.",
       "significance": "Provides vivid eyewitness confirmation of Teiaiagon's agricultural surplus and regular maritime trading link with French vessels on Lake Ontario.",
-      "themes": ["trade", "agriculture", "indigenous", "transportation"],
-      "place_names": ["Teiaiagon", "Humber River Mouth"],
-      "place_ids": ["PLC-IC-001", "PLC-IC-019"],
-      "entity_ids": ["ENT-IC-003", "ENT-IC-021"],
+      "themes": [
+        "trade",
+        "agriculture",
+        "indigenous",
+        "transportation"
+      ],
+      "place_names": [
+        "Teiaiagon",
+        "Humber River Mouth"
+      ],
+      "place_ids": [
+        "PLC-IC-001",
+        "PLC-IC-019",
+        "PLC-MN-001",
+        "PLC-PH-017",
+        "PLC-PH-028"
+      ],
+      "entity_ids": [
+        "ENT-IC-003",
+        "ENT-IC-021"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-006", "SRC-CT-008", "SRC-CT-010"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-008",
+        "SRC-CT-010"
+      ]
     },
     {
       "id": "EVT-CT-025",
@@ -445,12 +911,41 @@
       "sort_year": 1680.38,
       "summary": "Seeking the fastest route to resupply his Illinois Country posts after the loss of the Griffon, La Salle lands at Teiaiagon on the Humber River in May 1680, ascends the Toronto Carrying-Place across the Oak Ridges Moraine to the Holland River, and paddles across Lake Simcoe to Georgian Bay.",
       "significance": "Demonstrated to French imperial planners that the Toronto Carrying-Place bypassed the Niagara Escarpment and cut weeks off travel to the upper Great Lakes.",
-      "themes": ["transportation", "trade", "indigenous"],
-      "place_names": ["Teiaiagon", "Toronto Carrying-Place Trail", "Holland Landing", "Lake Simcoe"],
-      "place_ids": ["PLC-IC-001", "PLC-IC-003", "PLC-IC-024", "PLC-IC-012"],
-      "entity_ids": ["ENT-IC-003", "ENT-IC-021"],
+      "themes": [
+        "transportation",
+        "trade",
+        "indigenous"
+      ],
+      "place_names": [
+        "Teiaiagon",
+        "Toronto Carrying-Place Trail",
+        "Holland Landing",
+        "Lake Simcoe"
+      ],
+      "place_ids": [
+        "PLC-IC-001",
+        "PLC-IC-003",
+        "PLC-IC-012",
+        "PLC-IC-024",
+        "PLC-MN-001",
+        "PLC-MN-018",
+        "PLC-PH-001",
+        "PLC-PH-017",
+        "PLC-PH-024",
+        "PLC-PH-028",
+        "PLC-PH-029",
+        "PLC-PH-039"
+      ],
+      "entity_ids": [
+        "ENT-IC-003",
+        "ENT-IC-021"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-006", "SRC-CT-032", "SRC-CT-042"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-032",
+        "SRC-CT-042"
+      ]
     },
     {
       "id": "EVT-CT-026",
@@ -463,12 +958,40 @@
       "sort_year": 1681.62,
       "summary": "Launching the expedition that would reach the mouth of the Mississippi River in April 1682, La Salle again brings his French and Indigenous brigade ashore at Teiaiagon in August 1681, portaging overland to the Holland River and crossing Lac Taronto (Lake Simcoe) toward Michilimackinac.",
       "significance": "Cemented 'Passage de Toronto' on major French maps by Franquelin and Coronelli during the 1680s.",
-      "themes": ["transportation", "trade"],
-      "place_names": ["Teiaiagon", "Toronto Carrying-Place Trail", "Holland Landing", "Lake Simcoe"],
-      "place_ids": ["PLC-IC-001", "PLC-IC-003", "PLC-IC-024", "PLC-IC-012"],
-      "entity_ids": ["ENT-IC-003", "ENT-IC-021"],
+      "themes": [
+        "transportation",
+        "trade"
+      ],
+      "place_names": [
+        "Teiaiagon",
+        "Toronto Carrying-Place Trail",
+        "Holland Landing",
+        "Lake Simcoe"
+      ],
+      "place_ids": [
+        "PLC-IC-001",
+        "PLC-IC-003",
+        "PLC-IC-012",
+        "PLC-IC-024",
+        "PLC-MN-001",
+        "PLC-MN-018",
+        "PLC-PH-001",
+        "PLC-PH-017",
+        "PLC-PH-024",
+        "PLC-PH-028",
+        "PLC-PH-029",
+        "PLC-PH-039"
+      ],
+      "entity_ids": [
+        "ENT-IC-003",
+        "ENT-IC-021"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-006", "SRC-CT-032", "SRC-CT-042"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-032",
+        "SRC-CT-042"
+      ]
     },
     {
       "id": "EVT-CT-027",
@@ -481,12 +1004,41 @@
       "sort_year": 1687.55,
       "summary": "Governor General Marquis de Denonville leads an army of roughly 2,000 French regulars, militia, and Indigenous allies across Lake Ontario in July 1687 to invade and burn principal Seneca towns in western New York. Simultaneously seizing Iroquois du Nord residents near Fort Frontenac, the campaign precipitates the strategic evacuation and abandonment of Teiaiagon, Ganatsekwyagon, and the other north-shore Haudenosaunee villages.",
       "significance": "Closed the twenty-two-year Haudenosaunee village era on the Humber and Rouge rivers and opened southern Ontario to Anishinaabe southward expansion.",
-      "themes": ["war_conflict", "indigenous", "settlement", "governance"],
-      "place_names": ["Teiaiagon", "Ganatsekwyagon", "Lake Ontario North Shore"],
-      "place_ids": ["PLC-IC-001", "PLC-IC-002"],
-      "entity_ids": ["ENT-IC-002", "ENT-IC-003", "ENT-IC-004", "ENT-IC-022"],
+      "themes": [
+        "war_conflict",
+        "indigenous",
+        "settlement",
+        "governance"
+      ],
+      "place_names": [
+        "Teiaiagon",
+        "Ganatsekwyagon",
+        "Lake Ontario North Shore"
+      ],
+      "place_ids": [
+        "PLC-IC-001",
+        "PLC-IC-002",
+        "PLC-MN-001",
+        "PLC-MN-007",
+        "PLC-PH-017",
+        "PLC-PH-020",
+        "PLC-PH-028",
+        "PLC-PH-040"
+      ],
+      "entity_ids": [
+        "ENT-IC-002",
+        "ENT-IC-003",
+        "ENT-IC-004",
+        "ENT-IC-022"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-006", "SRC-CT-009", "SRC-CT-010", "SRC-CT-011", "SRC-CT-032"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-009",
+        "SRC-CT-010",
+        "SRC-CT-011",
+        "SRC-CT-032"
+      ]
     },
     {
       "id": "EVT-CT-028",
@@ -499,12 +1051,42 @@
       "sort_year": 1693,
       "summary": "Acting within the Council of the Three Fires, Ojibwe/Mississauga (Michi Saagiig) and Chippewa bands advance southward from the north shore of Lake Huron and Georgian Bay into Lake Simcoe, the Kawarthas, and the north shore of Lake Ontario, engaging Haudenosaunee forces in decisive engagements recalled in Anishinaabe oral history along Lake Simcoe, the Credit River, and the Carrying-Place.",
       "significance": "Established enduring Anishinaabe territorial governance across the entire Lake Ontario-Lake Simcoe corridor by the turn of the eighteenth century.",
-      "themes": ["indigenous", "war_conflict", "settlement"],
-      "place_names": ["Lake Simcoe", "Credit River Mouth", "Humber River Mouth", "Toronto Carrying-Place Trail"],
-      "place_ids": ["PLC-IC-012", "PLC-IC-013", "PLC-IC-019", "PLC-IC-003"],
-      "entity_ids": ["ENT-IC-005", "ENT-IC-006", "ENT-IC-007", "ENT-IC-008", "ENT-IC-002"],
+      "themes": [
+        "indigenous",
+        "war_conflict",
+        "settlement"
+      ],
+      "place_names": [
+        "Lake Simcoe",
+        "Credit River Mouth",
+        "Humber River Mouth",
+        "Toronto Carrying-Place Trail"
+      ],
+      "place_ids": [
+        "PLC-IC-003",
+        "PLC-IC-012",
+        "PLC-IC-013",
+        "PLC-IC-019",
+        "PLC-MN-020",
+        "PLC-PH-014",
+        "PLC-PH-017",
+        "PLC-PH-028",
+        "PLC-PH-029",
+        "PLC-PH-039"
+      ],
+      "entity_ids": [
+        "ENT-IC-002",
+        "ENT-IC-005",
+        "ENT-IC-006",
+        "ENT-IC-007",
+        "ENT-IC-008"
+      ],
       "confidence": "scholarly_consensus",
-      "source_ids": ["SRC-CT-012", "SRC-CT-014", "SRC-CT-015"]
+      "source_ids": [
+        "SRC-CT-012",
+        "SRC-CT-014",
+        "SRC-CT-015"
+      ]
     },
     {
       "id": "EVT-CT-029",
@@ -517,12 +1099,34 @@
       "sort_year": 1700,
       "summary": "Exhausted by decades of inter-confederacy warfare, Haudenosaunee and Anishinaabe (Mississauga and Chippewa) diplomats hold councils near Lake Ontario and the Credit River, exchanging wampum belts—including the Dish With One Spoon (Naagan ge bezhig emkwaan)—to establish peaceful coexistence and shared hunting protocols across southern Ontario.",
       "significance": "Grounded modern Toronto-corridor Indigenous legal pluralism in a mutually negotiated Anishinaabe-Haudenosaunee ecological and diplomatic covenant.",
-      "themes": ["indigenous", "treaties", "governance", "environment"],
-      "place_names": ["Credit River Mouth", "Lake Ontario North Shore"],
-      "place_ids": ["PLC-IC-013", "PLC-IC-019"],
-      "entity_ids": ["ENT-IC-002", "ENT-IC-005", "ENT-IC-006"],
+      "themes": [
+        "indigenous",
+        "treaties",
+        "governance",
+        "environment"
+      ],
+      "place_names": [
+        "Credit River Mouth",
+        "Lake Ontario North Shore"
+      ],
+      "place_ids": [
+        "PLC-IC-013",
+        "PLC-IC-019",
+        "PLC-MN-020",
+        "PLC-PH-014",
+        "PLC-PH-028"
+      ],
+      "entity_ids": [
+        "ENT-IC-002",
+        "ENT-IC-005",
+        "ENT-IC-006"
+      ],
       "confidence": "scholarly_consensus",
-      "source_ids": ["SRC-CT-012", "SRC-CT-013", "SRC-CT-014"]
+      "source_ids": [
+        "SRC-CT-012",
+        "SRC-CT-013",
+        "SRC-CT-014"
+      ]
     },
     {
       "id": "EVT-CT-030",
@@ -535,12 +1139,30 @@
       "sort_year": 1701.55,
       "summary": "Sixteen days before signing peace with New France, Five Nations Haudenosaunee sachems sign the Nanfan Treaty in Albany with New York Lieutenant-Governor John Nanfan, placing their northern 'Beaver Hunting Grounds' (including southern Ontario) under English Crown protection while explicitly retaining perpetual hunting rights.",
       "significance": "Illustrates sophisticated Haudenosaunee balance-of-power diplomacy between Britain and France, though Anishinaabe occupancy prevented Britain from treating the deed as an extinguishment of Mississauga or Chippewa title.",
-      "themes": ["treaties", "indigenous", "governance", "trade"],
-      "place_names": ["Southern Ontario", "Lake Ontario North Shore"],
-      "place_ids": ["PLC-IC-019"],
-      "entity_ids": ["ENT-IC-002", "ENT-IC-005"],
+      "themes": [
+        "treaties",
+        "indigenous",
+        "governance",
+        "trade"
+      ],
+      "place_names": [
+        "Southern Ontario",
+        "Lake Ontario North Shore"
+      ],
+      "place_ids": [
+        "PLC-IC-019",
+        "PLC-PH-028"
+      ],
+      "entity_ids": [
+        "ENT-IC-002",
+        "ENT-IC-005"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-011", "SRC-CT-014", "SRC-CT-033"]
+      "source_ids": [
+        "SRC-CT-011",
+        "SRC-CT-014",
+        "SRC-CT-033"
+      ]
     },
     {
       "id": "EVT-CT-031",
@@ -553,12 +1175,35 @@
       "sort_year": 1701.59,
       "summary": "Roughly 1,300 delegates representing 39 to 40 Indigenous nations—including the Haudenosaunee, Mississaugas, Chippewas, Odawa, and Huron-Wendat—assemble in Montreal with Governor General Louis-Hector de Calliere to sign the Great Peace of Montreal, ending decades of regional war and establishing Haudenosaunee neutrality between France and England.",
       "significance": "Inaugurated six decades of relative peace across the Great Lakes corridor, facilitating Anishinaabe settlement along Lake Ontario's north shore and the subsequent French posts at Toronto.",
-      "themes": ["treaties", "indigenous", "governance", "trade"],
-      "place_names": ["Southern Ontario", "Lake Ontario North Shore", "Lake Simcoe"],
-      "place_ids": ["PLC-IC-012", "PLC-IC-019"],
-      "entity_ids": ["ENT-IC-001", "ENT-IC-002", "ENT-IC-005", "ENT-IC-006"],
+      "themes": [
+        "treaties",
+        "indigenous",
+        "governance",
+        "trade"
+      ],
+      "place_names": [
+        "Southern Ontario",
+        "Lake Ontario North Shore",
+        "Lake Simcoe"
+      ],
+      "place_ids": [
+        "PLC-IC-012",
+        "PLC-IC-019",
+        "PLC-PH-028",
+        "PLC-PH-029"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-002",
+        "ENT-IC-005",
+        "ENT-IC-006"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-011", "SRC-CT-012", "SRC-CT-033"]
+      "source_ids": [
+        "SRC-CT-011",
+        "SRC-CT-012",
+        "SRC-CT-033"
+      ]
     },
     {
       "id": "EVT-CT-032",
@@ -571,12 +1216,53 @@
       "sort_year": 1708,
       "summary": "Michi Saagiig (Mississauga) bands establish permanent seasonal rounds centered on the salmon fisheries, wild-rice marshes, maple sugar bushes, and winter hunting tracts of the Credit, Humber, Don, Rouge, and Trent watersheds, while allied Chippewa bands anchor the Lake Simcoe, Lake Couchiching, and Matchedash Bay fisheries.",
       "significance": "Defined the Indigenous territorial geography encountered by eighteenth-century French fur traders and later British Crown treaty negotiators.",
-      "themes": ["indigenous", "settlement", "watersheds", "ecology"],
-      "place_names": ["Credit River Mouth", "Humber River Mouth", "Don River Mouth", "Rouge River Estuary", "Lake Simcoe", "Mnjikaning Fish Weirs"],
-      "place_ids": ["PLC-IC-013", "PLC-IC-019", "PLC-IC-020", "PLC-IC-021", "PLC-IC-012", "PLC-IC-011"],
-      "entity_ids": ["ENT-IC-006", "ENT-IC-007", "ENT-IC-008", "ENT-IC-009"],
+      "themes": [
+        "indigenous",
+        "settlement",
+        "watersheds",
+        "ecology"
+      ],
+      "place_names": [
+        "Credit River Mouth",
+        "Humber River Mouth",
+        "Don River Mouth",
+        "Rouge River Estuary",
+        "Lake Simcoe",
+        "Mnjikaning Fish Weirs"
+      ],
+      "place_ids": [
+        "PLC-IC-011",
+        "PLC-IC-012",
+        "PLC-IC-013",
+        "PLC-IC-014",
+        "PLC-IC-015",
+        "PLC-IC-019",
+        "PLC-IC-020",
+        "PLC-IC-021",
+        "PLC-MN-020",
+        "PLC-MN-036",
+        "PLC-PH-001",
+        "PLC-PH-014",
+        "PLC-PH-017",
+        "PLC-PH-018",
+        "PLC-PH-020",
+        "PLC-PH-028",
+        "PLC-PH-029",
+        "PLC-PH-032"
+      ],
+      "entity_ids": [
+        "ENT-IC-006",
+        "ENT-IC-007",
+        "ENT-IC-008",
+        "ENT-IC-009"
+      ],
       "confidence": "scholarly_consensus",
-      "source_ids": ["SRC-CT-014", "SRC-CT-015", "SRC-CT-034", "SRC-CT-035"]
+      "source_ids": [
+        "SRC-CT-014",
+        "SRC-CT-015",
+        "SRC-CT-034",
+        "SRC-CT-035"
+      ]
     },
     {
       "id": "EVT-CT-033",
@@ -589,12 +1275,35 @@
       "sort_year": 1720,
       "summary": "Under orders from Governor Philippe de Rigaud de Vaudreuil to prevent Mississauga hunters descending the Toronto Carrying-Place from crossing Lake Ontario to trade with English merchants at Albany, Philippe Dagneau Douville de La Saussaye constructs a royal log trading house—the Magasin Royal (Fort Douville)—near Baby Point on the lower Humber River.",
       "significance": "First European-constructed building in the Toronto area, initiating French commercial competition directly at the southern terminus of the Carrying-Place.",
-      "themes": ["trade", "settlement", "indigenous"],
-      "place_names": ["Magasin Royal (Fort Douville)", "Teiaiagon", "Humber River Mouth"],
-      "place_ids": ["PLC-IC-005", "PLC-IC-001", "PLC-IC-019"],
-      "entity_ids": ["ENT-IC-023", "ENT-IC-006"],
+      "themes": [
+        "trade",
+        "settlement",
+        "indigenous"
+      ],
+      "place_names": [
+        "Magasin Royal (Fort Douville)",
+        "Teiaiagon",
+        "Humber River Mouth"
+      ],
+      "place_ids": [
+        "PLC-IC-001",
+        "PLC-IC-005",
+        "PLC-IC-019",
+        "PLC-MN-001",
+        "PLC-PH-017",
+        "PLC-PH-028",
+        "PLC-PH-039"
+      ],
+      "entity_ids": [
+        "ENT-IC-006",
+        "ENT-IC-023"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-006", "SRC-CT-032", "SRC-CT-042"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-032",
+        "SRC-CT-042"
+      ]
     },
     {
       "id": "EVT-CT-034",
@@ -607,12 +1316,27 @@
       "sort_year": 1728,
       "summary": "Following Britain's establishment of Fort Oswego on the south shore of Lake Ontario (1722-1727)—where English strouds, hardware, and rum were offered at significantly lower prices—French authorities deem the small Magasin Royal on the Humber uneconomic and abandon it around 1727-1730, concentrating trade at Fort Niagara.",
       "significance": "Demonstrated the leverage exercised by Mississauga fur suppliers playing French and British colonial markets against one another across Lake Ontario.",
-      "themes": ["trade", "governance"],
-      "place_names": ["Magasin Royal (Fort Douville)"],
-      "place_ids": ["PLC-IC-005"],
-      "entity_ids": ["ENT-IC-023", "ENT-IC-006"],
+      "themes": [
+        "trade",
+        "governance"
+      ],
+      "place_names": [
+        "Magasin Royal (Fort Douville)"
+      ],
+      "place_ids": [
+        "PLC-IC-005",
+        "PLC-MN-001",
+        "PLC-PH-017"
+      ],
+      "entity_ids": [
+        "ENT-IC-006",
+        "ENT-IC-023"
+      ],
       "confidence": "scholarly_consensus",
-      "source_ids": ["SRC-CT-006", "SRC-CT-032"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-032"
+      ]
     },
     {
       "id": "EVT-CT-035",
@@ -625,12 +1349,31 @@
       "sort_year": 1750.32,
       "summary": "Alarmed by surging Mississauga and northern Anishinaabe canoe traffic crossing Lake Ontario to British Fort Oswego, Governor La Jonquiere dispatches Chevalier Pierre Robineau de Portneuf in spring 1750 to build a small palisaded royal trading post (Fort Toronto / Fort Portneuf) near the mouth of the Humber River.",
       "significance": "Immediate high-volume fur trading at Fort Toronto convinced Quebec authorities within months to authorize a larger permanent fortification nearby.",
-      "themes": ["trade", "governance", "indigenous"],
-      "place_names": ["Fort Toronto (Fort Portneuf)", "Humber River Mouth"],
-      "place_ids": ["PLC-IC-006", "PLC-IC-019"],
-      "entity_ids": ["ENT-IC-025", "ENT-IC-006"],
+      "themes": [
+        "trade",
+        "governance",
+        "indigenous"
+      ],
+      "place_names": [
+        "Fort Toronto (Fort Portneuf)",
+        "Humber River Mouth"
+      ],
+      "place_ids": [
+        "PLC-IC-006",
+        "PLC-IC-019",
+        "PLC-MN-001",
+        "PLC-PH-017",
+        "PLC-PH-028"
+      ],
+      "entity_ids": [
+        "ENT-IC-006",
+        "ENT-IC-025"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-006", "SRC-CT-032"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-032"
+      ]
     },
     {
       "id": "EVT-CT-036",
@@ -643,12 +1386,33 @@
       "sort_year": 1750.7,
       "summary": "Building roughly three kilometres east of the Humber mouth on a commanding bluff overlooking Lake Ontario (modern Exhibition Place), Chevalier Pierre Robineau de Portneuf constructs Fort Rouille—a square palisaded post roughly 55 metres per side with four corner bastions, barracks, storehouse, guardhouse, and smithy, named for French Minister of Marine Antoine-Louis Rouille.",
       "significance": "Served for nine years as New France's fortified commercial gateway to the Toronto Carrying-Place, exchanging European trade goods for northern pelts with Mississauga and Chippewa brigades.",
-      "themes": ["trade", "settlement", "governance", "indigenous"],
-      "place_names": ["Fort Rouille", "Toronto Bay"],
-      "place_ids": ["PLC-IC-007", "PLC-IC-019"],
-      "entity_ids": ["ENT-IC-025", "ENT-IC-006"],
+      "themes": [
+        "trade",
+        "settlement",
+        "governance",
+        "indigenous"
+      ],
+      "place_names": [
+        "Fort Rouille",
+        "Toronto Bay"
+      ],
+      "place_ids": [
+        "PLC-IC-007",
+        "PLC-IC-019",
+        "PLC-MN-001",
+        "PLC-PH-028",
+        "PLC-PH-039"
+      ],
+      "entity_ids": [
+        "ENT-IC-006",
+        "ENT-IC-025"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-006", "SRC-CT-010", "SRC-CT-032"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-010",
+        "SRC-CT-032"
+      ]
     },
     {
       "id": "EVT-CT-037",
@@ -661,12 +1425,29 @@
       "sort_year": 1759.56,
       "summary": "Following British General Sir William Johnson's siege and capture of Fort Niagara (July 25, 1759) during the Seven Years' War, Captain Alexandre Dagneau Douville obeys standing contingency orders to set fire to Fort Rouille, destroy its remaining stores, and evacuate his small garrison eastward toward Montreal.",
       "significance": "Terminated French imperial rule on the north shore of Lake Ontario after nearly a century and a half of French exploration, missions, and trade in the corridor.",
-      "themes": ["war_conflict", "governance", "trade"],
-      "place_names": ["Fort Rouille"],
-      "place_ids": ["PLC-IC-007"],
-      "entity_ids": ["ENT-IC-024", "ENT-IC-026"],
+      "themes": [
+        "war_conflict",
+        "governance",
+        "trade"
+      ],
+      "place_names": [
+        "Fort Rouille"
+      ],
+      "place_ids": [
+        "PLC-IC-007",
+        "PLC-MN-001",
+        "PLC-PH-028"
+      ],
+      "entity_ids": [
+        "ENT-IC-024",
+        "ENT-IC-026"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-006", "SRC-CT-010", "SRC-CT-032"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-010",
+        "SRC-CT-032"
+      ]
     },
     {
       "id": "EVT-CT-038",
@@ -679,12 +1460,24 @@
       "sort_year": 1760.68,
       "summary": "At Longueuil on September 5, 1760—three days before Governor Vaudreuil's capitulation of Montreal ends French sovereignty in Canada—British Brigadier-General James Murray signs a formal protection treaty with the Huron-Wendat Nation guaranteeing the free exercise of their religion, customs, and trade.",
       "significance": "Created a legally binding Crown-Wendat treaty unanimously reaffirmed by the Supreme Court of Canada in R. v. Sioui (1990) as a cornerstone of Canadian Aboriginal treaty jurisprudence.",
-      "themes": ["treaties", "war_conflict", "governance", "indigenous"],
-      "place_names": ["New France / Great Lakes Corridor"],
+      "themes": [
+        "treaties",
+        "war_conflict",
+        "governance",
+        "indigenous"
+      ],
+      "place_names": [
+        "New France / Great Lakes Corridor"
+      ],
       "place_ids": [],
-      "entity_ids": ["ENT-IC-001"],
+      "entity_ids": [
+        "ENT-IC-001"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-028", "SRC-CT-033"]
+      "source_ids": [
+        "SRC-CT-028",
+        "SRC-CT-033"
+      ]
     },
     {
       "id": "EVT-CT-039",
@@ -697,12 +1490,31 @@
       "sort_year": 1763.77,
       "summary": "Following the Treaty of Paris (February 1763) and the outbreak of Pontiac's War across the Great Lakes, King George III issues the Royal Proclamation of October 7, 1763, defining the interior west of the Appalachians—including the Lake Ontario-Lake Simcoe corridor—as reserved Indigenous territory and prohibiting private land purchases outside public Crown treaty assemblies.",
       "significance": "Established the foundational constitutional rule governing all subsequent Upper Canada treaties (Treaties 5 through 23 and the 1923 Williams Treaties) and modern Specific Claims law.",
-      "themes": ["treaties", "governance", "indigenous"],
-      "place_names": ["Lake Ontario-Lake Simcoe Corridor"],
-      "place_ids": ["PLC-IC-012", "PLC-IC-019"],
-      "entity_ids": ["ENT-IC-005", "ENT-IC-006", "ENT-IC-002"],
+      "themes": [
+        "treaties",
+        "governance",
+        "indigenous"
+      ],
+      "place_names": [
+        "Lake Ontario-Lake Simcoe Corridor"
+      ],
+      "place_ids": [
+        "PLC-IC-012",
+        "PLC-IC-019",
+        "PLC-PH-028",
+        "PLC-PH-029"
+      ],
+      "entity_ids": [
+        "ENT-IC-002",
+        "ENT-IC-005",
+        "ENT-IC-006"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-017", "SRC-CT-018", "SRC-CT-021"]
+      "source_ids": [
+        "SRC-CT-017",
+        "SRC-CT-018",
+        "SRC-CT-021"
+      ]
     },
     {
       "id": "EVT-CT-040",
@@ -715,12 +1527,38 @@
       "sort_year": 1764.58,
       "summary": "Sir William Johnson convenes over 2,000 chiefs and delegates representing roughly twenty-four Indigenous nations—including Mississaugas, Lake Simcoe and Huron Chippewas, Odawa, Huron-Wendat, and Haudenosaunee—at Fort Niagara. Reading aloud the Royal Proclamation, Johnson exchanges the Silver Covenant Chain and Twenty-Four Nations wampum belts promising mutual respect, non-interference, trade, and annual presents.",
       "significance": "Constituted the bilateral Indigenous ratification of the Royal Proclamation of 1763, establishing the nation-to-nation treaty framework invoked by Anishinaabe leaders across Ontario ever since.",
-      "themes": ["treaties", "indigenous", "governance", "trade"],
-      "place_names": ["Fort Niagara", "Lake Ontario Corridor"],
-      "place_ids": ["PLC-IC-019", "PLC-IC-013"],
-      "entity_ids": ["ENT-IC-026", "ENT-IC-005", "ENT-IC-006", "ENT-IC-007", "ENT-IC-008", "ENT-IC-001", "ENT-IC-002"],
+      "themes": [
+        "treaties",
+        "indigenous",
+        "governance",
+        "trade"
+      ],
+      "place_names": [
+        "Fort Niagara",
+        "Lake Ontario Corridor"
+      ],
+      "place_ids": [
+        "PLC-IC-013",
+        "PLC-IC-019",
+        "PLC-PH-014",
+        "PLC-PH-028",
+        "PLC-PH-029"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-002",
+        "ENT-IC-005",
+        "ENT-IC-006",
+        "ENT-IC-007",
+        "ENT-IC-008",
+        "ENT-IC-026"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-017", "SRC-CT-018", "SRC-CT-032"]
+      "source_ids": [
+        "SRC-CT-017",
+        "SRC-CT-018",
+        "SRC-CT-032"
+      ]
     },
     {
       "id": "EVT-CT-041",
@@ -733,12 +1571,28 @@
       "sort_year": 1774.47,
       "summary": "The British Parliament enacts the Quebec Act (14 Geo. III, c. 83), extending the administrative boundaries of the Province of Quebec westward across the Great Lakes and Ohio Valley—encompassing the entire Lake Ontario-Lake Simcoe corridor—while preserving Crown Indian Department oversight of Indigenous trade and lands.",
       "significance": "Brought the Toronto Carrying-Place under formal civil jurisdiction from Quebec City while maintaining its status as unceded Indigenous territory prior to the Loyalist influx.",
-      "themes": ["governance", "trade"],
-      "place_names": ["Lake Ontario-Lake Simcoe Corridor"],
-      "place_ids": ["PLC-IC-012", "PLC-IC-019"],
-      "entity_ids": ["ENT-IC-006", "ENT-IC-028"],
+      "themes": [
+        "governance",
+        "trade"
+      ],
+      "place_names": [
+        "Lake Ontario-Lake Simcoe Corridor"
+      ],
+      "place_ids": [
+        "PLC-IC-012",
+        "PLC-IC-019",
+        "PLC-PH-028",
+        "PLC-PH-029"
+      ],
+      "entity_ids": [
+        "ENT-IC-006",
+        "ENT-IC-028"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-019", "SRC-CT-021"]
+      "source_ids": [
+        "SRC-CT-019",
+        "SRC-CT-021"
+      ]
     },
     {
       "id": "EVT-CT-042",
@@ -751,12 +1605,35 @@
       "sort_year": 1775,
       "summary": "Montreal trader Jean-Bonaventure Rousseau and subsequently his son Jean-Baptiste Rousseau (known in English as St. John) operate a licensed trading post and dwelling at the mouth of the Humber River, trading steadily with Mississauga and Lake Simcoe Anishinaabe bands and serving as British Indian Department interpreters.",
       "significance": "Maintained continuous European commercial presence at the Toronto Carrying-Place between the 1759 destruction of Fort Rouille and the 1793 founding of York.",
-      "themes": ["trade", "settlement", "indigenous"],
-      "place_names": ["Rousseau Trading Post", "Humber River Mouth", "Toronto Carrying-Place Trail"],
-      "place_ids": ["PLC-IC-008", "PLC-IC-019", "PLC-IC-003"],
-      "entity_ids": ["ENT-IC-028", "ENT-IC-006"],
+      "themes": [
+        "trade",
+        "settlement",
+        "indigenous"
+      ],
+      "place_names": [
+        "Rousseau Trading Post",
+        "Humber River Mouth",
+        "Toronto Carrying-Place Trail"
+      ],
+      "place_ids": [
+        "PLC-IC-003",
+        "PLC-IC-008",
+        "PLC-IC-019",
+        "PLC-MN-001",
+        "PLC-PH-017",
+        "PLC-PH-028",
+        "PLC-PH-029",
+        "PLC-PH-039"
+      ],
+      "entity_ids": [
+        "ENT-IC-006",
+        "ENT-IC-028"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-006", "SRC-CT-032"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-032"
+      ]
     },
     {
       "id": "EVT-CT-043",
@@ -769,12 +1646,38 @@
       "sort_year": 1783.67,
       "summary": "The Treaty of Paris (September 3, 1783) partitions the Great Lakes along an international boundary and drives thousands of United Empire Loyalists and allied Six Nations refugees northward into Quebec. Governors Frederick Haldimand and Lord Dorchester dispatch surveyors—including Deputy Surveyor-General John Collins and Alexander Aitken—to scout the Toronto Carrying-Place and Lake Simcoe as a secure inland military route and settlement zone.",
       "significance": "Shifted British imperial policy from preserving Indigenous hunting territories to aggressively acquiring land surrenders along the north shore of Lake Ontario.",
-      "themes": ["governance", "settlement", "transportation", "treaties"],
-      "place_names": ["Toronto Carrying-Place Trail", "Humber River Mouth", "Lake Simcoe"],
-      "place_ids": ["PLC-IC-003", "PLC-IC-019", "PLC-IC-012"],
-      "entity_ids": ["ENT-IC-027", "ENT-IC-006", "ENT-IC-002"],
+      "themes": [
+        "governance",
+        "settlement",
+        "transportation",
+        "treaties"
+      ],
+      "place_names": [
+        "Toronto Carrying-Place Trail",
+        "Humber River Mouth",
+        "Lake Simcoe"
+      ],
+      "place_ids": [
+        "PLC-IC-003",
+        "PLC-IC-012",
+        "PLC-IC-019",
+        "PLC-PH-001",
+        "PLC-PH-028",
+        "PLC-PH-029",
+        "PLC-PH-039"
+      ],
+      "entity_ids": [
+        "ENT-IC-002",
+        "ENT-IC-006",
+        "ENT-IC-027",
+        "ENT-UC-005"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-021", "SRC-CT-022", "SRC-CT-042"]
+      "source_ids": [
+        "SRC-CT-021",
+        "SRC-CT-022",
+        "SRC-CT-042"
+      ]
     },
     {
       "id": "EVT-CT-044",
@@ -787,12 +1690,43 @@
       "sort_year": 1787.73,
       "summary": "At the Bay of Quinte Carrying-Place, Superintendent General Sir John Johnson meets Mississauga Chiefs Wabakinine, Neace, and Pakquan, distributing approximately £1,700 in trade goods toward a purported purchase around Toronto. However, colonial clerks leave the boundary description on the parchment deed completely blank and later paste the chiefs' totem marks on separate paper slips.",
       "significance": "Produced one of Canadian legal history's most notorious treaty defects, invalidating the 1787 conveyance and triggering the 1805 Treaty 13 confirmation and the 2010 $145 million settlement.",
-      "themes": ["treaties", "indigenous", "governance"],
-      "place_names": ["Humber River Mouth", "Don River Mouth", "Toronto Islands", "Toronto Carrying-Place Trail"],
-      "place_ids": ["PLC-IC-019", "PLC-IC-020", "PLC-IC-018", "PLC-IC-003"],
-      "entity_ids": ["ENT-IC-027", "ENT-IC-029", "ENT-IC-006"],
+      "themes": [
+        "treaties",
+        "indigenous",
+        "governance"
+      ],
+      "place_names": [
+        "Humber River Mouth",
+        "Don River Mouth",
+        "Toronto Islands",
+        "Toronto Carrying-Place Trail"
+      ],
+      "place_ids": [
+        "PLC-IC-003",
+        "PLC-IC-018",
+        "PLC-IC-019",
+        "PLC-IC-020",
+        "PLC-MN-001",
+        "PLC-PH-017",
+        "PLC-PH-018",
+        "PLC-PH-028",
+        "PLC-PH-038",
+        "PLC-PH-039",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-IC-006",
+        "ENT-IC-027",
+        "ENT-IC-029"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-015", "SRC-CT-020", "SRC-CT-021", "SRC-CT-022", "SRC-CT-023"]
+      "source_ids": [
+        "SRC-CT-015",
+        "SRC-CT-020",
+        "SRC-CT-021",
+        "SRC-CT-022",
+        "SRC-CT-023"
+      ]
     },
     {
       "id": "EVT-CT-045",
@@ -805,12 +1739,39 @@
       "sort_year": 1788,
       "summary": "Acting under Sir John Johnson's instructions, Colonel John Butler holds informal negotiations with Mississauga leaders for lakeshore lands stretching from the Trent River westward to Ashbridges Bay (Toronto), reportedly bounded inland by the distance a musket shot could be heard from the lakeshore, yet producing no valid surveyed deed.",
       "significance": "Left the eastern GTA and Rouge River Valley in legal limbo for over two centuries, laying the groundwork for both the 1923 Williams Treaties and the 2025-2026 $183.4 million MCFN Rouge River Valley Tract settlement.",
-      "themes": ["treaties", "indigenous", "governance"],
-      "place_names": ["Don River Mouth", "Rouge River Estuary"],
-      "place_ids": ["PLC-IC-020", "PLC-IC-021"],
-      "entity_ids": ["ENT-IC-027", "ENT-IC-006", "ENT-IC-010", "ENT-IC-011", "ENT-IC-012", "ENT-IC-013"],
+      "themes": [
+        "treaties",
+        "indigenous",
+        "governance"
+      ],
+      "place_names": [
+        "Don River Mouth",
+        "Rouge River Estuary"
+      ],
+      "place_ids": [
+        "PLC-IC-020",
+        "PLC-IC-021",
+        "PLC-MN-001",
+        "PLC-MN-007",
+        "PLC-PH-018",
+        "PLC-PH-020",
+        "PLC-PH-028"
+      ],
+      "entity_ids": [
+        "ENT-IC-006",
+        "ENT-IC-010",
+        "ENT-IC-011",
+        "ENT-IC-012",
+        "ENT-IC-013",
+        "ENT-IC-027"
+      ],
       "confidence": "contested",
-      "source_ids": ["SRC-CT-021", "SRC-CT-024", "SRC-CT-029", "SRC-CT-033"]
+      "source_ids": [
+        "SRC-CT-021",
+        "SRC-CT-024",
+        "SRC-CT-029",
+        "SRC-CT-033"
+      ]
     },
     {
       "id": "EVT-CT-046",
@@ -823,12 +1784,40 @@
       "sort_year": 1791.98,
       "summary": "Royal assent to the Constitutional Act of 1791 (31 Geo. III, c. 31, taking effect December 26, 1791) divides the Province of Quebec into Lower Canada and Upper Canada, appointing Colonel John Graves Simcoe as Upper Canada's first Lieutenant-Governor with instructions to establish an inland provincial capital and military highway.",
       "significance": "Closed the Contact and Fur Trade era and set in motion the 1793 founding of York, construction of Yonge Street along the Indigenous corridor, and the systematic Upper Canada treaty cessions of 1797-1836.",
-      "themes": ["governance", "settlement", "treaties"],
-      "place_names": ["Lake Ontario-Lake Simcoe Corridor", "Humber River Mouth", "Toronto Carrying-Place Trail"],
-      "place_ids": ["PLC-IC-012", "PLC-IC-019", "PLC-IC-003"],
-      "entity_ids": ["ENT-IC-006", "ENT-IC-007", "ENT-IC-008", "ENT-IC-028"],
+      "themes": [
+        "governance",
+        "settlement",
+        "treaties"
+      ],
+      "place_names": [
+        "Lake Ontario-Lake Simcoe Corridor",
+        "Humber River Mouth",
+        "Toronto Carrying-Place Trail"
+      ],
+      "place_ids": [
+        "PLC-IC-003",
+        "PLC-IC-012",
+        "PLC-IC-019",
+        "PLC-MN-001",
+        "PLC-PH-028",
+        "PLC-PH-029",
+        "PLC-PH-039",
+        "PLC-ST-001",
+        "PLC-ST-003"
+      ],
+      "entity_ids": [
+        "ENT-IC-006",
+        "ENT-IC-007",
+        "ENT-IC-008",
+        "ENT-IC-028",
+        "ENT-UC-001"
+      ],
       "confidence": "verified",
-      "source_ids": ["SRC-CT-019", "SRC-CT-021", "SRC-CT-032"]
+      "source_ids": [
+        "SRC-CT-019",
+        "SRC-CT-021",
+        "SRC-CT-032"
+      ]
     }
   ]
 }

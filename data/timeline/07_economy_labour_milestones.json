@@ -1,0 +1,919 @@
+{
+  "schema_version": "1.0",
+  "shard": "07_economy_labour_milestones",
+  "records": [
+    {
+      "id": "EVT-EL-001",
+      "title": "Chartering and Opening of the Bank of Upper Canada in York",
+      "era": "upper_canada",
+      "date_start": "1821-04-21",
+      "date_end": "1822-07-01",
+      "date_display": "April 21, 1821 (opened July 1822)",
+      "date_precision": "exact_day",
+      "sort_year": 1821.3,
+      "summary": "Following legislative passage in 1819 and colonial-office review, the Bank of Upper Canada received Royal Assent on April 21, 1821 and opened for business in York in July 1822 under Family Compact patronage, serving as the colony's dominant government depository and note-issuing institution for over four decades.",
+      "significance": "Established Toronto's earliest formal banking institution, channeling British military commissariat credit and colonial capital into frontier wheat, timber, and land markets.",
+      "themes": [
+        "trade",
+        "governance",
+        "industry",
+        "urbanization"
+      ],
+      "place_names": [
+        "York (Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-UC-029"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-001",
+        "SRC-EL-009",
+        "SRC-EL-028"
+      ]
+    },
+    {
+      "id": "EVT-EL-002",
+      "title": "Incorporation of the Board of Trade of the City of Toronto",
+      "era": "upper_canada",
+      "date_start": "1845-03-29",
+      "date_end": null,
+      "date_display": "March 29, 1845",
+      "date_precision": "exact_day",
+      "sort_year": 1845.24,
+      "summary": "The Parliament of the Province of Canada enacted 8 Vict., c. 24 incorporating the Board of Trade of the City of Toronto, organizing wholesale grain, lumber, and dry-goods merchants into a unified civic commercial lobby.",
+      "significance": "Institutionalized Toronto's mercantile elite, spearheading campaigns for harbour improvements, railways north to Lake Simcoe, and financial autonomy from Montreal.",
+      "themes": [
+        "trade",
+        "governance",
+        "urbanization"
+      ],
+      "place_names": [
+        "Toronto"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-002",
+        "SRC-EL-009",
+        "SRC-EL-026"
+      ]
+    },
+    {
+      "id": "EVT-EL-003",
+      "title": "Origins and Formal Incorporation of the Toronto Stock Exchange (1852, 1861, 1878)",
+      "era": "industrial_rail",
+      "date_start": "1852-07-26",
+      "date_end": "1878",
+      "date_display": "July 26, 1852 – 1878 (formalized Oct. 25, 1861)",
+      "date_precision": "exact_day",
+      "sort_year": 1861.82,
+      "summary": "Beginning as an informal Association of Brokers on July 26, 1852, twenty-four Toronto brokers met at the Masonic Hall on October 25, 1861 to establish the Toronto Stock Exchange, which was formally incorporated by Ontario statute (41 Vict., c. 65) in 1878.",
+      "significance": "Created the institutional equities market that would finance Ontario's railways, utilities, and northern mines before eventually eclipsing Montreal to become Canada's primary exchange.",
+      "themes": [
+        "trade",
+        "governance",
+        "urbanization"
+      ],
+      "place_names": [
+        "Toronto",
+        "Bay Street"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-003",
+        "SRC-EL-010",
+        "SRC-EL-025"
+      ]
+    },
+    {
+      "id": "EVT-EL-004",
+      "title": "Collapse of the Bank of Upper Canada",
+      "era": "industrial_rail",
+      "date_start": "1866-09-18",
+      "date_end": null,
+      "date_display": "September 18, 1866",
+      "date_precision": "exact_day",
+      "sort_year": 1866.71,
+      "summary": "Overextended in speculative 1850s real estate and railway loans (including the Great Western and Grand Trunk) and stripped of the provincial government account, the Bank of Upper Canada suspended payments and closed on September 18, 1866.",
+      "significance": "Cleared the way for modern Toronto-based commercial banks—notably the Bank of Toronto (1855) and Canadian Bank of Commerce (1867)—that formed the nucleus of Bay Street.",
+      "themes": [
+        "trade",
+        "governance",
+        "industry"
+      ],
+      "place_names": [
+        "Toronto"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-001",
+        "SRC-EL-009"
+      ]
+    },
+    {
+      "id": "EVT-EL-005",
+      "title": "1872 Toronto Printers' Strike, the Nine-Hour Movement, and the Trade Unions Act",
+      "era": "industrial_rail",
+      "date_start": "1872-03-25",
+      "date_end": "1872-06-14",
+      "date_display": "March 25 – June 14, 1872",
+      "date_precision": "exact_day",
+      "sort_year": 1872.45,
+      "summary": "On March 25, 1872, the Toronto Typographical Union struck for a nine-hour workday; after a 10,000-strong solidarity parade to Queen's Park on April 15, Globe publisher George Brown had strike leaders arrested for criminal conspiracy on April 16, prompting Prime Minister Sir John A. Macdonald to enact the federal Trade Unions Act (35 Vict., c. 30) on June 14, 1872.",
+      "significance": "Decriminalized trade unions across Canada and birthed the annual labour parade tradition that became Canada's Labour Day (the same year Robert Simpson opened his Yonge Street dry-goods store).",
+      "themes": [
+        "industry",
+        "governance",
+        "culture",
+        "urbanization"
+      ],
+      "place_names": [
+        "Toronto",
+        "Queen's Park",
+        "Yonge Street"
+      ],
+      "place_ids": [
+        "PLC-ST-001",
+        "PLC-ST-003"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-004",
+        "SRC-EL-011",
+        "SRC-EL-012",
+        "SRC-EL-013",
+        "SRC-EL-027",
+        "SRC-EL-028"
+      ]
+    },
+    {
+      "id": "EVT-EL-006",
+      "title": "Federal Enactment of Canada's Statutory Labour Day",
+      "era": "industrial_rail",
+      "date_start": "1894-07-23",
+      "date_end": null,
+      "date_display": "July 23, 1894",
+      "date_precision": "exact_day",
+      "sort_year": 1894.56,
+      "summary": "Recognizing more than two decades of annual Toronto and Ottawa working-class demonstrations descending from the April 15, 1872 Printers' Strike parade, Parliament granted Royal Assent to 57–58 Vict., c. 55 on July 23, 1894, proclaiming the first Monday in September as Canada's national Labour Day.",
+      "significance": "Enshrined Toronto's Nine-Hour Movement legacy permanently into federal statutory law and civic culture.",
+      "themes": [
+        "governance",
+        "culture",
+        "industry"
+      ],
+      "place_names": [
+        "Toronto"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-005",
+        "SRC-EL-013",
+        "SRC-EL-027"
+      ]
+    },
+    {
+      "id": "EVT-EL-007",
+      "title": "Founding of McLaughlin Motor Car Co. (1907) and General Motors of Canada (1918) in Oshawa",
+      "era": "industrial_rail",
+      "date_start": "1907",
+      "date_end": "1918",
+      "date_display": "1907–1918",
+      "date_precision": "year",
+      "sort_year": 1907.5,
+      "summary": "Building on Robert McLaughlin's 1867 carriage beginnings near Tyrone (Darlington Township), 1869 move to Enniskillen, and 1876–1877 relocation to Oshawa, R. S. McLaughlin established the McLaughlin Motor Car Company in 1907 using Buick drivetrains; in 1918, General Motors acquired the enterprise to form General Motors of Canada headquartered in Oshawa.",
+      "significance": "Transformed Oshawa into 'Canada's Motor City' and anchored over a century of automotive assembly and parts supply along the eastern Lake Ontario rail and highway corridor.",
+      "themes": [
+        "industry",
+        "transportation",
+        "trade",
+        "urbanization"
+      ],
+      "place_names": [
+        "Oshawa"
+      ],
+      "place_ids": [
+        "PLC-MN-026"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-009",
+        "SRC-EL-019"
+      ]
+    },
+    {
+      "id": "EVT-EL-008",
+      "title": "The 1912 Eaton's Sewing-Machine Operators' Strike in Toronto's Spadina Garment District",
+      "era": "industrial_rail",
+      "date_start": "1912-02-14",
+      "date_end": "1912-05",
+      "date_display": "February 14 – May 1912",
+      "date_precision": "exact_day",
+      "sort_year": 1912.12,
+      "summary": "When T. Eaton Co. ordered male coat-department sewing-machine operators to stitch linings without extra pay—a change threatening the piece-rate wages of female hand-finishers—Jewish and non-Jewish needle-trades workers affiliated with the International Ladies' Garment Workers' Union (ILGWU) launched a landmark solidarity strike and boycott centered on downtown Toronto and Spadina Avenue.",
+      "significance": "Marked the ILGWU's first major Canadian industrial confrontation and a watershed moment of cross-gender and immigrant working-class solidarity in Toronto's garment industry.",
+      "themes": [
+        "industry",
+        "culture",
+        "demographics",
+        "urbanization"
+      ],
+      "place_names": [
+        "Toronto",
+        "Spadina Avenue"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-IN-033"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-011",
+        "SRC-EL-014",
+        "SRC-EL-028"
+      ]
+    },
+    {
+      "id": "EVT-EL-009",
+      "title": "Toronto Stock Exchange Merges with Standard Stock and Mining Exchange, Overtaking Montreal in Volume",
+      "era": "industrial_rail",
+      "date_start": "1934",
+      "date_end": null,
+      "date_display": "1934",
+      "date_precision": "year",
+      "sort_year": 1934.2,
+      "summary": "Capitalizing on booming Northern Ontario gold and base-metal financing, the Toronto Stock Exchange absorbed its rival Standard Stock and Mining Exchange in 1934, vaulting ahead of the Montreal Stock Exchange in annual share trading volume.",
+      "significance": "Signaled the first decisive structural shift in Canadian capital-market gravity from St. James Street in Montreal toward Bay Street in Toronto.",
+      "themes": [
+        "trade",
+        "industry",
+        "urbanization"
+      ],
+      "place_names": [
+        "Toronto",
+        "Bay Street"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-010",
+        "SRC-EL-025"
+      ]
+    },
+    {
+      "id": "EVT-EL-010",
+      "title": "The 1937 Oshawa General Motors Strike Establishes Canadian Industrial Unionism",
+      "era": "industrial_rail",
+      "date_start": "1937-04-08",
+      "date_end": "1937-04-23",
+      "date_display": "April 8–23, 1937",
+      "date_precision": "exact_day",
+      "sort_year": 1937.27,
+      "summary": "Between 3,700 and 4,200 Oshawa General Motors workers organized under UAW Local 222 and local leader Charlie Millard struck for an eight-hour day, seniority, and union recognition, defying Ontario Premier Mitchell Hepburn's special provincial constables ('Hepburn's Hussars') to win a landmark settlement on April 23, 1937.",
+      "significance": "Broke open mass-production factory organizing across Ontario and launched the Congress of Industrial Organizations (CIO) era in Canadian labour history.",
+      "themes": [
+        "industry",
+        "governance",
+        "culture"
+      ],
+      "place_names": [
+        "Oshawa"
+      ],
+      "place_ids": [
+        "PLC-MN-026"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-013",
+        "SRC-EL-015",
+        "SRC-EL-027"
+      ]
+    },
+    {
+      "id": "EVT-EL-011",
+      "title": "Establishment of A. V. Roe Canada (Avro Canada) at Malton and Orenda Engines",
+      "era": "modern_corridor",
+      "date_start": "1945",
+      "date_end": "1946",
+      "date_display": "1945–1946",
+      "date_precision": "year",
+      "sort_year": 1945.9,
+      "summary": "Taking over Crown-owned Victory Aircraft's wartime Lancaster bomber plant at Malton Airport in late 1945, Hawker Siddeley established A. V. Roe Canada (Avro Canada) alongside its jet-propulsion division in 1946 (incorporated separately as Orenda Engines Limited in 1955).",
+      "significance": "Converted western GTA wartime aviation capacity into a world-leading Cold War jet-aircraft and turbojet-engine design complex.",
+      "themes": [
+        "industry",
+        "transportation",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Malton",
+        "Mississauga"
+      ],
+      "place_ids": [
+        "PLC-ST-031"
+      ],
+      "entity_ids": [
+        "ENT-IN-037"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-017",
+        "SRC-EL-018"
+      ]
+    },
+    {
+      "id": "EVT-EL-012",
+      "title": "Maiden Flight of the de Havilland DHC-2 Beaver at Downsview (Launching the Postwar STOL Lineage)",
+      "era": "modern_corridor",
+      "date_start": "1947-08-16",
+      "date_end": "1965-05-20",
+      "date_display": "August 16, 1947 (Otter Dec. 12, 1951; Twin Otter May 20, 1965)",
+      "date_precision": "exact_day",
+      "sort_year": 1947.62,
+      "summary": "Designed specifically for rugged Canadian bush flying, de Havilland Canada's DHC-2 Beaver flew for the first time at Downsview on August 16, 1947, inaugurating an iconic family of short takeoff and landing (STOL) utility aircraft followed by the DHC-3 Otter (December 12, 1951) and DHC-6 Twin Otter (May 20, 1965).",
+      "significance": "Secured global export fame for northern Toronto's aerospace workforce and anchored industrial employment in North York for decades.",
+      "themes": [
+        "industry",
+        "transportation",
+        "trade"
+      ],
+      "place_names": [
+        "Downsview",
+        "North York",
+        "Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-006",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-IN-036"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-016",
+        "SRC-EL-029"
+      ]
+    },
+    {
+      "id": "EVT-EL-013",
+      "title": "Maiden Flights of Avro Canada's C-102 Jetliner and CF-100 Canuck at Malton",
+      "era": "modern_corridor",
+      "date_start": "1949-08-10",
+      "date_end": "1950-01-19",
+      "date_display": "August 10, 1949 & January 19, 1950",
+      "date_precision": "exact_day",
+      "sort_year": 1949.61,
+      "summary": "At Malton, Avro Canada flew the C-102 Jetliner—North America's first commercial jet transport—on August 10, 1949 (days after Britain's de Havilland Comet), followed five months later on January 19, 1950 by the first flight of the all-weather twin-jet CF-100 Canuck interceptor powered by Orenda turbojets.",
+      "significance": "Demonstrated extraordinary Canadian aerospace systems engineering on the western edge of Toronto, laying the technical foundation for the supersonic CF-105 Arrow.",
+      "themes": [
+        "industry",
+        "transportation",
+        "war_conflict"
+      ],
+      "place_names": [
+        "Malton",
+        "Mississauga"
+      ],
+      "place_ids": [
+        "PLC-ST-031"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-017",
+        "SRC-EL-018"
+      ]
+    },
+    {
+      "id": "EVT-EL-014",
+      "title": "IBM Canada Opens Don Mills Headquarters (1951) and Ontario Food Terminal Opens in Etobicoke (1954)",
+      "era": "modern_corridor",
+      "date_start": "1951",
+      "date_end": "1954-07-21",
+      "date_display": "1951 & July 21, 1954",
+      "date_precision": "year",
+      "sort_year": 1954.55,
+      "summary": "IBM Canada opened its landmark corporate headquarters and manufacturing complex at 844 Don Mills Road in 1951—seeding the Don Valley / Highway 404 computing corridor that shifted into Markham in the 1980s—while the Ontario Food Terminal officially opened in Etobicoke on July 21, 1954 as Canada's largest wholesale produce hub.",
+      "significance": "Anchored two pillars of the modern corridor economy: suburban corporate computing/ICT along the Don–Markham axis and centralized wholesale agri-food distribution connecting the Holland Marsh to metropolitan markets.",
+      "themes": [
+        "industry",
+        "agriculture",
+        "trade",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Don Mills",
+        "Etobicoke",
+        "Toronto",
+        "Holland Marsh"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-006",
+        "PLC-MN-008",
+        "PLC-MN-039",
+        "PLC-PH-033"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-024",
+        "SRC-EL-028",
+        "SRC-EL-032",
+        "SRC-EL-035"
+      ]
+    },
+    {
+      "id": "EVT-EL-015",
+      "title": "Rollout and Maiden Flight of the Supersonic CF-105 Avro Arrow at Malton",
+      "era": "modern_corridor",
+      "date_start": "1957-10-04",
+      "date_end": "1958-03-25",
+      "date_display": "October 4, 1957 & March 25, 1958",
+      "date_precision": "exact_day",
+      "sort_year": 1957.76,
+      "summary": "Avro Canada unveiled its Mach 2 delta-wing CF-105 Arrow interceptor at Malton on October 4, 1957—the exact day the Soviet Union launched Sputnik 1—and chief test pilot Jan Zurakowski piloted Arrow RL-201 on its triumphant maiden flight on March 25, 1958.",
+      "significance": "Represented the technological apex of Canada's Cold War aerospace industry, driving breakthroughs in fly-by-wire controls, titanium metallurgy, and Orenda Iroquois jet propulsion.",
+      "themes": [
+        "industry",
+        "transportation",
+        "war_conflict"
+      ],
+      "place_names": [
+        "Malton",
+        "Mississauga"
+      ],
+      "place_ids": [
+        "PLC-ST-031"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-017",
+        "SRC-EL-018"
+      ]
+    },
+    {
+      "id": "EVT-EL-016",
+      "title": "'Black Friday' Cancellation of the CF-105 Avro Arrow and Aerospace Brain Drain",
+      "era": "modern_corridor",
+      "date_start": "1959-02-20",
+      "date_end": null,
+      "date_display": "February 20, 1959",
+      "date_precision": "exact_day",
+      "sort_year": 1959.14,
+      "summary": "Citing escalating costs and shifting continental missile defense doctrine, Prime Minister John Diefenbaker cancelled the CF-105 Arrow and Orenda Iroquois engine programs on February 20, 1959, instantly terminating roughly 14,000–14,500 direct Avro/Orenda workers and ~15,000 supply-chain jobs while triggering the emigration of roughly 25–32 senior engineers (including Jim Chamberlin and Owen Maynard) to NASA's Mercury, Gemini, and Apollo programs.",
+      "significance": "Delivered the single sharpest high-tech employment shock in GTA history and permanently reshaped Canadian industrial policy debates over domestic defense and aerospace sovereignty.",
+      "themes": [
+        "industry",
+        "governance",
+        "war_conflict",
+        "demographics"
+      ],
+      "place_names": [
+        "Malton",
+        "Mississauga",
+        "Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-ST-031"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-017",
+        "SRC-EL-018"
+      ]
+    },
+    {
+      "id": "EVT-EL-017",
+      "title": "Hogg's Hollow Tunnel Disaster and 1960–1961 Toronto Italian Construction Workers' Strikes",
+      "era": "modern_corridor",
+      "date_start": "1960-03-17",
+      "date_end": "1961",
+      "date_display": "March 17, 1960 – 1961",
+      "date_precision": "exact_day",
+      "sort_year": 1960.21,
+      "summary": "On March 17, 1960, five Italian immigrant tunnel workers ('sandhogs') died trapped in a fire inside a compressed-air watermain shaft beneath the Don River at Hogg's Hollow; the tragedy ignited militant residential-construction strikes by thousands of Italian immigrant workers across Metro Toronto in 1960–1961.",
+      "significance": "Exposed severe exploitation of postwar European immigrant labour building Toronto's suburban boom and forced sweeping reforms to Ontario occupational health, safety, and construction labour laws.",
+      "themes": [
+        "industry",
+        "demographics",
+        "infrastructure",
+        "governance"
+      ],
+      "place_names": [
+        "Hogg's Hollow",
+        "North York",
+        "Toronto"
+      ],
+      "place_ids": [
+        "PLC-HV-017",
+        "PLC-MN-001",
+        "PLC-MN-006",
+        "PLC-PH-018"
+      ],
+      "entity_ids": [
+        "ENT-MD-001"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-013",
+        "SRC-EL-027",
+        "SRC-EL-028"
+      ]
+    },
+    {
+      "id": "EVT-EL-018",
+      "title": "Signing of the Canada–US Auto Pact and Opening of CN MacMillan Yard in Vaughan",
+      "era": "modern_corridor",
+      "date_start": "1965-01-16",
+      "date_end": "1965-05-17",
+      "date_display": "January 16 & May 17, 1965",
+      "date_precision": "exact_day",
+      "sort_year": 1965.37,
+      "summary": "Canada and the United States signed the Auto Pact on January 16, 1965, integrating Ontario's assembly plants into a duty-free continental market with Canadian production safeguards; four months later, on May 17, 1965, CN inaugurated its massive automated hump classification yard (Toronto/MacMillan Yard) in Vaughan.",
+      "significance": "Locked in decades of high-wage automotive manufacturing in Oshawa and Brampton while relocating heavy rail freight logistics onto York Region's Highway 7/407 belt.",
+      "themes": [
+        "industry",
+        "trade",
+        "railways",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Oshawa",
+        "Vaughan",
+        "Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-026",
+        "PLC-ST-020"
+      ],
+      "entity_ids": [
+        "ENT-IN-008"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-006",
+        "SRC-EL-020",
+        "SRC-EL-031"
+      ]
+    },
+    {
+      "id": "EVT-EL-019",
+      "title": "Bay Street Skyscraper Wave and Executive Bank Shift from Montreal to Toronto (1967–1976)",
+      "era": "modern_corridor",
+      "date_start": "1967",
+      "date_end": "1976",
+      "date_display": "1967–1976",
+      "date_precision": "year",
+      "sort_year": 1975.5,
+      "summary": "Anchored by Mies van der Rohe's Toronto-Dominion Centre (1967), Commerce Court West (1972), First Canadian Place (1975), and Royal Bank Plaza (1976), downtown Toronto absorbed executive head-office relocations by the Bank of Montreal (1975), Royal Bank of Canada (1976), and major insurers amid the St. Lawrence Seaway shift and Quebec political upheaval.",
+      "significance": "Sealed Toronto's ascendancy over Montreal as Canada's undisputed command-and-control financial capital (FIRE sector) even as BMO and RBC retained legal head offices in Montreal.",
+      "themes": [
+        "trade",
+        "urbanization",
+        "infrastructure",
+        "governance"
+      ],
+      "place_names": [
+        "Toronto",
+        "Bay Street"
+      ],
+      "place_ids": [
+        "PLC-MN-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-009",
+        "SRC-EL-026"
+      ]
+    },
+    {
+      "id": "EVT-EL-020",
+      "title": "de Havilland Canada Regional Turboprop Era: Dash 7 (1975), Dash 8 (1983), and Q400 (1998)",
+      "era": "modern_corridor",
+      "date_start": "1975-03-27",
+      "date_end": "1998-01-31",
+      "date_display": "1975–1998 (Bombardier takeover 1992)",
+      "date_precision": "exact_day",
+      "sort_year": 1983.47,
+      "summary": "Pivoting from bush planes to quiet regional airliners at Downsview, de Havilland flew the four-engine Dash 7 on March 27, 1975, the twin-engine Dash 8 on June 20, 1983, and the stretched Q400 on January 31, 1998—transitioning through Boeing ownership (1986) to Bombardier Aerospace (March 1992) and later Longview Aviation Capital's De Havilland revival (June 3, 2019).",
+      "significance": "Sustained thousands of skilled Downsview aerospace manufacturing jobs across five decades while placing Canadian-built regional turboprops on commuter runways worldwide.",
+      "themes": [
+        "industry",
+        "transportation",
+        "trade"
+      ],
+      "place_names": [
+        "Downsview",
+        "Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-006"
+      ],
+      "entity_ids": [
+        "ENT-IN-036"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-016",
+        "SRC-EL-029"
+      ]
+    },
+    {
+      "id": "EVT-EL-021",
+      "title": "Toronto Stock Exchange Launches World's First Computer Assisted Trading System (CATS)",
+      "era": "modern_corridor",
+      "date_start": "1977",
+      "date_end": null,
+      "date_display": "1977",
+      "date_precision": "year",
+      "sort_year": 1977,
+      "summary": "Under president J. Pearce Bunting, the Toronto Stock Exchange introduced CATS in 1977—the world's first automated computer-assisted equities trading platform—modernizing order matching far ahead of peer international exchanges.",
+      "significance": "Paired financial agglomeration with computing innovation, reinforcing Bay Street's technological lead over Montreal and global peers.",
+      "themes": [
+        "trade",
+        "infrastructure",
+        "industry"
+      ],
+      "place_names": [
+        "Toronto",
+        "Bay Street"
+      ],
+      "place_ids": [
+        "PLC-MN-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-025",
+        "SRC-EL-026"
+      ]
+    },
+    {
+      "id": "EVT-EL-022",
+      "title": "Founding of ATI Technologies in Markham and Birth of the Canadian Auto Workers (CAW)",
+      "era": "modern_corridor",
+      "date_start": "1985-08-20",
+      "date_end": "1985-09",
+      "date_display": "August 20 & September 1985",
+      "date_precision": "exact_day",
+      "sort_year": 1985.64,
+      "summary": "On August 20, 1985, engineers Kwok Yuen Ho, Lee Lau, and Benny Lau founded ATI Technologies (originally Array Technology Inc.) in Markham/Scarborough—parallel to IBM Canada's mid-1980s headquarters move to Markham—while in September 1985 Canadian autoworkers led by Bob White formally split from the U.S.-based UAW to found the independent Canadian Auto Workers (CAW).",
+      "significance": "Symbolized the dual transformation of the 1980s corridor economy: suburban York Region's emergence as a global semiconductor hub alongside assertive Canadian industrial union autonomy.",
+      "themes": [
+        "industry",
+        "trade",
+        "governance"
+      ],
+      "place_names": [
+        "Markham",
+        "Oshawa",
+        "Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-007",
+        "PLC-MN-012",
+        "PLC-MN-026"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-021",
+        "SRC-EL-024",
+        "SRC-EL-027",
+        "SRC-EL-032"
+      ]
+    },
+    {
+      "id": "EVT-EL-023",
+      "title": "Opening of AMC Bramalea Assembly (1986; Chrysler 1987) and CP Vaughan Intermodal Terminal (1991)",
+      "era": "modern_corridor",
+      "date_start": "1986",
+      "date_end": "1991-09-20",
+      "date_display": "1986–1991",
+      "date_precision": "year",
+      "sort_year": 1987.6,
+      "summary": "American Motors Corporation opened its state-of-the-art Bramalea Assembly plant in Brampton in 1986—acquired by Chrysler in August 1987—while Canadian Pacific opened its high-capacity Vaughan Intermodal Terminal on September 20, 1991 to link rail containers with Highway 400 and Highway 407 trucking corridors.",
+      "significance": "Cemented Peel and western York Region as Canada's largest integrated automotive-assembly and rail-to-truck warehousing logistics nexus.",
+      "themes": [
+        "industry",
+        "transportation",
+        "railways",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Brampton",
+        "Vaughan"
+      ],
+      "place_ids": [
+        "PLC-MN-011",
+        "PLC-MN-021"
+      ],
+      "entity_ids": [
+        "ENT-IN-006"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-021",
+        "SRC-EL-030",
+        "SRC-EL-031"
+      ]
+    },
+    {
+      "id": "EVT-EL-024",
+      "title": "Canadian Stock Exchange Realignment Designates TSX as Sole Senior Equities Market",
+      "era": "modern_corridor",
+      "date_start": "1999",
+      "date_end": null,
+      "date_display": "1999",
+      "date_precision": "year",
+      "sort_year": 1999,
+      "summary": "Under a landmark national capital-markets restructuring in 1999, the Toronto Stock Exchange became Canada's sole senior equities exchange, the newly formed Canadian Venture Exchange (CDNX) absorbed junior equities, and the Montreal Exchange specialized exclusively in financial derivatives ahead of the TSX's 2000 demutualization.",
+      "significance": "Completed the century-long institutional consolidation of Canadian senior equity capital formation on Bay Street.",
+      "themes": [
+        "trade",
+        "governance",
+        "urbanization"
+      ],
+      "place_names": [
+        "Toronto",
+        "Bay Street"
+      ],
+      "place_ids": [
+        "PLC-MN-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-025"
+      ]
+    },
+    {
+      "id": "EVT-EL-025",
+      "title": "AMD Acquires Markham-Based ATI Technologies for US$5.4 Billion",
+      "era": "modern_corridor",
+      "date_start": "2006-10-25",
+      "date_end": null,
+      "date_display": "October 25, 2006",
+      "date_precision": "exact_day",
+      "sort_year": 2006.82,
+      "summary": "Advanced Micro Devices (AMD) completed its US$5.4 billion acquisition of Markham graphics-chip pioneer ATI Technologies on October 25, 2006, retaining Markham as a flagship global GPU engineering campus alongside growing York Region R&D hubs for IBM, Huawei Canada (headquarters opened Jan. 27, 2011), and Qualcomm.",
+      "significance": "Anchored Markham and Richmond Hill as Canada's premier semiconductor and enterprise ICT engineering corridor along Highway 404.",
+      "themes": [
+        "industry",
+        "trade",
+        "urbanization"
+      ],
+      "place_names": [
+        "Markham",
+        "Richmond Hill",
+        "York Region"
+      ],
+      "place_ids": [
+        "PLC-MN-002",
+        "PLC-MN-012",
+        "PLC-MN-013"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-023",
+        "SRC-EL-024",
+        "SRC-EL-032"
+      ]
+    },
+    {
+      "id": "EVT-EL-026",
+      "title": "Founding of Unifor in Toronto via Merger of CAW and CEP",
+      "era": "modern_corridor",
+      "date_start": "2013-08-31",
+      "date_end": null,
+      "date_display": "August 31, 2013",
+      "date_precision": "exact_day",
+      "sort_year": 2013.66,
+      "summary": "At a founding convention in Toronto on August 31, 2013, the Canadian Auto Workers (CAW) and the Communications, Energy and Paperworkers Union of Canada (CEP) merged to create Unifor, Canada's largest private-sector union.",
+      "significance": "Reflected Canadian labour's strategic response to manufacturing globalization, uniting auto, aerospace, media, telecom, and service workers under one national federation.",
+      "themes": [
+        "industry",
+        "governance",
+        "culture"
+      ],
+      "place_names": [
+        "Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-027",
+        "SRC-EL-030"
+      ]
+    },
+    {
+      "id": "EVT-EL-027",
+      "title": "GM Oshawa Closure (2019), $1.3B Silverado Restart (2021), and Third-Shift End (2026)",
+      "era": "modern_corridor",
+      "date_start": "2019-12-18",
+      "date_end": "2026-01-30",
+      "date_display": "December 18, 2019 – January 30, 2026",
+      "date_precision": "exact_day",
+      "sort_year": 2021.85,
+      "summary": "General Motors ended legacy passenger-car assembly in Oshawa on December 18, 2019, reversed course with a $1.3 billion retooling to launch Chevrolet Silverado pickup production in November 2021, and later ended the plant's third shift on January 30, 2026 amid U.S. tariff pressures while pivoting toward two-shift heavy-duty truck output.",
+      "significance": "Exemplified the acute volatility of Ontario's trade-exposed automotive manufacturing base in the 2020s.",
+      "themes": [
+        "industry",
+        "trade",
+        "transportation"
+      ],
+      "place_names": [
+        "Oshawa",
+        "Durham Region"
+      ],
+      "place_ids": [
+        "PLC-MN-004",
+        "PLC-MN-026"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-030"
+      ]
+    },
+    {
+      "id": "EVT-EL-028",
+      "title": "2024–2026 Corridor Industrial & Labour Pivot: Bombardier Pearson Opening, Brampton Retooling Pause, and Ontario Gig-Worker Act",
+      "era": "modern_corridor",
+      "date_start": "2024-06-06",
+      "date_end": "2025-07-01",
+      "date_display": "June 6, 2024 – July 1, 2025",
+      "date_precision": "exact_day",
+      "sort_year": 2025.5,
+      "summary": "Bombardier inaugurated its Global Manufacturing Centre at Toronto Pearson Airport on June 6, 2024 after vacating Downsview; in February 2025, Stellantis paused EV Jeep Compass retooling at idled Brampton Assembly (later shifting Compass plans to Illinois); and on July 1, 2025, Ontario's Digital Platform Workers' Rights Act, 2022 (S.O. 2022, c. 7, Sched. 1) took effect governing app-based gig labour across the GTA.",
+      "significance": "Captured the simultaneous industrial transitions defining the 2026 corridor: aerospace consolidation around Pearson, North American EV/tariff disruption in Peel auto assembly, and statutory regulation of precarious platform labour.",
+      "themes": [
+        "industry",
+        "governance",
+        "transportation",
+        "demographics"
+      ],
+      "place_names": [
+        "Mississauga",
+        "Brampton",
+        "Downsview",
+        "Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-006",
+        "PLC-MN-020",
+        "PLC-MN-021"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-007",
+        "SRC-EL-029",
+        "SRC-EL-030",
+        "SRC-EL-033",
+        "SRC-EL-034"
+      ]
+    }
+  ]
+}

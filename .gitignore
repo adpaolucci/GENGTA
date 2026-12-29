@@ -1,9 +1,12 @@
 # GENGTA .gitignore
-# Build outputs in dist/ (dist/gengta.sqlite, dist/compiled/, dist/site/) are
-# deterministically reproducible via `python scripts/build_db.py` and
-# `python scripts/build_site.py` and are intentionally kept out of Git history
-# to prevent binary SQLite bloat and redundant generated diffs.
+# Build outputs in dist/ (dist/gengta.sqlite, dist/compiled/, dist/exports/,
+# dist/site/, dist/web/) are deterministically reproducible via the Python
+# stdlib scripts under scripts/ and are kept out of Git history to prevent
+# binary SQLite bloat and redundant generated diffs.
 dist/
+
+# Cloudflare Wrangler local cache
+.wrangler/
 
 # Python caches & virtual environments
 __pycache__/

@@ -1,0 +1,1274 @@
+{
+  "schema_version": "1.0",
+  "shard": "05_hamlets_lost_villages",
+  "records": [
+    {
+      "id": "PLC-HV-001",
+      "name": "Lambton Mills",
+      "alternate_names": [
+        "Cooper's Mills",
+        "Lambton"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.6562,
+      "lon": -79.5085,
+      "coord_precision": "exact",
+      "watershed": "Humber River",
+      "municipality_modern": "City of Toronto (York / Etobicoke)",
+      "historic_jurisdiction": "York and Etobicoke Townships, York County",
+      "era_active": "1807-present",
+      "description": "Historic Humber River milling village at Dundas Street West pioneered by William Cooper (1807) and expanded by Father of Confederation Sir William Pearce Howland (who renamed the village Lambton Mills in 1847, opened Lambton House/Tavern in 1848, and built the surviving red-brick Lambton House around 1860); absorbed into metropolitan Toronto while preserving Lambton House and riverside mill ruins.",
+      "source_ids": [
+        "SRC-HV-008",
+        "SRC-HV-015",
+        "SRC-HV-021",
+        "SRC-HV-028"
+      ]
+    },
+    {
+      "id": "PLC-HV-002",
+      "name": "Weston",
+      "alternate_names": [
+        "Town of Weston",
+        "Village of Weston"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.6998,
+      "lon": -79.5185,
+      "coord_precision": "exact",
+      "watershed": "Humber River",
+      "municipality_modern": "City of Toronto (York)",
+      "historic_jurisdiction": "York Township, York County (Village 1881; Town 1914-1966)",
+      "era_active": "1810s-present",
+      "description": "Independent Humber River milling and industrial town centered at Weston Road and Lawrence Avenue West (home to Moffat stoves and CCM bicycles); incorporated as a village in 1881 and a town in 1914 before amalgamation into the Borough of York on January 1, 1967.",
+      "source_ids": [
+        "SRC-HV-002",
+        "SRC-HV-015",
+        "SRC-HV-021"
+      ]
+    },
+    {
+      "id": "PLC-HV-003",
+      "name": "Claireville",
+      "alternate_names": [
+        "Claireville Crossroads"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.75,
+      "lon": -79.6367,
+      "coord_precision": "approximate",
+      "watershed": "West Humber River",
+      "municipality_modern": "City of Brampton / City of Toronto (Etobicoke)",
+      "historic_jurisdiction": "Toronto Gore and Etobicoke Townships, Peel and York Counties",
+      "era_active": "1849-1964 (partially preserved conservation zone)",
+      "description": "Crossroads hamlet founded in 1849 by Upper Canada College master Jean du Petit Pont de la Haye near Albion Road and Highway 50 (named for his daughter Claire); largely expropriated and cleared by the TRCA for the post-Hurricane Hazel Claireville Dam and Reservoir (1964).",
+      "source_ids": [
+        "SRC-HV-008",
+        "SRC-HV-015",
+        "SRC-HV-019",
+        "SRC-HV-020"
+      ]
+    },
+    {
+      "id": "PLC-HV-004",
+      "name": "Thistletown",
+      "alternate_names": [
+        "St. Andrew's"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.7372,
+      "lon": -79.5653,
+      "coord_precision": "exact",
+      "watershed": "West Humber River",
+      "municipality_modern": "City of Toronto (Etobicoke)",
+      "historic_jurisdiction": "Etobicoke Township, York County",
+      "era_active": "1820s-present",
+      "description": "Historic West Humber crossroads village centered at Albion Road and Islington Avenue, initially called St. Andrew's before being renamed for early settler and storekeeper John Thistle; absorbed into post-1950 suburban North Etobicoke.",
+      "source_ids": [
+        "SRC-HV-008",
+        "SRC-HV-015"
+      ]
+    },
+    {
+      "id": "PLC-HV-005",
+      "name": "Nashville",
+      "alternate_names": [
+        "Nashville Station"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.8404,
+      "lon": -79.6638,
+      "coord_precision": "approximate",
+      "watershed": "Humber River (Main Branch)",
+      "municipality_modern": "City of Vaughan",
+      "historic_jurisdiction": "Vaughan Township, York County",
+      "era_active": "1850s-present",
+      "description": "Small rural railway hamlet west of Kleinburg at Nashville Road and Highway 27 in Vaughan Township, serving agricultural freight and lumber shipments along the Toronto, Grey and Bruce / Canadian Pacific railway corridor.",
+      "source_ids": [
+        "SRC-HV-007",
+        "SRC-HV-022"
+      ]
+    },
+    {
+      "id": "PLC-HV-006",
+      "name": "Bolton",
+      "alternate_names": [
+        "Bolton Mills",
+        "Village of Bolton"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.8795,
+      "lon": -79.7379,
+      "coord_precision": "exact",
+      "watershed": "Humber River (Main Branch)",
+      "municipality_modern": "Town of Caledon",
+      "historic_jurisdiction": "Albion Township, Peel County (Village 1872-1973)",
+      "era_active": "1822-present",
+      "description": "Steep-valley Humber River mill town founded in 1822 when George Bolton and his uncle James Bolton built a gristmill in Albion Township; incorporated as a village in 1872 and later amalgamated into the Town of Caledon in 1974.",
+      "source_ids": [
+        "SRC-HV-019"
+      ]
+    },
+    {
+      "id": "PLC-HV-007",
+      "name": "Palgrave",
+      "alternate_names": [
+        "Gibson's Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.9501,
+      "lon": -79.8329,
+      "coord_precision": "exact",
+      "watershed": "Humber River (Upper Headwaters)",
+      "municipality_modern": "Town of Caledon",
+      "historic_jurisdiction": "Albion Township, Peel County",
+      "era_active": "1840s-present",
+      "description": "Oak Ridges Moraine headwaters village in northern Albion Township, boosted by the 1877 arrival of the Hamilton and North-Western Railway and surrounding timber, milling, and equestrian estates.",
+      "source_ids": [
+        "SRC-HV-019"
+      ]
+    },
+    {
+      "id": "PLC-HV-008",
+      "name": "Nobleton",
+      "alternate_names": [
+        "Noble's Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.9013,
+      "lon": -79.6517,
+      "coord_precision": "exact",
+      "watershed": "East Humber River",
+      "municipality_modern": "Township of King",
+      "historic_jurisdiction": "King Township, York County",
+      "era_active": "1812-present",
+      "description": "Crossroads village at Highway 27 and King Road in King Township named after pioneer Joseph Noble, who settled in the area around 1812; developed agricultural implement works, churches, and rural trade linking King and Vaughan.",
+      "source_ids": [
+        "SRC-HV-009"
+      ]
+    },
+    {
+      "id": "PLC-HV-009",
+      "name": "Schomberg",
+      "alternate_names": [
+        "Brownsville"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.002,
+      "lon": -79.6843,
+      "coord_precision": "exact",
+      "watershed": "Schomberg River (Lake Simcoe Basin)",
+      "municipality_modern": "Township of King",
+      "historic_jurisdiction": "King Township, York County (Police Village)",
+      "era_active": "1830s-present",
+      "description": "Historic police village and agricultural fair center in northwestern King Township originally named Brownsville before taking the name Schomberg (1862); served as western terminus of the Schomberg and Aurora Railway (1902-1927).",
+      "source_ids": [
+        "SRC-HV-009",
+        "SRC-HV-028"
+      ]
+    },
+    {
+      "id": "PLC-HV-010",
+      "name": "Kettleby",
+      "alternate_names": [
+        "Kettleby Mills"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.0055,
+      "lon": -79.5735,
+      "coord_precision": "exact",
+      "watershed": "Kettleby Creek (Holland River Basin)",
+      "municipality_modern": "Township of King",
+      "historic_jurisdiction": "King Township, York County",
+      "era_active": "1820s-present",
+      "description": "Picturesque valley milling hamlet on Kettleby Creek in King Township where Quaker and British settlers built grist and woollen mills; later served by a stop on the Schomberg and Aurora Railway (1902-1927).",
+      "source_ids": [
+        "SRC-HV-009"
+      ]
+    },
+    {
+      "id": "PLC-HV-011",
+      "name": "Pottageville",
+      "alternate_names": [
+        "Pottageville Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.9919,
+      "lon": -79.6231,
+      "coord_precision": "exact",
+      "watershed": "Schomberg River / Holland Marsh Margin",
+      "municipality_modern": "Township of King",
+      "historic_jurisdiction": "King Township, York County",
+      "era_active": "1850s-present",
+      "description": "Moraine-slope farming hamlet in King Township along Lloydtown-Aurora Road overlooking the southern rim of the Holland Marsh; served as a station on the Schomberg and Aurora Railway.",
+      "source_ids": [
+        "SRC-HV-009"
+      ]
+    },
+    {
+      "id": "PLC-HV-012",
+      "name": "King City",
+      "alternate_names": [
+        "Springhill",
+        "King Station"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.9286,
+      "lon": -79.5192,
+      "coord_precision": "exact",
+      "watershed": "East Humber River (Oak Ridges Moraine)",
+      "municipality_modern": "Township of King",
+      "historic_jurisdiction": "King Township, York County",
+      "era_active": "1830s-present",
+      "description": "Moraine community originally called Springhill at Keele Street and King Road; transformed by the 1853 arrival of the Ontario, Simcoe and Huron Union Railroad (Northern Railway) at King Station, creating King Township's largest urban village.",
+      "source_ids": [
+        "SRC-HV-009",
+        "SRC-HV-027"
+      ]
+    },
+    {
+      "id": "PLC-HV-013",
+      "name": "Meadowvale Village",
+      "alternate_names": [
+        "Meadowvale",
+        "Gooderham's Mills"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.6269,
+      "lon": -79.7278,
+      "coord_precision": "exact",
+      "watershed": "Credit River",
+      "municipality_modern": "City of Mississauga",
+      "historic_jurisdiction": "Toronto Township, Peel County",
+      "era_active": "1819-present",
+      "description": "Nineteenth-century Credit River milling village pioneered by John Beatty (1819), established by John Simpson (1836 sawmill and carding mill), and expanded by Francis Silverthorn's gristmill (1840s) and Gooderham and Worts (1860s); designated under Mississauga By-law 453-80 in 1980 as Ontario's very first Heritage Conservation District.",
+      "source_ids": [
+        "SRC-HV-012",
+        "SRC-HV-016",
+        "SRC-HV-018",
+        "SRC-HV-027"
+      ]
+    },
+    {
+      "id": "PLC-HV-014",
+      "name": "Port Credit",
+      "alternate_names": [
+        "Town of Port Credit",
+        "Village of Port Credit"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.5519,
+      "lon": -79.5844,
+      "coord_precision": "exact",
+      "watershed": "Credit River Mouth / Lake Ontario",
+      "municipality_modern": "City of Mississauga",
+      "historic_jurisdiction": "Toronto Township, Peel County (Police Village 1909; Village 1914; Town 1961-1973)",
+      "era_active": "1834-present",
+      "description": "Lake Ontario port town at the mouth of the Credit River whose harbour company formed in 1834; thrived on grain shipping, late-19th-century stonehooking, and starch manufacturing before becoming a police village (1909), village (1914), town (1961), and part of Mississauga (1974).",
+      "source_ids": [
+        "SRC-HV-017",
+        "SRC-HV-018"
+      ]
+    },
+    {
+      "id": "PLC-HV-015",
+      "name": "Cheltenham",
+      "alternate_names": [
+        "Haines' Mills"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.7516,
+      "lon": -79.9209,
+      "coord_precision": "exact",
+      "watershed": "Credit River",
+      "municipality_modern": "Town of Caledon",
+      "historic_jurisdiction": "Chinguacousy Township, Peel County",
+      "era_active": "1819-present",
+      "description": "Credit River mill and brick-manufacturing hamlet pioneered by Charles Haines (c. 1817-1820) along the base of the Niagara Escarpment; site of the historic Cheltenham Brickworks (1912-1960s) exploiting Queenston shale near the Cheltenham Badlands.",
+      "source_ids": [
+        "SRC-HV-019"
+      ]
+    },
+    {
+      "id": "PLC-HV-016",
+      "name": "Belfountain",
+      "alternate_names": [
+        "Mack's Park",
+        "Belfountain Village"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.7942,
+      "lon": -80.0142,
+      "coord_precision": "exact",
+      "watershed": "West Credit River",
+      "municipality_modern": "Town of Caledon",
+      "historic_jurisdiction": "Caledon Township, Peel County",
+      "era_active": "1820s-present",
+      "description": "Scenic Niagara Escarpment gorge hamlet on the West Credit River developed around early mills and transformed in 1908 by rubber-stamp inventor Charles Mack into 'Mack's Park' (now Belfountain Conservation Area) with a suspension bridge and stone fountain.",
+      "source_ids": [
+        "SRC-HV-019"
+      ]
+    },
+    {
+      "id": "PLC-HV-017",
+      "name": "Hogg's Hollow (York Mills)",
+      "alternate_names": [
+        "York Mills",
+        "Hogg's Hollow"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.7441,
+      "lon": -79.4055,
+      "coord_precision": "exact",
+      "watershed": "West Don River",
+      "municipality_modern": "City of Toronto (North York)",
+      "historic_jurisdiction": "York Township, York County",
+      "era_active": "1804-present",
+      "description": "Deep West Don River valley crossing on Yonge Street where Scottish immigrant James Hogg settled in 1824, establishing a gristmill and whisky distillery alongside St. John's York Mills Anglican Church; later subdivided into a sheltered residential enclave in the 1920s.",
+      "source_ids": [
+        "SRC-HV-006",
+        "SRC-HV-015",
+        "SRC-HV-021"
+      ]
+    },
+    {
+      "id": "PLC-HV-018",
+      "name": "Lansing",
+      "alternate_names": [
+        "Lansing Corners",
+        "Shepard's Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.7615,
+      "lon": -79.4112,
+      "coord_precision": "exact",
+      "watershed": "West Don River",
+      "municipality_modern": "City of Toronto (North York)",
+      "historic_jurisdiction": "York Township, York County",
+      "era_active": "1810s-present",
+      "description": "Absorbed Yonge Street crossroads hamlet at Sheppard Avenue anchored by Joseph Shepard II's general store and post office (named Lansing in 1866) and Jacob Cummer's adjacent farmsteads; now subsumed beneath North York Centre's high-rise skyline.",
+      "source_ids": [
+        "SRC-HV-006",
+        "SRC-HV-015"
+      ]
+    },
+    {
+      "id": "PLC-HV-019",
+      "name": "Newtonbrook",
+      "alternate_names": [
+        "Newton Brook",
+        "Drewry's Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.7954,
+      "lon": -79.4137,
+      "coord_precision": "approximate",
+      "watershed": "East Don River (Newtonbrook Creek)",
+      "municipality_modern": "City of Toronto (North York)",
+      "historic_jurisdiction": "York Township, York County",
+      "era_active": "1820s-present",
+      "description": "Historic Yonge Street stagecoach and agricultural hamlet between Finch and Steeles avenues noted for pioneer mills, taverns, and brickyards along Newtonbrook Creek before suburban absorption into North York.",
+      "source_ids": [
+        "SRC-HV-006",
+        "SRC-HV-015"
+      ]
+    },
+    {
+      "id": "PLC-HV-020",
+      "name": "Willowdale",
+      "alternate_names": [
+        "Willow Dale",
+        "Gibson's Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.7696,
+      "lon": -79.4147,
+      "coord_precision": "exact",
+      "watershed": "West Don River",
+      "municipality_modern": "City of Toronto (North York)",
+      "historic_jurisdiction": "York Township, York County",
+      "era_active": "1829-present",
+      "description": "Historic Yonge Street village centered at 5172 Yonge Street where surveyor and 1837 Reformer David Gibson rebuilt his Georgian Revival brick farmhouse in 1851 (now Gibson House Museum) and named the postal village Willow Dale in 1855.",
+      "source_ids": [
+        "SRC-HV-006",
+        "SRC-HV-015",
+        "SRC-HV-021"
+      ]
+    },
+    {
+      "id": "PLC-HV-021",
+      "name": "Oriole",
+      "alternate_names": [
+        "Oriole Lodge",
+        "Henry Farm"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.768,
+      "lon": -79.3659,
+      "coord_precision": "approximate",
+      "watershed": "East Don River",
+      "municipality_modern": "City of Toronto (North York)",
+      "historic_jurisdiction": "York Township, York County",
+      "era_active": "1820s-present",
+      "description": "Vanished Don Valley farming hamlet near Sheppard Avenue and Leslie Street anchored by the Henry family's Oriole Lodge estate (home of Ontario's 10th Premier, George S. Henry) and a Canadian Northern Railway station; remembered today via Oriole GO Station and Henry Farm.",
+      "source_ids": [
+        "SRC-HV-006",
+        "SRC-HV-015",
+        "SRC-HV-028"
+      ]
+    },
+    {
+      "id": "PLC-HV-022",
+      "name": "Concord",
+      "alternate_names": [
+        "Concord Station"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.8001,
+      "lon": -79.4829,
+      "coord_precision": "approximate",
+      "watershed": "West Don River",
+      "municipality_modern": "City of Vaughan",
+      "historic_jurisdiction": "Vaughan Township, York County",
+      "era_active": "1853-present",
+      "description": "Vaughan Township crossroads and railway village catalyzed by the 1853 opening of the Ontario, Simcoe and Huron Union Railroad; evolved from a rural grain-shipping stop into Vaughan's major industrial and employment district.",
+      "source_ids": [
+        "SRC-HV-007",
+        "SRC-HV-022"
+      ]
+    },
+    {
+      "id": "PLC-HV-023",
+      "name": "Maple",
+      "alternate_names": [
+        "Rupert",
+        "Noble's Corners",
+        "Maple Station"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.8523,
+      "lon": -79.5078,
+      "coord_precision": "exact",
+      "watershed": "East Don River / Humber Divide",
+      "municipality_modern": "City of Vaughan",
+      "historic_jurisdiction": "Vaughan Township, York County",
+      "era_active": "1830s-present",
+      "description": "Historic Vaughan administrative and railway village at Major Mackenzie Drive and Keele Street (early names Rupert and Noble's Corners), expanded by the 1853 Northern Railway and retaining a designated Heritage Conservation District around Maple's civic core.",
+      "source_ids": [
+        "SRC-HV-007",
+        "SRC-HV-022"
+      ]
+    },
+    {
+      "id": "PLC-HV-024",
+      "name": "Temperanceville",
+      "alternate_names": [
+        "Temperanceville Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.939,
+      "lon": -79.4815,
+      "coord_precision": "exact",
+      "watershed": "East Humber River (Oak Ridges Moraine)",
+      "municipality_modern": "Township of King / City of Richmond Hill",
+      "historic_jurisdiction": "King Township, York County",
+      "era_active": "1849-present",
+      "description": "Oak Ridges Moraine hamlet near Bathurst Street and King Road organized around 1849 by local temperance societies and Methodist settlers who prohibited taverns within the settlement.",
+      "source_ids": [
+        "SRC-HV-009"
+      ]
+    },
+    {
+      "id": "PLC-HV-025",
+      "name": "Vandorf",
+      "alternate_names": [
+        "Brookvale"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.0043,
+      "lon": -79.3927,
+      "coord_precision": "exact",
+      "watershed": "East Holland River (Oak Ridges Moraine)",
+      "municipality_modern": "Town of Whitchurch-Stouffville",
+      "historic_jurisdiction": "Whitchurch Township, York County",
+      "era_active": "1850s-present",
+      "description": "Rural Whitchurch Township hamlet originally called Brookvale before adopting the name Vandorf (combining the pioneer Van Nostrand family name with the Dutch 'dorf' for village) to secure a unique postal designation.",
+      "source_ids": [
+        "SRC-HV-014",
+        "SRC-HV-022"
+      ]
+    },
+    {
+      "id": "PLC-HV-026",
+      "name": "Gormley (Old Gormley and New Gormley)",
+      "alternate_names": [
+        "Gormley's Corners",
+        "Old Gormley",
+        "New Gormley",
+        "West Gormley"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.9418,
+      "lon": -79.3792,
+      "coord_precision": "approximate",
+      "watershed": "Rouge River Headwaters",
+      "municipality_modern": "City of Richmond Hill / Town of Whitchurch-Stouffville / City of Markham",
+      "historic_jurisdiction": "Markham and Whitchurch Townships, York County",
+      "era_active": "1854-present",
+      "description": "Classic 'split-by-rail' hamlet: Old Gormley (Gormley's Corners, named for first postmaster James Gormley in 1854) stood at Woodbine Avenue and Stouffville Road, while New/West Gormley grew immediately west after the James Bay (Canadian Northern / CN) Railway built its 1906 station.",
+      "source_ids": [
+        "SRC-HV-011",
+        "SRC-HV-014",
+        "SRC-HV-022"
+      ]
+    },
+    {
+      "id": "PLC-HV-027",
+      "name": "Queensville",
+      "alternate_names": [
+        "Four Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.1389,
+      "lon": -79.4505,
+      "coord_precision": "exact",
+      "watershed": "East Holland River (Lake Simcoe Basin)",
+      "municipality_modern": "Town of East Gwillimbury",
+      "historic_jurisdiction": "East Gwillimbury Township, York County",
+      "era_active": "1820s-present",
+      "description": "Historic Leslie Street crossroads village north of Sharon in East Gwillimbury settled in the early nineteenth century and named in honour of Queen Victoria; served as a rural trade and educational hub connecting Newmarket to Lake Simcoe.",
+      "source_ids": [
+        "SRC-HV-005"
+      ]
+    },
+    {
+      "id": "PLC-HV-028",
+      "name": "Mount Albert",
+      "alternate_names": [
+        "Newland"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.1343,
+      "lon": -79.3058,
+      "coord_precision": "exact",
+      "watershed": "Mount Albert Creek (Black River / Lake Simcoe Basin)",
+      "municipality_modern": "Town of East Gwillimbury",
+      "historic_jurisdiction": "East Gwillimbury Township, York County",
+      "era_active": "1820s-present",
+      "description": "Eastern East Gwillimbury milling and farm-market village initially named Newland (post office 1850s) before being renamed Mount Albert in 1864 following the celebrated 1860 royal Canadian tour of Albert Edward, Prince of Wales.",
+      "source_ids": [
+        "SRC-HV-005"
+      ]
+    },
+    {
+      "id": "PLC-HV-029",
+      "name": "Agincourt",
+      "alternate_names": [
+        "Hero's Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.7925,
+      "lon": -79.2839,
+      "coord_precision": "exact",
+      "watershed": "Highland Creek",
+      "municipality_modern": "City of Toronto (Scarborough)",
+      "historic_jurisdiction": "Scarborough Township, York County",
+      "era_active": "1858-present",
+      "description": "Scarborough crossroads and railway-junction village centered at Sheppard Avenue East and Midland Avenue, established around 1858 when pioneer merchant John Hill opened a general store and served as the village's first postmaster; later expanded around railway junctions before suburban absorption into Scarborough.",
+      "source_ids": [
+        "SRC-HV-004",
+        "SRC-HV-015",
+        "SRC-HV-021"
+      ]
+    },
+    {
+      "id": "PLC-HV-030",
+      "name": "Malvern",
+      "alternate_names": [
+        "Malvern Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.8117,
+      "lon": -79.2311,
+      "coord_precision": "exact",
+      "watershed": "Highland Creek / Rouge River",
+      "municipality_modern": "City of Toronto (Scarborough)",
+      "historic_jurisdiction": "Scarborough Township, York County",
+      "era_active": "1856-present",
+      "description": "Nineteenth-century rural crossroads hamlet in northeastern Scarborough around Finch/Sheppard and Markham Road where David Brown opened the Malvern Post Office in 1856 (named for Malvern, Worcestershire) and future Senator David Reesor (appointed to the Senate at Confederation in October 1867) subdivided lots in 1857; transformed in the 1970s by a major federal-provincial planned housing community.",
+      "source_ids": [
+        "SRC-HV-004",
+        "SRC-HV-015"
+      ]
+    },
+    {
+      "id": "PLC-HV-031",
+      "name": "Highland Creek",
+      "alternate_names": [
+        "Highland Creek Village"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.7892,
+      "lon": -79.1747,
+      "coord_precision": "exact",
+      "watershed": "Highland Creek",
+      "municipality_modern": "City of Toronto (Scarborough)",
+      "historic_jurisdiction": "Scarborough Township, York County",
+      "era_active": "1810s-present",
+      "description": "Historic Kingston Road stagecoach and milling village nestled in the Highland Creek valley of eastern Scarborough; preserves early vernacular cottages, churches, and a distinct village main street along Old Kingston Road.",
+      "source_ids": [
+        "SRC-HV-004",
+        "SRC-HV-015"
+      ]
+    },
+    {
+      "id": "PLC-HV-032",
+      "name": "Unionville",
+      "alternate_names": [
+        "Union Mills"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.8647,
+      "lon": -79.3103,
+      "coord_precision": "exact",
+      "watershed": "Rouge River (Bruce Creek)",
+      "municipality_modern": "City of Markham",
+      "historic_jurisdiction": "Markham Township, York County",
+      "era_active": "1839-present",
+      "description": "Celebrated heritage main-street village in Markham named after Ira White's Union Mills (1839) and transformed by the 1871 arrival of the narrow-gauge Toronto and Nipissing Railway; preserved today as one of the GTA's premier Heritage Conservation Districts.",
+      "source_ids": [
+        "SRC-HV-011",
+        "SRC-HV-022",
+        "SRC-HV-028"
+      ]
+    },
+    {
+      "id": "PLC-HV-033",
+      "name": "Buttonville",
+      "alternate_names": [
+        "Button's Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.8611,
+      "lon": -79.3611,
+      "coord_precision": "exact",
+      "watershed": "Rouge River",
+      "municipality_modern": "City of Markham",
+      "historic_jurisdiction": "Markham Township, York County",
+      "era_active": "1808-present",
+      "description": "Markham crossroads settlement along Woodbine Avenue founded by War of 1812 militia captain John Button (settled c. 1808); grew around pioneer mills and inns and later lent its name to Buttonville Municipal Airport (1953-2023).",
+      "source_ids": [
+        "SRC-HV-011",
+        "SRC-HV-022"
+      ]
+    },
+    {
+      "id": "PLC-HV-034",
+      "name": "Victoria Square",
+      "alternate_names": [
+        "Read's Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.9039,
+      "lon": -79.3717,
+      "coord_precision": "exact",
+      "watershed": "Rouge River (Berczy Creek)",
+      "municipality_modern": "City of Markham",
+      "historic_jurisdiction": "Markham Township, York County",
+      "era_active": "1830s-present",
+      "description": "Historic northern Markham agricultural crossroads at Woodbine Avenue and Elgin Mills Road (early name Read's Corners), preserving nineteenth-century brick residences, a church, and community hall amidst suburban expansion.",
+      "source_ids": [
+        "SRC-HV-011",
+        "SRC-HV-022"
+      ]
+    },
+    {
+      "id": "PLC-HV-035",
+      "name": "Ballantrae",
+      "alternate_names": [
+        "Ballantrae Station"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.0381,
+      "lon": -79.2975,
+      "coord_precision": "exact",
+      "watershed": "Oak Ridges Moraine (Black River / Rouge Divide)",
+      "municipality_modern": "Town of Whitchurch-Stouffville",
+      "historic_jurisdiction": "Whitchurch Township, York County",
+      "era_active": "1850s-present",
+      "description": "Oak Ridges Moraine crossroads and former Lake Simcoe Junction Railway (1877) village on Highway 48 in Whitchurch-Stouffville named after Ballantrae, Ayrshire, Scotland.",
+      "source_ids": [
+        "SRC-HV-014",
+        "SRC-HV-022"
+      ]
+    },
+    {
+      "id": "PLC-HV-036",
+      "name": "Whitevale",
+      "alternate_names": [
+        "Majorville",
+        "Major's Mill",
+        "Whitevale Heritage Conservation District"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.8883,
+      "lon": -79.1589,
+      "coord_precision": "exact",
+      "watershed": "West Duffins Creek",
+      "municipality_modern": "City of Pickering",
+      "historic_jurisdiction": "Pickering Township, Ontario County",
+      "era_active": "1820-present",
+      "description": "Remarkably preserved Duffins Creek mill village founded by John Major (c. 1820) and expanded by Ira White and his son Truman Pennock White (1845) with flour, woollen, and planing mills; announced for Pickering Airport seizure on March 2, 1972 (formally expropriated January 30, 1973) and protected as a Heritage Conservation District under By-law 4074/92 (passed June 1993).",
+      "source_ids": [
+        "SRC-HV-001",
+        "SRC-HV-013",
+        "SRC-HV-024",
+        "SRC-HV-027"
+      ]
+    },
+    {
+      "id": "PLC-HV-037",
+      "name": "Altona",
+      "alternate_names": [
+        "Altona Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.9725,
+      "lon": -79.1913,
+      "coord_precision": "exact",
+      "watershed": "West Duffins Creek (Oak Ridges Moraine)",
+      "municipality_modern": "City of Pickering / Township of Uxbridge",
+      "historic_jurisdiction": "Pickering and Uxbridge Townships, Ontario County",
+      "era_active": "1820s-present",
+      "description": "Historic Pennsylvania Mennonite farming hamlet straddling the Pickering-Uxbridge townline (Concession 9 / Sideline 30) along the northern fringe of the 1972 Pickering Airport expropriation footprint.",
+      "source_ids": [
+        "SRC-HV-001",
+        "SRC-HV-024"
+      ]
+    },
+    {
+      "id": "PLC-HV-038",
+      "name": "Claremont",
+      "alternate_names": [
+        "Claremont Police Village"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.9725,
+      "lon": -79.1292,
+      "coord_precision": "exact",
+      "watershed": "West Duffins Creek (Oak Ridges Moraine)",
+      "municipality_modern": "City of Pickering",
+      "historic_jurisdiction": "Pickering Township, Ontario County (Police Village)",
+      "era_active": "1830s-present",
+      "description": "Historic rural police village and former Canadian Pacific Railway hub in northern Pickering along Brock Road, immediately north of the 1972 Pickering Airport expropriation zone and anchoring North Pickering's surviving countryside.",
+      "source_ids": [
+        "SRC-HV-001",
+        "SRC-HV-024"
+      ]
+    },
+    {
+      "id": "PLC-HV-039",
+      "name": "Greenwood",
+      "alternate_names": [
+        "Norwood",
+        "Green's Mills"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.9283,
+      "lon": -79.0661,
+      "coord_precision": "exact",
+      "watershed": "East Duffins Creek",
+      "municipality_modern": "City of Pickering",
+      "historic_jurisdiction": "Pickering Township, Ontario County",
+      "era_active": "1830s-present",
+      "description": "Scenic Duffins Creek valley mill hamlet in eastern Pickering developed around early flour mills (Frederick Green) and framed today by the Greenwood Conservation Area on the eastern margin of the 1972 expropriated lands.",
+      "source_ids": [
+        "SRC-HV-001",
+        "SRC-HV-024"
+      ]
+    },
+    {
+      "id": "PLC-HV-040",
+      "name": "Kinsale",
+      "alternate_names": [
+        "Kinsale Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.9379,
+      "lon": -79.0267,
+      "coord_precision": "exact",
+      "watershed": "East Duffins Creek / Lynde Creek Divide",
+      "municipality_modern": "City of Pickering",
+      "historic_jurisdiction": "Pickering Township, Ontario County",
+      "era_active": "1840s-present",
+      "description": "Quiet rural hamlet in northeastern Pickering along Concession 7 affected by the 1972 North Pickering expropriations and long-running agricultural preservation campaigns.",
+      "source_ids": [
+        "SRC-HV-001",
+        "SRC-HV-024"
+      ]
+    },
+    {
+      "id": "PLC-HV-041",
+      "name": "Brooklin",
+      "alternate_names": [
+        "Winchester",
+        "Brooklin Heritage Conservation District"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.9583,
+      "lon": -78.9597,
+      "coord_precision": "exact",
+      "watershed": "Lynde Creek",
+      "municipality_modern": "Town of Whitby",
+      "historic_jurisdiction": "Whitby Township, Ontario County (Police Village)",
+      "era_active": "1830s-present",
+      "description": "Prosperous Lynde Creek milling and agricultural village in northern Whitby originally known as Winchester and developed by the Campbell family in the 1840s; famed for its annual Brooklin Spring Fair and preserved downtown Heritage Conservation District.",
+      "source_ids": [
+        "SRC-HV-023"
+      ]
+    },
+    {
+      "id": "PLC-HV-042",
+      "name": "Goodwood",
+      "alternate_names": [
+        "Goodwood Station"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.0362,
+      "lon": -79.1979,
+      "coord_precision": "exact",
+      "watershed": "Oak Ridges Moraine (Duffins / Uxbridge Brook Divide)",
+      "municipality_modern": "Township of Uxbridge",
+      "historic_jurisdiction": "Uxbridge Township, Ontario County",
+      "era_active": "1850s-present",
+      "description": "Oak Ridges Moraine timber and agricultural hamlet in Uxbridge Township transformed in 1871 into a key stop on the narrow-gauge Toronto and Nipissing Railway; preserved nineteenth-century main-street buildings later gained international visibility as a film location.",
+      "source_ids": [
+        "SRC-HV-023",
+        "SRC-HV-028"
+      ]
+    },
+    {
+      "id": "PLC-HV-043",
+      "name": "Zephyr",
+      "alternate_names": [
+        "Zephyr Station"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.201,
+      "lon": -79.2651,
+      "coord_precision": "exact",
+      "watershed": "Pefferlaw River / Zephyr Creek (Lake Simcoe Basin)",
+      "municipality_modern": "Township of Uxbridge",
+      "historic_jurisdiction": "Scott Township, Ontario County",
+      "era_active": "1850s-present",
+      "description": "Northern rural crossroads hamlet in former Scott Township (now Township of Uxbridge) along the Lake Simcoe basin margin, sustained by lumbering, mixed farming, and the Canadian Northern Railway branch.",
+      "source_ids": [
+        "SRC-HV-023"
+      ]
+    },
+    {
+      "id": "PLC-HV-044",
+      "name": "Ansnorveldt",
+      "alternate_names": [
+        "Holland Marsh Dutch Settlement"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.0803,
+      "lon": -79.54,
+      "coord_precision": "exact",
+      "watershed": "Holland River / Holland Marsh (Lake Simcoe Basin)",
+      "municipality_modern": "Township of King",
+      "historic_jurisdiction": "King Township, York County",
+      "era_active": "1934-present",
+      "description": "Pioneering Holland Marsh agricultural hamlet founded in 1934 when fifteen Dutch muck-farming families recruited by Netherlands Emigration Foundation agent John Snor settled on newly drained peat soils, creating Ontario's premier market-garden enclave.",
+      "source_ids": [
+        "SRC-HV-009",
+        "SRC-HV-027"
+      ]
+    },
+    {
+      "id": "PLC-HV-045",
+      "name": "Springdale (Holland Marsh)",
+      "alternate_names": [
+        "Springdale",
+        "West Marsh"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.085,
+      "lon": -79.612,
+      "coord_precision": "approximate",
+      "watershed": "West Holland River / Holland Marsh",
+      "municipality_modern": "Town of Bradford West Gwillimbury",
+      "historic_jurisdiction": "West Gwillimbury Township, Simcoe County",
+      "era_active": "1930s-present",
+      "description": "Western Holland Marsh Dutch-Canadian agricultural settlement along Canal Road and 5th Sideroad west of Highway 400 in Bradford West Gwillimbury, pioneered in the 1930s-1940s and anchored by intensive vegetable farms and the Springdale Christian Reformed congregation (formally organized in 1952).",
+      "source_ids": [
+        "SRC-HV-027"
+      ]
+    },
+    {
+      "id": "PLC-HV-046",
+      "name": "Bond Head",
+      "alternate_names": [
+        "Wraggs Corners",
+        "Bond Head Village"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.1431,
+      "lon": -79.6078,
+      "coord_precision": "exact",
+      "watershed": "West Holland River / Schomberg River",
+      "municipality_modern": "Town of Bradford West Gwillimbury",
+      "historic_jurisdiction": "West Gwillimbury Township, Simcoe County",
+      "era_active": "1837-present",
+      "description": "Historic West Gwillimbury crossroads village (originally Wraggs Corners) renamed in 1837 by merchant and postmaster Joel Robinson for Lieutenant-Governor Sir Francis Bond Head; renowned as the birthplace of Sir William Osler (born July 12, 1849 at the Anglican rectory of Rev. Featherstone Lake Osler), celebrated 'Father of Modern Medicine.'",
+      "source_ids": [
+        "SRC-HV-027",
+        "SRC-HV-028"
+      ]
+    },
+    {
+      "id": "PLC-HV-047",
+      "name": "Cookstown",
+      "alternate_names": [
+        "Cooke's Corners",
+        "Police Village of Cookstown"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.1891,
+      "lon": -79.7005,
+      "coord_precision": "exact",
+      "watershed": "Nottawasaga River / Innisfil Creek",
+      "municipality_modern": "Town of Innisfil / Town of New Tecumseth",
+      "historic_jurisdiction": "Intersection of Essa, Innisfil, Tecumseth, and West Gwillimbury Townships, Simcoe County (Police Village)",
+      "era_active": "1830s-present",
+      "description": "Unique Simcoe County crossroads village centered at the meeting point of four historic townships (Essa, Innisfil, Tecumseth, and West Gwillimbury) and named for pioneer Thomas Cooke; preserved Victorian brick storefronts now anchor an antique-market village.",
+      "source_ids": [
+        "SRC-HV-003",
+        "SRC-HV-026"
+      ]
+    },
+    {
+      "id": "PLC-HV-048",
+      "name": "Lefroy",
+      "alternate_names": [
+        "Lefroy Station"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.2668,
+      "lon": -79.5663,
+      "coord_precision": "exact",
+      "watershed": "Lake Simcoe Basin (Cook's Bay)",
+      "municipality_modern": "Town of Innisfil",
+      "historic_jurisdiction": "Innisfil Township, Simcoe County",
+      "era_active": "1853-present",
+      "description": "Innisfil railway village founded in 1853 along the Ontario, Simcoe and Huron Union Railroad and named for scientist and Toronto Magnetic Observatory director Captain John Henry Lefroy; served as junction for the Belle Ewart harbour spur.",
+      "source_ids": [
+        "SRC-HV-003",
+        "SRC-HV-026",
+        "SRC-HV-028"
+      ]
+    },
+    {
+      "id": "PLC-HV-049",
+      "name": "Belle Ewart (Bell Ewart)",
+      "alternate_names": [
+        "Bell Ewart",
+        "Belle Ewart Ice Port"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.2714,
+      "lon": -79.5419,
+      "coord_precision": "exact",
+      "watershed": "Lake Simcoe (Cook's Bay)",
+      "municipality_modern": "Town of Innisfil",
+      "historic_jurisdiction": "Innisfil Township, Simcoe County",
+      "era_active": "1853-present",
+      "description": "Famed Cook's Bay lakeside port named for landowner James Bell Ewart; boomed as a Northern Railway lumber-shipping terminus and later became Ontario's premier winter ice-harvesting capital, shipping sawdust-packed Lake Simcoe ice blocks by rail to Toronto and U.S. cities.",
+      "source_ids": [
+        "SRC-HV-003",
+        "SRC-HV-026"
+      ]
+    },
+    {
+      "id": "PLC-HV-050",
+      "name": "Stroud",
+      "alternate_names": [
+        "Stroud Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.3265,
+      "lon": -79.6193,
+      "coord_precision": "exact",
+      "watershed": "Lake Simcoe Basin (Lovers Creek Margin)",
+      "municipality_modern": "Town of Innisfil",
+      "historic_jurisdiction": "Innisfil Township, Simcoe County",
+      "era_active": "1820s-present",
+      "description": "Historic Yonge Street crossroads village in northern Innisfil named for Stroud, Gloucestershire; served as Innisfil's nineteenth-century civic, stagecoach, and agricultural meeting center just south of Barrie.",
+      "source_ids": [
+        "SRC-HV-003",
+        "SRC-HV-026"
+      ]
+    },
+    {
+      "id": "PLC-HV-051",
+      "name": "Churchill",
+      "alternate_names": [
+        "Gimblett's Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.2518,
+      "lon": -79.6011,
+      "coord_precision": "exact",
+      "watershed": "Lake Simcoe Basin",
+      "municipality_modern": "Town of Innisfil",
+      "historic_jurisdiction": "Innisfil Township, Simcoe County",
+      "era_active": "1830s-present",
+      "description": "Traditional Yonge Street farming and tavern crossroads in central Innisfil linking Bradford and Stroud along the historic northern highway to Barrie.",
+      "source_ids": [
+        "SRC-HV-003",
+        "SRC-HV-026"
+      ]
+    },
+    {
+      "id": "PLC-HV-052",
+      "name": "Gilford",
+      "alternate_names": [
+        "Gilford Station"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.2212,
+      "lon": -79.5468,
+      "coord_precision": "exact",
+      "watershed": "Lake Simcoe (Cook's Bay)",
+      "municipality_modern": "Town of Innisfil",
+      "historic_jurisdiction": "Innisfil Township, Simcoe County",
+      "era_active": "1853-present",
+      "description": "Southern Innisfil shoreline and railway hamlet on Cook's Bay served by the 1853 Northern Railway, evolving from a grain and lumber siding into a quiet lakeside marina and cottage community.",
+      "source_ids": [
+        "SRC-HV-003",
+        "SRC-HV-026"
+      ]
+    },
+    {
+      "id": "PLC-HV-053",
+      "name": "Keswick",
+      "alternate_names": [
+        "Medina"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.2436,
+      "lon": -79.4758,
+      "coord_precision": "exact",
+      "watershed": "Lake Simcoe (Cook's Bay)",
+      "municipality_modern": "Town of Georgina",
+      "historic_jurisdiction": "North Gwillimbury Township, York County",
+      "era_active": "1820s-present",
+      "description": "Eastern Cook's Bay community in former North Gwillimbury Township (early name Medina) that evolved from a lakeside farming and radial-railway resort settlement into the largest urban centre of the Town of Georgina.",
+      "source_ids": [
+        "SRC-HV-025"
+      ]
+    },
+    {
+      "id": "PLC-HV-054",
+      "name": "Roches Point",
+      "alternate_names": [
+        "Roche's Point"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.2668,
+      "lon": -79.4996,
+      "coord_precision": "exact",
+      "watershed": "Lake Simcoe (Cook's Bay)",
+      "municipality_modern": "Town of Georgina",
+      "historic_jurisdiction": "North Gwillimbury Township, York County",
+      "era_active": "1820s-present",
+      "description": "Lake Simcoe headland hamlet north of Keswick famed for Christ Church (built 1862 in Gothic Revival fieldstone, designed by Rev. Walter Stennett) and nineteenth-century summer estates of Toronto families.",
+      "source_ids": [
+        "SRC-HV-025"
+      ]
+    },
+    {
+      "id": "PLC-HV-055",
+      "name": "Jackson's Point",
+      "alternate_names": [
+        "Bourchier's Point"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.3214,
+      "lon": -79.3703,
+      "coord_precision": "exact",
+      "watershed": "Lake Simcoe South Shore",
+      "municipality_modern": "Town of Georgina",
+      "historic_jurisdiction": "Georgina Township, York County",
+      "era_active": "1821-present",
+      "description": "Historic Lake Simcoe port and Victorian resort hamlet named for John Mills Jackson's family (related to Capt. William Bourchier); flourished as a lakeside railway-and-steamer resort terminus after the Lake Simcoe Junction Railway arrived in 1877 (later joined by the Metropolitan radial line).",
+      "source_ids": [
+        "SRC-HV-025",
+        "SRC-HV-028"
+      ]
+    },
+    {
+      "id": "PLC-HV-056",
+      "name": "Sutton",
+      "alternate_names": [
+        "Bourchier's Mills",
+        "Sutton West",
+        "Village of Sutton"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.3024,
+      "lon": -79.3565,
+      "coord_precision": "exact",
+      "watershed": "Black River (Lake Simcoe Basin)",
+      "municipality_modern": "Town of Georgina",
+      "historic_jurisdiction": "Georgina Township, York County (Incorporated Village until 1970)",
+      "era_active": "1821-present",
+      "description": "Black River milling village founded by Royal Navy veteran Capt. William Bourchier ('Bourchier's Mills') in the 1820s, adjacent to Sibbald family estates; its gristmill began supplying local electric power in 1890, and the incorporated Village of Sutton served as Georgina's commercial center until municipal amalgamation in 1971.",
+      "source_ids": [
+        "SRC-HV-025",
+        "SRC-HV-028"
+      ]
+    },
+    {
+      "id": "PLC-HV-057",
+      "name": "Pefferlaw",
+      "alternate_names": [
+        "Johnson's Mills"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.3147,
+      "lon": -79.2017,
+      "coord_precision": "exact",
+      "watershed": "Pefferlaw River (Lake Simcoe Basin)",
+      "municipality_modern": "Town of Georgina",
+      "historic_jurisdiction": "Georgina Township, York County",
+      "era_active": "1822-present",
+      "description": "Eastern Georgina river-mouth milling village established by Capt. William Johnson (settled c. 1819-1822; originally Johnson's Mills), taking the Gaelic-derived name Pefferlaw ('beautiful greensward')—suggested by William's brother George Johnson in Scotland—when its post office opened in 1851 around Capt. Johnson's death (March 28, 1851).",
+      "source_ids": [
+        "SRC-HV-025"
+      ]
+    },
+    {
+      "id": "PLC-HV-058",
+      "name": "Udora",
+      "alternate_names": [
+        "Udora Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.2578,
+      "lon": -79.184,
+      "coord_precision": "exact",
+      "watershed": "Pefferlaw River (Lake Simcoe Basin)",
+      "municipality_modern": "Town of Georgina / Township of Uxbridge",
+      "historic_jurisdiction": "Georgina and Scott Townships, York and Ontario Counties",
+      "era_active": "1850s-present",
+      "description": "Quiet rural crossroads hamlet straddling the historic York-Ontario county line (now Georgina and Uxbridge) in the Pefferlaw watershed, preserving a classic nineteenth-century farm-village community hall and church core.",
+      "source_ids": [
+        "SRC-HV-025"
+      ]
+    },
+    {
+      "id": "PLC-HV-059",
+      "name": "Shanty Bay",
+      "alternate_names": [
+        "Shanty Bay Village"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.4172,
+      "lon": -79.5694,
+      "coord_precision": "exact",
+      "watershed": "Lake Simcoe (Kempenfelt Bay North Shore)",
+      "municipality_modern": "Township of Oro-Medonte",
+      "historic_jurisdiction": "Oro Township, Simcoe County",
+      "era_active": "1830-present",
+      "description": "Historic Kempenfelt Bay gentry and pioneer village founded around 1830 by Lt.-Col. Edward O'Brien and diarist Mary Gapper O'Brien; famed for St. Thomas Anglican Church (begun 1838), one of Canada's rarest surviving rammed-earth ('mud-brick') architectural landmarks.",
+      "source_ids": [
+        "SRC-HV-010",
+        "SRC-HV-026",
+        "SRC-HV-027"
+      ]
+    },
+    {
+      "id": "PLC-HV-060",
+      "name": "Hawkestone",
+      "alternate_names": [
+        "Hodge's Landing"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.4971,
+      "lon": -79.4675,
+      "coord_precision": "exact",
+      "watershed": "Lake Simcoe North Shore (Hawkestone Creek)",
+      "municipality_modern": "Township of Oro-Medonte",
+      "historic_jurisdiction": "Oro Township, Simcoe County",
+      "era_active": "1830s-present",
+      "description": "Lake Simcoe wharf and railway hamlet midway between Barrie and Orillia (originally Hodge's Landing), thriving in the nineteenth century as a steamboat port, lumber shipping point, and Northern Railway station.",
+      "source_ids": [
+        "SRC-HV-010",
+        "SRC-HV-026"
+      ]
+    },
+    {
+      "id": "PLC-HV-061",
+      "name": "Craighurst",
+      "alternate_names": [
+        "Craig's Corners",
+        "Morrison's Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.5297,
+      "lon": -79.7258,
+      "coord_precision": "exact",
+      "watershed": "Nottawasaga River / Willow Creek Margin",
+      "municipality_modern": "Township of Oro-Medonte / Township of Springwater",
+      "historic_jurisdiction": "Intersection of Oro, Medonte, Flos, and Vespra Townships, Simcoe County",
+      "era_active": "1821-present",
+      "description": "Strategic Penetanguishene Road crossroads hamlet at the junction of four historic Simcoe County townships (Oro, Medonte, Flos, and Vespra), settled by pioneer John Craig in 1821 and serving nineteenth-century stagecoach and logging traffic north of Barrie.",
+      "source_ids": [
+        "SRC-HV-010",
+        "SRC-HV-026"
+      ]
+    },
+    {
+      "id": "PLC-HV-062",
+      "name": "Edgar",
+      "alternate_names": [
+        "Richardson's Corners"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 44.5085,
+      "lon": -79.6212,
+      "coord_precision": "exact",
+      "watershed": "Lake Simcoe Uplands (Oro Moraine)",
+      "municipality_modern": "Township of Oro-Medonte",
+      "historic_jurisdiction": "Oro Township, Simcoe County",
+      "era_active": "1820s-present",
+      "description": "Upland Oro Township crossroads hamlet along Old Barrie Road immediately east of the 1849 Oro African Methodist Episcopal Church (Wilberforce Street), historically linking Simcoe County's pioneer Black and Scottish farming communities.",
+      "source_ids": [
+        "SRC-HV-010",
+        "SRC-HV-026"
+      ]
+    }
+  ]
+}

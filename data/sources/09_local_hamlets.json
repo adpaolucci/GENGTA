@@ -1,0 +1,409 @@
+{
+  "schema_version": "1.0",
+  "shard": "09_local_hamlets",
+  "records": [
+    {
+      "id": "SRC-HV-001",
+      "title": "Past Years in Pickering: Sketches of the History of the Community",
+      "authors": [
+        "William R. Wood"
+      ],
+      "year": 1911,
+      "publisher": "William Briggs, Toronto",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": null,
+      "notes": "Foundational early twentieth-century local chronicle documenting Pickering Township's nineteenth-century mill hamlets including Whitevale (Majorville / Truman P. White), Brougham, Altona, Claremont, Greenwood, and Kinsale."
+    },
+    {
+      "id": "SRC-HV-002",
+      "title": "History of Weston",
+      "authors": [
+        "F.D. Cruickshank",
+        "J. Nason"
+      ],
+      "year": "1937 (reprint 1983)",
+      "publisher": "Weston Historical Society",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Standard local history of Weston on the Humber River, tracing its milling origins, incorporation as a village in 1881 and town in 1914, railway industries, and civic life prior to 1967 amalgamation into the Borough of York."
+    },
+    {
+      "id": "SRC-HV-003",
+      "title": "Innisfil Township Centennial 1850-1950: A Record of 100 Years of Progress",
+      "authors": [
+        "Innisfil Township Council"
+      ],
+      "year": 1951,
+      "publisher": "Township of Innisfil / The Barrie Examiner",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Centennial municipal history detailing Innisfil's lakeside and crossroads villages including Belle Ewart (lumber and ice harvesting), Lefroy, Stroud, Churchill, Gilford, and four-township Cookstown."
+    },
+    {
+      "id": "SRC-HV-004",
+      "title": "A History of Scarborough",
+      "authors": [
+        "Robert R. Bonis"
+      ],
+      "year": 1965,
+      "publisher": "Scarborough Public Library",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Definitive local history of Scarborough Township's absorbed rural hamlets including Agincourt (John Hill, 1858), Malvern, and Highland Creek."
+    },
+    {
+      "id": "SRC-HV-005",
+      "title": "East Gwillimbury in the Nineteenth Century: A Centennial History of the Township of East Gwillimbury",
+      "authors": [
+        "Gladys M. Rolling"
+      ],
+      "year": 1967,
+      "publisher": "The Ryerson Press, Toronto",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Centennial township history tracing East Gwillimbury's historic villages of Holland Landing, Sharon (Hope), Queensville, and Mount Albert (formerly Newland, renamed 1864)."
+    },
+    {
+      "id": "SRC-HV-006",
+      "title": "Pioneering in North York: A History of the Borough",
+      "authors": [
+        "Patricia W. Hart"
+      ],
+      "year": 1968,
+      "publisher": "General Publishing Company Limited, Toronto",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Comprehensive history of the absorbed Yonge Street and Don Valley villages of North York, including Hogg's Hollow (James Hogg, 1824), Lansing (1866), Willowdale (David Gibson, 1855), Newtonbrook, and Oriole (Henry Farm)."
+    },
+    {
+      "id": "SRC-HV-007",
+      "title": "A History of Vaughan Township",
+      "authors": [
+        "G. Elmore Reaman"
+      ],
+      "year": 1971,
+      "publisher": "University of Toronto Press / Vaughan Township Historical Society",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Authoritative township monograph documenting Vaughan's rural hamlets and railway villages including Thornhill (west side), Concord, Maple, Woodbridge, Kleinburg, and Nashville."
+    },
+    {
+      "id": "SRC-HV-008",
+      "title": "Etobicoke: From Furrow to Borough",
+      "authors": [
+        "Esther Heyes"
+      ],
+      "year": 1974,
+      "publisher": "Borough of Etobicoke",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Official borough history covering Humber River and western Etobicoke villages including Lambton Mills (William Cooper / Sir William Pearce Howland), Thistletown (John Thistle), and Claireville (Jean du Petit Pont de la Haye, 1849)."
+    },
+    {
+      "id": "SRC-HV-009",
+      "title": "Early Settlements of King Township, Ontario",
+      "authors": [
+        "Elizabeth McClure Gillham"
+      ],
+      "year": 1975,
+      "publisher": "E.G. Gillham, King City",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Foundational local settlement study of King Township's moraine and valley hamlets including King City (Springhill), Nobleton, Schomberg, Lloydtown, Kettleby, Pottageville, Temperanceville, and Ansnorveldt."
+    },
+    {
+      "id": "SRC-HV-010",
+      "title": "Kith 'n Kin: Reminiscences, Biographies, Genealogies, Photographs Featuring Oro Township Pioneer Families",
+      "authors": [
+        "Joanna McEwen"
+      ],
+      "year": 1978,
+      "publisher": "Corporation of the Township of Oro",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "421-page municipal pioneer compilation documenting Oro Township's historic lakeside and upland hamlets including Shanty Bay (Edward & Mary Gapper O'Brien, 1838 rammed-earth church), Hawkestone, Edgar, and Craighurst."
+    },
+    {
+      "id": "SRC-HV-011",
+      "title": "Markham 1793-1900",
+      "authors": [
+        "Isabel Champion"
+      ],
+      "year": 1979,
+      "publisher": "Markham Historical Society",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Comprehensive historical society volume covering Markham's nineteenth-century villages including Thornhill (east side), Unionville (Ira White / 1871 railway), Buttonville (John Button), German Mills, Victoria Square, and Old Gormley."
+    },
+    {
+      "id": "SRC-HV-012",
+      "title": "Meadowvale Village Heritage Conservation District By-law 453-80 and Conservation District Plan",
+      "authors": [
+        "City of Mississauga"
+      ],
+      "year": 1980,
+      "publisher": "City of Mississauga",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": "https://www.mississauga.ca",
+      "identifier": "Mississauga By-law 453-80",
+      "notes": "Landmark municipal heritage statute designating Meadowvale Village on the Credit River as Ontario's first Heritage Conservation District under Part V of the Ontario Heritage Act."
+    },
+    {
+      "id": "SRC-HV-013",
+      "title": "Whitevale Heritage Conservation District By-law 4074/92 and Heritage Conservation District Plan",
+      "authors": [
+        "City of Pickering"
+      ],
+      "year": "1992-1993",
+      "publisher": "City of Pickering",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": "https://www.pickering.ca",
+      "identifier": "Pickering By-law 4074/92",
+      "notes": "Municipal heritage designation (passed June 1993 under Part V of the Ontario Heritage Act) safeguarding the nineteenth-century Duffins Creek mill village of Whitevale following the 1972 Pickering Airport expropriation."
+    },
+    {
+      "id": "SRC-HV-014",
+      "title": "Whitchurch Township",
+      "authors": [
+        "Jean Barkey",
+        "Whitchurch History Book Committee"
+      ],
+      "year": 1993,
+      "publisher": "The Boston Mills Press / Stoddart Publishing, Erin",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Detailed township history covering Oak Ridges Moraine communities in Whitchurch including Vandorf (Van Nostrand), Gormley (Old and New Gormley, 1906 railway shift), Ballantrae, and Musselman's Lake."
+    },
+    {
+      "id": "SRC-HV-015",
+      "title": "Toronto's Lost Villages",
+      "authors": [
+        "Ron Brown"
+      ],
+      "year": 1997,
+      "publisher": "Polar Bear Press, Toronto",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Geographic and heritage survey of the nineteenth-century crossroads villages, mill towns, and police villages absorbed into metropolitan Toronto, including Lambton Mills, Weston, Thistletown, Claireville, Hogg's Hollow, Lansing, Willowdale, Newtonbrook, Oriole, Agincourt, Malvern, and Highland Creek."
+    },
+    {
+      "id": "SRC-HV-016",
+      "title": "Meadowvale: Mills to Millennium",
+      "authors": [
+        "Kathleen A. Hicks"
+      ],
+      "year": 2004,
+      "publisher": "Mississauga Library System",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Authoritative village history tracing Meadowvale's Credit River milling origins, vernacular architecture, suburban survival, and 1980 designation as Ontario's first Heritage Conservation District."
+    },
+    {
+      "id": "SRC-HV-017",
+      "title": "Port Credit: Past to Present",
+      "authors": [
+        "Kathleen A. Hicks"
+      ],
+      "year": 2007,
+      "publisher": "Mississauga Library System",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Comprehensive history of Port Credit at the Credit River mouth, covering its 1834 harbour company, stonehooking shipping era, 1909 police village, 1914 village and 1961 town incorporations, and 1974 amalgamation into Mississauga."
+    },
+    {
+      "id": "SRC-HV-018",
+      "title": "Heritage Mississauga: Historic Villages of Mississauga Digital Archive",
+      "authors": [
+        "Heritage Mississauga"
+      ],
+      "year": 2024,
+      "publisher": "Heritage Mississauga",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://www.heritagemississauga.com",
+      "identifier": null,
+      "notes": "Curated local heritage files documenting Streetsville, Meadowvale Village, and Port Credit, including historic maps, stonehooking records, and Old Port Credit Village Heritage Conservation District (2005)."
+    },
+    {
+      "id": "SRC-HV-019",
+      "title": "William Perkins Bull Collection and Peel Historic Hamlets Archives (PAMA)",
+      "authors": [
+        "Peel Art Gallery, Museum and Archives",
+        "William Perkins Bull"
+      ],
+      "year": "1930s-2024",
+      "publisher": "Region of Peel",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": "https://www.pama.peelregion.ca/",
+      "identifier": null,
+      "notes": "Primary archival files documenting historic Peel County villages including Bolton (George & James Bolton, 1822), Palgrave, Cheltenham (Charles Haines / Cheltenham Brickworks), Belfountain (Charles Mack, 1908), Claireville, Streetsville, and Meadowvale."
+    },
+    {
+      "id": "SRC-HV-020",
+      "title": "Claireville Dam (1964) and Humber Watershed Flood Control Infrastructure Records",
+      "authors": [
+        "Toronto and Region Conservation Authority"
+      ],
+      "year": 2024,
+      "publisher": "Toronto and Region Conservation Authority",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://trca.ca",
+      "identifier": null,
+      "notes": "Official watershed engineering and conservation records detailing the post-Hurricane Hazel construction of Claireville Dam (1964) and the expropriation/relocation of historic Claireville rural properties."
+    },
+    {
+      "id": "SRC-HV-021",
+      "title": "City of Toronto Historic Sites and Neighbourhood Heritage Profiles (Gibson House, Lambton House, Weston, Willowdale, Agincourt)",
+      "authors": [
+        "City of Toronto Museums & Heritage Services"
+      ],
+      "year": 2024,
+      "publisher": "City of Toronto",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://www.toronto.ca",
+      "identifier": null,
+      "notes": "Municipal heritage documentation for absorbed Toronto villages, David Gibson's 1851 Willowdale brick homestead, Lambton Mills / Lambton House (1860), Weston, and Scarborough villages."
+    },
+    {
+      "id": "SRC-HV-022",
+      "title": "York Region Municipal Heritage Conservation Districts and Hamlet Histories (Thornhill, Unionville, Buttonville, Victoria Square, Concord, Maple, Gormley)",
+      "authors": [
+        "City of Markham",
+        "City of Vaughan",
+        "Town of Whitchurch-Stouffville"
+      ],
+      "year": 2024,
+      "publisher": "City of Markham / City of Vaughan",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.markham.ca",
+      "identifier": null,
+      "notes": "Municipal heritage district plans and local archives documenting Thornhill's dual Vaughan/Markham heritage districts, Unionville Main Street, Buttonville, Victoria Square, Concord, Maple, Nashville, Vandorf, and Old/New Gormley."
+    },
+    {
+      "id": "SRC-HV-023",
+      "title": "Town of Whitby and Township of Uxbridge Heritage Village Inventories (Brooklin, Goodwood, Zephyr)",
+      "authors": [
+        "Town of Whitby",
+        "Township of Uxbridge"
+      ],
+      "year": 2024,
+      "publisher": "Town of Whitby / Township of Uxbridge",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.whitby.ca",
+      "identifier": null,
+      "notes": "Municipal heritage inventories covering Brooklin (originally Winchester, Campbell family 1840s, Brooklin Heritage Conservation District), Goodwood (1871 Toronto and Nipissing Railway), and Zephyr."
+    },
+    {
+      "id": "SRC-HV-024",
+      "title": "1972 Pickering Airport Expropriation Records, North Pickering Rural Hamlets, and Rouge National Urban Park Transfers",
+      "authors": [
+        "Transport Canada",
+        "Parks Canada"
+      ],
+      "year": "1972-2025",
+      "publisher": "Government of Canada",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://parks.canada.ca",
+      "identifier": null,
+      "notes": "Federal records documenting the March 2, 1972 joint federal-provincial announcement of intent to expropriate 18,600 acres (formally expropriated January 30, 1973) affecting Brougham, Whitevale, Altona, Claremont, Greenwood, and Kinsale, grassroots resistance (People or Planes / Land Over Landings), and subsequent Rouge National Urban Park transfers."
+    },
+    {
+      "id": "SRC-HV-025",
+      "title": "Town of Georgina and Georgina Historical Society: Historic Communities of South Lake Simcoe",
+      "authors": [
+        "Town of Georgina",
+        "Georgina Historical Society"
+      ],
+      "year": 2024,
+      "publisher": "Town of Georgina",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://www.georgina.ca",
+      "identifier": null,
+      "notes": "Local archives covering Keswick, Roches Point (1862 Christ Church), Jackson's Point (1877 Lake Simcoe Junction Railway), Sutton (Capt. William Bourchier's mills, 1890 electric mill), Pefferlaw (William Johnson, 1822), and Udora."
+    },
+    {
+      "id": "SRC-HV-026",
+      "title": "Town of Innisfil and Township of Oro-Medonte Heritage Archives",
+      "authors": [
+        "Town of Innisfil",
+        "Township of Oro-Medonte"
+      ],
+      "year": 2024,
+      "publisher": "Town of Innisfil / Township of Oro-Medonte",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://www.innisfil.ca",
+      "identifier": null,
+      "notes": "Municipal heritage documentation for Belle Ewart (James Bell Ewart, lumber & Lake Simcoe ice harvesting), Lefroy (1853), Stroud, Churchill, Gilford, Cookstown, Shanty Bay (1838 rammed-earth St. Thomas Church), Hawkestone (Hodge's Landing), Craighurst (John Craig), and Edgar."
+    },
+    {
+      "id": "SRC-HV-027",
+      "title": "Ontario Heritage Trust Provincial Plaque Series: Corridor Villages, Railways, and Landmarks",
+      "authors": [
+        "Ontario Heritage Trust"
+      ],
+      "year": 2024,
+      "publisher": "Ontario Heritage Trust",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://www.heritagetrust.on.ca",
+      "identifier": null,
+      "notes": "Vetted provincial plaques commemorating the Holland Marsh (1934 Dutch settlement of Ansnorveldt and Springdale), Sir William Osler's 1849 Bond Head birthplace, St. Thomas Anglican Church at Shanty Bay (1838), Meadowvale Village, Whitevale, and corridor rail links."
+    },
+    {
+      "id": "SRC-HV-028",
+      "title": "Dictionary of Canadian Biography and The Canadian Encyclopedia: Corridor Founders, Railways, and Local Landmarks",
+      "authors": [
+        "University of Toronto",
+        "Université Laval",
+        "Historica Canada"
+      ],
+      "year": "1966-2024",
+      "publisher": "University of Toronto / Historica Canada",
+      "source_type": "reference_encyclopedia",
+      "tier": "tier4_reference",
+      "url": "https://www.biographi.ca",
+      "identifier": null,
+      "notes": "Scholarly reference entries documenting Sir William Osler (Bond Head), Sir William Pearce Howland (Lambton Mills), Premier George S. Henry (Oriole), John Henry Lefroy, Susan Sibbald (Georgina), the Toronto and Nipissing Railway (1871), and the Schomberg and Aurora Railway (1902-1927)."
+    }
+  ]
+}

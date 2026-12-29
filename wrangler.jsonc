@@ -1,11 +1,14 @@
 {
   // Cloudflare Workers Static Assets configuration for https://gengta.eyeeh.ca
   "name": "gengta",
+  "main": "scripts/cf_worker.js",
   "compatibility_date": "2026-12-29",
   "assets": {
     "directory": "./dist/web",
-    "not_found_handling": "404-page",
-    "html_handling": "none"
+    "binding": "ASSETS",
+    "not_found_handling": "none",
+    "html_handling": "none",
+    "run_worker_first": false
   },
   "routes": [
     {

@@ -1181,10 +1181,17 @@ console.log("JS_HELPERS_OK");
         self.assertNotIn("</span> .", rendered)
         self.assertIn('<div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table class="md-table">', rendered)
 
-        # Verify live wrangler.jsonc enforces 404-page and html_handling=none
+        # Verify live wrangler.jsonc enforces html_handling=none + cf_worker.js for / -> index.html & 404.html
         wrangler_txt = (REPO_ROOT / "wrangler.jsonc").read_text(encoding="utf-8")
-        self.assertIn('"not_found_handling": "404-page"', wrangler_txt)
+        self.assertIn('"main": "scripts/cf_worker.js"', wrangler_txt)
         self.assertIn('"html_handling": "none"', wrangler_txt)
+        self.assertIn('"not_found_handling": "none"', wrangler_txt)
+        worker_path = REPO_ROOT / "scripts" / "cf_worker.js"
+        self.assertTrue(worker_path.is_file(), "Missing scripts/cf_worker.js")
+        worker_txt = worker_path.read_text(encoding="utf-8")
+        self.assertIn('"/index.html"', worker_txt)
+        self.assertIn('"/404.html"', worker_txt)
+        self.assertIn("status: 404", worker_txt)
 
 
 if __name__ == "__main__":

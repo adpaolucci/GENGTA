@@ -106,8 +106,12 @@ def _render_inline_md(text: str) -> str:
 
     work = SRC_CITE_INLINE_RE.sub(_cite_badge, work)
 
-    # Strip any stray horizontal whitespace immediately between a citation badge and following punctuation
-    work = re.sub(r"(\x00CITE\d+\x00)[ \t]+([,.;:)])", r"\1\2", work)
+    # Bind citation badge tightly to immediately following punctuation with zero intervening space
+    work = re.sub(
+        r"(\x00CITE\d+\x00)[ \t]*([,.;:)])",
+        r'<span class="cite-punct">\1\2</span>',
+        work,
+    )
 
     # 5. Bold (including nested italic) and italic
     work = _format_emphasis(work)
@@ -842,6 +846,7 @@ section.panel.active { display: block; }
 .pill.conf-estimated { background: var(--pill-est-bg); color: var(--pill-est-ink); }
 
 .cite-group { display: inline; }
+.cite-punct { white-space: nowrap; }
 .cite-chip {
   font-family: var(--font-mono);
   font-size: 0.72rem;
@@ -854,7 +859,9 @@ section.panel.active { display: block; }
   color: var(--accent);
   cursor: pointer;
 }
-.cite-group .cite-chip:last-child { margin-right: 0; }
+.cite-group .cite-chip { margin: 1px 3px 1px 0; padding: 1px 5px; }
+.cite-group .cite-chip:last-child,
+.cite-group .cite-chip:only-child { margin-right: 0; }
 .cite-chip:hover { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
 
 /* Map layout */
@@ -1930,6 +1937,7 @@ function flashButtonCopied(btn, origLabel) {
 }
 
 document.getElementById("btn-copy-chicago").addEventListener("click", async e => {
+  const btn = e.currentTarget;
   if (!activeModalSource) return;
   const txt = formatChicago(activeModalSource);
   const pre = document.getElementById("modal-cite-preview");
@@ -1938,11 +1946,12 @@ document.getElementById("btn-copy-chicago").addEventListener("click", async e =>
   const ok = await copyOfflineText(txt);
   const msg = ok ? "Copied Chicago citation!" : "Ready to copy below.";
   document.getElementById("modal-copy-status").textContent = msg;
-  if (ok) flashButtonCopied(e.currentTarget, "Copy Chicago");
+  if (ok && btn) flashButtonCopied(btn, "Copy Chicago");
   announce(msg);
 });
 
 document.getElementById("btn-copy-bibtex").addEventListener("click", async e => {
+  const btn = e.currentTarget;
   if (!activeModalSource) return;
   const txt = formatBibTeX(activeModalSource);
   const pre = document.getElementById("modal-cite-preview");
@@ -1951,7 +1960,7 @@ document.getElementById("btn-copy-bibtex").addEventListener("click", async e => 
   const ok = await copyOfflineText(txt);
   const msg = ok ? "Copied BibTeX entry!" : "Ready to copy below.";
   document.getElementById("modal-copy-status").textContent = msg;
-  if (ok) flashButtonCopied(e.currentTarget, "Copy BibTeX");
+  if (ok && btn) flashButtonCopied(btn, "Copy BibTeX");
   announce(msg);
 });
 

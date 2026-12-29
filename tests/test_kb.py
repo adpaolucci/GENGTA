@@ -1021,7 +1021,7 @@ console.log("JS_HELPERS_OK");
             ):
                 self.assertIn(c_marker, css)
 
-            # Verify app.js supports AbortController, complete deep-links, presets & human labels
+            # Verify app.js supports AbortController, complete deep-links, presets, human labels & safe async copy
             app_js = (web_dir / "assets" / "app.js").read_text(encoding="utf-8")
             for a_marker in (
                 "AbortController",
@@ -1031,8 +1031,10 @@ console.log("JS_HELPERS_OK");
                 'head === "source"',
                 'head === "dispute"',
                 'head === "archaeology"',
+                "const btn = e.currentTarget;",
             ):
                 self.assertIn(a_marker, app_js)
+            self.assertNotIn("flashButtonCopied(e.currentTarget", app_js)
 
             # Verify _headers strict CSP, single-value Cache-Control (not under /*), and ! CSP detach
             headers_txt = (web_dir / "_headers").read_text(encoding="utf-8")

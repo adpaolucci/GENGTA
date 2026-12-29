@@ -1,0 +1,1288 @@
+{
+  "schema_version": "1.0",
+  "shard": "09_law_politics_faith",
+  "records": [
+    {
+      "id": "EVT-LP-001",
+      "title": "Passage of the Judicature Act of Upper Canada (34 Geo. III, c. 2) Establishing the Court of King's Bench",
+      "era": "upper_canada",
+      "date_start": "1794-07-09",
+      "date_end": null,
+      "date_display": "July 9, 1794",
+      "date_precision": "exact_day",
+      "sort_year": 1794.52,
+      "summary": "The Legislature of Upper Canada enacted the Judicature Act (34 Geo. III, c. 2), abolishing the old district Courts of Common Pleas and establishing a centralized Court of King's Bench alongside provincial assize circuits serving the Home District and all Upper Canadian districts.",
+      "significance": "Created the foundational English common-law superior trial court architecture of Upper Canada and Ontario, anchoring appellate and assize justice in the Home District once the seat of government moved to York in 1797.",
+      "themes": [
+        "governance"
+      ],
+      "place_names": [
+        "Home District",
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-001",
+        "PLC-ST-016"
+      ],
+      "entity_ids": [
+        "ENT-UC-001",
+        "ENT-UC-042"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-001",
+        "SRC-LP-020",
+        "SRC-LP-023"
+      ]
+    },
+    {
+      "id": "EVT-LP-002",
+      "title": "Founding of the Law Society of Upper Canada (37 Geo. III, c. 13)",
+      "era": "upper_canada",
+      "date_start": "1797-07-17",
+      "date_end": null,
+      "date_display": "July 17, 1797",
+      "date_precision": "exact_day",
+      "sort_year": 1797.54,
+      "summary": "Upper Canada enacted 37 Geo. III, c. 13, authorizing the province's legal practitioners to organize a self-governing Law Society responsible for legal education, call to the bar, and professional discipline.",
+      "significance": "Established the oldest continuously operating self-governing legal society in North America outside Britain, creating the institutional guild that shaped Upper Canada's bar, judiciary, and Osgoode Hall.",
+      "themes": [
+        "governance",
+        "culture"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)",
+        "Home District"
+      ],
+      "place_ids": [
+        "PLC-ST-001",
+        "PLC-ST-016"
+      ],
+      "entity_ids": [
+        "ENT-CL-021",
+        "ENT-UC-042"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-002",
+        "SRC-LP-021",
+        "SRC-LP-022"
+      ]
+    },
+    {
+      "id": "EVT-LP-003",
+      "title": "Construction of Osgoode Hall and Elevation of Chief Justice Sir John Beverley Robinson",
+      "era": "upper_canada",
+      "date_start": "1829",
+      "date_end": "1832",
+      "date_display": "1829-1832",
+      "date_precision": "year",
+      "sort_year": 1829.5,
+      "summary": "In 1829 the Law Society of Upper Canada began building Osgoode Hall on Queen Street West to designs by architect John Ewart (opened 1832), the same year Sir John Beverley Robinson was appointed Chief Justice of Upper Canada.",
+      "significance": "Gave Ontario's bar and superior courts their enduring architectural nerve centre while placing the colony's foremost conservative jurist at the head of the Court of King's Bench for thirty-three years (1829-1862).",
+      "themes": [
+        "governance",
+        "culture",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-013",
+        "ENT-CL-021",
+        "ENT-UC-029"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-020",
+        "SRC-LP-021",
+        "SRC-LP-022",
+        "SRC-LP-024"
+      ]
+    },
+    {
+      "id": "EVT-LP-004",
+      "title": "Appointment of High Bailiff William Higgins and Founding of Toronto's Municipal Police Force",
+      "era": "upper_canada",
+      "date_start": "1834",
+      "date_end": null,
+      "date_display": "1834",
+      "date_precision": "year",
+      "sort_year": 1834.3,
+      "summary": "Following Toronto's March 1834 municipal incorporation, city council appointed William Higgins as Toronto's first High Bailiff and full-time municipal constable, inaugurating an organized urban constabulary plagued early on by partisan and sectarian conflict.",
+      "significance": "Marked the institutional origin of the Toronto Police Service—one of the earliest permanent municipal police departments in North America—and inaugurated a quarter-century struggle over political interference and Orange Order patronage in civic policing.",
+      "themes": [
+        "governance",
+        "urbanization"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-022",
+        "ENT-UC-032",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-026",
+        "SRC-LP-028",
+        "SRC-RF-047"
+      ]
+    },
+    {
+      "id": "EVT-LP-005",
+      "title": "Opening of the Simcoe District Stone Courthouse and Gaol on Court House Hill in Barrie",
+      "era": "upper_canada",
+      "date_start": "1843",
+      "date_end": null,
+      "date_display": "1843",
+      "date_precision": "year",
+      "sort_year": 1843.5,
+      "summary": "Coinciding with the separation of the Simcoe District from the Home District, Barrie opened its stone courthouse and gaol complex on Court House Hill (gaol designed by architect Thomas Young), anchoring assize trials and Quarter Sessions at Kempenfelt Bay.",
+      "significance": "Extended permanent superior-court infrastructure north across the Oak Ridges Moraine to the Lake Simcoe basin, ending Simcoe settlers' gruelling overland journeys to York/Toronto for legal administration.",
+      "themes": [
+        "governance",
+        "infrastructure",
+        "settlement"
+      ],
+      "place_names": [
+        "Kempenfelt Bay and Town of Barrie",
+        "Home District"
+      ],
+      "place_ids": [
+        "PLC-PH-001",
+        "PLC-PH-029",
+        "PLC-PH-030",
+        "PLC-ST-008",
+        "PLC-ST-016"
+      ],
+      "entity_ids": [
+        "ENT-UC-042"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-024",
+        "SRC-LP-025",
+        "SRC-LP-041"
+      ]
+    },
+    {
+      "id": "EVT-LP-006",
+      "title": "Baldwin-Blake Administration of Justice Reforms Establish the Court of Error and Appeal (12 Vict., c. 63 & c. 64)",
+      "era": "upper_canada",
+      "date_start": "1849-05-30",
+      "date_end": null,
+      "date_display": "May 30, 1849",
+      "date_precision": "exact_day",
+      "sort_year": 1849.42,
+      "summary": "Alongside the Municipal Corporations Act, the Baldwin-LaFontaine ministry passed 12 Vict., c. 63 (creating the Court of Common Pleas and reorganizing the Court of Error and Appeal composed of superior court judges) together with companion statute 12 Vict., c. 64 (reforming the Court of Chancery under Chancellor William Hume Blake).",
+      "significance": "Replaced executive-council appellate review with an independent judicial Court of Error and Appeal—the direct institutional predecessor of the modern Court of Appeal for Ontario sitting at Osgoode Hall.",
+      "themes": [
+        "governance"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-UC-040"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-003",
+        "SRC-LP-020",
+        "SRC-LP-023"
+      ]
+    },
+    {
+      "id": "EVT-LP-007",
+      "title": "Completion of Cumberland & Storm's Adelaide Street (York) and Whitby (Ontario County) Courthouses",
+      "era": "industrial_rail",
+      "date_start": "1853",
+      "date_end": "1854",
+      "date_display": "1853-1854",
+      "date_precision": "year",
+      "sort_year": 1853.4,
+      "summary": "Following the 1849 county reorganization, Toronto architectural partnerships led by Frederic W. Cumberland completed the York County Courthouse on Adelaide Street East (1853, Cumberland & Ridout) and the Classical Revival Ontario County Courthouse in Whitby (1854, Cumberland & Storm).",
+      "significance": "Established monumental Classical Revival courthouse architecture as the physical expression of post-Baldwin Act county autonomy across both York County and newly separated Ontario County (modern Durham Region).",
+      "themes": [
+        "governance",
+        "infrastructure",
+        "culture"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)",
+        "Whitby Township"
+      ],
+      "place_ids": [
+        "PLC-ST-001",
+        "PLC-ST-030"
+      ],
+      "entity_ids": [
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-024",
+        "SRC-LP-041"
+      ]
+    },
+    {
+      "id": "EVT-LP-008",
+      "title": "Establishment of the Barrie Municipal Police Force on Kempenfelt Bay",
+      "era": "industrial_rail",
+      "date_start": "1853",
+      "date_end": "1854",
+      "date_display": "1853-1854",
+      "date_precision": "year",
+      "sort_year": 1853.5,
+      "summary": "Coinciding with the 1853 arrival of the Ontario, Simcoe and Huron Railroad at Allandale and Barrie's incorporation as a town, local authorities established dedicated municipal policing in 1853-1854 with Simcoe County Constable Joseph Rogers beginning service as early chief constable (serving until 1888).",
+      "significance": "Founded one of Ontario's oldest continuous municipal police services outside Toronto, illustrating how mid-nineteenth-century rail-head commercial growth accelerated formal policing in the Lake Simcoe basin.",
+      "themes": [
+        "governance",
+        "urbanization"
+      ],
+      "place_names": [
+        "Kempenfelt Bay and Town of Barrie"
+      ],
+      "place_ids": [
+        "PLC-PH-029",
+        "PLC-PH-030",
+        "PLC-ST-008"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-026",
+        "SRC-LP-042"
+      ]
+    },
+    {
+      "id": "EVT-LP-009",
+      "title": "The Toronto Circus (Clown) Riot Exposes Sectarian Breakdown in Civic Policing",
+      "era": "industrial_rail",
+      "date_start": "1855-07-12",
+      "date_end": "1855-07-13",
+      "date_display": "July 12-13, 1855",
+      "date_precision": "exact_day",
+      "sort_year": 1855.53,
+      "summary": "A brawl between visiting S.B. Howes' Star Troupe circus employees and Orange-dominated Toronto volunteer firefighters escalated into a two-day mob assault on the circus grounds at the Fair Green, while municipal constables stood passively by until Mayor George Washington Allan called out militia troops.",
+      "significance": "Publicly discredited Toronto's patronage-ridden, Orange-aligned constabulary under High Constable Samuel Sherwood and catalyzed provincial legislation to depoliticize urban police administration.",
+      "themes": [
+        "governance",
+        "war_conflict",
+        "urbanization"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-022",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-026",
+        "SRC-LP-028",
+        "SRC-RF-047"
+      ]
+    },
+    {
+      "id": "EVT-LP-010",
+      "title": "Toronto Police Purge, Board of Commissioners Reform, and Cumberland & Storm's Osgoode Hall Expansion",
+      "era": "industrial_rail",
+      "date_start": "1858",
+      "date_end": "1859",
+      "date_display": "1858-1859",
+      "date_precision": "year",
+      "sort_year": 1859.1,
+      "summary": "Acting under the 1858 Municipal Institutions Act (22 Vict., c. 99), Toronto's new Board of Commissioners of Police dismissed Chief Constable Samuel Sherwood and the entire force in early 1859, appointing former British Army Captain William Stratton Prince to build a disciplined, uniformed constabulary—the same year Cumberland & Storm completed their monumental south facade and Great Library at Osgoode Hall (1856-1859).",
+      "significance": "Created the modern Canadian template of arm's-length municipal police boards and professionalized policing while crowning Osgoode Hall as the architectural monument of Upper Canadian law.",
+      "themes": [
+        "governance",
+        "infrastructure",
+        "urbanization"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-021",
+        "ENT-CL-022",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-004",
+        "SRC-LP-022",
+        "SRC-LP-026",
+        "SRC-LP-028"
+      ]
+    },
+    {
+      "id": "EVT-LP-011",
+      "title": "Opening of William Thomas's Toronto Don Jail as a Reform Penal Institution",
+      "era": "industrial_rail",
+      "date_start": "1864",
+      "date_end": null,
+      "date_display": "1864",
+      "date_precision": "year",
+      "sort_year": 1864.5,
+      "summary": "Designed by English-born architect William Thomas (1859) and completed by his sons after his 1860 death, the Renaissance Revival Toronto (Don) Jail opened overlooking the lower Don Valley as a purpose-built reform institution featuring airy radial cellblocks and sanitation, operating until 1977.",
+      "significance": "Embodied mid-Victorian penal-reform ideals while becoming Ontario's most notorious custodial and capital-punishment facility over its 113-year active history before adaptive reuse as part of Bridgepoint Active Healthcare.",
+      "themes": [
+        "governance",
+        "infrastructure",
+        "culture"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)",
+        "Don River Watershed"
+      ],
+      "place_ids": [
+        "PLC-PH-018",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-028",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-024",
+        "SRC-LP-025",
+        "SRC-LP-041"
+      ]
+    },
+    {
+      "id": "EVT-LP-012",
+      "title": "Opening of William Kauffmann's Peel County Courthouse and Jail in Brampton",
+      "era": "industrial_rail",
+      "date_start": "1867-01",
+      "date_end": null,
+      "date_display": "January 1867",
+      "date_precision": "month",
+      "sort_year": 1867.05,
+      "summary": "Following a bitter county-seat contest between Brampton, Streetsville, and Malton, Peel County formally separated from York County and opened its Venetian Gothic / Italianate courthouse and jail designed by Toronto architect William Kauffmann in January 1867.",
+      "significance": "Anchored Brampton as the judicial and administrative capital of Peel for more than a century and a half—an architectural landmark preserved today as the Peel Art Gallery, Museum and Archives (PAMA).",
+      "themes": [
+        "governance",
+        "infrastructure",
+        "culture"
+      ],
+      "place_names": [
+        "Brampton",
+        "Chinguacousy Township",
+        "Streetsville"
+      ],
+      "place_ids": [
+        "PLC-ST-032",
+        "PLC-ST-047",
+        "PLC-ST-048"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-024",
+        "SRC-LP-025",
+        "SRC-LP-041"
+      ]
+    },
+    {
+      "id": "EVT-LP-013",
+      "title": "Sir Oliver Mowat Becomes Premier, Anchoring Ontario's 24-Year Reform-Liberal Dynasty",
+      "era": "industrial_rail",
+      "date_start": "1872-10-25",
+      "date_end": "1896-07-21",
+      "date_display": "October 25, 1872 - July 21, 1896",
+      "date_precision": "exact_day",
+      "sort_year": 1872.82,
+      "summary": "Former Vice-Chancellor of the Court of Chancery Oliver Mowat assumed the Ontario premiership in October 1872, governing for nearly twenty-four years on a coalition of rural agrarian Reformers across York, Pickering, Ontario, and Simcoe counties—complemented federally by York North Liberal MP Sir William Mulock (1882-1905).",
+      "significance": "Consolidated provincial constitutional autonomy against Ottawa through Privy Council victories, modernized Ontario's courts and franchise, and demonstrated the enduring political divergence between Conservative Orange Toronto and the surrounding rural Reform belt.",
+      "themes": [
+        "governance"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)",
+        "Newmarket",
+        "Pickering Township",
+        "Kempenfelt Bay and Town of Barrie"
+      ],
+      "place_ids": [
+        "PLC-ST-001",
+        "PLC-ST-008",
+        "PLC-ST-029",
+        "PLC-ST-045"
+      ],
+      "entity_ids": [
+        "ENT-CL-016",
+        "ENT-IN-019"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-023",
+        "SRC-LP-033"
+      ]
+    },
+    {
+      "id": "EVT-LP-014",
+      "title": "The Toronto Jubilee Riots Highlight Sectarian Conflict in the 'Belfast of Canada'",
+      "era": "industrial_rail",
+      "date_start": "1875-09-26",
+      "date_end": "1875-10-03",
+      "date_display": "September 26 and October 3, 1875",
+      "date_precision": "exact_day",
+      "sort_year": 1875.74,
+      "summary": "On two consecutive Sundays in autumn 1875, hostile crowds strongly backed by Protestant Orange Order militants attacked Roman Catholic Jubilee pilgrimage processions organized by Archbishop John Joseph Lynch near St. Michael's Cathedral and St. Mary's Church, unleashing stone-throwing and gunfire that required militia and cavalry deployment.",
+      "significance": "Marked the peak of nineteenth-century Protestant-Catholic street violence in Toronto, proving both the entrenched power of the Orange Order and the decisive test of Toronto's post-1859 professional police force in upholding public order.",
+      "themes": [
+        "governance",
+        "war_conflict",
+        "culture",
+        "demographics"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-022",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-026",
+        "SRC-LP-028",
+        "SRC-RF-047"
+      ]
+    },
+    {
+      "id": "EVT-LP-015",
+      "title": "Dr. Emily Stowe Founds the Toronto Women's Literary Club, Canada's First Suffrage Organization",
+      "era": "industrial_rail",
+      "date_start": "1877-11",
+      "date_end": null,
+      "date_display": "November 1877",
+      "date_precision": "month",
+      "sort_year": 1877.85,
+      "summary": "Pioneering physician Dr. Emily Howard Stowe established the Toronto Women's Literary Club (evolving into the Canadian Women's Suffrage Association in 1883), using a literary society cover to organize petitions for women's higher education, medical admission, and municipal and provincial voting rights.",
+      "significance": "Launched the organized Canadian women's suffrage movement from downtown Toronto, mobilizing sustained parliamentary and municipal lobbying across Ontario for the next four decades.",
+      "themes": [
+        "governance",
+        "culture"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-008"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-031"
+      ]
+    },
+    {
+      "id": "EVT-LP-016",
+      "title": "The Ontario Judicature Act (44 Vict., c. 5) Merges Common Law and Equity into the Supreme Court of Judicature",
+      "era": "industrial_rail",
+      "date_start": "1881",
+      "date_end": null,
+      "date_display": "1881",
+      "date_precision": "year",
+      "sort_year": 1881.5,
+      "summary": "Modeled on Britain's Judicature Acts, Premier and Attorney General Oliver Mowat's Ontario Judicature Act of 1881 (44 Vict., c. 5) fused the separate common-law Courts of Queen's Bench and Common Pleas with the equitable Court of Chancery into a single Supreme Court of Judicature for Ontario.",
+      "significance": "Modernized civil procedure and established the unified two-branch superior court structure—High Court of Justice and Court of Appeal—that evolved into Ontario's contemporary Superior Court of Justice and Court of Appeal.",
+      "themes": [
+        "governance"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-016",
+        "ENT-CL-021"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-005",
+        "SRC-LP-021",
+        "SRC-LP-023",
+        "SRC-LP-033"
+      ]
+    },
+    {
+      "id": "EVT-LP-017",
+      "title": "Ontario Grants Municipal Suffrage to Unmarried Property-Owning Women and Widows (47 Vict., c. 32)",
+      "era": "industrial_rail",
+      "date_start": "1884-03",
+      "date_end": null,
+      "date_display": "March 1884",
+      "date_precision": "month",
+      "sort_year": 1884.22,
+      "summary": "Responding to persistent organizing by Toronto suffragists, the Ontario Legislature enacted the Municipal Amendment Act of 1884 (47 Vict., c. 32), granting unmarried women and widows holding rated property the right to vote in municipal elections across Ontario.",
+      "significance": "Delivered the first statutory breach in Ontario's male-only electoral franchise, creating a municipal proving ground for women voters—particularly decisive in Toronto's 1886 civic reform campaign—thirty-three years before provincial suffrage.",
+      "themes": [
+        "governance",
+        "demographics"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-008",
+        "ENT-CL-016",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-006",
+        "SRC-LP-031",
+        "SRC-LP-033"
+      ]
+    },
+    {
+      "id": "EVT-LP-018",
+      "title": "Election of Mayor William Holmes Howland Ushers in 'Toronto the Good' Moral Reform",
+      "era": "industrial_rail",
+      "date_start": "1886-01",
+      "date_end": "1906",
+      "date_display": "1886 (culminating in 1906 Lord's Day Act)",
+      "date_precision": "month",
+      "sort_year": 1886.05,
+      "summary": "Evangelical philanthropist William Holmes Howland won Toronto's 1886 mayoralty with backing from women municipal voters and temperance reformers, establishing a dedicated Police Morality Department and Sabbatarian enforcement culture later satirized by C. S. Clark's Of Toronto the Good (1898) and codified nationally in the federal Lord's Day Act (1906, 6 Edw. VII, c. 27).",
+      "significance": "Defined Toronto's international reputation for strict Sunday observance, tavern regulation, and moral policing for nearly a century while exposing deep class and ethnic tensions in an industrializing city.",
+      "themes": [
+        "governance",
+        "culture",
+        "urbanization"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-017",
+        "ENT-CL-022",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-028",
+        "SRC-RF-040",
+        "SRC-RF-042",
+        "SRC-RF-047"
+      ]
+    },
+    {
+      "id": "EVT-LP-019",
+      "title": "Opening of E. J. Lennox's Old City Hall as Toronto's Combined Civic and Judicial Seat",
+      "era": "industrial_rail",
+      "date_start": "1899-09-18",
+      "date_end": null,
+      "date_display": "September 18, 1899",
+      "date_precision": "exact_day",
+      "sort_year": 1899.71,
+      "summary": "After a decade of construction, Toronto inaugurated architect Edward James Lennox's Richardsonian Romanesque Municipal Buildings (Old City Hall) at 60 Queen Street West, housing both Toronto City Council and the York County and municipal courts.",
+      "significance": "Served as Toronto's municipal headquarters until 1965 and as one of Canada's busiest criminal courthouses for 124 years until criminal dockets consolidated into 10 Armoury Street in 2023.",
+      "themes": [
+        "governance",
+        "infrastructure",
+        "culture"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-026",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-024",
+        "SRC-LP-041"
+      ]
+    },
+    {
+      "id": "EVT-LP-020",
+      "title": "Founding of the Ontario Provincial Police Under Superintendent Joseph E. Rogers",
+      "era": "industrial_rail",
+      "date_start": "1909-10-13",
+      "date_end": null,
+      "date_display": "October 13, 1909",
+      "date_precision": "exact_day",
+      "sort_year": 1909.78,
+      "summary": "By Order in Council on October 13, 1909, the Ontario government transformed its small nineteenth-century provincial detective branch into the centralized Ontario Provincial Police (OPP) with 45 salaried constables under veteran detective and first Superintendent Joseph E. Rogers.",
+      "significance": "Created Ontario's permanent provincial constabulary, which grew from policing northern mining camps and rural townships into highway patrol across Highways 400 and 401 and rural municipal policing across Simcoe, Peel, York, and Durham.",
+      "themes": [
+        "governance",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-023"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-026",
+        "SRC-LP-042"
+      ]
+    },
+    {
+      "id": "EVT-LP-021",
+      "title": "Passage of the Ontario Franchise Act (7 Geo. V, c. 5) Granting Provincial Women's Suffrage",
+      "era": "industrial_rail",
+      "date_start": "1917-04-12",
+      "date_end": "1919-04-24",
+      "date_display": "April 12, 1917 (office-holding April 24, 1919)",
+      "date_precision": "exact_day",
+      "sort_year": 1917.28,
+      "summary": "Ontario granted women the right to vote in provincial elections under the Ontario Franchise Act (7 Geo. V, c. 5, Royal Assent April 12, 1917), followed two years later by the Women's Assembly Qualification Act (9 Geo. V, c. 8, Royal Assent April 24, 1919) enabling women to stand for election to Queen's Park.",
+      "significance": "Culminated forty years of Toronto-anchored suffrage agitation begun by Dr. Emily Stowe and transformed Ontario's electorate, though First Nations women and men living on reserves remained excluded from provincial voting until 1954.",
+      "themes": [
+        "governance",
+        "demographics"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-009",
+        "SRC-LP-010",
+        "SRC-LP-031"
+      ]
+    },
+    {
+      "id": "EVT-LP-022",
+      "title": "The Christie Pits Riot Confronts Pro-Nazi Swastika Clubs in Downtown Toronto",
+      "era": "industrial_rail",
+      "date_start": "1933-08-16",
+      "date_end": null,
+      "date_display": "August 16, 1933",
+      "date_precision": "exact_day",
+      "sort_year": 1933.62,
+      "summary": "Following weeks of antisemitic harassment at Kew Beach and Willowvale Park (Christie Pits), pro-Nazi Pit Gang youths unfurled a swastika banner after a baseball game involving the largely Jewish Harbord Playground team, igniting a six-hour street battle involving up to 10,000 participants and bystanders along Bloor and Christie Streets.",
+      "significance": "Marked one of Canada's worst episodes of Depression-era ethno-religious violence, forging lasting Jewish-Italian working-class solidarity in west-central Toronto and spurring civic pressure against overt antisemitism.",
+      "themes": [
+        "war_conflict",
+        "demographics",
+        "culture",
+        "urbanization"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-022",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-029",
+        "SRC-LP-032"
+      ]
+    },
+    {
+      "id": "EVT-LP-023",
+      "title": "1943 Ontario Election Launches the 42-Year PC Dynasty and Elects Ontario's First Female MPPs",
+      "era": "industrial_rail",
+      "date_start": "1943-08-04",
+      "date_end": null,
+      "date_display": "August 4, 1943",
+      "date_precision": "exact_day",
+      "sort_year": 1943.59,
+      "summary": "George Drew's Progressive Conservatives won 38 seats to form a minority government—launching forty-two unbroken years of PC rule under Drew, Leslie Frost, John Robarts, and Bill Davis—while the Co-operative Commonwealth Federation (CCF) surged to 34 seats, electing Agnes Macphail (York East) and Rae Luckock (Bracondale) as the first women ever elected to the Ontario Legislature.",
+      "significance": "Reshaped Ontario into a modern three-party system, broke the gender barrier inside Queen's Park through two Toronto-corridor ridings, and established the moderate Conservative governance coalition that presided over postwar suburbanization.",
+      "themes": [
+        "governance",
+        "demographics"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)",
+        "East York"
+      ],
+      "place_ids": [
+        "PLC-MN-010",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-010",
+        "SRC-LP-031",
+        "SRC-LP-034",
+        "SRC-LP-036"
+      ]
+    },
+    {
+      "id": "EVT-LP-024",
+      "title": "Ontario Enacts the Racial Discrimination Act (8 Geo. VI, c. 51), Canada's First Anti-Discrimination Statute",
+      "era": "industrial_rail",
+      "date_start": "1944-03-14",
+      "date_end": null,
+      "date_display": "March 14, 1944",
+      "date_precision": "exact_day",
+      "sort_year": 1944.2,
+      "summary": "Responding to wartime civil-liberties coalitions of Jewish, Black, labour, and church activists centered in Toronto, Premier George Drew's government passed the Racial Discrimination Act (8 Geo. VI, c. 51), prohibiting the display or publication of signs and notices expressing racial or religious discrimination.",
+      "significance": "Enacted Canada's first statutory civil-rights prohibition against public discrimination, laying the legislative foundation for Ontario's 1950s Fair Employment and Fair Accommodation laws and the 1962 Human Rights Code.",
+      "themes": [
+        "governance",
+        "demographics",
+        "culture"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-011",
+        "SRC-LP-032",
+        "SRC-LP-034"
+      ]
+    },
+    {
+      "id": "EVT-LP-025",
+      "title": "Election of Nathan Phillips as Toronto's First Jewish Mayor Breaks Orange Order Political Monopoly",
+      "era": "modern_corridor",
+      "date_start": "1954-12-06",
+      "date_end": "1955-01-01",
+      "date_display": "December 6, 1954 (took office January 1, 1955)",
+      "date_precision": "exact_day",
+      "sort_year": 1954.93,
+      "summary": "Veteran alderman and King's Counsel Nathan Phillips defeated Orange Order incumbent Leslie Saunders in the December 6, 1954 municipal election, taking office January 1, 1955 as Toronto's first non-Protestant and first Jewish mayor on a pledge to be 'mayor of all the people.'",
+      "significance": "Symbolically ended more than a century of Protestant Orange Order hegemony at Toronto City Hall and inaugurated a cosmopolitan civic identity epitomized by the international design competition for New City Hall and Nathan Phillips Square.",
+      "themes": [
+        "governance",
+        "demographics",
+        "culture",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-018",
+        "ENT-MD-001",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-013",
+        "SRC-LP-040",
+        "SRC-RF-047"
+      ]
+    },
+    {
+      "id": "EVT-LP-026",
+      "title": "The Ontario Human Rights Code (10-11 Eliz. II, c. 93) Takes Effect as Canada's First Comprehensive Rights Code",
+      "era": "modern_corridor",
+      "date_start": "1962-06-15",
+      "date_end": null,
+      "date_display": "June 15, 1962",
+      "date_precision": "exact_day",
+      "sort_year": 1962.45,
+      "summary": "Enacted under Premier John Robarts and effective June 15, 1962, the Ontario Human Rights Code consolidated piecemeal 1940s-1950s anti-discrimination statutes into a single enforceable statutory code administered by the full-time Ontario Human Rights Commission.",
+      "significance": "Created the first comprehensive statutory human-rights regime in Canada, providing an essential legal shield as postwar European, Caribbean, South Asian, and East Asian immigration transformed Toronto and its emerging suburbs.",
+      "themes": [
+        "governance",
+        "demographics",
+        "culture"
+      ],
+      "place_names": [
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-012",
+        "SRC-LP-032",
+        "SRC-LP-034"
+      ]
+    },
+    {
+      "id": "EVT-LP-027",
+      "title": "Creation of Regional Policing Across York (1971), Peel (1974), and Durham (1974)",
+      "era": "modern_corridor",
+      "date_start": "1971-01-01",
+      "date_end": "1974-01-01",
+      "date_display": "January 1, 1971 - January 1, 1974",
+      "date_precision": "exact_day",
+      "sort_year": 1971.01,
+      "summary": "Under the regional-government restructuring enacted by Premiers John Robarts (York, effective January 1, 1971) and Bill Davis (Peel and Durham, effective January 1, 1974), dozens of small town and township constabularies were amalgamated into three major suburban police services: York Regional Police (1971), Peel Regional Police (1974, serving Brampton and Mississauga while Caledon stayed OPP-policed), and Durham Regional Police Service (1974).",
+      "significance": "Created the modern metropolitan policing architecture encircling Toronto, replacing fragmented village constables with billion-dollar regional services scaled to the explosive population growth of the 905 belt.",
+      "themes": [
+        "governance",
+        "urbanization",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Regional Municipality of York",
+        "Regional Municipality of Peel",
+        "Regional Municipality of Durham"
+      ],
+      "place_ids": [
+        "PLC-MN-002",
+        "PLC-MN-003",
+        "PLC-MN-004"
+      ],
+      "entity_ids": [
+        "ENT-MD-010",
+        "ENT-MD-013",
+        "ENT-MD-014",
+        "ENT-MD-015"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-026",
+        "SRC-LP-039",
+        "SRC-LP-040"
+      ]
+    },
+    {
+      "id": "EVT-LP-028",
+      "title": "Election of Mayor David Crombie Launches Toronto's Urban Reform Council Era (1972-1980)",
+      "era": "modern_corridor",
+      "date_start": "1972-12-04",
+      "date_end": "1980-11",
+      "date_display": "December 4, 1972 (reform councils 1972-1980)",
+      "date_precision": "exact_day",
+      "sort_year": 1972.93,
+      "summary": "Following Premier Bill Davis's 1971 Spadina Expressway cancellation, Red Tory David Crombie won the Toronto mayoralty alongside a reform council majority including future mayor John Sewell (1978-1980), halting block-busting urban renewal, imposing downtown height bylaws, and championing mixed-income neighbourhood preservation such as the St. Lawrence neighbourhood.",
+      "significance": "Redefined North American urban governance by preserving Toronto's inner-city residential fabric and transit orientation, creating a sharp political contrast with automobile-oriented 905 suburban councils.",
+      "themes": [
+        "governance",
+        "urbanization",
+        "culture"
+      ],
+      "place_names": [
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-019",
+        "ENT-MD-001",
+        "ENT-MD-011",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-035",
+        "SRC-LP-040",
+        "SRC-MD-021"
+      ]
+    },
+    {
+      "id": "EVT-LP-029",
+      "title": "Operation Soap (Toronto Bathhouse Raids) Catalyzes Canada's Modern 2SLGBTQ+ Civil Rights Movement",
+      "era": "modern_corridor",
+      "date_start": "1981-02-05",
+      "date_end": null,
+      "date_display": "February 5, 1981",
+      "date_precision": "exact_day",
+      "sort_year": 1981.1,
+      "summary": "In coordinated late-night raids codenamed Operation Soap, Metropolitan Toronto Police stormed four downtown gay bathhouses (The Barracks, Club Baths, Richmond Street Health Emporium, and Romans II), arresting 286 men as 'found-ins' (and over 300 total including keepers)—sparking massive street protests along Yonge Street and Queen's Park the next night.",
+      "significance": "Functioned as Canada's Stonewall watershed, galvanizing Toronto Pride, exposing deep tensions between marginalized communities and Metro Police, and launching the two-decade civil-rights mobilization later acknowledged by Toronto Police Chief Mark Saunders's June 22, 2016 formal apology.",
+      "themes": [
+        "governance",
+        "culture",
+        "demographics"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "Yonge Street Military Road"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-ST-003"
+      ],
+      "entity_ids": [
+        "ENT-CL-022",
+        "ENT-MD-001",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-026",
+        "SRC-LP-030"
+      ]
+    },
+    {
+      "id": "EVT-LP-030",
+      "title": "The Liberal-NDP Accord Ends Ontario's 42-Year Progressive Conservative 'Big Blue Machine' Dynasty",
+      "era": "modern_corridor",
+      "date_start": "1985-05-28",
+      "date_end": "1985-06-26",
+      "date_display": "May 28 - June 26, 1985",
+      "date_precision": "exact_day",
+      "sort_year": 1985.41,
+      "summary": "Following Brampton Premier Bill Davis's retirement and the May 2, 1985 election that reduced Frank Miller's Progressive Conservatives to a 52-seat minority, Liberal leader David Peterson (48 seats) and NDP leader Bob Rae (25 seats) signed the historic May 28, 1985 Liberal-NDP Accord, defeating Miller on a non-confidence motion and swearing in Peterson as Premier on June 26, 1985.",
+      "significance": "Ended Canada's longest-running provincial single-party dynasty (1943-1985), ushered in major pay-equity, rent-review, and environmental reforms, and opened an era of highly competitive three-party swings centered on the Toronto-905 corridor.",
+      "themes": [
+        "governance"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "City of Brampton"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-021"
+      ],
+      "entity_ids": [
+        "ENT-CL-020",
+        "ENT-MD-010"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-034",
+        "SRC-LP-036",
+        "SRC-LP-038",
+        "SRC-LP-039"
+      ]
+    },
+    {
+      "id": "EVT-LP-031",
+      "title": "Bob Rae's Ontario NDP Wins Historic Majority Government at Queen's Park",
+      "era": "modern_corridor",
+      "date_start": "1990-09-06",
+      "date_end": null,
+      "date_display": "September 6, 1990",
+      "date_precision": "exact_day",
+      "sort_year": 1990.68,
+      "summary": "In a dramatic political upset amid mounting recession and voter backlash against Premier David Peterson's early election call, Bob Rae led the Ontario New Democratic Party to a 74-seat majority government, sweeping urban Toronto and industrial Durham/Oshawa ridings while capturing surprise breakthroughs in suburban Peel and York.",
+      "significance": "Formed Ontario's first and only social-democratic government—and the first NDP government east of Manitoba—governing through the severe early-1990s recession before losing the suburban 905 coalition in 1995.",
+      "themes": [
+        "governance",
+        "demographics"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "City of Oshawa",
+        "Regional Municipality of Peel"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-003",
+        "PLC-MN-026"
+      ],
+      "entity_ids": [
+        "ENT-CL-020"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-036",
+        "SRC-LP-040"
+      ]
+    },
+    {
+      "id": "EVT-LP-032",
+      "title": "Ontario Police Services Act (S.O. 1990, c. 10) Launches Canada's First Civilian Police Oversight Agency (SIU)",
+      "era": "modern_corridor",
+      "date_start": "1990-12-31",
+      "date_end": null,
+      "date_display": "1990 (in force December 31, 1990)",
+      "date_precision": "exact_day",
+      "sort_year": 1990.99,
+      "summary": "Following high-profile police shootings of Black men in Toronto and Peel and the recommendations of the Clare Lewis Race Relations and Policing Task Force, Ontario enacted the Police Services Act (S.O. 1990, c. 10), creating the independent civilian Special Investigations Unit (SIU) under section 113 to investigate police-involved deaths, serious injuries, and sexual assault allegations.",
+      "significance": "Established the first independent civilian-led police investigative oversight agency in Canada, setting a national accountability benchmark subsequently adopted across other provinces.",
+      "themes": [
+        "governance",
+        "demographics"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "Regional Municipality of Peel"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-003"
+      ],
+      "entity_ids": [
+        "ENT-CL-022",
+        "ENT-MD-001",
+        "ENT-MD-014"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-014",
+        "SRC-LP-026"
+      ]
+    },
+    {
+      "id": "EVT-LP-033",
+      "title": "Mike Harris Wins 'Common Sense Revolution' Majority, Anchoring the Suburban 905 Coalition",
+      "era": "modern_corridor",
+      "date_start": "1995-06-08",
+      "date_end": null,
+      "date_display": "June 8, 1995",
+      "date_precision": "exact_day",
+      "sort_year": 1995.43,
+      "summary": "Progressive Conservative leader Mike Harris swept the suburban 905 ring around Toronto—York, Peel, Durham, and South Simcoe—to win an 82-seat majority on the 'Common Sense Revolution' platform of tax cuts, welfare reform, municipal downloading, and Metropolitan Toronto amalgamation.",
+      "significance": "Crystallized the modern 416-versus-905 political geography of the Lake Ontario-Lake Simcoe corridor, proving that suburban homeowner coalitions in Peel, York, and Durham could decisively govern Queen's Park without winning downtown Toronto.",
+      "themes": [
+        "governance",
+        "urbanization"
+      ],
+      "place_names": [
+        "Regional Municipality of York",
+        "Regional Municipality of Peel",
+        "Regional Municipality of Durham",
+        "County of Simcoe (South and Central Corridor)"
+      ],
+      "place_ids": [
+        "PLC-MN-002",
+        "PLC-MN-003",
+        "PLC-MN-004",
+        "PLC-MN-005"
+      ],
+      "entity_ids": [
+        "ENT-MD-017"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-040",
+        "SRC-MD-021"
+      ]
+    },
+    {
+      "id": "EVT-LP-034",
+      "title": "Ontario Provincial Police Relocates General Headquarters from Toronto to Orillia on Lake Simcoe",
+      "era": "modern_corridor",
+      "date_start": "1995",
+      "date_end": null,
+      "date_display": "1995",
+      "date_precision": "year",
+      "sort_year": 1995.6,
+      "summary": "As part of provincial decentralization, the Ontario Provincial Police consolidated dispersed Toronto offices into a new General Headquarters at 777 Memorial Avenue in Orillia—named the Lincoln M. Alexander Building after Ontario's first Black Lieutenant Governor and OPP Honorary Commissioner.",
+      "significance": "Shifted the command headquarters of Ontario's provincial police force from the Lake Ontario metropolis to the northern shore of Lake Simcoe, anchoring Orillia as the provincial policing and public-safety administrative hub.",
+      "themes": [
+        "governance",
+        "infrastructure"
+      ],
+      "place_names": [
+        "City of Orillia",
+        "Lake Simcoe",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-036",
+        "PLC-PH-029"
+      ],
+      "entity_ids": [
+        "ENT-CL-023"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-026",
+        "SRC-LP-042"
+      ]
+    },
+    {
+      "id": "EVT-LP-035",
+      "title": "Court of Appeal for Ontario Rules in Halpern v. Canada at Osgoode Hall, Legalizing Same-Sex Marriage",
+      "era": "modern_corridor",
+      "date_start": "2003-06-10",
+      "date_end": null,
+      "date_display": "June 10, 2003",
+      "date_precision": "exact_day",
+      "sort_year": 2003.44,
+      "summary": "Sitting at Osgoode Hall, a unanimous panel of the Court of Appeal for Ontario (Chief Justice Roy McMurtry, Justices James MacPherson and Eileen Gillese) ruled in Halpern v. Canada (Attorney General) (2003 CanLII 26403; 65 O.R. (3d) 161) that the opposite-sex common-law definition of marriage violated Charter section 15(1) equality rights and ordered immediate marriage licences issued in Ontario.",
+      "significance": "Made Ontario the first jurisdiction in North America—and the third worldwide—to legally recognize same-sex marriage, culminating a twenty-two-year trajectory from Toronto's 1981 Operation Soap protests to constitutional equality and precipitating Canada's 2005 Civil Marriage Act.",
+      "themes": [
+        "governance",
+        "culture",
+        "demographics"
+      ],
+      "place_names": [
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-021",
+        "ENT-MD-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-015",
+        "SRC-LP-030",
+        "SRC-LP-038"
+      ]
+    },
+    {
+      "id": "EVT-LP-036",
+      "title": "Toronto G20 Summit Mass Arrests, Oversight Inquiries, and $16.5M Class-Action Settlement",
+      "era": "modern_corridor",
+      "date_start": "2010-06-26",
+      "date_end": "2020-10-22",
+      "date_display": "June 26-27, 2010 (inquiries 2010-2012; settlement approved Oct. 22, 2020)",
+      "date_precision": "exact_day",
+      "sort_year": 2010.48,
+      "summary": "During the June 26-27, 2010 Toronto G20 Summit, integrated police forces arrested over 1,100 demonstrators, journalists, and bystanders—the largest peacetime mass arrest in Canadian history—using mass 'kettling' and a temporary Eastern Avenue detention centre. Scathing reports by Ombudsman André Marin (2010), OIPRD Director Gerry McNeilly (2012), and Justice John Morden (2012) documented unlawful detentions and secret PWPA Regulation 233/10 misuse, culminating in Justice Edward Belobaba's October 22, 2020 approval of the $16.5 million settlement in Good v. Toronto Police Services Board (2020 ONSC 6332).",
+      "significance": "Exposed systemic command failures and Charter vulnerabilities in Canadian public-order policing, forcing permanent crowd-control reforms, arrest-record expungements, and strengthened civilian police oversight.",
+      "themes": [
+        "governance",
+        "war_conflict",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-022",
+        "ENT-CL-023",
+        "ENT-MD-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-018",
+        "SRC-LP-043",
+        "SRC-LP-044",
+        "SRC-LP-045"
+      ]
+    },
+    {
+      "id": "EVT-LP-037",
+      "title": "Ontario's Better Local Government Act (S.O. 2018, c. 11) Slashes Toronto Council and Is Upheld in 2021 SCC 34",
+      "era": "modern_corridor",
+      "date_start": "2018-08-14",
+      "date_end": "2021-10-01",
+      "date_display": "August 14, 2018 - October 1, 2021",
+      "date_precision": "exact_day",
+      "sort_year": 2018.62,
+      "summary": "Weeks after taking office on a 905-anchored majority, Premier Doug Ford's government passed the Better Local Government Act (S.O. 2018, c. 11) mid-campaign, slashing Toronto City Council from 47 to 25 wards and cancelling direct regional-chair elections in York and Peel. On October 1, 2021, the Supreme Court of Canada split 5-4 in Toronto (City) v. Ontario (Attorney General) (2021 SCC 34) to uphold the statute.",
+      "significance": "Reaffirmed provincial plenary sovereignty over Ontario municipalities under section 92(8) of the Constitution Act, 1867—demonstrating that even Canada's largest city remains a constitutional creature of Queen's Park.",
+      "themes": [
+        "governance",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "Regional Municipality of York",
+        "Regional Municipality of Peel"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-002",
+        "PLC-MN-003"
+      ],
+      "entity_ids": [
+        "ENT-MD-013",
+        "ENT-MD-014",
+        "ENT-MD-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-016",
+        "SRC-LP-019",
+        "SRC-LP-040"
+      ]
+    },
+    {
+      "id": "EVT-LP-038",
+      "title": "Modern Corridor Legal and Electoral Realignment: 10 Armoury Courthouse (2023), CSPA (2024), and the 2025 '905 Belt' Elections",
+      "era": "modern_corridor",
+      "date_start": "2023-03",
+      "date_end": "2025-04-28",
+      "date_display": "March 2023 - April 28, 2025",
+      "date_precision": "month",
+      "sort_year": 2024.25,
+      "summary": "Between 2023 and 2025, the corridor's judicial, policing, and electoral architecture underwent three defining transitions: the March 2023 opening of the 17-storey Ontario Court of Justice at 10 Armoury Street (consolidating six criminal courts including Old City Hall); the April 1, 2024 coming-into-force of the Community Safety and Policing Act, 2019 (replacing the 1990 Police Services Act and transitioning OIPRD to LECA); and the twin 2025 elections—Doug Ford's third consecutive PC majority on February 27, 2025 (80 seats) and the April 28, 2025 federal election—in which the 905 suburban belt of Peel, York, Durham, and South Simcoe again proved decisive.",
+      "significance": "Cements the twenty-first-century institutional geography of the Lake Ontario-Lake Simcoe corridor: centralized urban justice, modernized civilian police oversight, and a hyper-competitive, multicultural 905 suburban electorate serving as kingmaker of both Queen's Park and Ottawa.",
+      "themes": [
+        "governance",
+        "infrastructure",
+        "demographics",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "Regional Municipality of York",
+        "Regional Municipality of Peel",
+        "Regional Municipality of Durham",
+        "County of Simcoe (South and Central Corridor)"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-002",
+        "PLC-MN-003",
+        "PLC-MN-004",
+        "PLC-MN-005"
+      ],
+      "entity_ids": [
+        "ENT-MD-013",
+        "ENT-MD-014",
+        "ENT-MD-015",
+        "ENT-MD-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-LP-017",
+        "SRC-LP-046",
+        "SRC-LP-047"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "shard": "17_biographies_supplement",
+  "records": [
+    {
+      "id": "SRC-BI-001",
+      "title": "William Osler: A Life in Medicine",
+      "authors": ["Michael Bliss"],
+      "year": 1999,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-4349-8",
+      "notes": "Authoritative scholarly biography of Sir William Osler (1849-1919), born in Bond Head (West Gwillimbury / Bradford West Gwillimbury), educated at Weston and University of Toronto, and celebrated worldwide as a founder of modern clinical bedside medicine."
+    },
+    {
+      "id": "SRC-BI-002",
+      "title": "Emily Stowe: Doctor and Suffragist",
+      "authors": ["Mary Beacock Fryer"],
+      "year": 1990,
+      "publisher": "Hannah Institute for the History of Medicine / Dundurn Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-55002-084-7",
+      "notes": "Biography of Dr. Emily Howard Stowe (1831-1903), Canada's first female physician to practise medicine in Canada (Toronto, 1867; licensed 1880), pioneer of women's medical education (Woman's Medical College, Toronto, 1883), and suffragist leader."
+    },
+    {
+      "id": "SRC-BI-003",
+      "title": "John Strachan: 1778-1867",
+      "authors": ["J. L. H. Henderson"],
+      "year": 1969,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 0-8020-3225-7",
+      "notes": "Scholarly biography of Bishop John Strachan (1778-1867), Rector of York, leading Family Compact strategist, founder of King's College (1827) and Trinity College (1851), and first Anglican Bishop of Toronto (1839)."
+    },
+    {
+      "id": "SRC-BI-004",
+      "title": "Brown of the Globe (2 vols.)",
+      "authors": ["J. M. S. Careless"],
+      "year": "1959-1963",
+      "publisher": "Macmillan of Canada",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Classic two-volume scholarly biography of George Brown (1818-1880), founder of Toronto's The Globe (1844), Reform/Clear Grit leader, Father of Confederation, and central figure in the 1872 Toronto Printers' Strike."
+    },
+    {
+      "id": "SRC-BI-005",
+      "title": "Sir Oliver Mowat",
+      "authors": ["A. Margaret Evans"],
+      "year": 1992,
+      "publisher": "University of Toronto Press (Ontario Historical Studies Series)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-3471-7",
+      "notes": "Definitive biography of Sir Oliver Mowat (1820-1903), Father of Confederation, longest-serving Premier of Ontario (1872-1896), champion of provincial constitutional autonomy, and later Lieutenant Governor of Ontario."
+    },
+    {
+      "id": "SRC-BI-006",
+      "title": "From Protest to Power: Personal Reflections on a Life in Politics",
+      "authors": ["Bob Rae"],
+      "year": 1996,
+      "publisher": "Viking Canada / Penguin",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "ISBN 978-0-670-86842-1",
+      "notes": "Political memoir of Bob Rae (b. August 2, 1948), MPP for York South, 21st Premier of Ontario (1990-1995) leading Ontario's first NDP government, and later federal MP (Toronto Centre) and Ambassador of Canada to the United Nations (2020-2025)."
+    },
+    {
+      "id": "SRC-BI-007",
+      "title": "Toronto Waterfront Revitalization Corporation Act, 2002",
+      "authors": ["Legislative Assembly of Ontario"],
+      "year": 2002,
+      "publisher": "Queen's Printer for Ontario (Statutes of Ontario)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "S.O. 2002, c. 28",
+      "notes": "Provincial statute continuing the tri-government Toronto Waterfront Revitalization Corporation (Waterfront Toronto, originally incorporated November 1, 2001) as a permanent non-share capital agency overseeing the Port Lands Flood Protection Project."
+    }
+  ]
+}

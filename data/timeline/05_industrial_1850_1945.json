@@ -954,6 +954,7 @@
         "PLC-ST-001"
       ],
       "entity_ids": [
+        "ENT-CL-026",
         "ENT-IN-027",
         "ENT-IN-032"
       ],
@@ -1479,7 +1480,9 @@
         "PLC-PH-028",
         "PLC-ST-001"
       ],
-      "entity_ids": [],
+      "entity_ids": [
+        "ENT-CL-035"
+      ],
       "confidence": "verified",
       "source_ids": [
         "SRC-IN-025",
@@ -1669,6 +1672,7 @@
         "PLC-ST-041"
       ],
       "entity_ids": [
+        "ENT-CL-027",
         "ENT-IN-006",
         "ENT-IN-008",
         "ENT-IN-011",
@@ -1832,6 +1836,7 @@
         "PLC-ST-043"
       ],
       "entity_ids": [
+        "ENT-CL-010",
         "ENT-IN-029"
       ],
       "confidence": "verified",

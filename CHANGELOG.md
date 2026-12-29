@@ -2,6 +2,21 @@
 
 All notable construction waves, adversarial verification audits, tooling milestones, and release changes to **GENGTA** (*Historical Reference & Knowledge Base for the Lake Ontario–Lake Simcoe Corridor*) are documented here.
 
+## [1.1.0] — 2026-12-29
+
+### Wave 5: Civic Law, Politics, Policing, Faith Communities & Biographical Expansion
+
+- **Monograph 8 — Law, Politics, Policing, Civil Rights & Electoral History (1792–2026)**: Added `docs/themes/08-law-politics-policing-and-civic-governance.md` (11,319 prose words, 370 inline citations), `data/sources/15_law_politics.json` (47 verified primary/statutory/scholarly sources), and `data/timeline/09_law_politics_faith.json` (38 chronological legal, policing, civil-rights, and electoral milestones spanning Osgoode Hall, Upper Canada judicial circuits, Toronto Police/York Regional Police/OPP, Ontario Human Rights Code, electoral reform, and 2025–2026 municipal governance).
+- **Monograph 9 — Religion, Faith Communities & Civil Society (Pre-Contact–2026)**: Added `docs/themes/09-religion-faith-communities-and-civil-society.md` (8,448 prose words, 300 inline citations) and `data/sources/16_religion_civil_society.json` (50 verified sources) tracing Indigenous spiritual lifeways, Anglican/Catholic/Methodist/Presbyterian/Quaker/Children of Peace/AME institutions, Jewish synagogues, mosques, gurdwaras, mandirs, Buddhist temples, and multi-faith civic associations across the corridor.
+- **Biographical & Institutional Entity Expansion**: Added `data/entities/05_civic_law_faith_culture.json` (45 structured biographical and institutional `ENT-CL-*` records) backed by `data/sources/17_biographies_supplement.json`, and enriched existing timeline shards (`05_industrial_1850_1945.json`, `06_modern_1945_2026.json`, `07_economy_labour_milestones.json`, `08_civic_health_culture.json`) with **+51** verified `ENT-CL-*` cross-era knowledge graph links.
+- **Independent Wave 5 Adversarial Verification**: All Wave 5 monographs, statutory/judicial citations, biographical profiles, timelines, cross-era links, and BibTeX source entries underwent independent read-only adversarial verification across `#165`, `#172`, and `#177`, resolving every finding to **0 `[CRITICAL]` / 0 `[MAJOR]` / 0 `[MINOR]`** issues remaining.
+
+### Final v1.1.0 Verified Totals
+
+- **22 Volumes** (6 Era Volumes + 7 Gazetteers + 9 Thematic Monographs): **161,402** prose words (**163,527** total words), **6,572** inline `[SRC-...]` citations (`40.7` per 1,000 prose words), `0` Markdown hygiene issues.
+- **1,693 Structured Records across 40 JSON Shards**: **632** sources (**68.0% Tier 1+2**: 203 T1, 227 T2, 180 T3, 22 T4), **362** events, **232** places, **204** entities, **33** protected archaeology sites, **22** treaties/claims, **186** census rows, **22** historiographical disputes/myths.
+- **2,390 Cross-Era Links**: **1,727** event-to-place links (`361/362` events) + **663** event-to-entity links (`301/362` events).
+
 ## [1.0.0] — 2026-12-29
 
 ### Wave 0–1: SHA-256 Repository Initialization, Core Schemas & Foundational Six-Era Corpus

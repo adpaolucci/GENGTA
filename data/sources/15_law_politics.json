@@ -1,0 +1,610 @@
+{
+  "schema_version": "1.0",
+  "shard": "15_law_politics",
+  "records": [
+    {
+      "id": "SRC-LP-001",
+      "title": "An Act to establish a Superior Court of Civil and Criminal Jurisdiction, and to regulate the Court of Appeal (Judicature Act of Upper Canada)",
+      "authors": [
+        "Legislature of Upper Canada"
+      ],
+      "year": 1794,
+      "publisher": "King's Printer for Upper Canada (Newark)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "34 Geo. III, c. 2 (U.C.)",
+      "notes": "Royal Assent July 9, 1794. Abolished the old district Courts of Common Pleas and established the Court of King's Bench as Upper Canada's superior court of civil and criminal jurisdiction, sitting on circuit across the province including the Home District."
+    },
+    {
+      "id": "SRC-LP-002",
+      "title": "An Act for the better regulating the Practice of the Law (Law Society Act of Upper Canada)",
+      "authors": [
+        "Legislature of Upper Canada"
+      ],
+      "year": 1797,
+      "publisher": "King's Printer for Upper Canada (Newark/York)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "37 Geo. III, c. 13 (U.C.)",
+      "notes": "Royal Assent July 17, 1797. Authorized the practitioners of law in Upper Canada to form the self-governing Law Society of Upper Canada (renamed Law Society of Ontario in 2018), which later built Osgoode Hall in York/Toronto."
+    },
+    {
+      "id": "SRC-LP-003",
+      "title": "An Act to make further provision for the Administration of Justice, by the establishment of an additional Superior Court of Common Law, and also a Court of Error and Appeal, in Upper Canada",
+      "authors": [
+        "Parliament of the Province of Canada"
+      ],
+      "year": 1849,
+      "publisher": "Queen's Printer (Montreal/Toronto)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "12 Vict., c. 63 (Prov. Can.)",
+      "notes": "Enacted May 30, 1849 as part of the Baldwin-LaFontaine-Blake judicial reforms. Established the Court of Common Pleas and reorganized the Court of Error and Appeal in Upper Canada, direct institutional ancestor of the Court of Appeal for Ontario."
+    },
+    {
+      "id": "SRC-LP-004",
+      "title": "An Act respecting the Municipal Institutions of Upper Canada",
+      "authors": [
+        "Parliament of the Province of Canada"
+      ],
+      "year": 1858,
+      "publisher": "Queen's Printer (Toronto)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "22 Vict., c. 99 (Prov. Can.)",
+      "notes": "Consolidated municipal governance in Upper Canada and mandated independent Boards of Commissioners of Police in cities, providing the statutory basis for Toronto's 1859 police purge and professional reorganization under Captain William Stratton Prince."
+    },
+    {
+      "id": "SRC-LP-005",
+      "title": "The Ontario Judicature Act, 1881",
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
+      "year": 1881,
+      "publisher": "Queen's Printer for Ontario (Toronto)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "44 Vict., c. 5 (Ont.)",
+      "notes": "Landmark reform under Premier Oliver Mowat merging the Courts of Queen's Bench, Common Pleas, and Chancery into a unified Supreme Court of Judicature for Ontario comprising the High Court of Justice and the Court of Appeal."
+    },
+    {
+      "id": "SRC-LP-006",
+      "title": "The Municipal Amendment Act, 1884",
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
+      "year": 1884,
+      "publisher": "Queen's Printer for Ontario (Toronto)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "47 Vict., c. 32 (Ont.)",
+      "notes": "Enacted March 1884 under Premier Oliver Mowat. Extended municipal voting rights in Ontario to unmarried women and widows meeting property qualifications, an incremental milestone after petitions from the Toronto Women's Literary Club and Canadian Women's Suffrage Association."
+    },
+    {
+      "id": "SRC-LP-009",
+      "title": "The Ontario Franchise Act, 1917",
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
+      "year": 1917,
+      "publisher": "King's Printer for Ontario (Toronto)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "7 Geo. V, c. 5 (Ont.)",
+      "notes": "Royal Assent April 12, 1917. Extended the Ontario provincial parliamentary franchise to women, making Ontario the fifth Canadian province to enact women's provincial suffrage while excluding Status First Nations persons under federal-provincial franchise restrictions."
+    },
+    {
+      "id": "SRC-LP-010",
+      "title": "The Women's Assembly Qualification Act",
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
+      "year": 1919,
+      "publisher": "King's Printer for Ontario (Toronto)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "9 Geo. V, c. 8 (Ont.)",
+      "notes": "Royal Assent April 24, 1919. Rectified the 1917 omission by rendering women legally eligible to stand for election and sit as members of the Legislative Assembly of Ontario, culminating in the 1943 election of Agnes Macphail (York East) and Rae Luckock (Bracondale)."
+    },
+    {
+      "id": "SRC-LP-011",
+      "title": "The Racial Discrimination Act, 1944",
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
+      "year": 1944,
+      "publisher": "King's Printer for Ontario (Toronto)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "8 Geo. VI, c. 51 (Ont.)",
+      "notes": "Royal Assent March 14, 1944 under Premier George Drew. Canada's first statutory anti-discrimination law, prohibiting public signs, notices, or symbols indicating racial or religious discrimination."
+    },
+    {
+      "id": "SRC-LP-012",
+      "title": "The Ontario Human Rights Code, 1961-62",
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
+      "year": 1962,
+      "publisher": "Queen's Printer for Ontario (Toronto)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "10-11 Eliz. II, c. 93 (S.O. 1961-62, c. 93)",
+      "notes": "Came into force June 15, 1962 under Premier John Robarts. Canada's first comprehensive statutory human rights code, consolidating earlier fair-employment and fair-accommodation acts under an administrative Ontario Human Rights Commission."
+    },
+    {
+      "id": "SRC-LP-013",
+      "title": "Mayor of All the People",
+      "authors": [
+        "Nathan Phillips"
+      ],
+      "year": 1967,
+      "publisher": "McClelland & Stewart (Toronto)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": null,
+      "notes": "Memoir of Nathan Phillips, Toronto's 52nd mayor (1955-1962) and first Jewish mayor, recounting his December 6, 1954 victory over Orange Order incumbent Leslie Saunders and the campaign for Viljo Revell's New City Hall and Nathan Phillips Square."
+    },
+    {
+      "id": "SRC-LP-014",
+      "title": "Police Services Act",
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
+      "year": 1990,
+      "publisher": "Queen's Printer for Ontario (Toronto)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "S.O. 1990, c. 10 (R.S.O. 1990, c. P.15)",
+      "notes": "Enacted June 1990 and proclaimed in force December 31, 1990. Modernized municipal and provincial police governance across Ontario and established the Special Investigations Unit (SIU) under section 113 as Canada's first independent civilian police oversight agency."
+    },
+    {
+      "id": "SRC-LP-015",
+      "title": "Halpern v. Canada (Attorney General)",
+      "authors": [
+        "Court of Appeal for Ontario (Roy McMurtry C.J.O., James MacPherson J.A., Eileen Gillese J.A.)"
+      ],
+      "year": 2003,
+      "publisher": "Court of Appeal for Ontario (Osgoode Hall, Toronto)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "2003 CanLII 26403 (ON CA); 65 O.R. (3d) 161",
+      "notes": "Unanimous June 10, 2003 decision holding that the opposite-sex common-law definition of marriage violated section 15(1) equality rights under the Canadian Charter of Rights and Freedoms and immediately legalizing same-sex marriage in Ontario."
+    },
+    {
+      "id": "SRC-LP-016",
+      "title": "Better Local Government Act, 2018",
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
+      "year": 2018,
+      "publisher": "Queen's Printer for Ontario (Toronto)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "S.O. 2018, c. 11",
+      "notes": "Royal Assent August 14, 2018. Reduced City of Toronto municipal wards from 47 to 25 mid-campaign during the 2018 municipal election and cancelled direct regional-chair elections in York, Peel, and other upper-tier regions."
+    },
+    {
+      "id": "SRC-LP-017",
+      "title": "Community Safety and Policing Act, 2019",
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
+      "year": 2019,
+      "publisher": "Queen's Printer for Ontario (Toronto)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "S.O. 2019, c. 1, Sched. 1",
+      "notes": "Proclaimed in force April 1, 2024, replacing the 1990 Police Services Act, transitioning the Office of the Independent Police Review Director (OIPRD) into the Law Enforcement Complaints Agency (LECA), and establishing the Inspectorate of Policing alongside the Special Investigations Unit Act, 2019."
+    },
+    {
+      "id": "SRC-LP-018",
+      "title": "Good v. Toronto Police Services Board (G20 Class Action Settlement Approval)",
+      "authors": [
+        "Ontario Superior Court of Justice (Edward P. Belobaba J.)"
+      ],
+      "year": 2020,
+      "publisher": "Ontario Superior Court of Justice (Toronto)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "2020 ONSC 6332",
+      "notes": "Released October 22, 2020 (following tentative settlement announcement in August 2020), formally approving the $16.5 million settlement resolving class actions (certified in 2016 ONCA 250) arising from June 2010 Toronto G20 Summit mass arrests and kettling, providing $5,000-$24,700 per claimant, expungement of arrest records, formal police regret, and public-order policy reforms."
+    },
+    {
+      "id": "SRC-LP-019",
+      "title": "Toronto (City) v. Ontario (Attorney General)",
+      "authors": [
+        "Supreme Court of Canada"
+      ],
+      "year": 2021,
+      "publisher": "Supreme Court of Canada (Ottawa)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "2021 SCC 34",
+      "notes": "October 1, 2021 5-4 decision upholding Ontario's Better Local Government Act, 2018 under section 92(8) provincial plenary authority over municipal institutions, holding that unwritten constitutional principles cannot independently invalidate otherwise valid provincial statutes."
+    },
+    {
+      "id": "SRC-LP-020",
+      "title": "Sir John Beverley Robinson: Bone and Sinew of the Compact",
+      "authors": [
+        "Patrick Brode"
+      ],
+      "year": 1984,
+      "publisher": "University of Toronto Press for The Osgoode Society",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-3406-9",
+      "notes": "Authoritative judicial biography of Sir John Beverley Robinson (Attorney General 1818-1829; Chief Justice of Upper Canada 1829-1862), detailing the Court of King's Bench, Family Compact jurisprudence, treason trials after 1837, and early Osgoode Hall."
+    },
+    {
+      "id": "SRC-LP-021",
+      "title": "The Law Society of Upper Canada and Ontario's Lawyers, 1797-1997",
+      "authors": [
+        "Christopher Moore"
+      ],
+      "year": 1997,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-4127-2",
+      "notes": "Bicentennial institutional history of the Law Society of Upper Canada from its 1797 statutory founding through the building of Osgoode Hall, legal education, bar regulation, and twentieth-century diversification."
+    },
+    {
+      "id": "SRC-LP-022",
+      "title": "Osgoode Hall: An Illustrated History",
+      "authors": [
+        "John Honsberger"
+      ],
+      "year": 2004,
+      "publisher": "Dundurn Press for The Osgoode Society",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-55002-513-2",
+      "notes": "Comprehensive architectural and institutional chronicle of Osgoode Hall on Queen Street West, tracing John Ewart's 1829-1832 original east wing, Henry Bowyer Lane's 1844-1846 additions, and Cumberland & Storm's 1856-1859 grand redesign."
+    },
+    {
+      "id": "SRC-LP-023",
+      "title": "Mr. Attorney: The Attorney General for Ontario in Court, Cabinet, and Legislature, 1791-1899",
+      "authors": [
+        "Paul Romney"
+      ],
+      "year": 1986,
+      "publisher": "University of Toronto Press for The Osgoode Society",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-3431-1",
+      "notes": "Foundational legal-political history examining the Office of the Attorney General across Upper Canada and Victorian Ontario, from John White and John Beverley Robinson through Robert Baldwin's 1849 reforms and Oliver Mowat's 1881 Judicature Act."
+    },
+    {
+      "id": "SRC-LP-024",
+      "title": "Cornerstones of Order: Courthouses and Town Halls of Ontario, 1784-1914",
+      "authors": [
+        "Marion MacRae",
+        "Anthony Adamson"
+      ],
+      "year": 1983,
+      "publisher": "Clarke, Irwin and Company for The Osgoode Society",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-7720-1387-3",
+      "notes": "Definitive architectural survey of Ontario's nineteenth-century district and county courthouses, covering Barrie (1843), Toronto's Adelaide Street Courthouse (1853), Whitby's Ontario County Courthouse (1854), Brampton's Peel County Courthouse (1867), and Toronto's Old City Hall (1899)."
+    },
+    {
+      "id": "SRC-LP-025",
+      "title": "\"Terror to Evil-Doers\": Prisons and Punishments in Nineteenth-Century Ontario",
+      "authors": [
+        "Peter Oliver"
+      ],
+      "year": 1998,
+      "publisher": "University of Toronto Press for The Osgoode Society",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-4345-0",
+      "notes": "Scholarly history of county gaols, penal reform, and incarceration in nineteenth-century Ontario, documenting William Thomas's Renaissance Revival Toronto Don Jail (1859-1864) and county gaol standards across York, Peel, Ontario, and Simcoe counties."
+    },
+    {
+      "id": "SRC-LP-026",
+      "title": "Policing Canada's Century: A History of the Canadian Association of Chiefs of Police",
+      "authors": [
+        "Greg Marquis"
+      ],
+      "year": 1993,
+      "publisher": "University of Toronto Press for The Osgoode Society",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-5020-5",
+      "notes": "National history of Canadian municipal and provincial policing professionalization, situating Toronto's 1859 Board of Commissioners model, the 1909 founding of the OPP, and twentieth-century regional policing reforms."
+    },
+    {
+      "id": "SRC-LP-028",
+      "title": "Forging a Consensus: Historical Essays on Toronto",
+      "authors": [
+        "Victor L. Russell"
+      ],
+      "year": 1984,
+      "publisher": "University of Toronto Press for the Toronto Sesquicentennial Board",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-3410-6",
+      "notes": "Sesquicentennial edited volume including Nicholas Rogers's foundational study 'Serving Toronto the Good: The Development of the City Police Force, 1834-84', examining William Higgins, the 1855 Circus Riot, the 1859 purge, and the 1875 Jubilee Riots."
+    },
+    {
+      "id": "SRC-LP-029",
+      "title": "The Riot at Christie Pits",
+      "authors": [
+        "Cyril H. Levitt",
+        "William Shaffir"
+      ],
+      "year": 1987,
+      "publisher": "Lester & Orpen Dennys (Toronto)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-88619-093-4",
+      "notes": "Definitive sociological and historical reconstruction of the August 16, 1933 Christie Pits (Willowvale Park) Riot between pro-Nazi Pit Gang / Swastika Club youths and Jewish and allied Italian working-class youth in Depression-era Toronto."
+    },
+    {
+      "id": "SRC-LP-030",
+      "title": "Never Going Back: A History of Queer Activism in Canada",
+      "authors": [
+        "Tom Warner"
+      ],
+      "year": 2002,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-8460-6",
+      "notes": "Comprehensive history of 2SLGBTQ+ organizing in Canada, detailing the February 5, 1981 Operation Soap bathhouse raids across four Toronto venues, the subsequent protests, and the litigation path toward equality rights."
+    },
+    {
+      "id": "SRC-LP-031",
+      "title": "The Woman Suffrage Movement in Canada",
+      "authors": [
+        "Catherine L. Cleverdon"
+      ],
+      "year": 1974,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-6218-5",
+      "notes": "Second edition (originally 1950) of the classic scholarly study of Canadian women's suffrage, tracing Dr. Emily Stowe's 1877 Toronto Women's Literary Club, the 1884 municipal franchise, and the April 12, 1917 Ontario Franchise Act."
+    },
+    {
+      "id": "SRC-LP-032",
+      "title": "Repression and Resistance: Canadian Human Rights Activists, 1930-1960",
+      "authors": [
+        "Ross Lambertson"
+      ],
+      "year": 2005,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-8921-2",
+      "notes": "Scholarly analysis of civil liberties and anti-discrimination activism in mid-century Ontario and Canada, tracing the legal and grassroots path from the 1944 Racial Discrimination Act to the 1962 Ontario Human Rights Code."
+    },
+    {
+      "id": "SRC-LP-033",
+      "title": "Oliver Mowat's Ontario: Papers Presented to the Oliver Mowat Colloquium",
+      "authors": [
+        "Donald Swainson"
+      ],
+      "year": 1972,
+      "publisher": "Macmillan of Canada (Toronto)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-7705-0901-9",
+      "notes": "Edited scholarly collection examining Sir Oliver Mowat's 1872-1896 premiership, rural Reform-Liberal coalitions across York, Ontario, and Simcoe counties, provincial-rights constitutionalism, and judicial modernization."
+    },
+    {
+      "id": "SRC-LP-034",
+      "title": "The Power and the Tories: Ontario Politics, 1943 to the Present",
+      "authors": [
+        "Jonathan Manthorpe"
+      ],
+      "year": 1974,
+      "publisher": "Macmillan of Canada (Toronto)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-7705-1218-7",
+      "notes": "Political history of the Ontario Progressive Conservative dynasty from George Drew's August 4, 1943 minority breakthrough through Leslie Frost, John Robarts, and the early Big Blue Machine era of Brampton's Bill Davis."
+    },
+    {
+      "id": "SRC-LP-035",
+      "title": "The Tiny Perfect Mayor: David Crombie and Toronto's Reform Aldermen",
+      "authors": [
+        "Jon Caulfield"
+      ],
+      "year": 1974,
+      "publisher": "James Lorimer & Company (Toronto)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-88862-070-5",
+      "notes": "Contemporary scholarly chronicle of the December 4, 1972 Toronto municipal reform sweep led by Red Tory Mayor David Crombie and progressive aldermen including John Sewell, reshaping urban planning, heritage conservation, and anti-expressway politics."
+    },
+    {
+      "id": "SRC-LP-036",
+      "title": "The Ontario Legislature: A Political Analysis",
+      "authors": [
+        "Graham White"
+      ],
+      "year": 1989,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-5817-1",
+      "notes": "Institutional political-science study of Queen's Park, analyzing the end of the 42-year Progressive Conservative dynasty in May-June 1985, the Peterson-Rae Liberal-NDP Accord, and the mechanics of Ontario's parliamentary democracy."
+    },
+    {
+      "id": "SRC-LP-038",
+      "title": "Memoirs and Reflections",
+      "authors": [
+        "Roy McMurtry"
+      ],
+      "year": 2013,
+      "publisher": "University of Toronto Press for The Osgoode Society",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-4426-4830-2",
+      "notes": "Memoir of Ontario Attorney General (1975-1985) and Chief Justice of Ontario (1996-2007) R. Roy McMurtry, providing primary-participant insight into Bill Davis's cabinet, Charter patriation, and the unanimous 2003 Halpern marriage-equality ruling at Osgoode Hall."
+    },
+    {
+      "id": "SRC-LP-039",
+      "title": "Bill Davis: Nation Builder, and Not So Bland After All",
+      "authors": [
+        "Steve Paikin"
+      ],
+      "year": 2016,
+      "publisher": "Dundurn Press (Toronto)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-4597-3175-2",
+      "notes": "Biography of Brampton-born Premier William G. 'Bill' Davis (1971-1985), detailing the Big Blue Machine, Peel regional politics, the Spadina Expressway cancellation, regional government expansion, and constitutional patriation."
+    },
+    {
+      "id": "SRC-LP-040",
+      "title": "Shaping the Metropolis: Institutions and Urbanization in the United States and Canada",
+      "authors": [
+        "Zack Taylor"
+      ],
+      "year": 2019,
+      "publisher": "McGill-Queen's University Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-7735-5705-5",
+      "notes": "Comparative institutional analysis of metropolitan governance, explaining Ontario's provincial supremacy over municipal boundaries (section 92(8)), two-tier regionalization in the 1970s, the 1998 amalgamation, and urban-suburban electoral cleavages."
+    },
+    {
+      "id": "SRC-LP-041",
+      "title": "Early Canadian Court Houses",
+      "authors": [
+        "Margaret Carter"
+      ],
+      "year": 1983,
+      "publisher": "National Historic Parks and Sites Branch, Parks Canada (Ottawa)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "ISBN 978-0-660-11315-9",
+      "notes": "Federal heritage inventory documenting surviving pre-1930 Canadian courthouses, providing structural chronologies for Barrie, Whitby, Brampton, Newmarket, and Toronto judicial edifices."
+    },
+    {
+      "id": "SRC-LP-042",
+      "title": "O.P.P.: The History of the Ontario Provincial Police Force",
+      "authors": [
+        "Dahn D. Higley"
+      ],
+      "year": 1984,
+      "publisher": "Queen's Printer for Ontario (Toronto)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "ISBN 978-0-7743-8964-8",
+      "notes": "Official institutional history of the Ontario Provincial Police from the 1875-1884 provincial detective era through the October 13, 1909 Order in Council establishing the force under Superintendent Joseph E. Rogers."
+    },
+    {
+      "id": "SRC-LP-043",
+      "title": "Caught in the Act: Investigation into the Ministry of Community Safety and Correctional Services' Conduct in Relation to Ontario Regulation 233/10 under the Public Works Protection Act",
+      "authors": [
+        "André Marin"
+      ],
+      "year": 2010,
+      "publisher": "Office of the Ombudsman of Ontario (Toronto)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "December 2010 Special Report by Ontario Ombudsman André Marin condemning the secret cabinet enactment and miscommunication of Ontario Regulation 233/10 during the June 2010 Toronto G20 Summit as an unconstitutional trap for peaceful citizens."
+    },
+    {
+      "id": "SRC-LP-044",
+      "title": "Policing the Right to Protest: G20 Systemic Review Report",
+      "authors": [
+        "Gerry McNeilly"
+      ],
+      "year": 2012,
+      "publisher": "Office of the Independent Police Review Director (Toronto)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "May 2012 300-page OIPRD systemic review by Gerry McNeilly finding unlawful kettling, excessive force, defective command communication, and widespread Charter infringements during the June 26-27, 2010 Toronto G20 Summit."
+    },
+    {
+      "id": "SRC-LP-045",
+      "title": "Independent Civilian Review into Matters Relating to the G20 Summit",
+      "authors": [
+        "John W. Morden"
+      ],
+      "year": 2012,
+      "publisher": "Toronto Police Services Board (Toronto)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "June 2012 review by former Associate Chief Justice of Ontario John W. Morden examining Toronto Police Services Board governance, operational planning, and inter-agency command breakdowns during the June 2010 G20 Summit."
+    },
+    {
+      "id": "SRC-LP-046",
+      "title": "44th Ontario General Election Official Results (February 27, 2025)",
+      "authors": [
+        "Elections Ontario"
+      ],
+      "year": 2025,
+      "publisher": "Elections Ontario (Toronto)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.elections.on.ca/",
+      "identifier": null,
+      "notes": "Official provincial electoral returns confirming Premier Doug Ford's third consecutive Progressive Conservative majority (80 seats) anchored across the 905 suburban belt of Peel, York, Durham, and South Simcoe."
+    },
+    {
+      "id": "SRC-LP-047",
+      "title": "45th Canadian Federal General Election Official Voting Results (April 28, 2025)",
+      "authors": [
+        "Elections Canada"
+      ],
+      "year": 2025,
+      "publisher": "Elections Canada (Gatineau)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.elections.ca/",
+      "identifier": null,
+      "notes": "Official federal electoral returns documenting the decisive seat-rich 905 GTA suburban battleground contest between Mark Carney's Liberals and Pierre Poilievre's Conservatives on April 28, 2025."
+    }
+  ]
+}

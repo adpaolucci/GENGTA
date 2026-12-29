@@ -26,6 +26,8 @@
         "PLC-ST-001"
       ],
       "entity_ids": [
+        "ENT-CL-010",
+        "ENT-CL-012",
         "ENT-UC-029"
       ],
       "confidence": "verified",
@@ -95,7 +97,9 @@
         "PLC-ST-001",
         "PLC-ST-017"
       ],
-      "entity_ids": [],
+      "entity_ids": [
+        "ENT-CL-014"
+      ],
       "confidence": "verified",
       "source_ids": [
         "SRC-CH-011",
@@ -126,7 +130,9 @@
       "place_ids": [
         "PLC-ST-001"
       ],
-      "entity_ids": [],
+      "entity_ids": [
+        "ENT-CL-014"
+      ],
       "confidence": "verified",
       "source_ids": [
         "SRC-CH-015",
@@ -156,7 +162,9 @@
       "place_ids": [
         "PLC-ST-001"
       ],
-      "entity_ids": [],
+      "entity_ids": [
+        "ENT-CL-014"
+      ],
       "confidence": "verified",
       "source_ids": [
         "SRC-CH-011",
@@ -186,6 +194,7 @@
         "PLC-ST-001"
       ],
       "entity_ids": [
+        "ENT-CL-010",
         "ENT-UC-040"
       ],
       "confidence": "verified",
@@ -321,6 +330,7 @@
         "PLC-ST-002"
       ],
       "entity_ids": [
+        "ENT-CL-035",
         "ENT-UC-041"
       ],
       "confidence": "verified",
@@ -379,7 +389,9 @@
       "place_ids": [
         "PLC-ST-001"
       ],
-      "entity_ids": [],
+      "entity_ids": [
+        "ENT-CL-034"
+      ],
       "confidence": "verified",
       "source_ids": [
         "SRC-CH-028",
@@ -414,6 +426,7 @@
         "PLC-ST-014"
       ],
       "entity_ids": [
+        "ENT-CL-006",
         "ENT-UC-041"
       ],
       "confidence": "verified",
@@ -444,7 +457,9 @@
       "place_ids": [
         "PLC-ST-001"
       ],
-      "entity_ids": [],
+      "entity_ids": [
+        "ENT-CL-033"
+      ],
       "confidence": "verified",
       "source_ids": [
         "SRC-CH-029",
@@ -476,7 +491,10 @@
         "PLC-ST-001",
         "PLC-ST-017"
       ],
-      "entity_ids": [],
+      "entity_ids": [
+        "ENT-CL-009",
+        "ENT-CL-010"
+      ],
       "confidence": "verified",
       "source_ids": [
         "SRC-CH-003",
@@ -510,6 +528,7 @@
         "PLC-ST-037"
       ],
       "entity_ids": [
+        "ENT-CL-006",
         "ENT-IN-042",
         "ENT-UC-041"
       ],
@@ -541,7 +560,11 @@
       "place_ids": [
         "PLC-ST-001"
       ],
-      "entity_ids": [],
+      "entity_ids": [
+        "ENT-CL-031",
+        "ENT-CL-032",
+        "ENT-CL-034"
+      ],
       "confidence": "verified",
       "source_ids": [
         "SRC-CH-028",
@@ -574,7 +597,14 @@
         "PLC-ST-001",
         "PLC-ST-017"
       ],
-      "entity_ids": [],
+      "entity_ids": [
+        "ENT-CL-001",
+        "ENT-CL-002",
+        "ENT-CL-003",
+        "ENT-CL-004",
+        "ENT-CL-009",
+        "ENT-CL-010"
+      ],
       "confidence": "verified",
       "source_ids": [
         "SRC-CH-004",
@@ -660,7 +690,9 @@
         "PLC-PH-029",
         "PLC-ST-001"
       ],
-      "entity_ids": [],
+      "entity_ids": [
+        "ENT-CL-036"
+      ],
       "confidence": "verified",
       "source_ids": [
         "SRC-CH-033",
@@ -692,7 +724,9 @@
         "PLC-MN-001",
         "PLC-ST-001"
       ],
-      "entity_ids": [],
+      "entity_ids": [
+        "ENT-CL-011"
+      ],
       "confidence": "verified",
       "source_ids": [
         "SRC-CH-015",
@@ -724,7 +758,10 @@
         "PLC-MN-001",
         "PLC-MN-006"
       ],
-      "entity_ids": [],
+      "entity_ids": [
+        "ENT-CL-005",
+        "ENT-CL-009"
+      ],
       "confidence": "verified",
       "source_ids": [
         "SRC-CH-003",
@@ -756,7 +793,9 @@
         "PLC-PH-029",
         "PLC-ST-001"
       ],
-      "entity_ids": [],
+      "entity_ids": [
+        "ENT-CL-036"
+      ],
       "confidence": "verified",
       "source_ids": [
         "SRC-CH-033",
@@ -790,6 +829,8 @@
         "PLC-ST-031"
       ],
       "entity_ids": [
+        "ENT-CL-010",
+        "ENT-CL-030",
         "ENT-MD-027"
       ],
       "confidence": "verified",
@@ -863,7 +904,9 @@
         "PLC-MN-001",
         "PLC-PH-028"
       ],
-      "entity_ids": [],
+      "entity_ids": [
+        "ENT-CL-037"
+      ],
       "confidence": "verified",
       "source_ids": [
         "SRC-CH-035"
@@ -1052,6 +1095,9 @@
         "PLC-MN-021"
       ],
       "entity_ids": [
+        "ENT-CL-009",
+        "ENT-CL-010",
+        "ENT-CL-011",
         "ENT-MD-016"
       ],
       "confidence": "verified",

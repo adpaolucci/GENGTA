@@ -361,11 +361,14 @@ header.topbar {
   flex-wrap: wrap;
   align-items: center;
   gap: 10px;
-  flex: 1 1 360px;
+  flex: 1 1 320px;
+  min-width: 0;
+  max-width: 100%;
   justify-content: flex-end;
 }
 .search-box {
-  flex: 1 1 280px;
+  flex: 1 1 240px;
+  min-width: 0;
   max-width: 460px;
   position: relative;
 }
@@ -469,9 +472,12 @@ nav.tabs-nav {
 
 main {
   max-width: 1440px;
+  width: 100%;
+  min-width: 0;
   margin: 22px auto 48px;
   padding: 0 20px;
 }
+section.panel { min-width: 0; max-width: 100%; }
 section.panel[hidden] { display: none; }
 
 .card {
@@ -481,6 +487,8 @@ section.panel[hidden] { display: none; }
   padding: 18px 20px;
   box-shadow: var(--shadow);
   margin-bottom: 18px;
+  min-width: 0;
+  max-width: 100%;
 }
 .card h2, .card h3 {
   margin-top: 0;
@@ -521,12 +529,13 @@ section.panel[hidden] { display: none; }
 }
 .two-col {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
   gap: 18px;
 }
+.two-col > * { min-width: 0; max-width: 100%; }
 .bar-row {
   display: grid;
-  grid-template-columns: 185px 1fr 48px;
+  grid-template-columns: minmax(110px, 185px) minmax(0, 1fr) 48px;
   align-items: center;
   gap: 10px;
   margin-bottom: 8px;
@@ -561,6 +570,8 @@ section.panel[hidden] { display: none; }
   display: flex;
   flex-direction: column;
   gap: 3px;
+  min-width: 0;
+  max-width: 100%;
 }
 .filters select, .filters input[type="text"], .filters input[type="number"] {
   min-block-size: 34px;
@@ -570,6 +581,7 @@ section.panel[hidden] { display: none; }
   background: var(--surface);
   color: var(--ink);
   font-size: 0.86rem;
+  max-width: 100%;
 }
 .btn {
   min-block-size: 32px;
@@ -633,7 +645,8 @@ section.panel[hidden] { display: none; }
   gap: 18px;
   align-items: start;
 }
-@media (max-width: 980px) { .map-layout { grid-template-columns: 1fr; } }
+.map-layout > * { min-width: 0; max-width: 100%; }
+@media (max-width: 980px) { .map-layout { grid-template-columns: minmax(0, 1fr); } }
 .map-stage {
   background: var(--map-land);
   border: 1px solid var(--border);
@@ -702,7 +715,14 @@ section.panel[hidden] { display: none; }
 .muted { color: var(--ink-muted); font-size: 0.88rem; }
 
 /* Responsive tables */
-.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.table-wrap {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 14px 0;
+}
 table.data-table, table.md-table { width: 100%; border-collapse: collapse; font-size: 0.87rem; }
 table.data-table caption, table.md-table caption {
   text-align: left;
@@ -755,7 +775,11 @@ table.data-table tbody tr:hover { background: var(--surface-alt); }
   gap: 18px;
   align-items: start;
 }
-@media (max-width: 860px) { .chapters-layout { grid-template-columns: 1fr; } }
+.chapters-layout > * {
+  min-width: 0;
+  max-width: 100%;
+}
+@media (max-width: 860px) { .chapters-layout { grid-template-columns: minmax(0, 1fr); } }
 .chapter-group-lbl {
   font-size: 0.74rem;
   font-weight: 700;
@@ -785,11 +809,21 @@ table.data-table tbody tr:hover { background: var(--surface-alt); }
   font-family: var(--font-serif);
   font-size: 1.01rem;
   line-height: 1.72;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+.chapter-body {
+  min-width: 0;
+  max-width: 100%;
 }
 .chapter-prose h1, .chapter-prose h2, .chapter-prose h3 {
   font-family: var(--font-serif);
   color: var(--ink);
   margin-top: 1.35em;
+}
+.chapter-prose code, .chapter-prose a {
+  overflow-wrap: anywhere;
 }
 .chapter-prose blockquote {
   margin: 12px 0;
@@ -802,9 +836,13 @@ table.data-table tbody tr:hover { background: var(--surface-alt); }
   color: #f1f5f9;
   padding: 12px;
   border-radius: 8px;
+  max-width: 100%;
   overflow-x: auto;
   font-family: var(--font-mono);
   font-size: 0.85rem;
+}
+.chapter-prose pre code {
+  overflow-wrap: normal;
 }
 
 .jur-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
@@ -833,10 +871,11 @@ table.data-table tbody tr:hover { background: var(--surface-alt); }
 
 .dl-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr));
   gap: 14px;
   margin-bottom: 18px;
 }
+.dl-grid > * { min-width: 0; max-width: 100%; }
 .dl-card {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -2783,7 +2822,7 @@ async function loadAndRenderChapter(docMeta, viewEl) {
       <span class="pill">${fmtNum(fullDoc.word_count)} words</span>
       <span class="pill">${(fullDoc.source_ids || []).length} unique sources</span>
     </div>
-    ${fullDoc.html}
+    <div class="chapter-body">${fullDoc.html}</div>
   `;
 }
 

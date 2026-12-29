@@ -192,7 +192,8 @@ def render_markdown_to_html(md_text: str) -> str:
                 for row in body_rows
             )
             out.append(
-                f'<div class="table-wrap"><table class="md-table"><thead><tr>{th_html}</tr></thead>'
+                f'<div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table">'
+                f'<table class="md-table"><thead><tr>{th_html}</tr></thead>'
                 f"<tbody>{tr_html}</tbody></table></div>"
             )
             continue
@@ -417,10 +418,12 @@ nav.tabs button.active {
 }
 main {
   max-width: 1440px;
+  width: 100%;
+  min-width: 0;
   margin: 22px auto 48px;
   padding: 0 20px;
 }
-section.panel { display: none; }
+section.panel { display: none; min-width: 0; max-width: 100%; }
 section.panel.active { display: block; }
 .card {
   background: var(--surface);
@@ -429,6 +432,8 @@ section.panel.active { display: block; }
   padding: 18px 20px;
   box-shadow: var(--shadow);
   margin-bottom: 18px;
+  min-width: 0;
+  max-width: 100%;
 }
 .card h2, .card h3 {
   margin-top: 0;
@@ -467,9 +472,10 @@ section.panel.active { display: block; }
 }
 .two-col {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
   gap: 18px;
 }
+.two-col > * { min-width: 0; max-width: 100%; }
 .bar-row {
   display: grid;
   grid-template-columns: 165px 1fr 44px;
@@ -507,6 +513,8 @@ section.panel.active { display: block; }
   display: flex;
   flex-direction: column;
   gap: 3px;
+  min-width: 0;
+  max-width: 100%;
 }
 .filters select, .filters input[type="text"], .filters input[type="number"] {
   padding: 6px 9px;
@@ -515,6 +523,7 @@ section.panel.active { display: block; }
   background: #ffffff;
   color: var(--ink);
   font-size: 0.86rem;
+  max-width: 100%;
 }
 .btn {
   padding: 6px 12px;
@@ -567,8 +576,9 @@ section.panel.active { display: block; }
   gap: 18px;
   align-items: start;
 }
+.map-layout > * { min-width: 0; max-width: 100%; }
 @media (max-width: 980px) {
-  .map-layout { grid-template-columns: 1fr; }
+  .map-layout { grid-template-columns: minmax(0, 1fr); }
 }
 .map-stage {
   background: #f3f6f2;
@@ -653,7 +663,14 @@ section.panel.active { display: block; }
 .muted { color: var(--ink-muted); font-size: 0.88rem; }
 
 /* Tables */
-.table-wrap { overflow-x: auto; }
+.table-wrap {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 14px 0;
+}
 table.data-table, table.md-table {
   width: 100%;
   border-collapse: collapse;
@@ -708,8 +725,12 @@ table.data-table tbody tr:hover { background: #faf8f4; }
   gap: 18px;
   align-items: start;
 }
+.chapters-layout > * {
+  min-width: 0;
+  max-width: 100%;
+}
 @media (max-width: 860px) {
-  .chapters-layout { grid-template-columns: 1fr; }
+  .chapters-layout { grid-template-columns: minmax(0, 1fr); }
 }
 .chapter-list button {
   display: block;
@@ -731,11 +752,21 @@ table.data-table tbody tr:hover { background: #faf8f4; }
   font-family: var(--font-serif);
   font-size: 1.01rem;
   line-height: 1.7;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+.chapter-body {
+  min-width: 0;
+  max-width: 100%;
 }
 .chapter-prose h1, .chapter-prose h2, .chapter-prose h3 {
   font-family: var(--font-serif);
   color: #13293d;
   margin-top: 1.4em;
+}
+.chapter-prose code, .chapter-prose a {
+  overflow-wrap: anywhere;
 }
 .chapter-prose blockquote {
   margin: 12px 0;
@@ -748,9 +779,13 @@ table.data-table tbody tr:hover { background: #faf8f4; }
   color: #f1f5f9;
   padding: 12px;
   border-radius: 8px;
+  max-width: 100%;
   overflow-x: auto;
   font-family: var(--font-mono);
   font-size: 0.85rem;
+}
+.chapter-prose pre code {
+  overflow-wrap: normal;
 }
 
 /* Demographics chips */
@@ -2515,7 +2550,7 @@ function _renderDocView(viewEl, doc) {
       <span class="pill">${fmtNum(doc.word_count)} words</span>
       <span class="pill">${(doc.source_ids || []).length} unique sources</span>
     </div>
-    ${doc.html}
+    <div class="chapter-body">${doc.html}</div>
   `;
 }
 

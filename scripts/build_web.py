@@ -55,6 +55,16 @@ FAVICON_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" rol
 
 def _make_og_card_svg(manifest: dict[str, Any]) -> str:
     c = manifest["counts"]
+    total_records = (
+        c["sources"]
+        + c["events"]
+        + c["places"]
+        + c["treaties"]
+        + c["archaeology"]
+        + c["entities"]
+        + c["demographics"]
+        + c["disputes"]
+    )
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="GENGTA — Historical Reference and Knowledge Base for the Lake Ontario to Lake Simcoe Corridor">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -84,11 +94,11 @@ def _make_og_card_svg(manifest: dict[str, Any]) -> str:
   <text x="82" y="352" font-family="sans-serif" font-size="21" fill="#b7cfdf">Precambrian Deep Time (~1.3 Ga) through 2026 &#x2022; SHA-256 Verified</text>
   <g transform="translate(82, 412)" font-family="sans-serif">
     <rect x="0" y="0" width="204" height="84" rx="10" fill="#ffffff" fill-opacity="0.1"/>
-    <text x="16" y="40" font-size="26" font-weight="700" fill="#ffffff">{c['doc_chapters']:,} Volumes</text>
+    <text x="16" y="40" font-size="25" font-weight="700" fill="#ffffff">{c['doc_chapters']:,} Volumes</text>
     <text x="16" y="66" font-size="14" fill="#cbd9e6">{c['doc_words']:,} words</text>
     <rect x="220" y="0" width="204" height="84" rx="10" fill="#ffffff" fill-opacity="0.1"/>
-    <text x="236" y="40" font-size="26" font-weight="700" fill="#ffffff">{c['sources']:,} Sources</text>
-    <text x="236" y="66" font-size="14" fill="#cbd9e6">Verified citations</text>
+    <text x="236" y="40" font-size="25" font-weight="700" fill="#ffffff">{c['sources']:,} Sources</text>
+    <text x="236" y="66" font-size="14" fill="#cbd9e6">{total_records:,} structured records</text>
     <rect x="440" y="0" width="286" height="84" rx="10" fill="#ffffff" fill-opacity="0.1"/>
     <text x="456" y="39" font-size="19.5" font-weight="700" fill="#ffffff">{c['events']:,} Events &amp; {c['places']:,} Places</text>
     <text x="456" y="66" font-size="14" fill="#cbd9e6">Open SQLite, GeoJSON, CSV &amp; BibTeX</text>

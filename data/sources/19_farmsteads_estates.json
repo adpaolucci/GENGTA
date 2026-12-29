@@ -1,0 +1,590 @@
+{
+  "schema_version": "1.0",
+  "shard": "19_farmsteads_estates",
+  "records": [
+    {
+      "id": "SRC-FE-003",
+      "title": "An Act to incorporate the Markham and Elgin Mills Plank Road Company",
+      "authors": [
+        "Parliament of the Province of Canada"
+      ],
+      "year": 1849,
+      "publisher": "Queen's Printer (Statutes of the Province of Canada)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "12 Vict., c. 157 (May 30, 1849)",
+      "notes": "Enabling statute enacted May 30, 1849 authorizing £4,000 initial capital stock (800 shares at £5, expandable to £8,000) to construct the ~8.75-mile timber plank toll road eastward along Elgin Mills Road from Yonge Street across seven concessions of Markham Township to Highway 48 (Milnesville)."
+    },
+    {
+      "id": "SRC-FE-004",
+      "title": "An Act to authorize the formation of Joint Stock Companies for the construction of Roads and other Works in Upper Canada (Joint Stock Road Companies Act)",
+      "authors": [
+        "Parliament of the Province of Canada"
+      ],
+      "year": 1849,
+      "publisher": "Queen's Printer (Statutes of the Province of Canada)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "12 Vict., c. 84 (May 30, 1849)",
+      "notes": "General Upper Canada road-company statute enacted the same day as the Markham and Elgin Mills Plank Road charter, enabling privately capitalized plank, macadamized, and gravel toll turnpikes across southern Ontario's heavy clay townships."
+    },
+    {
+      "id": "SRC-FE-005",
+      "title": "Town of Markham Heritage Designation By-law 298-78: Cashel Road House (British American Hotel, 1858)",
+      "authors": [
+        "Town of Markham Council"
+      ],
+      "year": 1978,
+      "publisher": "Town of Markham (City of Markham)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Markham By-law 298-78 (December 12, 1978)",
+      "notes": "Part IV Ontario Heritage Act designation enacted December 12, 1978 protecting the 1858 brick Cashel Road House / British American Hotel at the northeast corner of Kennedy Road and Elgin Mills Road East."
+    },
+    {
+      "id": "SRC-FE-006",
+      "title": "City of Markham Heritage Designation By-law 2016-56: William Mergen House (Cashel)",
+      "authors": [
+        "City of Markham Council"
+      ],
+      "year": 2016,
+      "publisher": "City of Markham",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Markham By-law 2016-56 (May 31, 2016)",
+      "notes": "Part IV Ontario Heritage Act designation enacted May 31, 2016 protecting the historic c. 1863 residence of Prussian-born broom and basket maker William Mergen on Kennedy Road in the historic hamlet of Cashel."
+    },
+    {
+      "id": "SRC-FE-009",
+      "title": "City of Markham Heritage Designation By-law 2025-10: John Doner House ('The Toll House', 3693 Elgin Mills Road East)",
+      "authors": [
+        "City of Markham Council"
+      ],
+      "year": 2025,
+      "publisher": "City of Markham",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Markham By-law 2025-10 (January 28, 2025)",
+      "notes": "Part IV Ontario Heritage Act designation enacted January 28, 2025 protecting carpenter John Doner's c. 1843 board-and-batten cottage near Warden Avenue ('Schell's Corners'), historically associated with Toll Gate No. 2 of the Markham and Elgin Mills Plank Road."
+    },
+    {
+      "id": "SRC-FE-010",
+      "title": "Ontario Regulation 104/72: Restricted Area — Town of Markham, Regional Municipality of York (Pickering Airport Minister's Zoning Order)",
+      "authors": [
+        "Government of Ontario, Ministry of Municipal Affairs"
+      ],
+      "year": 1972,
+      "publisher": "Queen's Printer for Ontario",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "O. Reg. 104/72 (March 1972)",
+      "notes": "Provincial Minister's Zoning Order issued under the Planning Act in March 1972 freezing rural northeast Markham lands in agricultural uses alongside the federal Pickering Airport expropriation; partially amended in 2002 (O. Reg. 168/02) and 2015 (O. Reg. 247/15) across a 53-year planning freeze ending with the January 27, 2025 federal airport cancellation."
+    },
+    {
+      "id": "SRC-FE-011",
+      "title": "Markham Township Original Concession Survey Field Notes (1794)",
+      "authors": [
+        "Abraham Iredell",
+        "John Stegmann"
+      ],
+      "year": 1794,
+      "publisher": "Archives of Ontario (Surveyor General's Records, RG 1-100)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Archives of Ontario RG 1-100",
+      "notes": "Original 1794 Deputy Surveyors' field notebooks laying out Markham Township's concession grid and 200-acre farm lots across the Rouge River headwaters for William Berczy's settlers and early Crown grantees including Hugh Carfrae."
+    },
+    {
+      "id": "SRC-FE-012",
+      "title": "Post Offices and Postmasters Database: Crosby's Corners / Cashel Post Office (1851–1928)",
+      "authors": [
+        "Canada Post Office Department",
+        "Library and Archives Canada"
+      ],
+      "year": 1857,
+      "publisher": "Library and Archives Canada",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": null,
+      "notes": "Official Post Office Department schedules and postmastership records confirming Crosby's Corners operated from 1851, remained listed as Crosby's Corners on September 1, 1856 under postmaster Arthur Alexander, and was renamed Cashel between November 1, 1856 and March 1, 1857 before closing in 1928."
+    },
+    {
+      "id": "SRC-FE-013",
+      "title": "Historical Sketch of Peach's United Church and the Cashel Community",
+      "authors": [
+        "The Stouffville Tribune"
+      ],
+      "year": 1955,
+      "publisher": "The Stouffville Tribune (June 23, 1955)",
+      "source_type": "news_contemporary",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "June 23, 1955 issue",
+      "notes": "Mid-20th-century York County newspaper retrospective documenting the Primitive Methodist roots of Peach's Chapel, Thomas ('Daddy') Peach's corner land gift and free-burial covenant, the January 10, 1864 opening, and the 1890 red-brick reconstruction."
+    },
+    {
+      "id": "SRC-FE-015",
+      "title": "Soil Survey of York County (Report No. 19 of the Ontario Soil Survey)",
+      "authors": [
+        "D. W. Hoffman",
+        "N. R. Richards"
+      ],
+      "year": 1955,
+      "publisher": "Experimental Farms Service, Canada Department of Agriculture and Ontario Agricultural College",
+      "source_type": "government_official",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "Ontario Soil Survey Report No. 19",
+      "notes": "Foundational pedological survey of York County (published March 1955) formally mapping the Cashel catena across the Peel Plain clay veneer: Cashel Clay (Cac, well-drained, 11,600 acres), Peel Clay (Pec, imperfectly drained, 51,000 acres), and Malton Clay (Mac, poorly drained, 3,100 acres)."
+    },
+    {
+      "id": "SRC-FE-016",
+      "title": "Soil Survey of Peel County (Report No. 18 of the Ontario Soil Survey)",
+      "authors": [
+        "D. W. Hoffman",
+        "N. R. Richards"
+      ],
+      "year": 1953,
+      "publisher": "Experimental Farms Service, Canada Department of Agriculture and Ontario Agricultural College",
+      "source_type": "government_official",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "Ontario Soil Survey Report No. 18",
+      "notes": "Companion county soil survey documenting Peel Clay, Chinguacousy Clay Loam, Oneida Clay Loam, and Lake Iroquois sandy bench soils across Mississauga, Brampton, and Caledon."
+    },
+    {
+      "id": "SRC-FE-017",
+      "title": "Soil Survey of Ontario County (Report No. 23 of the Ontario Soil Survey)",
+      "authors": [
+        "A. B. Olding",
+        "R. E. Wicklund",
+        "N. R. Richards"
+      ],
+      "year": 1956,
+      "publisher": "Experimental Farms Service, Canada Department of Agriculture and Ontario Agricultural College",
+      "source_type": "government_official",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "Ontario Soil Survey Report No. 23",
+      "notes": "County soil monograph classifying the South Slope drumlin loams, Lake Iroquois sandy loams, and Oak Ridges Moraine Pontypool sands across Pickering, Whitby, Oshawa, and Uxbridge townships (modern Durham Region)."
+    },
+    {
+      "id": "SRC-FE-018",
+      "title": "Soil Survey of Simcoe County, Ontario (Report No. 29 of the Ontario Soil Survey)",
+      "authors": [
+        "D. W. Hoffman",
+        "R. E. Wicklund",
+        "N. R. Richards"
+      ],
+      "year": 1962,
+      "publisher": "Research Branch, Canada Department of Agriculture and Ontario Agricultural College",
+      "source_type": "government_official",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "Ontario Soil Survey Report No. 29",
+      "notes": "Pedological survey of Simcoe County detailing the Schomberg silt-clay lacustrine plains, Simcoe Uplands Vasey and Tioga sandy loams, and the organic muck soils of the Bradford–Holland Marsh basin."
+    },
+    {
+      "id": "SRC-FE-019",
+      "title": "Ontario Genealogical Society Cemetery Index: Cashel Cemetery (St. Helen's Presbyterian, MRK-008)",
+      "authors": [
+        "Ontario Genealogical Society (York Region Branch)"
+      ],
+      "year": 1995,
+      "publisher": "Ontario Genealogical Society",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "OGS Cemetery Code MRK-008",
+      "notes": "Monument transcription and cemetery inventory documenting early Markham pioneer interments associated with St. Helen's Presbyterian Church (c. 1827–1865) near the Cashel crossroads."
+    },
+    {
+      "id": "SRC-FE-020",
+      "title": "City of Markham North Markham Future Urban Area Conceptual Master Plan and Secondary Plans (OPA 24 Berczy Glen, OPA 47 Angus Glen, Robinson Glen)",
+      "authors": [
+        "City of Markham Development Services"
+      ],
+      "year": 2024,
+      "publisher": "City of Markham",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": "Markham Official Plan (2014) / OPA 24 & OPA 47",
+      "notes": "Municipal planning framework governing approximately 1,300 hectares of North Markham urban expansion between Major Mackenzie Drive and 19th Avenue, directly abutting the Greenbelt boundary and historic Cashel rural enclave."
+    },
+    {
+      "id": "SRC-FE-021",
+      "title": "History of Agriculture in Ontario, 1613–1880",
+      "authors": [
+        "Robert Leslie Jones"
+      ],
+      "year": 1946,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 0-8020-6304-7",
+      "notes": "Foundational economic and agronomic history tracing Upper Canada's potash-and-wheat clearing boom, the mid-19th-century wheat midge crisis, the rise of malting barley exports ('Barley Days'), and the transition toward mixed livestock and dairying."
+    },
+    {
+      "id": "SRC-FE-022",
+      "title": "Planting the Province: The Economic History of Upper Canada, 1784–1870",
+      "authors": [
+        "Douglas McCalla"
+      ],
+      "year": 1993,
+      "publisher": "University of Toronto Press (Ontario Historical Studies Series)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-3411-3",
+      "notes": "Landmark quantitative reassessment of Upper Canada's farm economy, demonstrating how diversified township mixed farming, local grist and saw mills, plank roads, and rural artisans sustained steady growth beyond export wheat alone."
+    },
+    {
+      "id": "SRC-FE-023",
+      "title": "Looking for Old Ontario: Two Centuries of Landscape Change",
+      "authors": [
+        "Thomas F. McIlwraith"
+      ],
+      "year": 1997,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-7658-8",
+      "notes": "Authoritative cultural geography of southern Ontario's 200-acre concession survey grid, 1.5-storey Ontario Classic farmhouses, bank barns, snake-rail fences, crossroads hamlets, and post-rail rural depopulation."
+    },
+    {
+      "id": "SRC-FE-024",
+      "title": "Homesteads: Early Buildings and Families from Kingston to Toronto",
+      "authors": [
+        "Margaret McBurney",
+        "Mary Byers"
+      ],
+      "year": 1979,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-2357-5",
+      "notes": "Architectural and family-history survey of pre-Confederation farmsteads, mills, inns, and country estates across Durham, Ontario, and eastern York counties along Lake Ontario's north shore."
+    },
+    {
+      "id": "SRC-FE-025",
+      "title": "The Inglorious Arts of Peace: Exhibitions in Canadian Society During the Nineteenth Century",
+      "authors": [
+        "E. A. Heaman"
+      ],
+      "year": 1999,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-4272-9",
+      "notes": "Scholarly history of Ontario township agricultural societies, county fall fairs, provincial livestock exhibitions, and rural improvement culture in 19th-century Canada West."
+    },
+    {
+      "id": "SRC-FE-026",
+      "title": "A Century of Challenge: A History of the Ontario Veterinary College",
+      "authors": [
+        "Friston Eugene Gattinger"
+      ],
+      "year": 1962,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-4875-9892-1",
+      "notes": "Institutional history of North America's oldest veterinary college, founded in Toronto in 1862 by Scottish veterinarian Dr. Andrew Smith (Temperance Street campus 1870, University Avenue 1914-1915) before relocating to Guelph in 1922."
+    },
+    {
+      "id": "SRC-FE-027",
+      "title": "E. P. Taylor: The Biography of Edward Plunket Taylor",
+      "authors": [
+        "Richard Rohmer"
+      ],
+      "year": 1978,
+      "publisher": "McClelland and Stewart",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-7710-7709-8",
+      "notes": "Biography of Canadian industrialist and thoroughbred breeder E. P. Taylor (1901-1989), chronicling his 1936 North York Bayview estate (Windfields), his 1950 purchase of Col. R. S. McLaughlin's Parkwood Stables in Oshawa, and the rise of Windfields Farm."
+    },
+    {
+      "id": "SRC-FE-028",
+      "title": "Northern Dancer: The Legend and His Legacy",
+      "authors": [
+        "Muriel Lennox"
+      ],
+      "year": 2002,
+      "publisher": "Mainstream Publishing",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-84018-663-5",
+      "notes": "Comprehensive history of Windfields Farm's champion thoroughbred Northern Dancer (foaled May 27, 1961 in Oshawa; died November 16, 1990), documenting his record 2:00 victory in the May 2, 1964 Kentucky Derby, Preakness Stakes, Queen's Plate, and global breeding legacy."
+    },
+    {
+      "id": "SRC-FE-029",
+      "title": "The Royal Agricultural Winter Fair: An Illustrated History",
+      "authors": [
+        "Dan Needles"
+      ],
+      "year": 1997,
+      "publisher": "Random House of Canada",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-679-30914-7",
+      "notes": "Institutional history of the Royal Agricultural Winter Fair, inaugurated November 22, 1922 in the newly built Coliseum at Toronto's Exhibition Place as North America's premier indoor livestock, crop, and equestrian showcase."
+    },
+    {
+      "id": "SRC-FE-030",
+      "title": "Spadina: A Story of Old Toronto",
+      "authors": [
+        "Austin Seton Thompson"
+      ],
+      "year": 1975,
+      "publisher": "Pagurian Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-88932-004-8",
+      "notes": "Definitive family and architectural history of Spadina atop the Lake Iroquois Davenport Escarpment, tracing Dr. William Warren Baldwin's 1818 estate and Dominion Bank founder James Austin's 1866 Victorian mansion (today Spadina Museum)."
+    },
+    {
+      "id": "SRC-FE-031",
+      "title": "Don Head Farms Archival Fonds (Patterson and Redelmeier Families, 1930–1995)",
+      "authors": [
+        "University of Guelph Library Archival & Special Collections"
+      ],
+      "year": 1995,
+      "publisher": "University of Guelph",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": null,
+      "notes": "Primary herd books, farm ledgers, and correspondence documenting John D. Patterson's 1930 founding of Don Head Farms (Aberdeen-Angus cattle and Southdown sheep) and the Redelmeier family's 1940 acquisition creating Canada's premier Jersey dairy breeding herd."
+    },
+    {
+      "id": "SRC-FE-032",
+      "title": "Ontario Crops Research Centre — Bradford (Muck Crops Research Station, Kettleby, est. 1946): Institutional Profile",
+      "authors": [
+        "University of Guelph",
+        "Agricultural Research Institute of Ontario"
+      ],
+      "year": 2024,
+      "publisher": "University of Guelph",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Official institutional record of the Muck Crops Research Station founded at Kettleby in the Holland Marsh in 1946 to conduct integrated pest management, cultivar trials, and organic-soil subsidence research for Ontario's muck vegetable sector."
+    },
+    {
+      "id": "SRC-FE-033",
+      "title": "Koffler Scientific Reserve at Jokers Hill: Ecological Field Station and Oak Ridges Moraine Stewardship Profile",
+      "authors": [
+        "University of Toronto, Department of Ecology and Evolutionary Biology"
+      ],
+      "year": 2024,
+      "publisher": "University of Toronto",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Official institutional overview of the 350-hectare Oak Ridges Moraine equestrian estate donated by Murray and Marvelle Koffler to the University of Toronto in 1995 for long-term ecological, biodiversity, and climate research."
+    },
+    {
+      "id": "SRC-FE-034",
+      "title": "The Village at Black Creek (Black Creek Pioneer Village): Historic Stong Farmstead (1816) and Dalziel Barn Heritage Profile",
+      "authors": [
+        "Toronto and Region Conservation Authority"
+      ],
+      "year": 2024,
+      "publisher": "Toronto and Region Conservation Authority",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Official conservation-authority heritage profile documenting Daniel and Elizabeth Stong's 1816 Pennsylvania-German log homestead, the relocated 1809 timber-frame Dalziel overshoot barn, and the 1960 opening of Black Creek Pioneer Village."
+    },
+    {
+      "id": "SRC-FE-035",
+      "title": "Kortright Centre for Conservation: Institutional and Environmental Education Profile (1979–2024)",
+      "authors": [
+        "Toronto and Region Conservation Authority"
+      ],
+      "year": 2024,
+      "publisher": "Toronto and Region Conservation Authority",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "TRCA facility and stewardship overview detailing the 325-hectare Kortright Centre for Conservation in Vaughan (opened 1979), its upland East Humber Valley sugar bush, and renewable-energy demonstration programs."
+    },
+    {
+      "id": "SRC-FE-036",
+      "title": "Riverdale Farm Historical Overview (1888–1978)",
+      "authors": [
+        "City of Toronto Parks, Forestry and Recreation"
+      ],
+      "year": 2024,
+      "publisher": "City of Toronto",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Municipal heritage documentation tracing John Scadding's Don River grant, the 1888–1974 Riverdale Zoo era, and the September 9, 1978 opening of Riverdale Farm as a working 19th-century Ontario demonstration farm in downtown Toronto."
+    },
+    {
+      "id": "SRC-FE-037",
+      "title": "Todmorden Mills Heritage Site Historical Profile (1795–1967)",
+      "authors": [
+        "City of Toronto History Museums"
+      ],
+      "year": 2024,
+      "publisher": "City of Toronto",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Civic museum record documenting early Don Valley sawmills (1795), the Helliwell-Eastwood brewery and paper-milling complex (1821), the Taylor family industrial tenure, and the 1967 Canadian Centennial restoration as a heritage museum."
+    },
+    {
+      "id": "SRC-FE-038",
+      "title": "Parkwood National Historic Site of Canada: Federal Heritage Designation Record",
+      "authors": [
+        "Parks Canada, Historic Sites and Monuments Board of Canada"
+      ],
+      "year": 2024,
+      "publisher": "Parks Canada",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Federal designation record for Colonel R. S. McLaughlin's 55-room Beaux-Arts mansion and landscaped gardens in Oshawa (built 1915–1917 by architects Darling and Pearson), paired historically with McLaughlin's Parkwood Stables (later Windfields Farm)."
+    },
+    {
+      "id": "SRC-FE-039",
+      "title": "Markham Fair Historical Chronicle (1844–2024)",
+      "authors": [
+        "Markham and East York Agricultural Society"
+      ],
+      "year": 2024,
+      "publisher": "Markham and East York Agricultural Society",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Institutional history of one of Canada's oldest continuous county agricultural fairs, founded in 1844 in Markham Village and relocated in 1977 to its 104-acre fairgrounds at McCowan Road and Elgin Mills Road East."
+    },
+    {
+      "id": "SRC-FE-040",
+      "title": "Benares Historic House (1857): Museum Heritage Profile",
+      "authors": [
+        "City of Mississauga, Museums of Mississauga"
+      ],
+      "year": 2024,
+      "publisher": "City of Mississauga",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Municipal heritage documentation for Benares Historic House (1507 Clarkson Road North), the 1857 Georgian brick estate of the Harris and Sayers families (settled 1836) preserved with over 95 percent original furnishings and linked to Mazo de la Roche."
+    },
+    {
+      "id": "SRC-FE-041",
+      "title": "Montgomery's Inn (c. 1830–1832): Etobicoke Heritage Museum Profile",
+      "authors": [
+        "City of Toronto History Museums"
+      ],
+      "year": 2024,
+      "publisher": "City of Toronto",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Municipal heritage profile for Thomas Montgomery's c. 1830-1832 Loyalist-Georgian fieldstone farmhouse tavern and 400-acre Dundas Street West farmstead in Islington, Etobicoke."
+    },
+    {
+      "id": "SRC-FE-042",
+      "title": "Sibbald Point Provincial Park and Eildon Hall Museum Historical Guide (1836–2024)",
+      "authors": [
+        "Ontario Parks"
+      ],
+      "year": 2024,
+      "publisher": "Ontario Ministry of the Environment, Conservation and Parks",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Official provincial park heritage record for Eildon Hall (c. 1836), the Georgian-Regency Lake Simcoe country estate of Susan Sibbald and family (sold to York County in 1951, transferred to Ontario in 1956, opened as Sibbald Point Provincial Park in 1957)."
+    },
+    {
+      "id": "SRC-FE-043",
+      "title": "Boyd Conservation Park (1957): Humber Valley Floodplain Stewardship Profile",
+      "authors": [
+        "Toronto and Region Conservation Authority"
+      ],
+      "year": 2024,
+      "publisher": "Toronto and Region Conservation Authority",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "TRCA site record documenting post-Hurricane Hazel floodplain land acquisition along the East Humber River in Woodbridge and the 1957 public opening of Boyd Conservation Area."
+    },
+    {
+      "id": "SRC-FE-044",
+      "title": "Bradley Museum (1830): Lewis and Elizabeth Bradley Farmstead Heritage Profile",
+      "authors": [
+        "City of Mississauga, Museums of Mississauga"
+      ],
+      "year": 2024,
+      "publisher": "City of Mississauga",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Municipal museum documentation for the 1830 saltbox farmhouse at 1620 Orr Road in Clarkson built by Georgia emigrants Lewis and Elizabeth Bradley on a 100-acre Toronto Township Lake Ontario bench farm."
+    },
+    {
+      "id": "SRC-FE-045",
+      "title": "Adamson Estate (1809 / 1919): Lakeview Cultural Heritage Profile",
+      "authors": [
+        "City of Mississauga, Museums of Mississauga"
+      ],
+      "year": 2024,
+      "publisher": "City of Mississauga",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Municipal heritage documentation for the 13-acre lakeside Cawthra-Adamson property at 850 Enola Avenue in Mississauga, featuring an 1899 timber barn and 1919 Belgian-inspired manor house."
+    },
+    {
+      "id": "SRC-FE-046",
+      "title": "Guild Park and Gardens (The Guild Inn Estate, 1914–1932): Cultural Landscape Profile",
+      "authors": [
+        "City of Toronto Parks, Forestry and Recreation"
+      ],
+      "year": 2024,
+      "publisher": "City of Toronto",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Civic heritage profile documenting Brig.-Gen. Harold Child Bickford's 1914 Scarborough Bluffs estate ('Ranelagh Park'), Rosa Breithaupt Hewetson and Herbert Spencer Clark's 1932 Guild of All Arts, and the architectural salvage sculpture garden acquired in 1978."
+    }
+  ]
+}

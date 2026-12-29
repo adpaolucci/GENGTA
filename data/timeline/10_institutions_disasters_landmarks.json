@@ -1,0 +1,1137 @@
+{
+  "schema_version": "1.0",
+  "shard": "10_institutions_disasters_landmarks",
+  "records": [
+    {
+      "id": "EVT-IL-001",
+      "title": "Founding of the Toronto House of Industry (1837) and Construction of William Thomas's Elm Street Building (1848)",
+      "era": "upper_canada",
+      "date_start": "1837",
+      "date_end": "1848",
+      "date_display": "1837 (Elm St. building 1848)",
+      "date_precision": "year",
+      "sort_year": 1837.5,
+      "summary": "Toronto civic reformers established the House of Industry in 1837 to dispense outdoor bread-and-fuel relief and indoor work-test shelter to the destitute, erecting a permanent brick poorhouse designed by architect William Thomas at 87 Elm Street in St. John's Ward in 1848.",
+      "significance": "Inaugurated nineteenth-century Toronto's public-private welfare model separating the 'deserving' from the 'undeserving' poor decades before county houses of refuge or provincial social assistance existed.",
+      "themes": [
+        "governance",
+        "urbanization",
+        "demographics"
+      ],
+      "place_names": [
+        "Toronto House of Industry (87 Elm Street)",
+        "St. John's Ward, First Baptist Church, and Blackburn Homestead"
+      ],
+      "place_ids": [
+        "PLC-IL-021",
+        "PLC-ST-001",
+        "PLC-ST-014"
+      ],
+      "entity_ids": [
+        "ENT-CL-028",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IL-021",
+        "SRC-LP-025"
+      ]
+    },
+    {
+      "id": "EVT-IL-002",
+      "title": "Passage of Upper Canada's Provincial Lunatic Asylum Act (2 Vict., c. 11)",
+      "era": "upper_canada",
+      "date_start": "1839-05-11",
+      "date_end": null,
+      "date_display": "May 11, 1839",
+      "date_precision": "exact_day",
+      "sort_year": 1839.36,
+      "summary": "The Legislature of Upper Canada enacted 2 Vict., c. 11, authorizing the construction and public funding of a dedicated Provincial Lunatic Asylum in Toronto to remove mentally ill citizens from squalid district gaols.",
+      "significance": "Established the statutory foundation for state-run psychiatric hospitalization in Ontario, leading directly to the temporary King Street jail asylum (1841) and John George Howard's permanent 1850 Queen Street complex.",
+      "themes": [
+        "governance",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-UC-042"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IL-001",
+        "SRC-IL-014",
+        "SRC-IL-015"
+      ]
+    },
+    {
+      "id": "EVT-IL-003",
+      "title": "Opening of the Provincial Lunatic Asylum at 999 Queen Street West (January 26, 1850)",
+      "era": "industrial_rail",
+      "date_start": "1850-01-26",
+      "date_end": null,
+      "date_display": "January 26, 1850",
+      "date_precision": "exact_day",
+      "sort_year": 1850.07,
+      "summary": "Designed by Toronto architect John George Howard under 'moral treatment' principles, Upper Canada's first permanent public psychiatric hospital opened at 999 Queen Street West on January 26, 1850, absorbing 211 patients transferred from temporary quarters.",
+      "significance": "Became the institutional flagship of Ontario psychiatry—evolving over 175 years into the Toronto Hospital for the Insane, Queen Street Mental Health Centre, and the modern Centre for Addiction and Mental Health (CAMH).",
+      "themes": [
+        "governance",
+        "infrastructure",
+        "culture"
+      ],
+      "place_names": [
+        "Provincial Lunatic Asylum / 999 Queen Street West (CAMH)"
+      ],
+      "place_ids": [
+        "PLC-IL-012",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-IE-006"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IE-001",
+        "SRC-IL-001",
+        "SRC-IL-014",
+        "SRC-IL-015"
+      ]
+    },
+    {
+      "id": "EVT-IL-004",
+      "title": "Patient-Built Brick Boundary Walls Erected Around 999 Queen Street West (1860-1889)",
+      "era": "industrial_rail",
+      "date_start": "1860",
+      "date_end": "1889",
+      "date_display": "1860-1889",
+      "date_precision": "year",
+      "sort_year": 1860.5,
+      "summary": "Over nearly three decades, unpaid asylum patients laboured under superintendent Joseph Workman and successor Daniel Clark to build 16-foot-high brick and stone perimeter walls around the 999 Queen Street West grounds under the rationale of therapeutic labour.",
+      "significance": "Surviving sections bearing carved patient names and dates stand today on the CAMH campus as Canada's most poignant architectural counter-monument to unpaid psychiatric patient labour and institutional confinement.",
+      "themes": [
+        "culture",
+        "infrastructure",
+        "governance"
+      ],
+      "place_names": [
+        "Provincial Lunatic Asylum / 999 Queen Street West (CAMH)"
+      ],
+      "place_ids": [
+        "PLC-IL-012",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-IE-006"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IE-001",
+        "SRC-IL-015"
+      ]
+    },
+    {
+      "id": "EVT-IL-005",
+      "title": "Opening of the Ontario Central Prison in Liberty Village (June 1, 1874)",
+      "era": "industrial_rail",
+      "date_start": "1874-06-01",
+      "date_end": "1915",
+      "date_display": "June 1, 1874 - 1915",
+      "date_precision": "exact_day",
+      "sort_year": 1874.41,
+      "summary": "Authorized by 34 Vict., c. 17 (1871) and designed by provincial architect Kivas Tully at King Street West and Strachan Avenue, Ontario's Central Prison opened in June 1874 as an intermediate adult-male industrial prison, operating workshops, brickyards, and severe corporal discipline until its 1915 closure.",
+      "significance": "Became Ontario's most notorious nineteenth-century carceral factory—supplying convict labour to build the neighbouring Mercer Reformatory, its own surviving 1877 Catholic Chapel, and the Mimico brick plant before progressive penal reform replaced it with Guelph and industrial farms.",
+      "themes": [
+        "governance",
+        "industry",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Toronto Central Prison and Surviving Roman Catholic Chapel"
+      ],
+      "place_ids": [
+        "PLC-IL-008",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-IE-003"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IL-002",
+        "SRC-IL-019",
+        "SRC-LP-025"
+      ]
+    },
+    {
+      "id": "EVT-IL-006",
+      "title": "Founding of the Home for Incurables (1874) and The Hospital for Sick Children (April 1875)",
+      "era": "industrial_rail",
+      "date_start": "1874",
+      "date_end": "1875-04",
+      "date_display": "1874 - April 1875",
+      "date_precision": "month",
+      "sort_year": 1874.8,
+      "summary": "Toronto philanthropists filled two glaring gaps in Victorian hospital care by establishing the Home for Incurables in 1874 (relocating to 130 Dunn Avenue in Parkdale in 1880) for chronic patients and The Hospital for Sick Children (SickKids) in April 1875 under Elizabeth McMaster with six iron cots.",
+      "significance": "Created enduring specialized pillars of Toronto's medical-institutional landscape—evolving into Toronto Rehab's E. W. Bickle Centre and Canada's pre-eminent pediatric hospital and research institute.",
+      "themes": [
+        "governance",
+        "culture",
+        "urbanization"
+      ],
+      "place_names": [
+        "Home for Incurables / E. W. Bickle Centre (130 Dunn Avenue)",
+        "The Hospital for Sick Children (SickKids)"
+      ],
+      "place_ids": [
+        "PLC-IL-022",
+        "PLC-IL-030",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IL-021",
+        "SRC-IL-024"
+      ]
+    },
+    {
+      "id": "EVT-IL-007",
+      "title": "Opening of the Orillia Asylum for Idiots / Huronia Regional Centre (September 25, 1876)",
+      "era": "industrial_rail",
+      "date_start": "1876-09-25",
+      "date_end": null,
+      "date_display": "September 25, 1876",
+      "date_precision": "exact_day",
+      "sort_year": 1876.73,
+      "summary": "The first trainload of residents arrived in Orillia on September 25, 1876 to open the Orillia Asylum for Idiots on Lake Simcoe's western shore—expanded into a vast multi-pavilion custodial colony later known as the Ontario Hospital School and Huronia Regional Centre.",
+      "significance": "Established Canada's oldest and largest residential institution for people with developmental disabilities, inaugurating a 133-year regime of mass segregation, unpaid resident labour, and chronic overcrowding that ultimately triggered Ontario's landmark 2013 redress settlement.",
+      "themes": [
+        "governance",
+        "demographics",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Huronia Regional Centre (Orillia Asylum for Idiots)",
+        "Lake Simcoe"
+      ],
+      "place_ids": [
+        "PLC-IL-016",
+        "PLC-MN-036",
+        "PLC-PH-029"
+      ],
+      "entity_ids": [
+        "ENT-IE-009"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IE-002",
+        "SRC-IL-022",
+        "SRC-IL-023"
+      ]
+    },
+    {
+      "id": "EVT-IL-008",
+      "title": "Opening of the Andrew Mercer Ontario Reformatory for Females (August 28, 1880)",
+      "era": "industrial_rail",
+      "date_start": "1880-08-28",
+      "date_end": null,
+      "date_display": "August 28, 1880",
+      "date_precision": "exact_day",
+      "sort_year": 1880.66,
+      "summary": "Funded from Andrew Mercer's escheated estate under 42 Vict., c. 38 (1879), designed by Kivas Tully, and built largely by Central Prison convicts, Canada's first dedicated women's prison opened at 1155 King Street West on August 28, 1880 alongside an Industrial Refuge for Girls.",
+      "significance": "Over eighty-nine years (1880-1969), incarcerated more than 20,000 women and adolescent girls—frequently for moral or vagrancy offences—embodying maternalist penal policing until a 1964 grand jury scandal forced its closure.",
+      "themes": [
+        "governance",
+        "demographics",
+        "culture"
+      ],
+      "place_names": [
+        "Andrew Mercer Reformatory for Females Site (Lamport Stadium)"
+      ],
+      "place_ids": [
+        "PLC-IL-009",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-IE-003",
+        "ENT-IE-004"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IL-004",
+        "SRC-IL-016",
+        "SRC-IL-017",
+        "SRC-IL-018",
+        "SRC-RF-049"
+      ]
+    },
+    {
+      "id": "EVT-IL-009",
+      "title": "Construction of the York County Industrial Home in Newmarket and Corridor County Houses of Refuge (1883-1903)",
+      "era": "industrial_rail",
+      "date_start": "1883",
+      "date_end": "1903",
+      "date_display": "1883-1903",
+      "date_precision": "year",
+      "sort_year": 1883.5,
+      "summary": "Beginning with York County's Industrial Home on Eagle Street in Newmarket (1883) and accelerated by Ontario's Houses of Refuge Act (1890, 53 Vict., c. 78), county councils erected municipal poorhouse farms in Brampton (Peel County, 1898), Beeton (Simcoe County, 1898, 100 acres), and Whitby (Ontario County, 1901-1903).",
+      "significance": "Removed hundreds of destitute, elderly, and disabled residents from county gaols into rural agricultural refuges that gradually evolved into modern regional long-term care campuses (York Manor, Peel Manor, Simcoe Manor).",
+      "themes": [
+        "governance",
+        "agriculture",
+        "demographics"
+      ],
+      "place_names": [
+        "York County Industrial Home (York Manor, Newmarket)",
+        "Peel County House of Refuge (Peel Manor, Brampton)",
+        "Simcoe County House of Refuge (Simcoe Manor, Beeton)",
+        "Ontario County House of Refuge (High Street Manor, Whitby)"
+      ],
+      "place_ids": [
+        "PLC-IL-024",
+        "PLC-IL-025",
+        "PLC-IL-026",
+        "PLC-IL-027",
+        "PLC-ST-030",
+        "PLC-ST-045",
+        "PLC-ST-048"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IL-005",
+        "SRC-LP-025"
+      ]
+    },
+    {
+      "id": "EVT-IL-010",
+      "title": "Opening of the Victoria Industrial School for Boys and Mimico Brickworks (May 1887)",
+      "era": "industrial_rail",
+      "date_start": "1887-05",
+      "date_end": "1935",
+      "date_display": "May 1887 - 1935",
+      "date_precision": "month",
+      "sort_year": 1887.37,
+      "summary": "Authorized under Ontario's Industrial Schools Act (1874, 37 Vict., c. 29), the Victoria Industrial School opened in Mimico in May 1887 as a cottage-farm residential school for vagrant and delinquent boys alongside an adjacent Central Prison shale brickyard, operating until renamed Mimico Reform School (1928) and closed amid abuse controversies in 1935.",
+      "significance": "Illustrates the recurring Victorian paradox whereby rural child-saving reformatories deteriorated into harsh custodial institutions, leaving the Horner Avenue site to consolidate into Mimico's adult provincial reformatory.",
+      "themes": [
+        "governance",
+        "industry",
+        "demographics"
+      ],
+      "place_names": [
+        "Victoria Industrial School, Ontario Brick and Tile Plant, and Toronto South Detention Centre Site"
+      ],
+      "place_ids": [
+        "PLC-IL-010",
+        "PLC-ST-018"
+      ],
+      "entity_ids": [
+        "ENT-IE-003"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IL-003",
+        "SRC-IL-020",
+        "SRC-IL-037"
+      ]
+    },
+    {
+      "id": "EVT-IL-011",
+      "title": "Opening of Lakeshore Psychiatric Hospital (Mimico Branch Asylum) and Patient Cemetery (January 21, 1890)",
+      "era": "industrial_rail",
+      "date_start": "1890-01-21",
+      "date_end": "1979-09",
+      "date_display": "January 21, 1890 - September 1979",
+      "date_precision": "exact_day",
+      "sort_year": 1890.06,
+      "summary": "Designed by Kivas Tully as Ontario's first cottage-plan psychiatric hospital to relieve crowding at 999 Queen Street West, the Mimico Branch Asylum (later Lakeshore Psychiatric Hospital) received its first patient cohort on January 21, 1890; patients built cottages, farms, and underground tunnels, and 1,511 unclaimed patients were buried at its Evans Avenue cemetery (1890-1974).",
+      "significance": "Pioneered decentralized lakefront cottage-plan mental-health architecture in Ontario before closing during deinstitutionalization in 1979 and becoming Humber College's Lakeshore Campus in 1991.",
+      "themes": [
+        "governance",
+        "infrastructure",
+        "culture"
+      ],
+      "place_names": [
+        "Lakeshore Psychiatric Hospital (Humber College Lakeshore Campus)",
+        "Lakeshore Psychiatric Hospital Cemetery"
+      ],
+      "place_ids": [
+        "PLC-IL-013",
+        "PLC-IL-014",
+        "PLC-ST-018"
+      ],
+      "entity_ids": [
+        "ENT-IE-006",
+        "ENT-IE-007"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IE-001",
+        "SRC-IL-014",
+        "SRC-IL-034"
+      ]
+    },
+    {
+      "id": "EVT-IL-012",
+      "title": "Establishment of the Riverdale Isolation Hospital Above the Lower Don Valley (1891)",
+      "era": "industrial_rail",
+      "date_start": "1891",
+      "date_end": null,
+      "date_display": "1891",
+      "date_precision": "year",
+      "sort_year": 1891.5,
+      "summary": "Adjacent to the 1864 Don Jail on St. Matthews Road above the Don River, Toronto converted its older House of Refuge and smallpox pavilion into a permanent municipal Isolation Hospital in 1891 (renamed Riverdale Isolation Hospital in 1904) to quarantine smallpox, diphtheria, and scarlet fever outbreaks.",
+      "significance": "Anchored Toronto's infectious-disease quarantine architecture during the industrial boom before evolving into Riverdale Hospital (1957) and Hennick Bridgepoint Hospital (2013).",
+      "themes": [
+        "governance",
+        "urbanization",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Toronto (Don) Jail and Riverdale Isolation Hospital (Bridgepoint Campus)",
+        "Don River Watershed"
+      ],
+      "place_ids": [
+        "PLC-IL-011",
+        "PLC-PH-018",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IL-024"
+      ]
+    },
+    {
+      "id": "EVT-IL-013",
+      "title": "Opening of the Toronto Free Hospital for the Consumptive Poor (Weston Sanatorium) (September 1904)",
+      "era": "industrial_rail",
+      "date_start": "1904-09",
+      "date_end": null,
+      "date_display": "September 1904",
+      "date_precision": "month",
+      "sort_year": 1904.68,
+      "summary": "Blocked by neighbourhood opposition from building a tuberculosis hospital inside Toronto, publisher Sir William Gage and the National Sanitarium Association bought the 40-acre Buttonwood Farm on the Humber River in Weston and opened the Toronto Free Hospital for the Consumptive Poor in September 1904—initially sheltering patients in repurposed streetcars.",
+      "significance": "Created Canada's pioneering free tuberculosis sanatorium for working-class and advanced consumptive patients, evolving across a century into West Park Healthcare Centre.",
+      "themes": [
+        "governance",
+        "demographics",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Toronto Free Hospital for the Consumptive Poor / Weston Sanatorium (West Park)",
+        "Weston",
+        "Humber River Watershed"
+      ],
+      "place_ids": [
+        "PLC-HV-002",
+        "PLC-IL-018",
+        "PLC-PH-017",
+        "PLC-ST-017"
+      ],
+      "entity_ids": [
+        "ENT-IE-010"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IL-024",
+        "SRC-IL-036"
+      ]
+    },
+    {
+      "id": "EVT-IL-014",
+      "title": "Peak of British Home Children Receiving Operations at Dr. Barnardo's 50 Peter Street Home (1909-1922)",
+      "era": "industrial_rail",
+      "date_start": "1909",
+      "date_end": "1922",
+      "date_display": "1909-1922 (movement 1869-1939)",
+      "date_precision": "year",
+      "sort_year": 1909.5,
+      "summary": "Succeeding earlier premises at 214 Farley Avenue and complementing Hazel Brae in Peterborough (opened 1883), Dr. Barnardo's Canadian Boys' Headquarters at 50-52 Peter Street in Toronto processed thousands of impoverished British Home Children for indentured farm and domestic placements across York, Peel, Ontario, and Simcoe counties.",
+      "significance": "Documented the Toronto gateway of a trans-Atlantic child-migration system that brought over 100,000 British children to Canada (1869-1939), shaping rural corridor farm labour while exposing vulnerable youths to isolation and unmonitored abuse.",
+      "themes": [
+        "demographics",
+        "agriculture",
+        "governance"
+      ],
+      "place_names": [
+        "Dr. Barnardo's Boys' Receiving Home (50 Peter Street)"
+      ],
+      "place_ids": [
+        "PLC-IL-020",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IL-025",
+        "SRC-IL-026",
+        "SRC-RF-049"
+      ]
+    },
+    {
+      "id": "EVT-IL-015",
+      "title": "City of Toronto Acquires and Opens the Langstaff Jail Farm (Toronto Municipal Farm) (1911-1912)",
+      "era": "industrial_rail",
+      "date_start": "1911-06",
+      "date_end": "1912",
+      "date_display": "1911-1912",
+      "date_precision": "month",
+      "sort_year": 1911.45,
+      "summary": "Following Toronto Property Commissioner Roland Caldwell Harris's and Controller (and future Mayor) Horatio Hocken's June 1911 inspection of the 386-acre Russell farm north of Highway 7 between Yonge Street and Bayview Avenue—and enabled by Ontario's Industrial Farms Act (1912, 2 Geo. V, c. 78)—the City of Toronto opened the Langstaff Men's Industrial Farm in 1912 to relieve severe overcrowding at the Don Jail.",
+      "significance": "Created Toronto's largest extraterritorial municipal correctional estate in York County (growing with companion holdings to ~940-1,000 acres), pioneering open-air minimum-security agricultural labour for petty offenders, vagrants, and inebriates while shaping the Yonge-Highway 7 landscape for a century.",
+      "themes": [
+        "governance",
+        "agriculture",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Langstaff Jail Farm (Toronto Municipal Farm / Langstaff Industrial Farm)",
+        "Historic Langstaff Crossroads (Yonge Street and Highway 7)",
+        "Markham Township"
+      ],
+      "place_ids": [
+        "PLC-IL-001",
+        "PLC-IL-002",
+        "PLC-ST-003",
+        "PLC-ST-021"
+      ],
+      "entity_ids": [
+        "ENT-IE-001",
+        "ENT-IN-025",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IE-016",
+        "SRC-IL-006",
+        "SRC-IL-013",
+        "SRC-IL-033"
+      ]
+    },
+    {
+      "id": "EVT-IL-016",
+      "title": "Expansion of the Ontario Brick and Tile Plant at Mimico (1913) and Closure of Central Prison (1915)",
+      "era": "industrial_rail",
+      "date_start": "1913",
+      "date_end": "1915",
+      "date_display": "1913-1915",
+      "date_precision": "year",
+      "sort_year": 1913.5,
+      "summary": "Capitalizing on rich Lorraine shale beds along Horner Avenue in Etobicoke, Ontario expanded its inmate-operated brickworks into the Ontario Brick and Tile Plant in 1913—producing millions of bricks and floor tiles for Ontario hospitals, reformatories, and public buildings—as the brutal downtown Central Prison permanently closed in 1915.",
+      "significance": "Shifted provincial male corrections from nineteenth-century downtown cellular factories to suburban industrial-extractive camps that literally manufactured the masonry of twentieth-century Ontario public institutions.",
+      "themes": [
+        "governance",
+        "industry",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Victoria Industrial School, Ontario Brick and Tile Plant, and Toronto South Detention Centre Site",
+        "Toronto Central Prison and Surviving Roman Catholic Chapel"
+      ],
+      "place_ids": [
+        "PLC-IL-008",
+        "PLC-IL-010",
+        "PLC-ST-018"
+      ],
+      "entity_ids": [
+        "ENT-IE-003",
+        "ENT-IE-005"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IL-019",
+        "SRC-IL-037"
+      ]
+    },
+    {
+      "id": "EVT-IL-017",
+      "title": "WWI Internment Receiving Station Opens at Toronto's Stanley Barracks (December 14, 1914 - October 2, 1916)",
+      "era": "industrial_rail",
+      "date_start": "1914-12-14",
+      "date_end": "1916-10-02",
+      "date_display": "December 14, 1914 - October 2, 1916",
+      "date_precision": "exact_day",
+      "sort_year": 1914.95,
+      "summary": "Acting under the federal War Measures Act (5 Geo. V, c. 2, August 22, 1914), Canadian military authorities operated the West Block of Stanley Barracks at Exhibition Place as Toronto's receiving and detention camp for arrested 'enemy aliens'—primarily impoverished Ukrainian and Austro-Hungarian immigrant workers—prior to transfer to remote forced-labour camps.",
+      "significance": "Implicated Toronto directly in Canada's First National Internment Operations (1914-1920), a suspension of civil liberties formally acknowledged by Parliament's 2005 Internment of Persons of Ukrainian Origin Recognition Act (S.C. 2005, c. 52).",
+      "themes": [
+        "war_conflict",
+        "governance",
+        "demographics"
+      ],
+      "place_names": [
+        "Stanley Barracks (WWI Exhibition Park Internment Camp)"
+      ],
+      "place_ids": [
+        "PLC-IL-019",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-IE-011"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IE-003",
+        "SRC-IL-007",
+        "SRC-IL-027",
+        "SRC-IL-028",
+        "SRC-OD-079"
+      ]
+    },
+    {
+      "id": "EVT-IL-018",
+      "title": "Opening of Toronto's Concord Women's Industrial Farm in Vaughan (1915-1935)",
+      "era": "industrial_rail",
+      "date_start": "1915",
+      "date_end": "1935",
+      "date_display": "1915-1935",
+      "date_precision": "year",
+      "sort_year": 1915.3,
+      "summary": "Complementing the men's farm at Langstaff, the City of Toronto opened a 200-acre Women's Industrial Farm in Concord (Vaughan, north of Steeles Avenue) in 1915 for female petty offenders; daily details of male inmates from Langstaff worked its heavy fields until independent women's farm operations wound down around 1935.",
+      "significance": "Extended Toronto's gendered municipal reform-farm network into Vaughan Township, illustrating how early twentieth-century civic welfare blended punitive confinement, moral policing, and institutional agriculture.",
+      "themes": [
+        "governance",
+        "agriculture",
+        "demographics"
+      ],
+      "place_names": [
+        "Concord Women's Industrial Farm",
+        "Vaughan Township"
+      ],
+      "place_ids": [
+        "PLC-HV-022",
+        "PLC-IL-007",
+        "PLC-ST-020"
+      ],
+      "entity_ids": [
+        "ENT-IE-001",
+        "ENT-IE-002",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IE-016",
+        "SRC-IL-006",
+        "SRC-IL-008"
+      ]
+    },
+    {
+      "id": "EVT-IL-019",
+      "title": "Opening of Ontario Hospital, Whitby and WWI Military Convalescent Hospital Service (1916-1919)",
+      "era": "industrial_rail",
+      "date_start": "1916",
+      "date_end": "1919",
+      "date_display": "1916 (WWI convalescent hospital 1917-1919)",
+      "date_precision": "year",
+      "sort_year": 1916.5,
+      "summary": "Constructed between 1911 and 1916 along Whitby's Lake Ontario shore to architect James Govan's internationally acclaimed cottage-plan campus layout, Ontario Hospital, Whitby initially served the federal Military Hospitals Commission (1917-1919) treating returning First World War soldiers before opening fully as a flagship provincial psychiatric hospital.",
+      "significance": "Represented the zenith of therapeutic cottage-campus psychiatric design in Canada, evolving across eighty years into Whitby Mental Health Centre (modernized 1996) and Ontario Shores Centre for Mental Health Sciences (renamed 2009).",
+      "themes": [
+        "governance",
+        "war_conflict",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Ontario Hospital Whitby / Whitby Psychiatric Hospital (Ontario Shores)",
+        "Whitby Township"
+      ],
+      "place_ids": [
+        "PLC-IL-015",
+        "PLC-ST-030"
+      ],
+      "entity_ids": [
+        "ENT-IE-008"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IL-014",
+        "SRC-IL-035"
+      ]
+    },
+    {
+      "id": "EVT-IL-020",
+      "title": "Opening of the Bowmanville Boys' Training School (1925) and WWII Conversion into POW Camp 30 (1941-1945)",
+      "era": "industrial_rail",
+      "date_start": "1925",
+      "date_end": "1945",
+      "date_display": "1925 (WWII Camp 30, 1941-1945)",
+      "date_precision": "year",
+      "sort_year": 1925.5,
+      "summary": "Established on farmland donated by J. H. H. Jury in Bowmanville as a progressive cottage-plan successor to Mimico's Victoria Industrial School, the Bowmanville Boys' Training School was requisitioned during the Second World War (1941-1945) as Camp 30, holding senior captured German military officers (site of the 1942 'Battle of Bowmanville').",
+      "significance": "Demonstrates the recurring wartime dual-use of Ontario's rural institutional campuses—alongside Mimico Camp 22 and Whitby's 1917 convalescent hospital—bridging juvenile corrections and Allied military detention.",
+      "themes": [
+        "governance",
+        "war_conflict",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Bowmanville Boys' Training School and WWII Camp 30"
+      ],
+      "place_ids": [
+        "PLC-IL-028"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IL-020",
+        "SRC-IL-028",
+        "SRC-IL-029"
+      ]
+    },
+    {
+      "id": "EVT-IL-021",
+      "title": "Provincial Inquiry into the Langstaff Industrial Farm and Concord Women's Farm (1926)",
+      "era": "industrial_rail",
+      "date_start": "1926",
+      "date_end": null,
+      "date_display": "1926",
+      "date_precision": "year",
+      "sort_year": 1926.5,
+      "summary": "Ontario commissioners A. L. McPherson and W. W. Denison conducted a sweeping public investigation into administration, inmate conditions, and internal staff conflict across Toronto's ~940-acre Langstaff and Concord municipal farms, issuing a scathing report recommending the dismissal of Superintendent Major Morrison.",
+      "significance": "Exposed persistent governance friction between City of Toronto authorities and provincial correctional inspectors, revealing the gap between progressive agricultural-rehabilitation rhetoric and everyday institutional reality.",
+      "themes": [
+        "governance",
+        "agriculture"
+      ],
+      "place_names": [
+        "Langstaff Jail Farm (Toronto Municipal Farm / Langstaff Industrial Farm)",
+        "Concord Women's Industrial Farm",
+        "Concord"
+      ],
+      "place_ids": [
+        "PLC-HV-022",
+        "PLC-IL-001",
+        "PLC-IL-007"
+      ],
+      "entity_ids": [
+        "ENT-IE-001",
+        "ENT-IE-002",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IE-016",
+        "SRC-IL-008",
+        "SRC-IL-013"
+      ]
+    },
+    {
+      "id": "EVT-IL-022",
+      "title": "Consolidation of Ontario Reformatory, Mimico (1935) and WWII Internment Camp 22 Operations (1940-1944)",
+      "era": "industrial_rail",
+      "date_start": "1935",
+      "date_end": "1944",
+      "date_display": "1935 (WWII Camp 22, 1940-1944)",
+      "date_precision": "year",
+      "sort_year": 1935.5,
+      "summary": "Upon closing the Victoria Industrial / Mimico Reform School in 1935, Ontario merged its lands with the adjacent Ontario Brick and Tile Plant to establish Ontario Reformatory, Mimico—portions of which served during the Second World War as Internment and POW Camp 22 (Camp M) before resuming provincial reformatory brickmaking.",
+      "significance": "Consolidated western Toronto's industrial-penal cluster on Horner Avenue while integrating Etobicoke into Canada's Second World War internment and POW network.",
+      "themes": [
+        "governance",
+        "war_conflict",
+        "industry"
+      ],
+      "place_names": [
+        "Victoria Industrial School, Ontario Brick and Tile Plant, and Toronto South Detention Centre Site"
+      ],
+      "place_ids": [
+        "PLC-IL-010",
+        "PLC-ST-018"
+      ],
+      "entity_ids": [
+        "ENT-IE-005"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IL-020",
+        "SRC-IL-028",
+        "SRC-IL-029",
+        "SRC-IL-037"
+      ]
+    },
+    {
+      "id": "EVT-IL-023",
+      "title": "Closure of the Langstaff Jail Farm Upon Provincial Correctional Restructuring (1958)",
+      "era": "modern_corridor",
+      "date_start": "1958",
+      "date_end": null,
+      "date_display": "1958",
+      "date_precision": "year",
+      "sort_year": 1958.5,
+      "summary": "After decades housing petty offenders, unemployed Depression-era workers, convalescent wartime wards, and indigent seniors—while Ontario expanded its modern Don Jail east wing (1958) and assumed direct correctional control—the City of Toronto permanently ended institutional jail-farm operations at Langstaff in 1958.",
+      "significance": "Left hundreds of acres of publicly owned Toronto land frozen at Yonge Street and Highway 7 for a quarter-century, inadvertently creating an extraordinary greenfield land bank at the heart of York Region's postwar suburban frontier.",
+      "themes": [
+        "governance",
+        "urbanization",
+        "agriculture"
+      ],
+      "place_names": [
+        "Langstaff Jail Farm (Toronto Municipal Farm / Langstaff Industrial Farm)",
+        "Historic Langstaff Crossroads (Yonge Street and Highway 7)"
+      ],
+      "place_ids": [
+        "PLC-IL-001",
+        "PLC-IL-002",
+        "PLC-ST-021"
+      ],
+      "entity_ids": [
+        "ENT-IE-001",
+        "ENT-MD-001",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IE-016",
+        "SRC-IL-013",
+        "SRC-IL-033"
+      ]
+    },
+    {
+      "id": "EVT-IL-024",
+      "title": "1964 York County Grand Jury Exposé Forces Closure of the Andrew Mercer Reformatory and Opening of Brampton's Vanier Centre (1969)",
+      "era": "modern_corridor",
+      "date_start": "1964-11",
+      "date_end": "1969-04",
+      "date_display": "November 1964 - April 1969",
+      "date_precision": "month",
+      "sort_year": 1964.87,
+      "summary": "Following Gladys Shenner's 1958 Chatelaine exposé, a November 1964 York County Grand Jury inspection uncovered windowless basement dungeons and medical neglect at the Andrew Mercer Reformatory, prompting Reform Institutions Minister Allan Grossman to open the cottage-style Vanier Institute for Women in Brampton (January 29, 1969) and close Mercer permanently in April 1969.",
+      "significance": "Ended eighty-nine years of Victorian carceral confinement for women on King Street West (now Lamport Stadium) and relocated Ontario's provincial women's correctional centre westward into Peel.",
+      "themes": [
+        "governance",
+        "demographics",
+        "urbanization"
+      ],
+      "place_names": [
+        "Andrew Mercer Reformatory for Females Site (Lamport Stadium)",
+        "Vanier Centre for Women (Original Brampton Campus, 1969-2003)"
+      ],
+      "place_ids": [
+        "PLC-IL-009",
+        "PLC-IL-023",
+        "PLC-MN-001",
+        "PLC-MN-021"
+      ],
+      "entity_ids": [
+        "ENT-IE-004"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IL-009",
+        "SRC-IL-010",
+        "SRC-IL-017",
+        "SRC-IL-018"
+      ]
+    },
+    {
+      "id": "EVT-IL-025",
+      "title": "Deinstitutionalization Closure of Lakeshore Psychiatric Hospital and Renumbering of 999 Queen Street West (1979)",
+      "era": "modern_corridor",
+      "date_start": "1979",
+      "date_end": "1991",
+      "date_display": "1979 (Humber College adaptive reuse 1991)",
+      "date_precision": "year",
+      "sort_year": 1979.7,
+      "summary": "Marking Ontario's shift from large Victorian psychiatric asylums toward community mental-health care, the province closed Lakeshore Psychiatric Hospital in Etobicoke in September 1979—eventually leasing the historic lakeside cottages to Humber College (1991)—the same year Toronto renumbered '999 Queen Street West' to 1001 Queen Street West to break a century of institutional stigma.",
+      "significance": "Transformed two of Ontario's most emblematic nineteenth-century psychiatric landscapes while inaugurating decades-long debates over underfunded community mental health, supportive housing, and institutional heritage.",
+      "themes": [
+        "governance",
+        "culture",
+        "urbanization"
+      ],
+      "place_names": [
+        "Lakeshore Psychiatric Hospital (Humber College Lakeshore Campus)",
+        "Provincial Lunatic Asylum / 999 Queen Street West (CAMH)"
+      ],
+      "place_ids": [
+        "PLC-IL-012",
+        "PLC-IL-013",
+        "PLC-MN-001",
+        "PLC-MN-008"
+      ],
+      "entity_ids": [
+        "ENT-IE-006",
+        "ENT-IE-007"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IE-001",
+        "SRC-IL-015",
+        "SRC-IL-034"
+      ]
+    },
+    {
+      "id": "EVT-IL-026",
+      "title": "City of Toronto Sells the Langstaff Jail Farm Lands Following Opening of Langstaff GO Station (1978-1984)",
+      "era": "modern_corridor",
+      "date_start": "1982",
+      "date_end": "1984",
+      "date_display": "1982-1984 (Langstaff GO opened May 1, 1978)",
+      "date_precision": "year",
+      "sort_year": 1982.5,
+      "summary": "Four years after Langstaff GO Station opened on May 1, 1978 along the Richmond Hill rail line, Toronto City Council began disposing of the vacant Langstaff Jail Farm acreage in 1982-1984, releasing hundreds of acres between Yonge Street, Bayview Avenue, Highway 7, and 16th Avenue for High Tech Road business parks, retail centres, and York Region subdivisions.",
+      "significance": "Completed the physical erasure of Toronto's greatest suburban jail farm while laying the real-estate and rail foundation for York Region's premier south-end transit hub, flanked by restored riparian open spaces at Langstaff EcoPark and German Mills Meadow.",
+      "themes": [
+        "urbanization",
+        "transportation",
+        "governance",
+        "environment"
+      ],
+      "place_names": [
+        "Langstaff Jail Farm (Toronto Municipal Farm / Langstaff Industrial Farm)",
+        "Langstaff GO Station",
+        "Langstaff EcoPark and Keffer Marsh",
+        "German Mills Meadow and Natural Habitat"
+      ],
+      "place_ids": [
+        "PLC-IL-001",
+        "PLC-IL-003",
+        "PLC-IL-005",
+        "PLC-IL-006",
+        "PLC-MN-002",
+        "PLC-MN-012",
+        "PLC-MN-013"
+      ],
+      "entity_ids": [
+        "ENT-MD-008",
+        "ENT-MD-013",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IL-013",
+        "SRC-IL-031",
+        "SRC-IL-032",
+        "SRC-IL-033"
+      ]
+    },
+    {
+      "id": "EVT-IL-027",
+      "title": "Modernization of Ontario Hospital Whitby (1996) and Formation of CAMH at 1001 Queen Street West (1998)",
+      "era": "modern_corridor",
+      "date_start": "1996",
+      "date_end": "1998",
+      "date_display": "1996-1998",
+      "date_precision": "year",
+      "sort_year": 1996.5,
+      "summary": "Ontario replaced James Govan's historic Whitby Psychiatric Hospital cottages with a modernized regional mental-health complex in 1996 (Whitby Mental Health Centre, renamed Ontario Shores Centre for Mental Health Sciences in 2009) and merged Queen Street Mental Health Centre with the Clarke Institute, Addiction Research Foundation, and Donwood Institute in 1998 to create the Centre for Addiction and Mental Health (CAMH).",
+      "significance": "Replaced nineteenth- and early-twentieth-century custodial asylum campuses with integrated research and open urban mental-health treatment centres while preserving landmark heritage elements including 999 Queen's patient-built walls.",
+      "themes": [
+        "governance",
+        "infrastructure",
+        "urbanization"
+      ],
+      "place_names": [
+        "Ontario Hospital Whitby / Whitby Psychiatric Hospital (Ontario Shores)",
+        "Provincial Lunatic Asylum / 999 Queen Street West (CAMH)"
+      ],
+      "place_ids": [
+        "PLC-IL-012",
+        "PLC-IL-015",
+        "PLC-MN-001",
+        "PLC-MN-025"
+      ],
+      "entity_ids": [
+        "ENT-IE-006",
+        "ENT-IE-008"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IL-015",
+        "SRC-IL-035"
+      ]
+    },
+    {
+      "id": "EVT-IL-028",
+      "title": "Parliament Enacts the Internment of Persons of Ukrainian Origin Recognition Act (November 25, 2005)",
+      "era": "modern_corridor",
+      "date_start": "2005-11-25",
+      "date_end": null,
+      "date_display": "November 25, 2005",
+      "date_precision": "exact_day",
+      "sort_year": 2005.9,
+      "summary": "Following decades of community advocacy and historical research, Parliament enacted Bill C-331 (S.C. 2005, c. 52), formally acknowledging Canada's 1914-1920 First World War internment operations and funding permanent commemoration across former camp sites including Toronto's Stanley Barracks.",
+      "significance": "Anchored national public memory and educational redress for wartime internment directly in Toronto's historic waterfront garrison.",
+      "themes": [
+        "governance",
+        "culture",
+        "war_conflict"
+      ],
+      "place_names": [
+        "Stanley Barracks (WWI Exhibition Park Internment Camp)"
+      ],
+      "place_ids": [
+        "PLC-IL-019",
+        "PLC-MN-001"
+      ],
+      "entity_ids": [
+        "ENT-IE-011",
+        "ENT-MD-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IE-003",
+        "SRC-IL-027",
+        "SRC-OD-079"
+      ]
+    },
+    {
+      "id": "EVT-IL-029",
+      "title": "Permanent Closure of Huronia Regional Centre in Orillia (March 31, 2009)",
+      "era": "modern_corridor",
+      "date_start": "2009-03-31",
+      "date_end": null,
+      "date_display": "March 31, 2009",
+      "date_precision": "exact_day",
+      "sort_year": 2009.25,
+      "summary": "After 133 years of continuous operation on Lake Simcoe, the Ontario government permanently closed Huronia Regional Centre in Orillia on March 31, 2009—alongside Rideau and Southwestern Regional Centres—ending Ontario's system of large state-run residential institutions for people with developmental disabilities.",
+      "significance": "Marked the formal close of Ontario's nineteenth-century asylum era for people with intellectual disabilities and opened the legal path for survivor-led class-action accountability.",
+      "themes": [
+        "governance",
+        "demographics"
+      ],
+      "place_names": [
+        "Huronia Regional Centre (Orillia Asylum for Idiots)",
+        "City of Orillia"
+      ],
+      "place_ids": [
+        "PLC-IL-016",
+        "PLC-MN-036",
+        "PLC-PH-029"
+      ],
+      "entity_ids": [
+        "ENT-IE-009"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IE-002",
+        "SRC-IL-022",
+        "SRC-IL-023"
+      ]
+    },
+    {
+      "id": "EVT-IL-030",
+      "title": "Adoption of Markham's Langstaff Gateway Secondary Plan (2010)",
+      "era": "modern_corridor",
+      "date_start": "2010",
+      "date_end": null,
+      "date_display": "2010",
+      "date_precision": "year",
+      "sort_year": 2010.5,
+      "summary": "The Town of Markham (now City of Markham) adopted the Langstaff Gateway Secondary Plan in 2010, designating 47 hectares (116 acres) at Yonge Street, Highway 7, and Highway 407—directly adjoining the historic Langstaff Jail Farm corridor and Langstaff GO Station—for high-density, mixed-use transit-oriented urban intensification anchored by the Yonge North Subway Extension.",
+      "significance": "Symbolizes the full century-long spatial inversion of Langstaff from Toronto's remote rural prison farm (1912) into one of North America's densest planned suburban subway-and-rail urban hubs.",
+      "themes": [
+        "urbanization",
+        "transit",
+        "governance",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Langstaff Gateway Secondary Plan Urban Growth Centre",
+        "Langstaff GO Station",
+        "City of Markham",
+        "City of Richmond Hill"
+      ],
+      "place_ids": [
+        "PLC-IL-003",
+        "PLC-IL-004",
+        "PLC-MN-012",
+        "PLC-MN-013"
+      ],
+      "entity_ids": [
+        "ENT-MD-009",
+        "ENT-MD-013"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IL-030",
+        "SRC-IL-033"
+      ]
+    },
+    {
+      "id": "EVT-IL-031",
+      "title": "Huronia Regional Centre $35M Settlement (2013 ONSC 6686), Premier Wynne Apology (Dec. 9, 2013), and 2019 Survivors Monument",
+      "era": "modern_corridor",
+      "date_start": "2013-12-03",
+      "date_end": "2019-08-24",
+      "date_display": "December 3-9, 2013 (Survivors Monument August 24, 2019)",
+      "date_precision": "exact_day",
+      "sort_year": 2013.92,
+      "summary": "In Dolmage v. Ontario (2013 ONSC 6686, heard December 3 and released December 5, 2013 by Justice Barbara Conway), the Ontario Superior Court approved a $35 million class-action settlement for survivors of systemic abuse at Orillia's Huronia Regional Centre, followed on December 9, 2013 by Premier Kathleen Wynne's formal apology in the Legislature and the August 24, 2019 unveiling of the Survivors Memorial Monument at the Huronia Cemetery.",
+      "significance": "Delivered Canada's landmark judicial and political reckoning with institutional disability abuse, restoring historical recognition to over 2,000 former residents buried in unmarked or numbered Orillia graves.",
+      "themes": [
+        "governance",
+        "culture",
+        "demographics"
+      ],
+      "place_names": [
+        "Huronia Regional Centre (Orillia Asylum for Idiots)",
+        "Huronia Regional Centre Cemetery and Survivors Memorial Monument",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-IL-016",
+        "PLC-IL-017",
+        "PLC-MN-001",
+        "PLC-MN-036"
+      ],
+      "entity_ids": [
+        "ENT-IE-009"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IE-002",
+        "SRC-IL-012",
+        "SRC-IL-023",
+        "SRC-IL-038"
+      ]
+    },
+    {
+      "id": "EVT-IL-032",
+      "title": "Final Closure of Don Jail (Dec. 2013) and Opening of Bridgepoint Hospital (2013) and Toronto South Detention Centre (Jan. 2014)",
+      "era": "modern_corridor",
+      "date_start": "2013-03",
+      "date_end": "2014-01",
+      "date_display": "March 2013 - January 2014",
+      "date_precision": "month",
+      "sort_year": 2014.05,
+      "summary": "Toronto completed a sweeping generational transition in its health and correctional infrastructure: the new Hennick Bridgepoint Hospital opened in March 2013 integrating the restored 1864 Don Jail into its campus, the 1958 Don Jail east wing closed permanently in December 2013, and the maximum-security Toronto South Detention Centre opened in January 2014 on the demolished Mimico Correctional Centre site (closed 2011) at 160 Horner Avenue.",
+      "significance": "Closed the 150-year Don Valley custodial chapter while consolidating Toronto's modern remand detention back onto Etobicoke's 1887 Mimico institutional site.",
+      "themes": [
+        "governance",
+        "infrastructure",
+        "urbanization"
+      ],
+      "place_names": [
+        "Toronto (Don) Jail and Riverdale Isolation Hospital (Bridgepoint Campus)",
+        "Victoria Industrial School, Ontario Brick and Tile Plant, and Toronto South Detention Centre Site"
+      ],
+      "place_ids": [
+        "PLC-IL-010",
+        "PLC-IL-011",
+        "PLC-MN-001",
+        "PLC-MN-008"
+      ],
+      "entity_ids": [
+        "ENT-IE-005",
+        "ENT-MD-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IL-037",
+        "SRC-LP-025"
+      ]
+    }
+  ]
+}

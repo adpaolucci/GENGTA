@@ -1,0 +1,1026 @@
+{
+  "schema_version": "1.0",
+  "shard": "21_open_data_digital_resources",
+  "records": [
+    {
+      "id": "SRC-OD-001",
+      "title": "EyeEh-deep Open Canadian Content Repository (Static Public Catalog & OpenAPI 3.1.0 Specification)",
+      "authors": [
+        "EyeEh-deep Contributors"
+      ],
+      "year": 2026,
+      "publisher": "TitanHold / EyeEh-deep (deep.eyeeh.ca)",
+      "source_type": "reference_encyclopedia",
+      "tier": "tier4_reference",
+      "url": "https://deep.eyeeh.ca/",
+      "identifier": "EyeEh-deep OpenAPI 3.1.0 (v1.0.0+2026-12-29)",
+      "notes": "Canada-only pure-static open content catalog verified as of December 29, 2026, indexing 1,371 resources across 27 collections, 156 categories, 14/14 Canadian jurisdictions, and 12 thematic dimensions (1,207 free/open, 182 open-source, 1,312 high-confidence [95.7%]; Ontario hub /jurisdictions/on/ lists 451 resources across toronto-3d [353], ontario-ottawa-3d [38], and 60 pan-Canadian ON entries), exposed via static JSON endpoints (/v1/openapi.json, /v1/catalog/index.json, /v1/catalog/entries.json, /v1/jurisdictions/on.json) and Atom 1.0 feed (/feeds/updates.xml) with provenance tracking (fetched-page 83.4%, github-api 9.6%, search-snippet 6.9%, community-report 0.1%)."
+    },
+    {
+      "id": "SRC-OD-002",
+      "title": "EyeEh-deep Open-Source Repository, JSON Schemas, and Verification Pipeline",
+      "authors": [
+        "TitanHold"
+      ],
+      "year": 2026,
+      "publisher": "GitHub (Apache-2.0 Licence)",
+      "source_type": "reference_encyclopedia",
+      "tier": "tier4_reference",
+      "url": "https://github.com/TitanHold/EyeEh-deep",
+      "identifier": "GitHub TitanHold/EyeEh-deep (Apache-2.0)",
+      "notes": "Open-source Apache-2.0 repository hosting the catalog source registries, Draft 2020-12 JSON Schemas (/v1/schemas/entry.schema.json and collection.schema.json), verification provenance tooling, and static site generator powering deep.eyeeh.ca."
+    },
+    {
+      "id": "SRC-OD-003",
+      "title": "EyeEh Canadian Civic, Government Open Data, and Knowledge Ecosystem",
+      "authors": [
+        "EyeEh Project"
+      ],
+      "year": 2026,
+      "publisher": "TitanHold (eyeeh.ca)",
+      "source_type": "reference_encyclopedia",
+      "tier": "tier4_reference",
+      "url": "https://eyeeh.ca/",
+      "identifier": "EyeEh Ecosystem (eyeeh.ca / deep.eyeeh.ca / govdata.eyeeh.ca / gengta.eyeeh.ca)",
+      "notes": "Integrated suite of Canada-focused open civic, government-data, legal-intelligence, physical-infrastructure, and historical reference portals comprising eyeeh.ca, deep.eyeeh.ca, govdata.eyeeh.ca, and gengta.eyeeh.ca."
+    },
+    {
+      "id": "SRC-OD-004",
+      "title": "EyeEh Canadian Physical Digital Infrastructure Atlas",
+      "authors": [
+        "EyeEh Project"
+      ],
+      "year": 2026,
+      "publisher": "TitanHold (eyeeh.ca/atlas/)",
+      "source_type": "reference_encyclopedia",
+      "tier": "tier4_reference",
+      "url": "https://eyeeh.ca/atlas/",
+      "identifier": "EyeEh Physical Digital Infrastructure Atlas",
+      "notes": "Pure-static interactive atlas mapping 141 Canadian data centres, 48 physical network/fibre/cable systems, 40 satellites/constellations with NORAD TLE snapshots, and 13 provincial/territorial power grids, complementing the EyeEh network health tracker (/network/)."
+    },
+    {
+      "id": "SRC-OD-005",
+      "title": "John Peach House (c. 1876) — Paolucci Family Farm Historical Chronicle and Archival Portal",
+      "authors": [
+        "Paolucci Family Farm Archive"
+      ],
+      "year": 2026,
+      "publisher": "farm.paolucci.ca (Markham, Ontario)",
+      "source_type": "museum_heritage",
+      "tier": "tier4_reference",
+      "url": "https://farm.paolucci.ca/",
+      "identifier": "farm.paolucci.ca (incl. /llms.txt & /llms-full.txt)",
+      "notes": "Primary-source local-heritage portal documenting the c. 1876 John Peach House (~14.6-acre homestead east of Cashel along Elgin Mills Road East), complete 1803-present deed and occupancy lineage (Hugh Carfrae, Capt. James Fenwick, Baldwin/Quetton St. George, Anderson, Peach, Hisey, Nesbitt, Rodgers, Paolucci), Peach's United Church, June 23, 1955 Stouffville Tribune centennial history, machine-readable /llms.txt and /llms-full.txt specifications, and companion 3D farmstead documentation (3d.paolucci.ca/farmstead/)."
+    },
+    {
+      "id": "SRC-OD-006",
+      "title": "The Rise & Fall of Cashel (1794-Present): Primary-Source Chronicle of a Vanished York County Crossroads",
+      "authors": [
+        "Paolucci Family Farm Archive"
+      ],
+      "year": 2026,
+      "publisher": "farm.paolucci.ca/cashel/ (Markham, Ontario)",
+      "source_type": "museum_heritage",
+      "tier": "tier4_reference",
+      "url": "https://farm.paolucci.ca/cashel/",
+      "identifier": "farm.paolucci.ca/cashel/ Monograph",
+      "notes": "Archival monograph tracing Cashel crossroads (Kennedy Rd. & Elgin Mills Rd. E., formerly Crosby's Corners / Fenwick Corners) from 1794 survey and 1803 Crown patents through the 1849-1868 Markham & Elgin Mills Plank Road (12 Vict., c. 157), official 1856-1857 postal renaming, dispelling of the S.S. No. 11 / Henry Frost attribution myth, Cashel Clay (Cac) pedology, post-1871 railway bypass depopulation (8,152 to 4,837 in Markham Twp., -40.7%), and O. Reg. 104/72 Pickering Airport freeze."
+    },
+    {
+      "id": "SRC-OD-007",
+      "title": "City of Markham By-law 2024-122: A By-law to Designate a Property as Being of Cultural Heritage Value or Interest (John Peach House)",
+      "authors": [
+        "City of Markham"
+      ],
+      "year": 2024,
+      "publisher": "Corporation of the City of Markham (enacted June 26, 2024)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": "https://pub-markham.escribemeetings.com/filestream.ashx?DocumentId=89081",
+      "identifier": "City of Markham By-law 2024-122 (Ontario Heritage Act, Part IV, s. 29)",
+      "notes": "Municipal statutory designation enacted June 26, 2024 under Part IV, Section 29 of the Ontario Heritage Act protecting the c. 1876 Ontario Classic brick John Peach House, detailing its T-shaped massing, patterned red-and-buff brick veneer, cross-gabled roof, gabled wall dormer with kingpost and turned pendant, and symmetrical three-bay south elevation."
+    },
+    {
+      "id": "SRC-OD-008",
+      "title": "City of Markham Heritage Section Research Report (2023): Rural Built Heritage & John Peach House Assessment",
+      "authors": [
+        "City of Markham — Heritage Section"
+      ],
+      "year": 2023,
+      "publisher": "Corporation of the City of Markham",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://pub-markham.escribemeetings.com/filestream.ashx?DocumentId=84749",
+      "identifier": "Markham Heritage Research Report (2023, DocumentId 84749)",
+      "notes": "Municipal architectural and historical research report evaluating rural Markham properties (John Peach House beginning at p. 18) ahead of 2024 Part IV Ontario Heritage Act designations; note archival correction documented on farm.paolucci.ca showing extended Peach family continuity via Mareda Peach Hisey (1940-1954)."
+    },
+    {
+      "id": "SRC-OD-009",
+      "title": "City of Markham By-law 2024-118: A By-law to Designate a Property as Being of Cultural Heritage Value or Interest (Peach's United Church)",
+      "authors": [
+        "City of Markham"
+      ],
+      "year": 2024,
+      "publisher": "Corporation of the City of Markham",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": "https://pub-markham.escribemeetings.com/filestream.ashx?DocumentId=89077",
+      "identifier": "City of Markham By-law 2024-118 (Ontario Heritage Act, Part IV, s. 29)",
+      "notes": "Part IV Ontario Heritage Act designation protecting Peach's United Church near McCowan Road and Elgin Mills Road East—originating from Thomas Peach's 1861 land gift with free-burial covenant, opened January 10, 1864, rebuilt in red-brick Gothic Revival in 1890, and entering the United Church of Canada in 1925."
+    },
+    {
+      "id": "SRC-OD-010",
+      "title": "National Air Photo Library (NAPL) — 1960 Markham Historical Orthophoto Mosaic (75 cm GeoTIFF)",
+      "authors": [
+        "Natural Resources Canada (National Air Photo Library)"
+      ],
+      "year": 1960,
+      "publisher": "Natural Resources Canada / Open AWS S3 Public Datacube (ca-central-1)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": "https://datacube-prod-data-public.s3.ca-central-1.amazonaws.com/store/imagery/aerial/napl/napl-markham/napl-markham-1960-mosaic.tif",
+      "identifier": "NAPL Markham 1960 Orthophoto Mosaic (75 cm GeoTIFF)",
+      "notes": "Direct public cloud-hosted grayscale GeoTIFF mosaic of Markham Township captured in 1960 at 75 cm spatial resolution, preserving intact mid-century concession farms, woodlots, Cashel crossroads, and the Elgin Mills rural corridor for direct QGIS/GIS analysis."
+    },
+    {
+      "id": "SRC-OD-011",
+      "title": "National Air Photo Library (NAPL) — 1974 Markham Historical Orthophoto Mosaic (50 cm GeoTIFF)",
+      "authors": [
+        "Natural Resources Canada (National Air Photo Library)"
+      ],
+      "year": 1974,
+      "publisher": "Natural Resources Canada / Open AWS S3 Public Datacube (ca-central-1)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": "https://datacube-prod-data-public.s3.ca-central-1.amazonaws.com/store/imagery/aerial/napl/napl-markham/napl-markham-1974-mosaic.tif",
+      "identifier": "NAPL Markham 1974 Orthophoto Mosaic (50 cm GeoTIFF)",
+      "notes": "Direct public cloud-hosted grayscale GeoTIFF mosaic of Markham captured in 1974 at 50 cm spatial resolution during the O. Reg. 104/72 Pickering Airport freeze era, documenting farmsteads, shelterbelts, and pre-suburban agricultural fields prior to late-20th-century urbanization."
+    },
+    {
+      "id": "SRC-OD-012",
+      "title": "LSRCA 2023 Bare-Earth Digital Elevation Model (50 cm, CGVD2013)",
+      "authors": [
+        "Lake Simcoe Region Conservation Authority (LSRCA)"
+      ],
+      "year": 2023,
+      "publisher": "LSRCA Open Data Portal (ArcGIS Hub)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://lsrca-open-data-camaps.opendata.arcgis.com/documents/87067466588141278e17edcc08b4acb1",
+      "identifier": "LSRCA 2023 Bare-Earth DEM (50 cm, CGVD2013)",
+      "notes": "High-resolution 50 cm bare-earth DEM referenced to CGVD2013 covering the Lake Simcoe watershed in the northern corridor, fusing 2023 York Region LiDAR, OMAFRA 2022 Lake Simcoe, 2023 Kawartha DTM, and 2023 Huron-Georgina Bay LiDAR acquisitions."
+    },
+    {
+      "id": "SRC-OD-013",
+      "title": "ORMGP Hydrogeological Surfaces, Conditioned DEM & 3D Cross-Sections",
+      "authors": [
+        "Oak Ridges Moraine Groundwater Program (ORMGP)"
+      ],
+      "year": 2026,
+      "publisher": "Oak Ridges Moraine Groundwater Program (owrc.github.io/interpolants/)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://owrc.github.io/interpolants/",
+      "identifier": "ORMGP Open Hydrogeological Surfaces & 3D Cross-Sections",
+      "notes": "Collaborative regional open-data hub spanning Toronto, Peel, York, and Durham with a hydrologically corrected 30 m PDEM, 2021 Quaternary and Paleozoic bedrock geological surfaces, borehole picks, Clip 'n Ship exports, and interactive subsurface 3D cross-section and particle-tracking tools."
+    },
+    {
+      "id": "SRC-OD-014",
+      "title": "Ontario Elevation Mapping Program (OEMP) Hub",
+      "authors": [
+        "Ontario Ministry of Natural Resources",
+        "Geospatial Ontario"
+      ],
+      "year": 2026,
+      "publisher": "Ontario GeoHub (Open Government Licence – Ontario)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://geohub.lio.gov.on.ca/pages/ontario-elevation-mapping-program",
+      "identifier": "OEMP Hub (Ontario GeoHub)",
+      "notes": "Provincial geospatial coordination hub managing airborne LiDAR acquisitions (including the 2026-2030 acquisition plan), interactive coverage maps, technical specifications, and open links to DTM, DSM, classified point cloud, and PDEM datasets."
+    },
+    {
+      "id": "SRC-OD-015",
+      "title": "Ontario Classified Point Cloud (LiDAR-Derived)",
+      "authors": [
+        "Ontario Ministry of Natural Resources",
+        "Geospatial Ontario"
+      ],
+      "year": 2023,
+      "publisher": "Ontario GeoHub (Open Government Licence – Ontario)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://geohub.lio.gov.on.ca/maps/mnrf::ontario-classified-point-cloud-lidar-derived/about",
+      "identifier": "Ontario Classified Point Cloud (incl. 985 GB GTA 2023 LAZ Tiles)",
+      "notes": "Provincial classified airborne LiDAR point cloud covering Toronto, the GTA (including the 985 GB GTA 2023 acquisition), and broader Ontario in non-overlapping 1 km x 1 km LAZ tiles forming the foundation of provincial DTM/DSM terrain models."
+    },
+    {
+      "id": "SRC-OD-016",
+      "title": "TRCA Open Data Portal & Flood Plain Map Viewer",
+      "authors": [
+        "Toronto and Region Conservation Authority (TRCA)"
+      ],
+      "year": 2026,
+      "publisher": "TRCA Open Data (ArcGIS Hub)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://trca-camaps.opendata.arcgis.com/",
+      "identifier": "TRCA Open Data Hub & Flood Plain Viewer",
+      "notes": "Watershed ArcGIS Hub distributing engineered Hurricane Hazel regulatory floodplain polygons, hazard lines, elevation layers, storm-event records, and ecological inventories across the Etobicoke, Mimico, Humber, Don, Highland, Rouge, Petticoat, Duffins, and Carruthers watersheds."
+    },
+    {
+      "id": "SRC-OD-017",
+      "title": "Credit Valley Conservation Open Data Hub",
+      "authors": [
+        "Credit Valley Conservation (CVC)"
+      ],
+      "year": 2026,
+      "publisher": "CVC Open Data (ArcGIS Hub)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://cvc-camaps.opendata.arcgis.com/",
+      "identifier": "CVC Open Data Hub",
+      "notes": "Open geospatial portal for the Credit River watershed spanning Caledon, Brampton, and Mississauga, publishing watershed boundaries, regulated hazard limits, natural heritage systems, and water-monitoring layers."
+    },
+    {
+      "id": "SRC-OD-018",
+      "title": "Great Lakes DataStream",
+      "authors": [
+        "The Gordon Foundation",
+        "Great Lakes Monitoring Partners"
+      ],
+      "year": 2026,
+      "publisher": "Great Lakes DataStream (greatlakesdatastream.ca)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://greatlakesdatastream.ca",
+      "identifier": "Great Lakes DataStream (WQX Open Water Quality)",
+      "notes": "Open freshwater-quality monitoring portal publishing standardized WQX observations contributed by Ontario conservation authorities, Indigenous communities, academic labs, and community scientists across the Great Lakes and St. Lawrence basin."
+    },
+    {
+      "id": "SRC-OD-019",
+      "title": "Great Lakes Observing System (GLOS) & Seagull",
+      "authors": [
+        "Great Lakes Observing System"
+      ],
+      "year": 2026,
+      "publisher": "GLOS (glos.org)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://glos.org",
+      "identifier": "GLOS / Seagull Binational Telemetry Platform",
+      "notes": "Binational Great Lakes observing network and Seagull cloud platform streaming real-time buoy, glider, weather-station, and water-quality observations across Lake Ontario and the Laurentian Great Lakes."
+    },
+    {
+      "id": "SRC-OD-020",
+      "title": "CHS Non-Navigational (NONNA) Bathymetric Data",
+      "authors": [
+        "Canadian Hydrographic Service (Fisheries and Oceans Canada)"
+      ],
+      "year": 2026,
+      "publisher": "Open Government Portal — Government of Canada (OGL-Canada)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://open.canada.ca/data/en/dataset/d3881c4c-650d-4070-bf9b-1e00aabf0a1d",
+      "identifier": "Open Canada UUID d3881c4c-650d-4070-bf9b-1e00aabf0a1d",
+      "notes": "Open bathymetric depth grids at 10 m and 100 m nominal resolutions released under the Open Government Licence - Canada for Lake Ontario coastal science, terrain fusion, and submerged paleoshoreline research (explicitly non-navigational)."
+    },
+    {
+      "id": "SRC-OD-021",
+      "title": "High Resolution Digital Elevation Model (HRDEM) — CanElevation Series",
+      "authors": [
+        "Natural Resources Canada (Canada Centre for Mapping and Earth Observation)"
+      ],
+      "year": 2026,
+      "publisher": "Open Government Portal — Government of Canada (OGL-Canada)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://open.canada.ca/data/en/dataset/957782bf-847c-4644-a757-e383c0057995",
+      "identifier": "Open Canada UUID 957782bf-847c-4644-a757-e383c0057995",
+      "notes": "Flagship federal 1 m / 2 m DTM and DSM elevation product under the CanElevation Series derived from airborne LiDAR and high-resolution stereo imagery across southern Ontario and Canada."
+    },
+    {
+      "id": "SRC-OD-022",
+      "title": "Water Survey of Canada Hydrometric Data (WaterOffice)",
+      "authors": [
+        "Environment and Climate Change Canada (National Hydrological Service)"
+      ],
+      "year": 2026,
+      "publisher": "Government of Canada (wateroffice.ec.gc.ca)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://wateroffice.ec.gc.ca",
+      "identifier": "Water Survey of Canada / HYDAT Portal",
+      "notes": "National hydrometric telemetry and historical HYDAT archive covering over 2,100 active water-level and stream-discharge gauges, including long-term gauge series on the Humber, Don, Credit, Rouge, Duffins, and Holland rivers and Lake Simcoe."
+    },
+    {
+      "id": "SRC-OD-023",
+      "title": "City of Toronto Open Data Portal",
+      "authors": [
+        "City of Toronto"
+      ],
+      "year": 2026,
+      "publisher": "City of Toronto (CKAN v3, Open Government Licence – Toronto)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://open.toronto.ca/",
+      "identifier": "City of Toronto Open Data (CKAN v3)",
+      "notes": "Official municipal CKAN v3 open-data catalogue distributing hundreds of authoritative civic, geospatial, heritage-register, transit, demographic, and 3D datasets under the Open Government Licence – Toronto."
+    },
+    {
+      "id": "SRC-OD-024",
+      "title": "City of Toronto 3D Massing",
+      "authors": [
+        "City of Toronto — City Planning"
+      ],
+      "year": 2026,
+      "publisher": "City of Toronto Open Data (Open Government Licence – Toronto)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://open.toronto.ca/dataset/3d-massing/",
+      "identifier": "Toronto Open Data: 3d-massing (2016-2026 WGS84)",
+      "notes": "Authoritative municipal 3D context building-massing model published annually in ESRI Shapefile, Multipatch, AutoCAD, and SketchUp formats with WGS84 releases spanning 2016 through 2026."
+    },
+    {
+      "id": "SRC-OD-025",
+      "title": "City of Toronto Zoning By-law 569-2013 Spatial Data",
+      "authors": [
+        "City of Toronto — City Planning"
+      ],
+      "year": 2026,
+      "publisher": "City of Toronto Open Data (Open Government Licence – Toronto)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://open.toronto.ca/dataset/zoning-by-law/",
+      "identifier": "Toronto Open Data: zoning-by-law (By-law 569-2013)",
+      "notes": "Authoritative zoning polygons plus height, lot-coverage, building-setback, policy-area, parking-zone, rooming-house, and priority-retail-street overlays underpinning 2.5D/3D urban envelope modeling."
+    },
+    {
+      "id": "SRC-OD-026",
+      "title": "Toronto Centreline (TCL)",
+      "authors": [
+        "City of Toronto — Information & Technology"
+      ],
+      "year": 2026,
+      "publisher": "City of Toronto Open Data (Open Government Licence – Toronto)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://open.toronto.ca/dataset/toronto-centreline-tcl/",
+      "identifier": "Toronto Open Data: toronto-centreline-tcl",
+      "notes": "Core municipal linear-geometry backbone encoding Toronto streets, walkways, rivers, railways, expressways, and administrative boundaries with historical/threaded archives used in routing graphs and 3D city builders."
+    },
+    {
+      "id": "SRC-OD-027",
+      "title": "SolarTO Map",
+      "authors": [
+        "City of Toronto — Environment, Climate & Forestry"
+      ],
+      "year": 2026,
+      "publisher": "City of Toronto Open Data (Open Government Licence – Toronto)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://open.toronto.ca/dataset/solarto/",
+      "identifier": "Toronto Open Data: solarto",
+      "notes": "Aerial LiDAR-derived rooftop photovoltaic solar-potential dataset factoring in roof geometry, latitude, and annual solar insolation to estimate PV capacity, payback, and GHG abatement by civic address."
+    },
+    {
+      "id": "SRC-OD-028",
+      "title": "City of Barrie Open Data Portal",
+      "authors": [
+        "City of Barrie"
+      ],
+      "year": 2026,
+      "publisher": "City of Barrie",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://opendata.barrie.ca/",
+      "identifier": "City of Barrie Open Data Portal",
+      "notes": "Northern corridor municipal open-data hub providing downloadable vector and raster GIS datasets covering wards, zoning, transit, parcels, and Kempenfelt Bay / Lake Simcoe shoreline features."
+    },
+    {
+      "id": "SRC-OD-029",
+      "title": "City of Markham Open Data Portal",
+      "authors": [
+        "City of Markham"
+      ],
+      "year": 2026,
+      "publisher": "City of Markham (ArcGIS Hub)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://data-markham.opendata.arcgis.com/",
+      "identifier": "City of Markham Open Data Hub",
+      "notes": "ArcGIS Hub portal publishing Markham civic addresses, single-line road networks, heritage conservation districts, parks, and survey control benchmarks across the eastern York Region corridor."
+    },
+    {
+      "id": "SRC-OD-030",
+      "title": "City of Vaughan Open Data Hub",
+      "authors": [
+        "City of Vaughan"
+      ],
+      "year": 2026,
+      "publisher": "City of Vaughan (ArcGIS Hub)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://data-vaughan.opendata.arcgis.com/",
+      "identifier": "City of Vaughan Open Data Hub",
+      "notes": "Municipal ArcGIS Hub catalogue providing Vaughan administrative boundaries, parcel fabric, road networks, planning layers, and infrastructure datasets across western York Region."
+    },
+    {
+      "id": "SRC-OD-031",
+      "title": "Mississauga Open Data Hub",
+      "authors": [
+        "City of Mississauga"
+      ],
+      "year": 2026,
+      "publisher": "City of Mississauga (ArcGIS Hub)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://data.mississauga.ca/",
+      "identifier": "City of Mississauga Open Data Hub",
+      "notes": "Official municipal ArcGIS Hub distributing Mississauga parcels, transit layers, LiDAR-derived contours, municipal boundaries, and links to LOD2 3D building massing scenes."
+    },
+    {
+      "id": "SRC-OD-032",
+      "title": "City of Mississauga LOD2 3D Massing Model Scene",
+      "authors": [
+        "City of Mississauga — Mississauga Data"
+      ],
+      "year": 2024,
+      "publisher": "City of Mississauga (ArcGIS Online Web Scene)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.arcgis.com/home/item.html?id=6460ae262aad4bf4ba493f5b048d51bb",
+      "identifier": "ArcGIS Item 6460ae262aad4bf4ba493f5b048d51bb",
+      "notes": "Interactive ArcGIS Web Scene and tiled LOD2 3D building massing model for Mississauga depicting Proposed (LOD1), Under Construction, Existing, and Demolished structures with roof geometries updated from 2021 and 2024 LiDAR."
+    },
+    {
+      "id": "SRC-OD-033",
+      "title": "Brampton GeoHub",
+      "authors": [
+        "City of Brampton"
+      ],
+      "year": 2026,
+      "publisher": "City of Brampton (ArcGIS Hub)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://geohub.brampton.ca/",
+      "identifier": "Brampton GeoHub",
+      "notes": "Official geospatial portal for the City of Brampton offering downloadable GIS datasets, zoning layers, transit schedules, StoryMaps, and interactive municipal dashboards."
+    },
+    {
+      "id": "SRC-OD-034",
+      "title": "Peel Region 1-Metre Contours",
+      "authors": [
+        "Regional Municipality of Peel"
+      ],
+      "year": 2026,
+      "publisher": "Region of Peel Open Data (Open Data Licence v1.0)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://data.peelregion.ca/datasets/6e7c10f5977644e286cde550addab89d",
+      "identifier": "Peel Open Data Dataset 6e7c10f5977644e286cde550addab89d",
+      "notes": "Region-wide 1-metre elevation contour dataset covering Mississauga, Brampton, and Caledon, maintained annually under the Regional Municipality of Peel Open Data Licence v1.0."
+    },
+    {
+      "id": "SRC-OD-035",
+      "title": "Peel Region Digital Elevation Model (2022)",
+      "authors": [
+        "Regional Municipality of Peel"
+      ],
+      "year": 2022,
+      "publisher": "Region of Peel Open Data (ArcGIS Online, Open Data Licence v1.0)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.arcgis.com/home/item.html?id=958f033f3bb54e7aa7296c5c925134e2",
+      "identifier": "ArcGIS Item 958f033f3bb54e7aa7296c5c925134e2",
+      "notes": "Photogrammetrically derived 1-metre 32-bit float GeoTIFF raster DEM covering Mississauga, Brampton, and Caledon built from Spring 2022 breaklines and a 10 m masspoint grid."
+    },
+    {
+      "id": "SRC-OD-036",
+      "title": "Durham Region Building Footprints",
+      "authors": [
+        "Regional Municipality of Durham — GIS Services"
+      ],
+      "year": 2020,
+      "publisher": "Region of Durham Open Data",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://opendata.durham.ca/datasets/building-footprints/about",
+      "identifier": "Durham Open Data: building-footprints",
+      "notes": "Regional polygon layer of building footprint outlines across Durham Region (Pickering, Ajax, Whitby, Oshawa, Clarington, Uxbridge, Scugog, Brock) digitized from aerial photography (created 2017, updated 2020)."
+    },
+    {
+      "id": "SRC-OD-037",
+      "title": "Durham Region Contours 2021",
+      "authors": [
+        "Regional Municipality of Durham",
+        "First Base Solutions"
+      ],
+      "year": 2021,
+      "publisher": "Region of Durham Open Data",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://opendata.durham.ca/datasets/b97dea246de8481c9bfb3eb1b20176ee",
+      "identifier": "Durham Open Data Dataset b97dea246de8481c9bfb3eb1b20176ee",
+      "notes": "Polyline ZM 3D elevation contour dataset covering all eight Durham Region municipalities immediately east of Toronto, produced with First Base Solutions."
+    },
+    {
+      "id": "SRC-OD-038",
+      "title": "York Region Transit (YRT) Open Data",
+      "authors": [
+        "York Region Transit"
+      ],
+      "year": 2026,
+      "publisher": "Regional Municipality of York (yrt.ca)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.yrt.ca/about-yrt/open-data/",
+      "identifier": "YRT Static & Real-Time GTFS Open Data",
+      "notes": "Official York Region Transit developer portal distributing static GTFS schedules and real-time feeds covering Viva bus rapid transit and local York Region routes between Steeles Avenue and Lake Simcoe."
+    },
+    {
+      "id": "SRC-OD-039",
+      "title": "Metrolinx / GO Transit Open Data & GTFS",
+      "authors": [
+        "Metrolinx"
+      ],
+      "year": 2026,
+      "publisher": "Metrolinx (Province of Ontario)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.metrolinx.com/en/about-us/open-data",
+      "identifier": "Metrolinx / GO Transit GTFS & Open Data Portal",
+      "notes": "Official regional transit open-data portal providing static GTFS feeds, network shapefiles, and developer API registration for GO Transit commuter rail/bus corridors (including Barrie, Richmond Hill, Stouffville, and Lakeshore) and UP Express."
+    },
+    {
+      "id": "SRC-OD-040",
+      "title": "Merged GTFS — TTC Routes and Schedules",
+      "authors": [
+        "Toronto Transit Commission",
+        "City of Toronto"
+      ],
+      "year": 2026,
+      "publisher": "City of Toronto Open Data",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://open.toronto.ca/dataset/merged-gtfs-ttc-routes-and-schedules/",
+      "identifier": "Toronto Open Data: merged-gtfs-ttc-routes-and-schedules",
+      "notes": "Official merged GTFS bundle containing TTC subway, streetcar, and bus route definitions, stop coordinates, shapes, and schedules across Toronto and the Vaughan subway extension."
+    },
+    {
+      "id": "SRC-OD-041",
+      "title": "Ontario 511 & Developer API",
+      "authors": [
+        "Ontario Ministry of Transportation"
+      ],
+      "year": 2026,
+      "publisher": "Government of Ontario (Open Government Licence – Ontario)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://511on.ca/",
+      "identifier": "Ontario 511 REST API (JSON / XML)",
+      "notes": "Provincial traveller information system and REST API providing highway incidents, construction closures, camera feeds, winter road conditions, carpool lots, and traffic alerts in JSON and XML."
+    },
+    {
+      "id": "SRC-OD-042",
+      "title": "GTAModel V4 / TASHA & XTMF (UTTRI Travel Modelling Group)",
+      "authors": [
+        "Travel Modelling Group (UTTRI, University of Toronto)",
+        "Matthew J. Roorda"
+      ],
+      "year": 2026,
+      "publisher": "University of Toronto Transportation Research Institute (GPL-3.0)",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": "https://tmg.utoronto.ca/doc/1.4/gtamodel/index.html",
+      "identifier": "UTTRI GTAModel V4 / TASHA / XTMF (GPL-3.0)",
+      "notes": "Open-source activity-based regional travel-demand simulation framework for the Greater Toronto and Hamilton Area built on the TASHA household scheduler inside the eXtensible Travel Modelling Framework (XTMF)."
+    },
+    {
+      "id": "SRC-OD-043",
+      "title": "Don River Valley Historical Mapping Project",
+      "authors": [
+        "Jennifer Bonnell",
+        "Marcel Fortin",
+        "Jordan Hale"
+      ],
+      "year": 2016,
+      "publisher": "University of Toronto Map & Data Library and York University",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": "https://library.utoronto.ca/project/don-river-valley-historical-mapping-project",
+      "identifier": "U of T / York U Don River Valley Historical Mapping Project",
+      "notes": "Open historical GIS project compiling georeferenced maps of Lower Don River channelization and Toronto Harbour shoreline transformations (1858-1918), Lower Don industrial growth (1857-1951), mill sites (1825, 1852), and historic land ownership."
+    },
+    {
+      "id": "SRC-OD-044",
+      "title": "Historical Hydrography of Toronto (1802-1886)",
+      "authors": [
+        "Marcel Fortin",
+        "Jordan Hale"
+      ],
+      "year": 2018,
+      "publisher": "University of Toronto Map & Data Library (Borealis Dataverse, CC-BY-SA-4.0)",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP2/IYS0K9",
+      "identifier": "doi:10.5683/SP2/IYS0K9",
+      "notes": "Open historical GIS shapefile and KMZ archive digitizing 19th-century Toronto Lake Ontario shorelines, rivers, lost rivers, and creeks from georeferenced historic maps spanning 1802 through 1886."
+    },
+    {
+      "id": "SRC-OD-045",
+      "title": "Lost Rivers — Disappearing Rivers of Toronto (GIS Dataset)",
+      "authors": [
+        "Marcel Fortin",
+        "Lost Rivers Project"
+      ],
+      "year": 2018,
+      "publisher": "University of Toronto Map & Data Library / Geohistory-Géohistoire Canada (Borealis Dataverse, CC-BY-NC-SA-4.0)",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP2/2AHETH",
+      "identifier": "doi:10.5683/SP2/2AHETH",
+      "notes": "Open GIS and Google Earth vector archive mapping Toronto's buried and disappeared creeks, streams, and lost urban tributaries (including Garrison Creek, Taddle Creek, and Castle Frank Brook)."
+    },
+    {
+      "id": "SRC-OD-046",
+      "title": "Toronto Historical Ward & Annexation Boundaries (1834-1914)",
+      "authors": [
+        "Marcel Fortin"
+      ],
+      "year": 2021,
+      "publisher": "University of Toronto Map & Data Library (Borealis Dataverse, CC-BY-SA-4.0)",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/J9NXFN",
+      "identifier": "doi:10.5683/SP3/J9NXFN",
+      "notes": "Historical GIS shapefile series mapping City of Toronto municipal ward boundaries (1834-1908) and municipal annexations (1834-1914) across the expanding Victorian and Edwardian metropolis."
+    },
+    {
+      "id": "SRC-OD-047",
+      "title": "Toronto Boundary History (1834-Present)",
+      "authors": [
+        "School of Cities (University of Toronto)"
+      ],
+      "year": 2024,
+      "publisher": "University of Toronto School of Cities (MIT Licence)",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": "https://schoolofcities.github.io/toronto-boundary-history/",
+      "identifier": "U of T School of Cities Toronto Boundary History (61 Annexations)",
+      "notes": "Interactive timeline and open WGS84 GeoJSON/TopoJSON topological GIS archive mapping all 61 historical Toronto annexations and amalgamations from 1834 incorporation through 1998 amalgamation."
+    },
+    {
+      "id": "SRC-OD-048",
+      "title": "Evolving City — Historical Land Cover Toronto (1939-2017)",
+      "authors": [
+        "Françoise Cardou",
+        "Nicholas Sookhan",
+        "Jeff Allen",
+        "Dan Silver",
+        "Scott MacIvor",
+        "Marc Cadotte"
+      ],
+      "year": 2024,
+      "publisher": "University of Toronto School of Cities & TRCA (MIT Licence)",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": "https://schoolofcities.github.io/historical-land-cover-toronto/",
+      "identifier": "School of Cities / TRCA Evolving City (1939-2017)",
+      "notes": "Open temporal GIS land-cover classification mapping forest, grass, built-up, bare ground, and water across Toronto from 1939 to 2017 using convolutional neural networks trained on historical aerial photography."
+    },
+    {
+      "id": "SRC-OD-049",
+      "title": "Toronto Building Construction Dates (Pre-1901-2003)",
+      "authors": [
+        "Marcel Fortin"
+      ],
+      "year": 2021,
+      "publisher": "University of Toronto Map & Data Library (Borealis Dataverse, CC-BY-NC-4.0)",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/UCAWTY",
+      "identifier": "doi:10.5683/SP3/UCAWTY",
+      "notes": "Parcel-level historical GIS shapefile joining municipal building construction-era dates (pre-1901 through 2003) onto modern Toronto property parcels, enabling chronological filtering of 3D city massing models."
+    },
+    {
+      "id": "SRC-OD-050",
+      "title": "Toronto 1837 — A Model City (Interactive Virtual Exhibit)",
+      "authors": [
+        "Mike Carter",
+        "Sophie Heins",
+        "Town of York Historical Society"
+      ],
+      "year": 2025,
+      "publisher": "Town of York Historical Society (Toronto's First Post Office, ArcGIS StoryMaps)",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://storymaps.arcgis.com/stories/c34c31ca097a40ac80295a8a81c8e800",
+      "identifier": "ArcGIS StoryMap c34c31ca097a40ac80295a8a81c8e800",
+      "notes": "Interactive virtual edition of the physical 1837 scale model of Toronto at Toronto's First Post Office, digitally mapped in January 2025 with close-up photography and audio narration across ~50 early civic landmarks."
+    },
+    {
+      "id": "SRC-OD-051",
+      "title": "Fort York National Historic Site 3D Documentation (CyArk)",
+      "authors": [
+        "CyArk",
+        "Fort York National Historic Site"
+      ],
+      "year": 2017,
+      "publisher": "CyArk / Iron Mountain Living Legacy Initiative",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://www.cyark.org/projects/fort-york-national-historic-site",
+      "identifier": "CyArk Fort York 3D Laser Scan & Photogrammetry Archive",
+      "notes": "Heritage 3D documentation captured in 2017 using terrestrial LiDAR, photogrammetry, and aerial drone photography across Fort York's eight surviving War of 1812 buildings and defensive earthworks."
+    },
+    {
+      "id": "SRC-OD-052",
+      "title": "OldTO (Revived Historical Photo Map of Toronto)",
+      "authors": [
+        "Dan Vanderkam",
+        "Michael Lenaghan",
+        "Andrew Louis"
+      ],
+      "year": 2025,
+      "publisher": "Back Lane Studios / 1RG Labs (Apache-2.0)",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://www.oldto.org/",
+      "identifier": "OldTO Geocoded Historical Photo Map (125,000+ CTA Images)",
+      "notes": "Open-source (Apache-2.0) geocoded historical map placing more than 125,000 digitized City of Toronto Archives photographs dating back to 1856 onto interactive historic map overlays with a timeline slider."
+    },
+    {
+      "id": "SRC-OD-053",
+      "title": "CityPlace Schooner Remains at Fort York (3D Archaeological Photogrammetry Model)",
+      "authors": [
+        "Chris Dostal",
+        "Julia Herbst"
+      ],
+      "year": 2017,
+      "publisher": "Texas A&M University — Nautical Archaeology Program (Sketchfab)",
+      "source_type": "archaeological_report",
+      "tier": "tier2_scholarly",
+      "url": "https://sketchfab.com/3d-models/city-place-schooner-88ce67d26abf460196a4a3b5bb4ce302",
+      "identifier": "Sketchfab 88ce67d26abf460196a4a3b5bb4ce302",
+      "notes": "High-resolution archaeological photogrammetry 3D model documenting the 19th-century Lake Ontario schooner remains unearthed during CityPlace excavation in 2015 and curated at Fort York National Historic Site."
+    },
+    {
+      "id": "SRC-OD-054",
+      "title": "Aboriginal and Treaty Rights Information System (ATRIS)",
+      "authors": [
+        "Crown-Indigenous Relations and Northern Affairs Canada"
+      ],
+      "year": 2026,
+      "publisher": "Government of Canada (CIRNAC)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://sidait-atris.rcaanc-cirnac.gc.ca/SIDAIT-GEO-ATRIS/",
+      "identifier": "CIRNAC ATRIS Geospatial Portal",
+      "notes": "Federal web-based GIS mapping Indigenous communities, nations, reserve boundaries, and records of potential or established Aboriginal and treaty rights across Ontario and Canada."
+    },
+    {
+      "id": "SRC-OD-055",
+      "title": "Historic Treaties (Pre-1975) Open Dataset",
+      "authors": [
+        "Crown-Indigenous Relations and Northern Affairs Canada"
+      ],
+      "year": 2026,
+      "publisher": "Open Government Portal — Government of Canada (OGL-Canada)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://open.canada.ca/data/en/dataset/f281b150-0645-48e4-9c30-01f55f93f78e",
+      "identifier": "Open Canada UUID f281b150-0645-48e4-9c30-01f55f93f78e",
+      "notes": "Federal open geospatial vector dataset mapping pre-1975 Crown-Indigenous historic treaty boundaries across Canada, including Upper Canada land surrenders and the 1923 Williams Treaties."
+    },
+    {
+      "id": "SRC-OD-056",
+      "title": "Yellowhead Institute — Indigenous Policy, Land Back, and Accountability Reports",
+      "authors": [
+        "Yellowhead Institute"
+      ],
+      "year": 2026,
+      "publisher": "Yellowhead Institute (Toronto Metropolitan University)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": "https://yellowheadinstitute.org/",
+      "identifier": "Yellowhead Institute Research Portal (TMU)",
+      "notes": "Indigenous-led research and education centre at Toronto Metropolitan University publishing legal analyses, Red Papers (Land Back / Cash Back), and annual Truth and Reconciliation Commission Calls to Action accountability reviews."
+    },
+    {
+      "id": "SRC-OD-057",
+      "title": "The Ojibwe People's Dictionary",
+      "authors": [
+        "University of Minnesota Libraries",
+        "Ojibwe Elders and Contributors"
+      ],
+      "year": 2026,
+      "publisher": "University of Minnesota Libraries (ojibwe.lib.umn.edu)",
+      "source_type": "reference_encyclopedia",
+      "tier": "tier2_scholarly",
+      "url": "https://ojibwe.lib.umn.edu/",
+      "identifier": "Ojibwe People's Dictionary (Anishinaabemowin Talking Lexicon)",
+      "notes": "Elder-collaborative, audio-verified searchable talking dictionary of Ojibwe (Anishinaabemowin) essential for verifying Lake Ontario-Lake Simcoe Anishinaabe toponyms, morphology, and cultural vocabulary."
+    },
+    {
+      "id": "SRC-OD-058",
+      "title": "IESO — Ontario Power Data, Hourly Demand, and Supply Mix",
+      "authors": [
+        "Independent Electricity System Operator (IESO)"
+      ],
+      "year": 2026,
+      "publisher": "Independent Electricity System Operator (Ontario)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.ieso.ca/",
+      "identifier": "IESO Open Power & Grid Telemetry Portal",
+      "notes": "Official Ontario electricity grid operator publishing real-time generation supply mix (nuclear, hydro, gas, wind, solar), hourly demand CSVs, regional transmission plans, and >50 MW data-centre load forecasting."
+    },
+    {
+      "id": "SRC-OD-059",
+      "title": "TorIX — Toronto Internet Exchange Public Peering & Traffic Statistics",
+      "authors": [
+        "Toronto Internet Exchange (TorIX)"
+      ],
+      "year": 2026,
+      "publisher": "TorIX (Toronto)",
+      "source_type": "reference_encyclopedia",
+      "tier": "tier3_official",
+      "url": "https://www.torix.ca/",
+      "identifier": "TorIX (151 Front St. W. & 45 Parliament St.)",
+      "notes": "Canada's largest Internet Exchange Point, anchored at 151 Front Street West and 45 Parliament Street in downtown Toronto, publishing public participant ASN rosters and live aggregate traffic telemetry."
+    },
+    {
+      "id": "SRC-OD-060",
+      "title": "Ontario Data Centre Tracker",
+      "authors": [
+        "Ontario Data Centres"
+      ],
+      "year": 2026,
+      "publisher": "ontariodatacentres.ca",
+      "source_type": "reference_encyclopedia",
+      "tier": "tier4_reference",
+      "url": "https://ontariodatacentres.ca/",
+      "identifier": "Ontario Data Centre Tracker",
+      "notes": "Independent public directory tracking municipal zoning applications, electrical load proposals, and active hyperscale/colocation data-centre construction across Toronto, Markham, Vaughan, Mississauga, Brampton, Richmond Hill, and Barrie."
+    },
+    {
+      "id": "SRC-OD-061",
+      "title": "Court of Appeal for Ontario (ONCA) Open Jurisprudence Database",
+      "authors": [
+        "Canadian Legal Information Institute (CanLII)",
+        "Court of Appeal for Ontario"
+      ],
+      "year": 2026,
+      "publisher": "CanLII (canlii.org)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": "https://www.canlii.org/en/on/onca/",
+      "identifier": "CanLII ONCA Database (RSS: /en/on/onca/rss_new.xml)",
+      "notes": "Free, authoritative open legal database publishing full-text appellate judgments of the Court of Appeal for Ontario alongside machine-readable RSS feeds tracked by EyeEh Intelligence."
+    },
+    {
+      "id": "SRC-OD-062",
+      "title": "Superior Court of Justice of Ontario (ONSC) Open Jurisprudence Database",
+      "authors": [
+        "Canadian Legal Information Institute (CanLII)",
+        "Superior Court of Justice of Ontario"
+      ],
+      "year": 2026,
+      "publisher": "CanLII (canlii.org)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": "https://www.canlii.org/en/on/onsc/",
+      "identifier": "CanLII ONSC Database (RSS: /en/on/onsc/rss_new.xml)",
+      "notes": "Free, authoritative open legal repository publishing full-text trial and class-action decisions of the Ontario Superior Court of Justice (including landmark institutional-abuse and planning rulings) with RSS updates."
+    },
+    {
+      "id": "SRC-OD-063",
+      "title": "Financial Accountability Office of Ontario (FAO) — Independent Economic & Fiscal Reports",
+      "authors": [
+        "Financial Accountability Office of Ontario"
+      ],
+      "year": 2026,
+      "publisher": "Legislative Assembly of Ontario (fao-on.org)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://fao-on.org/en/",
+      "identifier": "FAO Ontario Independent Legislative Reports",
+      "notes": "Non-partisan officer of the Legislative Assembly of Ontario publishing independent fiscal projections, infrastructure-costing audits, housing analyses, and provincial budget reviews."
+    },
+    {
+      "id": "SRC-OD-064",
+      "title": "Statistics Canada Web Data Service (WDS) and Open Census Tables",
+      "authors": [
+        "Statistics Canada"
+      ],
+      "year": 2026,
+      "publisher": "Government of Canada (Statistics Canada Open Licence)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.statcan.gc.ca/en/start",
+      "identifier": "Statistics Canada REST/JSON Web Data Service (WDS)",
+      "notes": "Official federal statistical API and open data catalogue delivering decennial/quinquennial Census profiles, municipal population series, labour-market tables, and dissemination boundary files."
+    },
+    {
+      "id": "SRC-OD-065",
+      "title": "cancensus — Open-Source R Package for Canadian Census Data and Spatial Boundaries",
+      "authors": [
+        "Jens von Bergmann",
+        "Dmitry Shkolnik",
+        "Aaron Jacobs"
+      ],
+      "year": 2026,
+      "publisher": "MountainMath / GitHub (MIT Licence)",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": "https://mountainmath.github.io/cancensus/",
+      "identifier": "cancensus R Package (MIT Licence)",
+      "notes": "Widely adopted open-source R package wrapping CensusMapper APIs to programmatically fetch harmonized Statistics Canada census profiles paired with matching spatial dissemination and census-tract geometries."
+    },
+    {
+      "id": "SRC-OD-066",
+      "title": "TSpace — University of Toronto Institutional Research Repository",
+      "authors": [
+        "University of Toronto Libraries"
+      ],
+      "year": 2026,
+      "publisher": "University of Toronto Libraries (Scholaris)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": "https://utoronto.scholaris.ca/",
+      "identifier": "TSpace (utoronto.scholaris.ca)",
+      "notes": "Open-access institutional repository preserving University of Toronto graduate theses, dissertations, working papers, archaeology/geology studies, and historical research datasets."
+    },
+    {
+      "id": "SRC-OD-067",
+      "title": "YorkSpace — York University Institutional Research Repository",
+      "authors": [
+        "York University Libraries"
+      ],
+      "year": 2026,
+      "publisher": "York University Libraries",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": "https://yorkspace.library.yorku.ca/",
+      "identifier": "YorkSpace (yorkspace.library.yorku.ca)",
+      "notes": "Open-access institutional repository archiving York University dissertations, Ontario environmental history, urban geography, and Toronto regional studies."
+    },
+    {
+      "id": "SRC-OD-068",
+      "title": "TMU Institutional Repository / RShare (Toronto Metropolitan University)",
+      "authors": [
+        "Toronto Metropolitan University Libraries"
+      ],
+      "year": 2026,
+      "publisher": "Toronto Metropolitan University Libraries (Scholaris)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": "https://torontomu.scholaris.ca/",
+      "identifier": "TMU RShare / Scholaris (torontomu.scholaris.ca)",
+      "notes": "Open-access institutional repository hosting Toronto Metropolitan University theses, urban-planning research, architectural conservation studies, and spatial datasets."
+    },
+    {
+      "id": "SRC-OD-069",
+      "title": "The Atrium — University of Guelph Institutional Repository",
+      "authors": [
+        "University of Guelph Library"
+      ],
+      "year": 2026,
+      "publisher": "University of Guelph Library",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": "https://atrium.lib.uoguelph.ca/",
+      "identifier": "University of Guelph Atrium (atrium.lib.uoguelph.ca)",
+      "notes": "Open-access institutional repository preserving University of Guelph agricultural history, Ontario soil-science reports, Holland Marsh muck-crop studies, and rural-planning theses."
+    },
+    {
+      "id": "SRC-OD-075",
+      "title": "Transportation of Dangerous Goods Act (S.C. 1980-81-82-83, c. 36)",
+      "authors": [
+        "Parliament of Canada"
+      ],
+      "year": 1980,
+      "publisher": "Statutes of Canada (superseded by S.C. 1992, c. 34)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "S.C. 1980-81-82-83, c. 36 (later S.C. 1992, c. 34)",
+      "notes": "Foundational federal hazardous-materials transport statute enacted directly in the wake of the November 1979 Mississauga train derailment and Grange Commission inquiry, establishing unified national TDG classification, safety marks, and emergency response assistance plans (ERAPs)."
+    },
+    {
+      "id": "SRC-OD-079",
+      "title": "Internment of Persons of Ukrainian Origin Recognition Act (S.C. 2005, c. 52)",
+      "authors": [
+        "Parliament of Canada"
+      ],
+      "year": 2005,
+      "publisher": "Department of Justice Canada (Royal Assent November 25, 2005)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/i-20.8/page-1.html",
+      "identifier": "S.C. 2005, c. 52 (Bill C-331)",
+      "notes": "Federal statute formally acknowledging Canada's 1914-1920 First National Internment Operations under the War Measures Act (8,579 internees, predominantly Ukrainian and Austro-Hungarian civilians) and leading to the May 9, 2008 settlement signed at Toronto's Stanley Barracks establishing the $10 million Canadian First World War Internment Recognition Fund."
+    }
+  ]
+}

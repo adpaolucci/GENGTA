@@ -1,0 +1,529 @@
+{
+  "schema_version": "1.0",
+  "shard": "18_institutional_landscapes",
+  "records": [
+    {
+      "id": "SRC-IL-001",
+      "title": "An Act to authorise the erection of an Asylum within this Province, for the reception of Insane and Lunatic persons",
+      "authors": [
+        "Legislature of Upper Canada"
+      ],
+      "year": 1839,
+      "publisher": "Queen's Printer for Upper Canada (Toronto)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "2 Vict., c. 11 (U.C.)",
+      "notes": "Royal Assent May 11, 1839. Authorized Upper Canada's first publicly funded provincial psychiatric asylum, culminating in architect John George Howard's Provincial Lunatic Asylum at 999 Queen Street West (opened January 26, 1850)."
+    },
+    {
+      "id": "SRC-IL-002",
+      "title": "An Act to provide for the Establishment and Government of a Central Prison for the Province of Ontario",
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
+      "year": 1871,
+      "publisher": "Queen's Printer for Ontario (Toronto)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "34 Vict., c. 17 (Ont.)",
+      "notes": "Authorized Ontario's intermediate adult-male industrial prison at King Street West and Strachan Avenue (Liberty Village), designed by provincial architect Kivas Tully and opened in June 1874."
+    },
+    {
+      "id": "SRC-IL-003",
+      "title": "The Industrial Schools Act",
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
+      "year": 1874,
+      "publisher": "Queen's Printer for Ontario (Toronto)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "37 Vict., c. 29 (Ont.)",
+      "notes": "Enabled municipal and philanthropic establishment of residential industrial schools for neglected, vagrant, or delinquent youth in Ontario, providing the statutory basis for Mimico's Victoria Industrial School for Boys (opened May 1887)."
+    },
+    {
+      "id": "SRC-IL-004",
+      "title": "An Act respecting the Andrew Mercer Ontario Reformatory for Females",
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
+      "year": 1879,
+      "publisher": "Queen's Printer for Ontario (Toronto)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "42 Vict., c. 38 (Ont.)",
+      "notes": "Applied the escheated estate of Toronto merchant Andrew Mercer to establish Canada's first dedicated provincial reformatory for women at 1155 King Street West (opened August 28, 1880)."
+    },
+    {
+      "id": "SRC-IL-005",
+      "title": "An Act respecting the Establishment of Houses of Refuge",
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
+      "year": 1890,
+      "publisher": "Queen's Printer for Ontario (Toronto)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "53 Vict., c. 78 (Ont.)",
+      "notes": "Royal Assent April 7, 1890. Encouraged Ontario county councils to erect municipal Houses of Refuge ('poorhouses') to remove indigent, elderly, and disabled residents from county gaols—spurring Peel County (Brampton, 1898), Simcoe County (Beeton, 1898), and Ontario County (Whitby, 1901-1903) alongside York County's 1883 Newmarket Industrial Home."
+    },
+    {
+      "id": "SRC-IL-006",
+      "title": "The Industrial Farms Act",
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
+      "year": 1912,
+      "publisher": "King's Printer for Ontario (Toronto)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "2 Geo. V, c. 78 (Ont.)",
+      "notes": "Statutory charter authorizing Ontario cities and the provincial Crown to acquire rural agricultural lands and operate minimum-security industrial farms for short-term and petty offenders—providing the legal foundation for Toronto's Langstaff Men's Industrial Farm (1912) and Concord Women's Industrial Farm (1915)."
+    },
+    {
+      "id": "SRC-IL-007",
+      "title": "The War Measures Act, 1914",
+      "authors": [
+        "Parliament of Canada"
+      ],
+      "year": 1914,
+      "publisher": "King's Printer (Ottawa)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "5 Geo. V, c. 2 (S.C. 1914, 2nd Sess., c. 2)",
+      "notes": "Royal Assent August 22, 1914. Granted sweeping federal cabinet emergency powers authorizing the registration and internment of 8,579 'enemy aliens'—predominantly Ukrainian and other Austro-Hungarian immigrants—including those processed at Toronto's Stanley Barracks receiving station (December 1914-October 1916)."
+    },
+    {
+      "id": "SRC-IL-008",
+      "title": "Inquiry into the Industrial Farm at Langstaff and the Women's Farm at Concord",
+      "authors": [
+        "A. L. McPherson",
+        "W. W. Denison"
+      ],
+      "year": 1926,
+      "publisher": "Province of Ontario (Toronto)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": null,
+      "notes": "Official 1926 provincial commission of inquiry examining administration, agricultural acreage (~940 combined acres), daily labour transfers between Langstaff and Concord, living conditions, and superintendent Major Morrison's conduct at Toronto's municipal industrial farms."
+    },
+    {
+      "id": "SRC-IL-009",
+      "title": "The Scandal of Women's Prisons in Canada",
+      "authors": [
+        "Gladys Shenner"
+      ],
+      "year": 1958,
+      "publisher": "Chatelaine (Maclean-Hunter, Toronto)",
+      "source_type": "news_contemporary",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": null,
+      "notes": "Landmark November 1958 investigative magazine feature exposing archaic punitive confinement, inadequate rehabilitation, and deteriorating conditions at Toronto's Andrew Mercer Reformatory for Females."
+    },
+    {
+      "id": "SRC-IL-010",
+      "title": "Presentment of the York County Grand Jury on Conditions at the Andrew Mercer Reformatory for Females",
+      "authors": [
+        "York County Grand Jury"
+      ],
+      "year": 1964,
+      "publisher": "County of York / Ontario Sessional Records (Toronto)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": null,
+      "notes": "November 1964 grand jury inspection report (covered front-page in The Toronto Daily Star as 'Girls' Jail Shocks Grand Jury') documenting windowless basement isolation cells, deficient medical care, and institutional abuse, precipitating Reform Institutions Minister Allan Grossman's closure of Mercer in April 1969."
+    },
+    {
+      "id": "SRC-IL-012",
+      "title": "Formal Legislative Apology to Former Residents of Huronia, Rideau, and Southwestern Regional Centres",
+      "authors": [
+        "Kathleen Wynne"
+      ],
+      "year": 2013,
+      "publisher": "Legislative Assembly of Ontario (Hansard, Toronto)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": null,
+      "notes": "Delivered December 9, 2013 on the floor of the Ontario Legislature by Premier Kathleen Wynne following the December 2013 court approval of the $35 million Huronia Regional Centre class-action settlement (Dolmage v. Ontario, 2013 ONSC 6686)."
+    },
+    {
+      "id": "SRC-IL-013",
+      "title": "City of Toronto Council Minutes and Property Commissioner Reports on the Toronto Municipal Farm at Langstaff (1911-1984)",
+      "authors": [
+        "City of Toronto Archives"
+      ],
+      "year": 1984,
+      "publisher": "City of Toronto Archives (Fonds 200)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": null,
+      "notes": "Primary municipal records documenting Property Commissioner Roland Caldwell Harris's 1911 inspection of the 386-acre Russell farm, 1912 opening, subsequent land expansion, 1958 cessation of correctional operations, and 1982-1984 Toronto City Council real-estate disposition of the Langstaff tract."
+    },
+    {
+      "id": "SRC-IL-014",
+      "title": "Committed to the State Asylum: Insanity and Society in Nineteenth-Century Quebec and Ontario",
+      "authors": [
+        "James E. Moran"
+      ],
+      "year": 2000,
+      "publisher": "McGill-Queen's University Press (Montreal and Kingston)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-7735-2122-3",
+      "notes": "Comparative institutional history examining committal pathways, family negotiations, and early psychiatric administration at the Provincial Lunatic Asylum in Toronto (1850) and nineteenth-century Ontario county gaols."
+    },
+    {
+      "id": "SRC-IL-015",
+      "title": "The Provincial Asylum in Toronto: Reflections on Social and Architectural History",
+      "authors": [
+        "Edna Hudson"
+      ],
+      "year": 2000,
+      "publisher": "Toronto Region Architectural Conservancy (Toronto)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-9699054-3-1",
+      "notes": "Edited architectural and social history of 999 Queen Street West (CAMH), analyzing John George Howard's 1850 pavilion asylum, Kivas Tully's wings, the 1860-1889 patient-built brick boundary walls, and heritage preservation debates."
+    },
+    {
+      "id": "SRC-IL-016",
+      "title": "Toronto's Girl Problem: The Perils and Pleasures of the City, 1880-1930",
+      "authors": [
+        "Carolyn Strange"
+      ],
+      "year": 1995,
+      "publisher": "University of Toronto Press (Toronto)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-7203-0",
+      "notes": "Foundational urban social history analyzing moral policing of working-class young women in industrial Toronto and custodial committals to the Andrew Mercer Reformatory for Females."
+    },
+    {
+      "id": "SRC-IL-017",
+      "title": "Regulating Girls and Women: Sexuality, Family, and the Law in Ontario, 1920-1960",
+      "authors": [
+        "Joan Sangster"
+      ],
+      "year": 2001,
+      "publisher": "Oxford University Press Canada (Don Mills)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-19-541663-3",
+      "notes": "Archival study of Ontario's Female Refuges Act, morality courts, and incarceration of women and adolescent girls at Toronto's Andrew Mercer Reformatory and provincial training schools."
+    },
+    {
+      "id": "SRC-IL-018",
+      "title": "Punishment in Disguise: Penal Governance and Federal Imprisonment of Women in Canada",
+      "authors": [
+        "Kelly Hannah-Moffat"
+      ],
+      "year": 2001,
+      "publisher": "University of Toronto Press (Toronto)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-4690-1",
+      "notes": "Scholarly history of maternalist and carceral reform ideologies shaping women's imprisonment in Ontario and Canada, tracing the institutional lineage from the Andrew Mercer Reformatory (1880-1969) to Brampton's Vanier facility (1969) and modern reforms."
+    },
+    {
+      "id": "SRC-IL-019",
+      "title": "Prisoners for Profit: Convict Labour in the Ontario Central Prison, 1874-1915",
+      "authors": [
+        "Joseph Gondor Berkovits"
+      ],
+      "year": 1994,
+      "publisher": "University of Toronto Press for The Osgoode Society (Essays in the History of Canadian Law, Vol. V)",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Peer-reviewed study of industrial convict labour, brutal disciplinary regimes, brickyard expansion at Mimico (Ontario Brick and Tile Plant), and political controversies leading to the Central Prison's 1915 closure."
+    },
+    {
+      "id": "SRC-IL-020",
+      "title": "Taming 'Bad Boys' of the 'Dangerous Class': Child Rescue and Restraint at the Victoria Industrial School, 1887-1935",
+      "authors": [
+        "Paul W. Bennett"
+      ],
+      "year": 1988,
+      "publisher": "Histoire sociale / Social History (Vol. 21, No. 41, pp. 71-96)",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Definitive scholarly study of Mimico's Victoria Industrial School for Boys (opened May 1887, renamed Mimico Reform School 1928, closed 1935), examining the collapse of cottage-farm child-saving ideals into harsh custodial restraint."
+    },
+    {
+      "id": "SRC-IL-021",
+      "title": "Munificent Parsons and Municipal Parsimony: Voluntary vs. Public Poor Relief in Nineteenth-Century Toronto",
+      "authors": [
+        "Stephen A. Speisman"
+      ],
+      "year": 1973,
+      "publisher": "Ontario History (Vol. 65, No. 1, pp. 33-49)",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Classic scholarly analysis of the Toronto House of Industry (founded 1837; William Thomas building at 87 Elm Street, 1848) and nineteenth-century tensions between voluntary philanthropy and municipal poor relief."
+    },
+    {
+      "id": "SRC-IL-022",
+      "title": "From Asylum to Welfare: The Evolution of Mental Retardation Policy in Ontario from 1831-1980",
+      "authors": [
+        "Harvey G. Simmons"
+      ],
+      "year": 1982,
+      "publisher": "National Institute on Mental Retardation (Toronto)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Foundational policy history of developmental-disability institutionalization in Ontario, tracing the 1876 opening of the Orillia Asylum for Idiots (later Huronia Regional Centre), chronic overcrowding, eugenic discourse, and early deinstitutionalization pressures."
+    },
+    {
+      "id": "SRC-IL-023",
+      "title": "\"And Neither Have I Wings to Fly\": Labelled and Locked Up in Canada's Oldest Institution",
+      "authors": [
+        "Thelma Wheatley"
+      ],
+      "year": 2013,
+      "publisher": "Inanna Publications (Toronto)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-926708-58-4",
+      "notes": "Rigorous social history of the Huronia Regional Centre in Orillia (1876-2009), reconstructing residents' lived experiences, institutional labour, neglect, and the survivor-led path to the 2009 closure and 2013 settlement."
+    },
+    {
+      "id": "SRC-IL-024",
+      "title": "The Weariness, the Fever, and the Fret: The Campaign against Tuberculosis in Canada, 1900-1950",
+      "authors": [
+        "Katherine McCuaig"
+      ],
+      "year": 1999,
+      "publisher": "McGill-Queen's University Press (Montreal and Kingston)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-7735-1875-9",
+      "notes": "Authoritative medical history of Canada's anti-tuberculosis movement, examining Sir William Gage's National Sanitarium Association, NIMBY resistance to urban sanatoria, and the September 1904 founding of the Weston Sanatorium (Toronto Free Hospital for the Consumptive Poor)."
+    },
+    {
+      "id": "SRC-IL-025",
+      "title": "Labouring Children: British Immigrant Apprentices to Canada, 1869-1924",
+      "authors": [
+        "Joy Parr"
+      ],
+      "year": 1994,
+      "publisher": "University of Toronto Press (Toronto)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-7443-0",
+      "notes": "Reissued 1994 UTP edition (originally 1980) of the landmark social history of British Home Children, detailing Dr. Thomas Barnardo's Toronto receiving homes (214 Farley Ave. and 50 Peter St.), Hazel Brae in Peterborough, and farm indenture across York, Peel, Ontario, and Simcoe counties."
+    },
+    {
+      "id": "SRC-IL-026",
+      "title": "The Little Immigrants: The Orphans Who Came to Canada",
+      "authors": [
+        "Kenneth Bagnell"
+      ],
+      "year": 2001,
+      "publisher": "Dundurn Press (Toronto)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-55002-370-1",
+      "notes": "2001 Dundurn edition (originally 1980) chronicling the migration of over 100,000 British Home Children between 1869 and 1939, their processing through Toronto and Peterborough receiving homes, and their lives on rural Ontario farms."
+    },
+    {
+      "id": "SRC-IL-027",
+      "title": "Enemy Aliens, Prisoners of War: Internment in Canada during the Great War",
+      "authors": [
+        "Bohdan S. Kordan"
+      ],
+      "year": 2002,
+      "publisher": "McGill-Queen's University Press (Montreal and Kingston)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-7735-2350-0",
+      "notes": "Comprehensive scholarly analysis of Canada's 1914-1920 First World War internment operations under the War Measures Act, detailing urban receiving stations such as Toronto's Stanley Barracks (December 14, 1914-October 2, 1916) and transfers to remote labour camps."
+    },
+    {
+      "id": "SRC-IL-028",
+      "title": "Enemies Within: Italian and Other Internees in Canada and Abroad",
+      "authors": [
+        "Franca Iacovetta",
+        "Roberto Perin",
+        "Angelo Principe"
+      ],
+      "year": 2000,
+      "publisher": "University of Toronto Press (Toronto)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-8235-0",
+      "notes": "Edited scholarly volume analyzing wartime internment in Canada across both World Wars, including Toronto's role as an urban roundup and processing node and WWII detention camps such as Mimico (Camp 22) and Bowmanville (Camp 30)."
+    },
+    {
+      "id": "SRC-IL-029",
+      "title": "On Guard for Thee: War, Ethnicity, and the Canadian State, 1939-1945",
+      "authors": [
+        "Norman Hillmer",
+        "Bohdan Kordan",
+        "Lubomyr Luciuk"
+      ],
+      "year": 1988,
+      "publisher": "Canadian Committee for the History of the Second World War (Ottawa)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-660-12749-1",
+      "notes": "Edited scholarly collection examining wartime state security, enemy-alien internment, and POW camp operations in Canada, situating Ontario's WWII camps (including Mimico Camp 22 and Bowmanville Camp 30) within national policy."
+    },
+    {
+      "id": "SRC-IL-030",
+      "title": "Langstaff Gateway Secondary Plan (Official Plan Amendment)",
+      "authors": [
+        "Town of Markham (now City of Markham) Development Services Commission"
+      ],
+      "year": 2010,
+      "publisher": "Town of Markham (now City of Markham)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Municipal secondary plan governing the high-density, transit-oriented redevelopment of the 47-hectare (116-acre) Langstaff Gateway urban growth centre at Yonge Street, Highway 7, and Highway 407 adjacent to Langstaff GO Station and the planned Yonge North Subway Extension."
+    },
+    {
+      "id": "SRC-IL-031",
+      "title": "Langstaff EcoPark, Keffer Marsh, and Bartley Smith Greenway Restoration Documentation",
+      "authors": [
+        "Toronto and Region Conservation Authority (TRCA)"
+      ],
+      "year": 2024,
+      "publisher": "Toronto and Region Conservation Authority (Vaughan)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Watershed restoration and ecological monitoring documentation for Langstaff EcoPark and Keffer Marsh along the Upper West Don River in Vaughan."
+    },
+    {
+      "id": "SRC-IL-032",
+      "title": "German Mills Meadow and Natural Habitat Parkland Profile",
+      "authors": [
+        "City of Markham Parks and Open Space"
+      ],
+      "year": 2024,
+      "publisher": "City of Markham (Markham, Ontario)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Municipal parkland and ecological restoration documentation for the 26-hectare German Mills Meadow and Natural Habitat south of John Street and west of Leslie Street in Markham (former aggregate pit and capped landfill)."
+    },
+    {
+      "id": "SRC-IL-033",
+      "title": "Langstaff Jail Farm (Toronto Industrial Farm) and Langstaff Crossroads Archival Files",
+      "authors": [
+        "Richmond Hill Historical Society"
+      ],
+      "year": 2024,
+      "publisher": "Richmond Hill Historical Society (Richmond Hill)",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Local historical records tracing pioneer settler John Langstaff (1774-1865), the Munshaw, Boyle, and Russell farmsteads, the City of Toronto's 1911-1912 purchase, Langstaff GO Station (May 1, 1978), and the 1982-1984 land disposition."
+    },
+    {
+      "id": "SRC-IL-034",
+      "title": "Lakeshore Psychiatric Hospital Interpretive Archive and Heritage Conservation Files",
+      "authors": [
+        "Lakeshore Grounds Interpretive Centre"
+      ],
+      "year": 2024,
+      "publisher": "Humber Polytechnic / Lakeshore Grounds Interpretive Centre (Toronto)",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Institutional heritage documentation covering Kivas Tully's Mimico Branch Asylum (opened January 21, 1890), patient-built cottages and tunnels, the 1979 closure, the Lakeshore Psychiatric Hospital Cemetery (1,511 burials at 231 Evans Ave., 1890-1974), and adaptive reuse by Humber College (1991)."
+    },
+    {
+      "id": "SRC-IL-035",
+      "title": "Historical Evolution of Ontario Hospital, Whitby and Ontario Shores Centre for Mental Health Sciences (1911-2024)",
+      "authors": [
+        "Ontario Shores Centre for Mental Health Sciences"
+      ],
+      "year": 2024,
+      "publisher": "Ontario Shores Centre for Mental Health Sciences (Whitby)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Institutional archive documenting architect James Govan's 1911-1916 cottage-plan lakefront campus, its 1917-1919 WWI military convalescent hospital service, post-1919 psychiatric hospital operations, and 1996 modernization into Ontario Shores."
+    },
+    {
+      "id": "SRC-IL-036",
+      "title": "West Park Healthcare Centre and National Sanitarium Association Heritage Collection (1896-2024)",
+      "authors": [
+        "West Park Healthcare Centre Archives"
+      ],
+      "year": 2024,
+      "publisher": "West Park Healthcare Centre (Toronto)",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Institutional records tracing Sir William Gage's 1903 acquisition of the 40-acre Buttonwood Farm in Weston, the September 1904 opening of the Toronto Free Hospital for the Consumptive Poor, early streetcar-ward tuberculosis care, and evolution into West Park Healthcare Centre."
+    },
+    {
+      "id": "SRC-IL-037",
+      "title": "Victoria Industrial School, Ontario Brick and Tile Plant, and Mimico Correctional Centre Historical Archive",
+      "authors": [
+        "Etobicoke Historical Society"
+      ],
+      "year": 2024,
+      "publisher": "Etobicoke Historical Society (Toronto)",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Local archival documentation of the Horner Avenue correctional complex in Mimico/Etobicoke: Victoria Industrial School (1887-1935), inmate brickworks (1887/1913), WWII POW Camp 22, Mimico Correctional Centre (1968-2011), and the 2014 Toronto South Detention Centre."
+    },
+    {
+      "id": "SRC-IL-038",
+      "title": "Remember Every Name: Huronia Regional Centre Cemetery Records and 2019 Survivors Memorial Monument",
+      "authors": [
+        "Remember Every Name Committee"
+      ],
+      "year": 2024,
+      "publisher": "Remember Every Name / Huronia Survivors Heritage Committee (Orillia)",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Survivor-led heritage documentation of the Huronia Regional Centre Cemetery on Memorial Avenue in Orillia (over 2,000 former residents buried in unmarked or numbered graves) and the August 24, 2019 unveiling of the Survivors Memorial Monument."
+    }
+  ]
+}

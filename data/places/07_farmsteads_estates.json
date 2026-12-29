@@ -1,0 +1,654 @@
+{
+  "schema_version": "1.0",
+  "shard": "07_farmsteads_estates",
+  "records": [
+    {
+      "id": "PLC-FE-001",
+      "name": "Cashel Crossroads (Crosby's Corners / Fenwick Corners)",
+      "alternate_names": [
+        "Crosby's Corners",
+        "Fenwick Corners",
+        "Cashel"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.9156,
+      "lon": -79.3225,
+      "coord_precision": "exact",
+      "watershed": "Rouge River (Bruce Creek / Berczy Creek headwaters)",
+      "municipality_modern": "City of Markham (York Region)",
+      "historic_jurisdiction": "Markham Township, York County (Home District)",
+      "era_active": "1794-present",
+      "description": "Historic rural crossroads hamlet at Kennedy Road (6th Line) and Elgin Mills Road East (18th Avenue), first surveyed by Abraham Iredell and John Stegmann in 1794 and patented across four quadrants linking downtown York elites (Hugh Carfrae, Dr. William Warren Baldwin as trustee for Laurent Quetton St. George's estate, John Spread Baldwin) with pioneer entrepreneurs Capt. James Fenwick and John W. Crosby. Renamed from Crosby's Corners to Cashel between November 1, 1856 and March 1, 1857 (Post Office 1851-1928), it flourished along the 1849-1868 Markham and Elgin Mills Plank Road (Cashel Road House 1858, Francis Walker blacksmith, Eakin Bros. wagon shop, William Mergen broom-maker cottage, St. Helen's Presbyterian / Cashel Cemetery MRK-008, Richardson Masonic Lodge No. 136) before declining after the September 14, 1871 Toronto and Nipissing Railway bypass.",
+      "source_ids": [
+        "SRC-FE-003",
+        "SRC-FE-005",
+        "SRC-FE-006",
+        "SRC-FE-011",
+        "SRC-FE-012",
+        "SRC-FE-019",
+        "SRC-OD-006"
+      ]
+    },
+    {
+      "id": "PLC-FE-002",
+      "name": "John Peach House Heritage Farmstead (Cashel–Elgin Mills Corridor)",
+      "alternate_names": [
+        "Paolucci Family Farm",
+        "John Peach Farmstead"
+      ],
+      "place_type": "landmark",
+      "lat": 43.919,
+      "lon": -79.31,
+      "coord_precision": "approximate",
+      "watershed": "Rouge River (Bruce Creek / Robinson Creek headwaters)",
+      "municipality_modern": "City of Markham (York Region)",
+      "historic_jurisdiction": "Markham Township, Concession 7, York County",
+      "era_active": "c. 1876-present",
+      "description": "Surviving c. 1876 1.5-storey Ontario Classic farmhouse situated on an intact ~14.6-acre agricultural parcel along historic 18th Avenue ('Peach's Sideroad' / Elgin Mills Road East) between Cashel and Peach's United Church. Associated with the Peach pioneer family (whose patriarch Thomas Peach settled Concession 7 in 1838), stewarded continuously by the Paolucci family since July 1991, and designated under Part IV of the Ontario Heritage Act (Markham By-law 2024-122, June 26, 2024). Coordinates are intentionally generalized to the Cashel–Elgin Mills corridor to respect private residential privacy.",
+      "source_ids": [
+        "SRC-FE-015",
+        "SRC-OD-005",
+        "SRC-OD-007",
+        "SRC-OD-010",
+        "SRC-OD-011"
+      ]
+    },
+    {
+      "id": "PLC-FE-003",
+      "name": "Peach's United Church and Cemetery",
+      "alternate_names": [
+        "Peach's Chapel",
+        "Peach's Primitive Methodist Church"
+      ],
+      "place_type": "landmark",
+      "lat": 43.9218,
+      "lon": -79.2979,
+      "coord_precision": "exact",
+      "watershed": "Rouge River (Robinson Creek / Bruce Creek)",
+      "municipality_modern": "City of Markham (York Region)",
+      "historic_jurisdiction": "Markham Township, Concession 7, York County",
+      "era_active": "1833/1861-present",
+      "description": "Historic rural church and pioneer burial ground at 10762 McCowan Road near Elgin Mills Road East, rooted in Primitive Methodist classes formed in 1833 and 1847. Built on corner land donated by Thomas ('Daddy') Peach (cited as 1861 in Markham heritage records and recalled as 1863 in the 1955 Stouffville Tribune) with a free-burial covenant, the original chapel opened January 10, 1864, was rebuilt and red brick-veneered in 1890 in Early Gothic Revival style, entered the United Church of Canada in 1925, and was designated under Markham By-law 2024-118 on June 26, 2024.",
+      "source_ids": [
+        "SRC-FE-013",
+        "SRC-OD-005",
+        "SRC-OD-009"
+      ]
+    },
+    {
+      "id": "PLC-FE-004",
+      "name": "Markham and Elgin Mills Plank Road — Toll Gate No. 2 (John Doner House)",
+      "alternate_names": [
+        "The Toll House",
+        "Schell's Corners",
+        "3693 Elgin Mills Road East"
+      ],
+      "place_type": "infrastructure",
+      "lat": 43.9086,
+      "lon": -79.3502,
+      "coord_precision": "exact",
+      "watershed": "Rouge River (Berczy Creek)",
+      "municipality_modern": "City of Markham (York Region)",
+      "historic_jurisdiction": "Markham Township, Concession 5, York County",
+      "era_active": "1843-present (plank road active 1849-1868)",
+      "description": "Midpoint heritage anchor of the ~8.75-mile Markham and Elgin Mills Plank Road (chartered May 30, 1849 under 12 Vict., c. 157; surveyed by David Gibson and backed by Gooderham & Worts to traverse Markham's heavy Peel Clay flats). Carpenter John Doner's c. 1843 board-and-batten cottage ('The Toll House', 3693 Elgin Mills Road East near Warden Avenue / Schell's Corners) stood beside Toll Gate No. 2 and received Part IV designation under Markham By-law 2025-10 on January 28, 2025.",
+      "source_ids": [
+        "SRC-FE-003",
+        "SRC-FE-004",
+        "SRC-FE-009",
+        "SRC-FE-015",
+        "SRC-OD-006"
+      ]
+    },
+    {
+      "id": "PLC-FE-005",
+      "name": "Milnesville Crossroads (Plank Road Toll Gate No. 3)",
+      "alternate_names": [
+        "Milnesville"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.9275,
+      "lon": -79.2725,
+      "coord_precision": "approximate",
+      "watershed": "Rouge River (Little Rouge Creek)",
+      "municipality_modern": "City of Markham (York Region)",
+      "historic_jurisdiction": "Markham Township, Concession 8, York County",
+      "era_active": "1830s-present",
+      "description": "Historic agricultural crossroads at Highway 48 (Markham Road / 8th Line) and Elgin Mills Road East, named for the Peter Milne milling and farming family. Served from 1850 to 1868 as the eastern terminus and site of Toll Gate No. 3 (on the Peter Milne Jr. farm) of the Markham and Elgin Mills Plank Road, linking interior Markham grain farms with Yonge Street.",
+      "source_ids": [
+        "SRC-FE-003",
+        "SRC-HV-011",
+        "SRC-OD-006"
+      ]
+    },
+    {
+      "id": "PLC-FE-006",
+      "name": "Markham Fairgrounds (Markham and East York Agricultural Society)",
+      "alternate_names": [
+        "Markham Fair"
+      ],
+      "place_type": "landmark",
+      "lat": 43.9255,
+      "lon": -79.2915,
+      "coord_precision": "exact",
+      "watershed": "Rouge River (Robinson Creek)",
+      "municipality_modern": "City of Markham (York Region)",
+      "historic_jurisdiction": "Markham Township, York County",
+      "era_active": "1844-present (current site 1977-present)",
+      "description": "104-acre permanent fairgrounds at 10801 McCowan Road (northeast corner of McCowan Road and Elgin Mills Road East) hosting the annual Markham Fair, established in 1844 as one of Canada's oldest continuous county agricultural fairs. Relocated here from Markham Village in 1977, the fairgrounds anchor northern Markham's living agricultural heritage directly across from Peach's United Church and the Cashel rural corridor.",
+      "source_ids": [
+        "SRC-FE-025",
+        "SRC-FE-039"
+      ]
+    },
+    {
+      "id": "PLC-FE-007",
+      "name": "Elgin Mills Crossroads (Historic Hamlet)",
+      "alternate_names": [
+        "Elgin Mills"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.8896,
+      "lon": -79.4415,
+      "coord_precision": "exact",
+      "watershed": "Don River (East Don headwaters)",
+      "municipality_modern": "City of Richmond Hill (York Region)",
+      "historic_jurisdiction": "Markham and Vaughan Townships, York County",
+      "era_active": "1830s-present",
+      "description": "Historic Yonge Street crossroads hamlet north of Richmond Hill Village, named in the late 1840s for Governor General Lord Elgin. Served as the western Yonge Street terminus of the 1849-1868 Markham and Elgin Mills Plank Road, funneling interior Markham wheat, barley, lumber, and dairy produce onto the main Yonge Street trunk into Toronto.",
+      "source_ids": [
+        "SRC-FE-003",
+        "SRC-OD-006",
+        "SRC-UC-030"
+      ]
+    },
+    {
+      "id": "PLC-FE-008",
+      "name": "Dickson Hill Crossroads",
+      "alternate_names": [
+        "Dickson Hill",
+        "Dickson's Hill"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.9431,
+      "lon": -79.2775,
+      "coord_precision": "exact",
+      "watershed": "Rouge River (Little Rouge Creek)",
+      "municipality_modern": "City of Markham (York Region)",
+      "historic_jurisdiction": "Markham Township, Concession 8, York County",
+      "era_active": "1820s-present",
+      "description": "Northern Markham rural crossroads at Highway 48 and 19th Avenue along the southern margin of the Oak Ridges Moraine and Ontario Greenbelt. Preserved as a low-density agricultural landscape in part by the 53-year Pickering Airport zoning freeze (O. Reg. 104/72) and adjacent Rouge National Urban Park headwater protections.",
+      "source_ids": [
+        "SRC-FE-010",
+        "SRC-FE-015",
+        "SRC-HV-011"
+      ]
+    },
+    {
+      "id": "PLC-FE-009",
+      "name": "Cedar Grove (Historic Mill and Farmstead Hamlet)",
+      "alternate_names": [
+        "Cedar Grove"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.8578,
+      "lon": -79.2036,
+      "coord_precision": "exact",
+      "watershed": "Rouge River (Little Rouge Creek)",
+      "municipality_modern": "City of Markham (York Region)",
+      "historic_jurisdiction": "Markham Township, Concession 10, York County",
+      "era_active": "1804-present",
+      "description": "Historic eastern Markham Mennonite and pioneer mill hamlet centered on 14th Avenue and Reesor Road along the Little Rouge Creek valley, settled by Pennsylvania-German pioneers (including the Reesor family) in the early 1800s. Protected from late-20th-century suburbanization by the 1972 federal Pickering Airport expropriation and now integrated into the working agricultural landscape of Rouge National Urban Park.",
+      "source_ids": [
+        "SRC-FE-010",
+        "SRC-FE-024",
+        "SRC-HV-011",
+        "SRC-MD-010"
+      ]
+    },
+    {
+      "id": "PLC-FE-010",
+      "name": "Windfields Farm (Oshawa Division / Northern Dancer Birthplace)",
+      "alternate_names": [
+        "National Stud Farm",
+        "Parkwood Stables",
+        "Windfields Farm Oshawa"
+      ],
+      "place_type": "landmark",
+      "lat": 43.9587,
+      "lon": -78.901,
+      "coord_precision": "approximate",
+      "watershed": "Oshawa Creek",
+      "municipality_modern": "City of Oshawa (Durham Region)",
+      "historic_jurisdiction": "East Whitby Township, Ontario County",
+      "era_active": "1920s/1950-2009 (heritage core preserved)",
+      "description": "Iconic northern Oshawa thoroughbred breeding farm at Simcoe Street North and Conlin Road West, originally developed as Colonel R. S. McLaughlin's Parkwood Stables before E. P. Taylor purchased it in 1950 as the National Stud Farm, progressively expanded it to roughly 1,500 acres, and renamed it Windfields Farm in 1968. Birthplace of Northern Dancer (foaled May 27, 1961; winner of the 1964 Kentucky Derby in a record 2:00, Preakness Stakes, and Queen's Plate; buried in the farm's equine cemetery); after ceasing operations in 2009, core heritage barns and the burial ground were stewarded alongside Ontario Tech University and Durham College.",
+      "source_ids": [
+        "SRC-FE-017",
+        "SRC-FE-027",
+        "SRC-FE-028"
+      ]
+    },
+    {
+      "id": "PLC-FE-011",
+      "name": "Windfields Estate (Original North York Thoroughbred Farm)",
+      "alternate_names": [
+        "Windfields North York",
+        "E. P. Taylor Estate"
+      ],
+      "place_type": "landmark",
+      "lat": 43.7422,
+      "lon": -79.3817,
+      "coord_precision": "approximate",
+      "watershed": "Don River (West Don / Wilket Creek)",
+      "municipality_modern": "City of Toronto (North York)",
+      "historic_jurisdiction": "North York Township, York County",
+      "era_active": "1936-1968 (estate park and Canadian Film Centre preserved)",
+      "description": "Original country estate and thoroughbred breeding farm established by financier E. P. Taylor in 1936 along Bayview Avenue near York Mills Road and Banbury Road in North York. As postwar suburban growth encircled the estate (including Taylor's own Don Mills new town immediately to the south), Taylor transferred thoroughbred operations to Oshawa and sold most of the North York acreage for residential development in 1968, while the historic mansion and parkland survived as Windfields Park and the Canadian Film Centre.",
+      "source_ids": [
+        "SRC-FE-027",
+        "SRC-FE-028"
+      ]
+    },
+    {
+      "id": "PLC-FE-012",
+      "name": "Don Head Farms (Patterson–Redelmeier Agricultural Estate)",
+      "alternate_names": [
+        "Don Head Farm",
+        "Peter Patterson House",
+        "Patch Farms"
+      ],
+      "place_type": "landmark",
+      "lat": 43.8647,
+      "lon": -79.4853,
+      "coord_precision": "approximate",
+      "watershed": "Don River (East Don headwaters)",
+      "municipality_modern": "City of Vaughan / City of Richmond Hill border (York Region)",
+      "historic_jurisdiction": "Vaughan Township, Lot 21, Concession 2, York County",
+      "era_active": "1850s/1930-2013 (primary herd archive 1930-1995)",
+      "description": "Renowned ~500-acre agricultural breeding estate along the upper Don River near Major Mackenzie Drive West between Bathurst and Dufferin streets. Settled in the 1850s by agricultural-implement makers Peter and Thomas Patterson (whose c. 1855-1860 homestead survives), established as Don Head Farms in 1930 by John D. Patterson (famed for Aberdeen-Angus cattle and Southdown sheep), and purchased in 1940 by Dutch-Jewish refugee banker William Redelmeier and sons Ernest and Francis (OAC graduates), who built Canada's largest and most internationally acclaimed Jersey dairy herd (primary herd archive 1930-1995) before successor Southbrook Farms operated on the Vaughan property until 2013 (when the family donated the Don Head Fonds to the University of Guelph) and established Southbrook Vineyards in Niagara-on-the-Lake.",
+      "source_ids": [
+        "SRC-FE-015",
+        "SRC-FE-031"
+      ]
+    },
+    {
+      "id": "PLC-FE-013",
+      "name": "Eaton Hall Farm Estate (Seneca Polytechnic King Campus)",
+      "alternate_names": [
+        "Eaton Hall",
+        "Lady Eaton Estate"
+      ],
+      "place_type": "landmark",
+      "lat": 43.9615,
+      "lon": -79.5206,
+      "coord_precision": "exact",
+      "watershed": "Humber River / East Holland River divide (Oak Ridges Moraine)",
+      "municipality_modern": "Township of King (York Region)",
+      "historic_jurisdiction": "King Township, York County",
+      "era_active": "1938-present",
+      "description": "700-acre Oak Ridges Moraine country estate and model farm at 13990 Dufferin Street overlooking Lake Seneca (Lake Jonda), crowned by Lady Flora McCrea Eaton's 33,000-square-foot Norman Châteauesque mansion built 1938-1939. Operated as a productive estate farm and a Second World War Royal Canadian Navy convalescent hospital before its transfer to Seneca College (now Seneca Polytechnic King Campus) in 1971.",
+      "source_ids": [
+        "SRC-BH-037",
+        "SRC-FE-015"
+      ]
+    },
+    {
+      "id": "PLC-FE-014",
+      "name": "Parkwood Estate National Historic Site",
+      "alternate_names": [
+        "Parkwood",
+        "R. S. McLaughlin Estate"
+      ],
+      "place_type": "landmark",
+      "lat": 43.9041,
+      "lon": -78.8682,
+      "coord_precision": "exact",
+      "watershed": "Oshawa Creek",
+      "municipality_modern": "City of Oshawa (Durham Region)",
+      "historic_jurisdiction": "Town of Oshawa, Ontario County",
+      "era_active": "1915-present",
+      "description": "Grand 55-room Beaux-Arts mansion, conservatory greenhouses, and formal gardens built 1915-1917 at 270 Simcoe Street North by Toronto architects Darling and Pearson for Colonel R. S. 'Sam' McLaughlin (founder of the McLaughlin Motor Car Company and General Motors of Canada). Designated a National Historic Site of Canada and historically paired with McLaughlin's nearby Parkwood Stables thoroughbred farm (later Windfields Farm).",
+      "source_ids": [
+        "SRC-EL-019",
+        "SRC-FE-038"
+      ]
+    },
+    {
+      "id": "PLC-FE-015",
+      "name": "Spadina Museum (Austin Country Estate)",
+      "alternate_names": [
+        "Spadina House",
+        "Spadina"
+      ],
+      "place_type": "landmark",
+      "lat": 43.679,
+      "lon": -79.4081,
+      "coord_precision": "exact",
+      "watershed": "Taddle Creek / Garrison Creek (Lake Iroquois Bluff)",
+      "municipality_modern": "City of Toronto",
+      "historic_jurisdiction": "York Township / City of Toronto, York County",
+      "era_active": "1818-present (current mansion 1866)",
+      "description": "Historic country estate at 285 Spadina Road perched atop the Glacial Lake Iroquois Davenport Escarpment beside Casa Loma. Originally cleared in 1818 by Reform leader Dr. William Warren Baldwin (who laid out Spadina Avenue below), the estate was acquired in 1866 by Dominion Bank founder James Austin, whose Victorian-Edwardian mansion, orchard grounds, and greenhouse gardens now operate as a City of Toronto heritage museum.",
+      "source_ids": [
+        "SRC-BH-001",
+        "SRC-FE-030"
+      ]
+    },
+    {
+      "id": "PLC-FE-016",
+      "name": "Eildon Hall (Sibbald Point Country Estate)",
+      "alternate_names": [
+        "Eildon Hall Museum",
+        "Sibbald Point Estate"
+      ],
+      "place_type": "landmark",
+      "lat": 44.3338,
+      "lon": -79.3263,
+      "coord_precision": "exact",
+      "watershed": "Lake Simcoe South Shore (Black River adjacent)",
+      "municipality_modern": "Town of Georgina (York Region)",
+      "historic_jurisdiction": "Georgina Township, York County",
+      "era_active": "1836-present",
+      "description": "Georgian-Regency lakefront country estate built c. 1836 on Lake Simcoe's south shore by Scottish gentlewoman and celebrated memoirist Susan Sibbald (1783-1866) and her sons. Sold by the Sibbald family to York County in 1951, transferred to the Province of Ontario in 1956, and opened in 1957 as Sibbald Point Provincial Park alongside St. George's Anglican Church (1839/1877), preserving a rare surviving Anglo-Scottish gentry estate at the northern end of the GENGTA corridor.",
+      "source_ids": [
+        "SRC-FE-042",
+        "SRC-IN-019"
+      ]
+    },
+    {
+      "id": "PLC-FE-017",
+      "name": "Benares Historic House (Harris–Sayers Estate)",
+      "alternate_names": [
+        "Benares",
+        "Harris House"
+      ],
+      "place_type": "landmark",
+      "lat": 43.5283,
+      "lon": -79.6358,
+      "coord_precision": "exact",
+      "watershed": "Sheridan Creek (Lake Ontario western bench)",
+      "municipality_modern": "City of Mississauga (Peel Region)",
+      "historic_jurisdiction": "Toronto Township, Peel County",
+      "era_active": "1836/1857-present",
+      "description": "1857 Georgian brick country house at 1507 Clarkson Road North (rebuilt after an 1856 fire on land settled in 1836 by Captain James Beveridge Harris), preserved with over 95 percent of its original four-generation Harris and Sayers family furnishings. Associated with novelist Mazo de la Roche's Jalna saga and operated by Museums of Mississauga on the fertile Lake Iroquois sandy bench of Clarkson's historic strawberry belt.",
+      "source_ids": [
+        "SRC-FE-016",
+        "SRC-FE-040"
+      ]
+    },
+    {
+      "id": "PLC-FE-018",
+      "name": "Adamson Estate",
+      "alternate_names": [
+        "Grove Farm",
+        "850 Enola Avenue"
+      ],
+      "place_type": "landmark",
+      "lat": 43.5619,
+      "lon": -79.5669,
+      "coord_precision": "exact",
+      "watershed": "Lake Ontario Shoreline (Cawthra / Credit Valley margin)",
+      "municipality_modern": "City of Mississauga (Peel Region)",
+      "historic_jurisdiction": "Toronto Township, Peel County",
+      "era_active": "1809/1919-present",
+      "description": "13-acre lakeside estate at 850 Enola Avenue in Port Credit / Lakeview, originally granted to Loyalist Joseph Cawthra in 1809 and rebuilt in 1919 as a Belgian-inspired country house for decorated First World War officer Lt.-Col. Agar Adamson and Mabel Cawthra Adamson. Preserves surviving lakeshore agricultural heritage including its 1899 timber barn, Flemish-revival lodge, and mature shoreline woodlot.",
+      "source_ids": [
+        "SRC-FE-016",
+        "SRC-FE-045"
+      ]
+    },
+    {
+      "id": "PLC-FE-019",
+      "name": "Bradley Museum (Lewis Bradley Pioneer Farmstead)",
+      "alternate_names": [
+        "Bradley House"
+      ],
+      "place_type": "landmark",
+      "lat": 43.5123,
+      "lon": -79.6114,
+      "coord_precision": "exact",
+      "watershed": "Birchwood Creek (Lake Ontario shoreline)",
+      "municipality_modern": "City of Mississauga (Peel Region)",
+      "historic_jurisdiction": "Toronto Township, Peel County",
+      "era_active": "1830-present",
+      "description": "Authentic 1830 Upper Canada saltbox timber farmhouse at 1620 Orr Road in Clarkson built by Loyalist-era settlers Lewis and Elizabeth Bradley (emigrants from Savannah, Georgia) on a 100-acre Lake Ontario bench farm. Preserved alongside the Anchorage (c. 1825) and Log Cabin as part of Museums of Mississauga, interpreting pioneer clearing, maple sugaring, and mixed farming in Peel County.",
+      "source_ids": [
+        "SRC-FE-016",
+        "SRC-FE-044"
+      ]
+    },
+    {
+      "id": "PLC-FE-020",
+      "name": "Guild Inn Estate (Guild Park and Gardens)",
+      "alternate_names": [
+        "The Guild of All Arts",
+        "Bickford House",
+        "Ranelagh Park"
+      ],
+      "place_type": "landmark",
+      "lat": 43.7469,
+      "lon": -79.1917,
+      "coord_precision": "exact",
+      "watershed": "Lake Ontario Shoreline (Scarborough Bluffs)",
+      "municipality_modern": "City of Toronto (Scarborough)",
+      "historic_jurisdiction": "Scarborough Township, York County",
+      "era_active": "1914-present",
+      "description": "88-acre Scarborough Bluffs country estate at 201 Guildwood Parkway centered on Brig.-Gen. Harold Child Bickford's 1914 Arts and Crafts manor ('Ranelagh Park'), purchased in 1932 by Rosa Breithaupt Hewetson and Herbert Spencer Clark to establish the Guild of All Arts cooperative colony. Acquired for public parkland in 1978, its sculpture gardens preserve architectural stone facades salvaged from more than 60 demolished 19th- and early-20th-century Toronto civic buildings.",
+      "source_ids": [
+        "SRC-BH-003",
+        "SRC-FE-046"
+      ]
+    },
+    {
+      "id": "PLC-FE-021",
+      "name": "University of Guelph Muck Crops Research Station",
+      "alternate_names": [
+        "Ontario Crops Research Centre — Bradford",
+        "Kettleby Muck Research Station"
+      ],
+      "place_type": "landmark",
+      "lat": 44.0406,
+      "lon": -79.5977,
+      "coord_precision": "exact",
+      "watershed": "Holland River (Schomberg River / Holland Marsh)",
+      "municipality_modern": "Township of King (York Region)",
+      "historic_jurisdiction": "King Township, York County",
+      "era_active": "1946-present",
+      "description": "Premier Ontario specialty-crop research station established in 1946 at 1125 Woodchoppers Lane in Kettleby on the reclaimed organic muck soils of the Holland Marsh. Operated by the University of Guelph in partnership with the Agricultural Research Institute of Ontario and Holland Marsh growers, the station has led integrated pest management, onion/carrot/celery breeding, and organic-soil subsidence science for eight decades.",
+      "source_ids": [
+        "SRC-EA-022",
+        "SRC-EA-023",
+        "SRC-FE-018",
+        "SRC-FE-032"
+      ]
+    },
+    {
+      "id": "PLC-FE-022",
+      "name": "Koffler Scientific Reserve at Jokers Hill (University of Toronto)",
+      "alternate_names": [
+        "Jokers Hill",
+        "KSR"
+      ],
+      "place_type": "landmark",
+      "lat": 44.03,
+      "lon": -79.5275,
+      "coord_precision": "exact",
+      "watershed": "East Holland River (Oak Ridges Moraine headwaters)",
+      "municipality_modern": "Township of King (York Region)",
+      "historic_jurisdiction": "King Township, York County",
+      "era_active": "1995-present (estate farm mid-20th century)",
+      "description": "350-hectare ecological field station and protected Oak Ridges Moraine landscape at 17000 Dufferin Street in King Township, formerly the Jokers Hill equestrian estate of Murray and Marvelle Koffler before their landmark 1995 donation to the University of Toronto. Encompasses old-growth hemlock-maple ravines, glacial kettle wetlands, and abandoned pasture successional plots supporting long-term biodiversity and climate-ecology experiments.",
+      "source_ids": [
+        "SRC-EA-031",
+        "SRC-FE-015",
+        "SRC-FE-033"
+      ]
+    },
+    {
+      "id": "PLC-FE-023",
+      "name": "Ontario Veterinary College Historic Toronto Site (Temperance Street)",
+      "alternate_names": [
+        "Upper Canada Veterinary School",
+        "OVC Toronto Campus"
+      ],
+      "place_type": "landmark",
+      "lat": 43.6511,
+      "lon": -79.3819,
+      "coord_precision": "approximate",
+      "watershed": "Lake Ontario Direct / Garrison Creek",
+      "municipality_modern": "City of Toronto",
+      "historic_jurisdiction": "City of Toronto, York County",
+      "era_active": "1862-1922 (relocated to Guelph 1922)",
+      "description": "Founding downtown Toronto home of North America's oldest veterinary college, established in 1862 by Edinburgh-trained veterinarian Dr. Andrew Smith at Agricultural Hall (Yonge and Queen) before opening its permanent Temperance Street campus near Bay Street in 1870 and moving to University Avenue in 1914-1915. Trained thousands of rural livestock veterinarians across Canada and the United States prior to its 1922 relocation to Guelph.",
+      "source_ids": [
+        "SRC-FE-026"
+      ]
+    },
+    {
+      "id": "PLC-FE-024",
+      "name": "Black Creek Pioneer Village (Stong Farmstead and Dalziel Barn)",
+      "alternate_names": [
+        "The Village at Black Creek",
+        "Stong Farm"
+      ],
+      "place_type": "landmark",
+      "lat": 43.7739,
+      "lon": -79.5172,
+      "coord_precision": "exact",
+      "watershed": "Humber River (Black Creek)",
+      "municipality_modern": "City of Toronto (North York)",
+      "historic_jurisdiction": "York Township / North York Township, York County",
+      "era_active": "1816-present (living-history village opened 1960)",
+      "description": "Living-history rural museum opened by the Metropolitan Toronto and Region Conservation Authority in 1960 at 1000 Murray Ross Parkway, anchored on the original 100-acre farmstead cleared in 1816 by Pennsylvania-German settlers Daniel and Elizabeth Stong (1816 log house, 1832 frame house, smokehouse). Preserves over 40 rescued 19th-century southern Ontario rural structures including the monumental 1809 Dalziel timber-frame overshoot barn, interpreting pre-industrial York County agriculture.",
+      "source_ids": [
+        "SRC-FE-023",
+        "SRC-FE-034"
+      ]
+    },
+    {
+      "id": "PLC-FE-025",
+      "name": "Riverdale Farm (Historic Riverdale Zoo Site)",
+      "alternate_names": [
+        "Riverdale Zoo",
+        "Scadding Farm"
+      ],
+      "place_type": "landmark",
+      "lat": 43.6672,
+      "lon": -79.3639,
+      "coord_precision": "exact",
+      "watershed": "Don River (Lower Don Valley western slope)",
+      "municipality_modern": "City of Toronto (Cabbagetown)",
+      "historic_jurisdiction": "City of Toronto / York Township, York County",
+      "era_active": "1888-present (farm opened September 9, 1978)",
+      "description": "7.5-acre working heritage demonstration farm at 201 Winchester Street overlooking the lower Don River valley on land originally granted to pioneer John Scadding. Operated from 1888 (formally 1894) until 1974 as Toronto's municipal Riverdale Zoo before reopening on September 9, 1978 as Riverdale Farm, preserving historic Ontario livestock breeds, the relocated 1858 Markham Pennsylvania Bank Barn (Francey Barn, reassembled 1977), the 1852 Simpson House reproduction, and Victorian park architecture inside downtown Toronto.",
+      "source_ids": [
+        "SRC-EA-013",
+        "SRC-FE-036"
+      ]
+    },
+    {
+      "id": "PLC-FE-026",
+      "name": "Todmorden Mills Heritage Site",
+      "alternate_names": [
+        "Don Mills (1821)",
+        "Eastwood-Helliwell-Taylor Mills"
+      ],
+      "place_type": "landmark",
+      "lat": 43.6823,
+      "lon": -79.3592,
+      "coord_precision": "exact",
+      "watershed": "Don River (Lower Don Valley)",
+      "municipality_modern": "City of Toronto (East York)",
+      "historic_jurisdiction": "York Township / Borough of East York, York County",
+      "era_active": "1795-present (museum opened 1967)",
+      "description": "Historic Don Valley milling village at 67 Pottery Road originating with Isaiah and Aaron Skinner and Parshall Terry's 1795 sawmills and expanded after 1821 by English immigrants Thomas Helliwell and John Eastwood into Upper Canada's first major brewery, gristmill, and paper-milling complex (producing newsprint for Toronto papers), later operated by the Taylor brothers (founders of the adjacent Don Valley Brick Works). Restored for Canada's 1967 Centennial alongside the 1891 Don Station and wildflower preserve.",
+      "source_ids": [
+        "SRC-EA-013",
+        "SRC-FE-037"
+      ]
+    },
+    {
+      "id": "PLC-FE-027",
+      "name": "Kortright Centre for Conservation",
+      "alternate_names": [
+        "Kortright Centre"
+      ],
+      "place_type": "landmark",
+      "lat": 43.8296,
+      "lon": -79.5843,
+      "coord_precision": "exact",
+      "watershed": "Humber River (East Humber River)",
+      "municipality_modern": "City of Vaughan (York Region)",
+      "historic_jurisdiction": "Vaughan Township, York County",
+      "era_active": "1979-present",
+      "description": "325-hectare TRCA environmental education, sugar-bush heritage, and sustainable-building research centre at 9550 Pine Valley Drive in Woodbridge, opened in 1979 on protected East Humber Valley woodlands and former rural farm parcels. Links traditional Ontario maple-syrup production and upland deciduous forest stewardship with modern renewable-energy demonstration houses.",
+      "source_ids": [
+        "SRC-FE-035"
+      ]
+    },
+    {
+      "id": "PLC-FE-028",
+      "name": "Boyd Conservation Park (Boyd Conservation Area)",
+      "alternate_names": [
+        "Boyd Conservation Area"
+      ],
+      "place_type": "landmark",
+      "lat": 43.8094,
+      "lon": -79.5858,
+      "coord_precision": "exact",
+      "watershed": "Humber River (East Humber River)",
+      "municipality_modern": "City of Vaughan (York Region)",
+      "historic_jurisdiction": "Vaughan Township, York County",
+      "era_active": "1957-present",
+      "description": "Flagship Humber Valley floodplain conservation park at 8739 Islington Avenue in Woodbridge, acquired following the catastrophic October 1954 Hurricane Hazel flood and opened to the public in 1957 by the newly consolidated Metropolitan Toronto and Region Conservation Authority (TRCA). Preserves valley bottomlands, Carolinian-mixed riverine slopes, and nearby pre-contact archaeological heritage along the historic western Carrying-Place corridor.",
+      "source_ids": [
+        "SRC-FE-043",
+        "SRC-MD-018"
+      ]
+    },
+    {
+      "id": "PLC-FE-029",
+      "name": "Royal Agricultural Winter Fair Coliseum (Exhibition Place)",
+      "alternate_names": [
+        "The Coliseum",
+        "Coca-Cola Coliseum",
+        "The Royal"
+      ],
+      "place_type": "landmark",
+      "lat": 43.6358,
+      "lon": -79.415,
+      "coord_precision": "exact",
+      "watershed": "Lake Ontario Shoreline (Garrison Common)",
+      "municipality_modern": "City of Toronto",
+      "historic_jurisdiction": "City of Toronto, York County",
+      "era_active": "1921/1922-present",
+      "description": "Beaux-Arts exhibition arena constructed in 1921 at Exhibition Place (19 Nunavut Road, formerly 45 Manitoba Drive) to host the inaugural Royal Agricultural Winter Fair on November 22, 1922. Continuously serving for over a century as the world's largest combined indoor agricultural fair and international equestrian championship, connecting York, Peel, Durham, and Simcoe purebred livestock breeders and crop exhibitors with urban Toronto.",
+      "source_ids": [
+        "SRC-CH-026",
+        "SRC-FE-029"
+      ]
+    },
+    {
+      "id": "PLC-FE-030",
+      "name": "Montgomery's Inn (Thomas Montgomery Farmstead and Tavern)",
+      "alternate_names": [
+        "Montgomery's Inn Museum",
+        "Islington Tavern"
+      ],
+      "place_type": "landmark",
+      "lat": 43.6517,
+      "lon": -79.5222,
+      "coord_precision": "exact",
+      "watershed": "Mimico Creek (Lower Mimico watershed)",
+      "municipality_modern": "City of Toronto (Etobicoke)",
+      "historic_jurisdiction": "Etobicoke Township, York County",
+      "era_active": "c. 1830-present",
+      "description": "Loyalist-Georgian fieldstone farmhouse and stagecoach inn constructed c. 1830-1832 at 4709 Dundas Street West in Islington by Irish immigrant farmer and tavern-keeper Thomas Montgomery (distinct from John Montgomery's Yonge Street tavern of 1837 Rebellion fame). Set on a 400-acre Dundas Street farmstead, the restored museum interprets 1840s Etobicoke agricultural hospitality, cider-making, and rural market travel into Toronto.",
+      "source_ids": [
+        "SRC-FE-041",
+        "SRC-HV-008"
+      ]
+    }
+  ]
+}

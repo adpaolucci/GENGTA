@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "shard": "wave6_disputes",
+  "records": [
+    {
+      "id": "DSP-023",
+      "title": "Cashel Crossroads Postal Renaming (1856-1857) and the S.S. No. 11 / Henry Frost Schoolhouse Attribution Myth",
+      "category": "myth_debunked",
+      "era": "upper_canada",
+      "claim_or_question": "When was Markham's historic Crosby's Corners officially renamed 'Cashel', did an 1837/1862 brick two-door schoolhouse (S.S. No. 11) and music teacher Henry Frost belong to Cashel crossroads, and when did the neighbouring John Peach House actually leave extended Peach family ownership?",
+      "competing_positions": [
+        {
+          "position": "Popular Secondary Blog & Summary Attributions (Early 1851/1856 Renaming, S.S. No. 11 at Cashel, 1940 Peach Exit)",
+          "evidence": "Several informal local-history blogs and secondary municipal summaries compress Cashel's postal history by assigning the 'Cashel' name directly to the 1851 post-office opening, attribute an 1837/1862 brick two-door schoolhouse (S.S. No. 11) and pioneering music teacher Henry Frost (1816-1851) to Cashel crossroads, and state (as in Markham's 2023 heritage report) that the nearby John Peach House farmstead left Peach family ownership in 1940.",
+          "proponents": "Informal York Region history blogs, unverified secondary online compilations, and preliminary municipal heritage summaries."
+        },
+        {
+          "position": "Primary Postal, Cartographic, Municipal By-law, and Cemetery Verification (Nov. 1856-Mar. 1857 Renaming; Colty Corners / Eversley Attribution; 1954 Peach-Hisey Continuity)",
+          "evidence": "Primary-source archival verification compiled on farm.paolucci.ca and farm.paolucci.ca/cashel/ refutes all three claims: (1) Official Canada Post / Post Office schedules confirm the post office opened in 1851 as 'Crosby's Corners' and was still officially listed under that name under postmaster Arthur Alexander on September 1, 1856, before being officially renamed 'Cashel' between November 1, 1856 and March 1, 1857 (closing under Rural Mail Delivery in 1928); (2) Colty Corners School (S.S. No. 11, designated under Markham By-law 307-83) stands roughly one mile south near Kennedy Road and Major Mackenzie Drive, King Township records confirm Henry Frost (1816-1851) taught and is buried beneath his famous musical-score headstone at Eversley Cemetery in King Township, and direct inspection of Miles & Co.'s 1878 Illustrated Historical Atlas of the County of York confirms no schoolhouse (S.H.) stood at Cashel crossroads itself (local children walked to Colty Corners S.S. No. 11, Almira S.H. near Kennedy & 19th Ave., or the 1860 Peach's School-house along McCowan Road); and (3) family and deed records confirm Charles Hisey married Mareda (Marida) Peach, keeping the John Peach House (c. 1876, By-law 2024-122) within the extended Peach family from July 2, 1940 until April 1, 1954.",
+          "proponents": "Paolucci Family Farm Archival Portal (farm.paolucci.ca / cashel/), primary Post Office schedules, Miles & Co. (1878), King Township / Eversley Cemetery records, and City of Markham heritage by-laws."
+        }
+      ],
+      "current_scholarly_consensus": "Primary postal schedules, 1878 cartography, cemetery inscriptions, and registered deeds definitively correct the secondary folklore: Cashel's post office remained officially 'Crosby's Corners' through September 1, 1856 (renamed 'Cashel' between November 1, 1856 and March 1, 1857), S.S. No. 11 belongs to Colty Corners and Henry Frost to Eversley in King Township rather than Cashel crossroads, and the John Peach House stayed in extended Peach family hands via Mareda Peach Hisey until 1954.",
+      "open_questions": "Which exact Gazette notice or Postmaster General warrant between November 1, 1856 and March 1, 1857 records the precise day and civic petitioner behind selecting the Irish town name 'Cashel' over 'Crosby's Corners' and 'Fenwick Corners'?",
+      "source_ids": [
+        "SRC-CM-039",
+        "SRC-OD-005",
+        "SRC-OD-006",
+        "SRC-OD-007",
+        "SRC-OD-008"
+      ]
+    },
+    {
+      "id": "DSP-024",
+      "title": "Langstaff Jail Farm (1912-1958): Progressive Rehabilitation vs. Coerced Institutional Labour and Suburban Redevelopment",
+      "category": "historiographical_debate",
+      "era": "industrial_rail",
+      "claim_or_question": "Should Toronto's Municipal Farm at Langstaff (Yonge Street and Highway 7, 1911/1912-1958) be remembered primarily as a progressive, humane alternative to Don Jail overcrowding or as a coercive municipal work-camp and land-banked asset whose erasure enabled high-density suburban redevelopment?",
+      "competing_positions": [
+        {
+          "position": "Progressive Early-20th-Century Penological Reform and Civic Relief",
+          "evidence": "Purchased by the City of Toronto in 1911 (~386-acre core from the Russell family, later associated with broader municipal/industrial farm holdings including the sister Concord Women's Industrial Farm) and opened in 1912 to relieve inhumane overcrowding at the Old Don Jail, Langstaff allowed short-sentence and minor offenders to perform outdoor agricultural, dairy, and masonry work rather than idling in urban cells, while supplying fresh food to Toronto civic institutions and serving during post-WWI and 1920s downturns as a relief shelter for thousands of unemployed men and veterans.",
+          "proponents": "Early 20th-century Toronto municipal reformers (Mayor Horatio Hocken, Works Commissioner Roland Caldwell Harris) and civic chronicles emphasizing humane minimum-security reform."
+        },
+        {
+          "position": "Coercive Carceral Labour, Class Policing, and Decades of Speculative Urban Land-Banking",
+          "evidence": "Social and carceral historians emphasize that municipal industrial farms predominantly policed poverty, vagrancy, public intoxication, and petty debt—extracting unpaid agricultural and quarry labour from working-class inmates and blurring the boundary between criminal detention and Depression-era unemployment relief. After closing around 1958 amid provincial correctional centralization, Toronto retained the vast Yonge-and-Highway-7 tract largely idle for over two decades, sparking prolonged jurisdictional conflicts with Richmond Hill and Markham over green space versus real-estate monetization before post-1982 land sales transformed the site into commercial corridors and the high-density Langstaff Gateway Secondary Plan / Richmond Hill Centre transit hub.",
+          "proponents": "Critical Canadian carceral and urban-planning historians, Richmond Hill / Markham local heritage researchers, and municipal archival studies."
+        }
+      ],
+      "current_scholarly_consensus": "Langstaff Jail Farm embodied the classic paradox of Edwardian progressive institutionalism: while physically healthier than the congested Don Jail, it institutionalized unpaid labour by petty offenders and marginalized unemployed men, and its post-1958 decommissioning turned a sprawling rural carceral landscape into one of York Region's most contested urban land banks—leaving almost no standing institutional fabric outside archival records and the remnant Langstaff EcoPark / German Mills Meadow corridor.",
+      "open_questions": "What proportion of Langstaff inmates between 1912 and 1958 were committed solely for vagrancy, drunkenness, or unpaid fines versus indictable offences, and how thoroughly do surviving City of Toronto Archives intake ledgers record inmate working conditions and escapes?",
+      "source_ids": [
+        "SRC-IL-013",
+        "SRC-IL-030"
+      ]
+    },
+    {
+      "id": "DSP-025",
+      "title": "Huronia Regional Centre (1876-2009) and Ontario's Institutionalization Reckoning (2013 Settlement & Apology)",
+      "category": "historiographical_debate",
+      "era": "industrial_rail",
+      "claim_or_question": "How did Ontario's oldest residential institution for people with developmental disabilities in Orillia evolve from Victorian custodial benevolence into a site of documented systemic abuse, and did the 2013 class-action settlement and provincial apology deliver adequate historical justice?",
+      "competing_positions": [
+        {
+          "position": "Historical Paternalistic Custodialism and Administrative Defence Prior to Trial",
+          "evidence": "Founded in 1876 as the Orillia Asylum for Idiots (later the Ontario Hospital School and Huronia Regional Centre), provincial officials for over a century justified large-scale congregate institutionalization on Lake Simcoe's shoreline as protective medical and educational custody—and during nearly five years of litigation prior to September 2013, provincial legal defences contested institutional liability, limitation periods, and historical standards of care.",
+          "proponents": "19th- and mid-20th-century provincial asylum administrators, medical superintendents, and initial Crown litigation positions prior to the September 2013 settlement."
+        },
+        {
+          "position": "Systemic Institutional Abuse, Survivor Testimony, and Historic Legal & Archival Reckoning",
+          "evidence": "Survivor-led class action litigation (Dolmage v. Ontario, representing residents from 1945 until the March 31, 2009 closure) marshalled thousands of primary archival files and survivor accounts documenting chronic overcrowding, unpaid labour, isolation, neglect, and severe physical and sexual abuse. Approved on December 3, 2013 by Justice Barbara Conway (2013 ONSC 6686, written reasons December 5, 2013), the $35 million settlement mandated survivor compensation, archival preservation at the Archives of Ontario, and commemorative recognition—followed by Premier Kathleen Wynne's formal apology in the Ontario Legislature on December 9, 2013, setting the precedent for Rideau and Southwestern Regional Centre settlements. Nonetheless, many survivors and disability-rights scholars note that capped compensation awards and the absence of a full public trial left structural questions about Ontario's century-long institutionalization regime and unmarked patient cemeteries unresolved.",
+          "proponents": "Huronia survivors and litigation guardians (including Marilyn and Jim Dolmage, Patricia Seth, Marie Slark), disability-history scholars, Justice Barbara Conway (2013 ONSC 6686), and the December 9, 2013 Ontario legislative apology."
+        }
+      ],
+      "current_scholarly_consensus": "Huronia Regional Centre stands as a watershed moral and legal indictment of Ontario's congregate institutionalization model. Both the Ontario Superior Court (2013 ONSC 6686) and the Province of Ontario (December 9, 2013 formal apology) have acknowledged systemic harm inflicted upon residents; historians now treat the newly preserved Huronia archival corpus and survivor oral histories as essential primary records countering a century of sanitized institutional reports.",
+      "open_questions": "How will ongoing archival preservation, commemorative stewardship of the former Huronia grounds and cemetery in Orillia, and comparative study of pre-1945 institutional records deepen public understanding of residents excluded from the 1945-2009 class period?",
+      "source_ids": [
+        "SRC-IE-002",
+        "SRC-IL-012",
+        "SRC-OD-062"
+      ]
+    },
+    {
+      "id": "DSP-026",
+      "title": "1979 Mississauga Train Derailment: 'Miracle of Mississauga' Emergency Triumph vs. Urban Hazardous-Goods Risk",
+      "category": "historiographical_debate",
+      "era": "modern_corridor",
+      "claim_or_question": "Does the November 10, 1979 Mississauga CP Rail derailment primarily demonstrate exemplary municipal emergency management ('the Miracle of Mississauga'), or did zero fatalities mask a razor-thin near-catastrophe driven by lax railway maintenance and hazardous urban freight routing?",
+      "competing_positions": [
+        {
+          "position": "'Miracle of Mississauga' — Benchmark Peacetime Evacuation and Civic Leadership",
+          "evidence": "When 24 cars of a 106-car Canadian Pacific freight train derailed near Mavis Road just before midnight on November 10, 1979—rupturing propane tankers in massive fireballs beside a punctured tank car carrying lethal liquid chlorine—Mayor Hazel McCallion, Peel Regional Police, fire chiefs, and provincial emergency coordinators executed rolling phased evacuations of roughly 200,000 to 250,000 residents across Mississauga, Etobicoke, and Oakville (North America's largest peacetime evacuation until Hurricane Katrina in 2005) with zero deaths and zero serious injuries, earning international acclaim.",
+          "proponents": "Municipal emergency-management planners, civic commemorations in Mississauga, and crisis-coordination case studies."
+        },
+        {
+          "position": "Systemic Railway Maintenance Failure and Fortuitous Meteorological Escape",
+          "evidence": "Justice Samuel G. M. Grange's federal Royal Commission (Report of the Mississauga Railway Accident Inquiry, 1980-1981) established that the derailment resulted from an overheated friction-bearing axle ('hot box') that failed undetected along a busy suburban mainline. Environmental and transport-safety analysts emphasize that zero fatalities depended heavily on favourable wind direction, rapid propane combustion lifting heat plumes upward, and sheer luck that the punctured chlorine tanker did not suffer an immediate catastrophic rupture—leading Justice Grange to issue 15 sharp recommendations on roller bearings, hot-box detectors, and urban dangerous-goods routing, directly accelerating Parliament's enactment of the federal Transportation of Dangerous Goods Act (S.C. 1980-81-82-83, c. 36).",
+          "proponents": "Justice Samuel G. M. Grange (1980-1981 Inquiry), Transport Canada safety historians, and urban rail-corridor risk researchers."
+        }
+      ],
+      "current_scholarly_consensus": "Both assessments are essential and complementary: Mississauga's disciplined multi-agency evacuation legitimately set a global civil-defence standard, yet celebrating it purely as a 'miracle' obscures the systemic rail-maintenance and regulatory failures exposed by the Grange Commission that prompted Canada's modern Transportation of Dangerous Goods regime—while dense residential intensification along GTA freight-rail corridors keeps hazardous-cargo routing a live policy debate decades later.",
+      "open_questions": "How accurately do differing contemporary tallies (200,000 vs. 218,000 vs. 250,000 evacuees) reflect peak simultaneous displacement versus cumulative staged evacuations across Mississauga, Etobicoke, and Oakville, and how effectively do modern post-Lac-Mégantic speed and tank-car standards mitigate GTA urban rail risk?",
+      "source_ids": [
+        "SRC-DE-002",
+        "SRC-OD-075"
+      ]
+    },
+    {
+      "id": "DSP-027",
+      "title": "Ontario Place (1971-2026) and Ontario Science Centre (2024 Closure): Modernist Heritage Preservation vs. Provincial Redevelopment",
+      "category": "historiographical_debate",
+      "era": "modern_corridor",
+      "claim_or_question": "Were the Province of Ontario's 2023-2026 Ontario Place mega-spa redevelopment and the abrupt June 21, 2024 closure of Raymond Moriyama's 1969 Ontario Science Centre fiscally and structurally unavoidable, or a flawed, opaque departure from transparent public-land governance and modernist heritage stewardship?",
+      "competing_positions": [
+        {
+          "position": "Provincial Revitalization, Structural Safety, and Fiscal Consolidation Rationale",
+          "evidence": "Ontario's Ministry of Infrastructure and Infrastructure Ontario argued that Ontario Place (opened May 22, 1971, designed by Eberhard Zeidler and Michael Hough, closed largely since 2012) required private capital investment (via a 95-year West Island lease with Therme Canada and a renewed amphitheatre) plus a relocated waterfront Science Centre to revitalize decaying public infrastructure. On June 21, 2024, citing a June 18, 2024 Rimkus Consulting Group engineering assessment of deteriorated 1968-era Reinforced Autoclaved Aerated Concrete (RAAC) roof panels—which identified a risk of collapse under winter snow loads—the province permanently closed the 770 Don Mills Road Science Centre, maintaining that full capital renewal (cited at ~$478 million) was fiscally inferior to co-location at Ontario Place.",
+          "proponents": "Government of Ontario (Ministry of Infrastructure), Infrastructure Ontario (2023-2025), and Therme Canada."
+        },
+        {
+          "position": "Independent Audit Findings, Targeted-Repair Feasibility, and Statutory Exemptions Critique",
+          "evidence": "Ontario Auditor General Shelley Spence's December 2024 Performance Audit: Redevelopment of Ontario Place concluded that the Ministry of Infrastructure and Infrastructure Ontario's Call for Development and realty selection were 'not fair, transparent, or accountable' (issuing 19 recommendations / 39 actions), documented total provincial redevelopment costs escalating to $2.2 billion, noted that the present value of Therme's 95-year lease rent was roughly $163 million against large public servicing and parking commitments, and criticized flawed Science Centre relocation business cases. Architects—including Moriyama Teshima Architects—and heritage advocates further highlighted that the June 18, 2024 Rimkus report flagged only a small subset (~2-6%) of RAAC panels as high-risk and recommended targeted remediation before October 31, 2024 rather than immediate permanent shutdown, while the Rebuilding Ontario Place Act, 2023 (S.O. 2023, c. 25, Sched. 2, Royal Assent December 6, 2023) controversially exempted the waterfront project from the Environmental Assessment Act and Ontario Heritage Act.",
+          "proponents": "Office of the Auditor General of Ontario (December 2024), Moriyama Teshima Architects, architectural conservationists (Architectural Conservancy Ontario), Ontario Place for All, and public-procurement analysts."
+        }
+      ],
+      "current_scholarly_consensus": "Independent legislative auditing (Auditor General of Ontario, December 2024) has established on the public record that the Ontario Place procurement and tenant-selection process lacked fairness, transparency, and reliable cost benchmarking, and that statutory exemptions under S.O. 2023, c. 25, Sched. 2 bypassed normal environmental and heritage safeguards. On the Ontario Science Centre, technical engineering documents confirm genuine localized RAAC roof deterioration requiring timely remediation prior to winter 2024-2025, but do not establish that immediate, permanent abandonment of Moriyama's 1969 landmark was the sole structural option.",
+      "open_questions": "What final public cost, environmental footprint, and heritage fate will unfold for both the revitalized Ontario Place islands and the vacant 1969 Moriyama Science Centre campus at Don Mills and Eglinton through the late 2020s?",
+      "source_ids": [
+        "SRC-DE-009",
+        "SRC-DE-010",
+        "SRC-DE-012",
+        "SRC-OD-063"
+      ]
+    },
+    {
+      "id": "DSP-028",
+      "title": "WWI Exhibition Park Internment Camp (Stanley Barracks, 1914-1916): Wartime Security Policy vs. Civic Amnesia and Redress",
+      "category": "archival_gap",
+      "era": "industrial_rail",
+      "claim_or_question": "Why did Toronto's Exhibition Park (Stanley Barracks) First World War internment receiving station disappear for decades from mainstream urban memory, and how did historical scholarship and federal statutory redress reframe Canada's 1914-1920 internment operations?",
+      "competing_positions": [
+        {
+          "position": "Wartime 'Enemy Alien' National-Security Framing and Post-War Institutional Silence",
+          "evidence": "Invoking sweeping emergency powers under the War Measures Act (August 1914), federal authorities designated immigrants from the Austro-Hungarian, German, and Ottoman empires as 'enemy aliens', operating Stanley Barracks at Toronto's Exhibition Park from December 14, 1914 to October 2, 1916 as a major urban receiving and transit station before transferring detainees to remote wilderness camps. For decades after 1920—compounded by the 1954 destruction of core federal internment files at the Public Archives and community stigma—standard Toronto civic histories treated Exhibition Park solely as a fairground and military training base, omitting internment entirely.",
+          "proponents": "Wartime federal internment administrators (1914-1920) and mid-20th-century mainstream Toronto civic narratives."
+        },
+        {
+          "position": "Civil-Liberties Injustice, Forced Wilderness Labour, and Statutory Recognition (2005-2008)",
+          "evidence": "Decades of archival reconstruction—led by historian Lubomyr Y. Luciuk (In Fear of the Barbed Wire Fence, 2001) and the Ukrainian Canadian Civil Liberties Association—established that of 8,579 people interned across 24 camps between 1914 and 1920 (alongside ~80,000 forced to register and report regularly), the vast majority were unarmed civilian immigrants, predominantly Ukrainian Canadians from Austro-Hungarian Galicia and Bukovyna, detained without criminal charges, stripped of property, and subjected to forced labour in national parks and northern Ontario (e.g., Kapuskasing). Sustained advocacy yielded Parliament's Internment of Persons of Ukrainian Origin Recognition Act (S.C. 2005, c. 52, Bill C-331, Royal Assent November 25, 2005) and the historic May 9, 2008 settlement—signed directly at Toronto's Stanley Barracks—creating the $10 million Canadian First World War Internment Recognition Fund (CFWWIRF) to erect commemorative plaques and support archival education.",
+          "proponents": "Lubomyr Y. Luciuk (2001), Ukrainian Canadian Civil Liberties Association (UCCLA), Canadian First World War Internment Recognition Fund, and the Parliament of Canada (S.C. 2005, c. 52)."
+        }
+      ],
+      "current_scholarly_consensus": "Historians and the Parliament of Canada (S.C. 2005, c. 52) recognize Canada's 1914-1920 First National Internment Operations—and Toronto's Stanley Barracks receiving station (December 14, 1914 to October 2, 1916)—as a grave wartime violation of civil liberties driven by xenophobia and wartime economic dislocation rather than demonstrable individual espionage. The destruction of federal camp records in 1954 makes community archives, surviving military correspondence, and commemorative initiatives indispensable to overcoming decades of urban amnesia.",
+      "open_questions": "How many individual detainees processed specifically through Toronto's Stanley Barracks between December 1914 and October 1916 can still be reconstructed by name and destination camp from surviving local press, police court dockets, and Red Cross records despite the 1954 archival loss?",
+      "source_ids": [
+        "SRC-IE-003",
+        "SRC-OD-079"
+      ]
+    }
+  ]
+}

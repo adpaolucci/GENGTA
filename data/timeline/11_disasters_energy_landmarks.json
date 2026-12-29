@@ -1,0 +1,1377 @@
+{
+  "schema_version": "1.0",
+  "shard": "11_disasters_energy_landmarks",
+  "records": [
+    {
+      "id": "EVT-DE-001",
+      "title": "Construction and Lighting of Gibraltar Point Lighthouse on the Toronto Peninsula",
+      "era": "upper_canada",
+      "date_start": "1808",
+      "date_end": "1809-08",
+      "date_display": "1808–August 1809",
+      "date_precision": "month",
+      "sort_year": 1808,
+      "summary": "Following Upper Canada's 1803 Lighthouse Act, stonemason John Thomson constructed a hexagonal (six-sided) Queenston-limestone lighthouse tower at Gibraltar Point on the sandy Toronto Peninsula in 1808–1809 (originally 52 feet tall and raised to 82 feet in 1832), first lit in August 1809 to guide naval and commercial vessels entering York Harbour. Its first keeper, John Paul Radelmüller, disappeared in a celebrated January 1815 murder mystery.",
+      "significance": "Oldest surviving lighthouse on the Great Lakes and Toronto's oldest standing civic landmark, illustrating the strategic importance of Lake Ontario navigation to the colonial capital of York.",
+      "themes": [
+        "infrastructure",
+        "transportation",
+        "settlement"
+      ],
+      "place_names": [
+        "Gibraltar Point",
+        "Toronto Peninsula (Toronto Islands)",
+        "Town of York",
+        "Lake Ontario"
+      ],
+      "place_ids": [
+        "PLC-IC-018",
+        "PLC-PH-028",
+        "PLC-PH-038",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-021",
+        "SRC-DE-032",
+        "SRC-DE-033"
+      ]
+    },
+    {
+      "id": "EVT-DE-002",
+      "title": "Opening and Operation of Potter's Field (York General Burying Ground) at Bloor and Yonge",
+      "era": "upper_canada",
+      "date_start": "1826-07-18",
+      "date_end": "1855",
+      "date_display": "July 18, 1826–1855",
+      "date_precision": "exact_day",
+      "sort_year": 1826.54,
+      "summary": "Established outside early York's town limits by trustees of the York General Burying Ground as a six-acre non-denominational cemetery open to non-Anglicans and newcomers, Potter's Field received its first interment—infant Mary Carfrae—on July 18, 1826. Over roughly 6,685 burials occurred before urban expansion forced its closure in 1855 and the subsequent transfer of remains to the Necropolis and Mount Pleasant Cemetery.",
+      "significance": "Broke the early Anglican monopoly over consecrated burial grounds in Upper Canada's capital and launched the non-sectarian public cemetery trust that became Canada's Mount Pleasant Group.",
+      "themes": [
+        "settlement",
+        "culture",
+        "demographics",
+        "urbanization"
+      ],
+      "place_names": [
+        "Bloor and Yonge",
+        "York Township",
+        "Town of York"
+      ],
+      "place_ids": [
+        "PLC-ST-001",
+        "PLC-ST-003",
+        "PLC-ST-017"
+      ],
+      "entity_ids": [
+        "ENT-IE-032"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-027",
+        "SRC-DE-033"
+      ]
+    },
+    {
+      "id": "EVT-DE-003",
+      "title": "Opening of St. James Cemetery on Parliament Street",
+      "era": "upper_canada",
+      "date_start": "1844-07",
+      "date_end": null,
+      "date_display": "July 1844",
+      "date_precision": "month",
+      "sort_year": 1844.5,
+      "summary": "Consecrated by Anglican Bishop John Strachan and opened in July 1844 by the Cathedral Church of St. James on elevated grounds overlooking the Don Valley along Parliament Street, St. James Cemetery replaced overcrowded downtown churchyard burials in Old Toronto. Designed in the picturesque Victorian garden-cemetery idiom and later enriched by the Gothic Revival Chapel of St. James-the-Less (1861), it remains central Toronto's oldest continuously operating cemetery.",
+      "significance": "Introduced romantic landscape burial grounds to Toronto and became the final resting place of numerous Upper Canadian statesmen, Family Compact figures, and civic leaders.",
+      "themes": [
+        "settlement",
+        "culture",
+        "urbanization",
+        "governance"
+      ],
+      "place_names": [
+        "St. James Cemetery",
+        "Parliament Street",
+        "Don River Valley",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-PH-018",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-012",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-BH-003",
+        "SRC-DE-027",
+        "SRC-DE-033"
+      ]
+    },
+    {
+      "id": "EVT-DE-004",
+      "title": "Opening of the Toronto Necropolis and High Victorian Chapel (1850–1872)",
+      "era": "industrial_rail",
+      "date_start": "1850-05",
+      "date_end": "1872",
+      "date_display": "May 1850 (Chapel 1871–1872)",
+      "date_precision": "month",
+      "sort_year": 1850.33,
+      "summary": "Opened in May 1850 by the Toronto General Burying Grounds Trust on Cabbagetown's Winchester Street bluff above the Don Valley to replace the filling Potter's Field, the Toronto Necropolis received thousands of reinterred remains alongside prominent figures such as William Lyon Mackenzie, Samuel Lount, Peter Matthews, George Brown, and Thornton and Lucie Blackburn. Architect Henry Langley completed its acclaimed High Victorian Gothic Revival chapel and gatehouse in 1871–1872.",
+      "significance": "Preserves the core civic pantheon of 19th-century Reform, Rebellion, and Black Torontonian history while showcasing one of Canada's finest Victorian Gothic funerary ensembles.",
+      "themes": [
+        "culture",
+        "urbanization",
+        "settlement"
+      ],
+      "place_names": [
+        "Toronto Necropolis",
+        "Cabbagetown",
+        "Don River Valley",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-PH-018",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-IE-032",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-BH-003",
+        "SRC-DE-027",
+        "SRC-DE-033"
+      ]
+    },
+    {
+      "id": "EVT-DE-005",
+      "title": "April 1858 Lake Ontario Storm Breaches the Eastern Gap and Creates the Toronto Islands",
+      "era": "industrial_rail",
+      "date_start": "1858-04-13",
+      "date_end": null,
+      "date_display": "April 13, 1858",
+      "date_precision": "exact_day",
+      "sort_year": 1858.28,
+      "summary": "On April 13, 1858, a violent spring gale on Lake Ontario drove surging waves across the narrow sandy neck connecting the Toronto Peninsula to the mainland near the Don River mouth, sweeping away John Quinn's Peninsula Hotel and cutting a permanent channel—the Eastern Gap. Subsequent storms widened the breach, transforming the Holocene sandspit into an archipelago.",
+      "significance": "Permanently reshaped Toronto's coastal geomorphology, opened a deep eastern shipping entrance to Toronto Harbour, and isolated the Toronto Islands as a distinct ferry-served resort and residential landscape.",
+      "themes": [
+        "environment",
+        "geology",
+        "transportation",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Toronto Islands",
+        "Eastern Gap",
+        "Toronto Harbour",
+        "Lake Ontario"
+      ],
+      "place_ids": [
+        "PLC-IC-018",
+        "PLC-PH-028",
+        "PLC-PH-038",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-021",
+        "SRC-EA-014"
+      ]
+    },
+    {
+      "id": "EVT-DE-006",
+      "title": "Completion of Rosehill Reservoir for Toronto's Municipal Waterworks",
+      "era": "industrial_rail",
+      "date_start": "1874-12",
+      "date_end": null,
+      "date_display": "December 1874",
+      "date_precision": "month",
+      "sort_year": 1874.92,
+      "summary": "Constructed under an October 1873 municipal contract after the City of Toronto bought out private waterworks operators, the 33-million-imperial-gallon Rosehill Reservoir opened in December 1874 atop the Glacial Lake Iroquois bluff east of Yonge Street and St. Clair Avenue. Gravity-fed water mains from Rosehill supplied pressurized potable water and firefighting flow to downtown Toronto before the open basin was covered beneath David A. Balfour Park in the 1960s.",
+      "significance": "Marked Toronto's decisive transition from private water supply to engineered municipal public-health infrastructure, leveraging the Lake Iroquois escarpment for gravity pressure.",
+      "themes": [
+        "infrastructure",
+        "urbanization",
+        "watersheds"
+      ],
+      "place_names": [
+        "Rosehill Reservoir",
+        "Lake Iroquois Shoreline",
+        "Yonge Street",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-PH-006",
+        "PLC-ST-001",
+        "PLC-ST-003"
+      ],
+      "entity_ids": [
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-032",
+        "SRC-EA-014"
+      ]
+    },
+    {
+      "id": "EVT-DE-007",
+      "title": "Opening of Mount Pleasant Cemetery North of Toronto",
+      "era": "industrial_rail",
+      "date_start": "1876-11-04",
+      "date_end": null,
+      "date_display": "November 4, 1876",
+      "date_precision": "exact_day",
+      "sort_year": 1876.84,
+      "summary": "Purchased in 1873 by the Toronto General Burying Grounds Trust on 200 acres of York Township farmland straddling Yonge Street between St. Clair and Eglinton, Mount Pleasant Cemetery opened on November 4, 1876. Laid out by landscape gardener H. A. Engelhardt with winding carriageways, specimen arboretum plantings, and monumental mausolea, it became one of North America's premier Victorian rural cemeteries.",
+      "significance": "Created a permanent 205-acre urban green-space and arboretum sanctuary in midtown Toronto while commemorating major Canadian political, industrial, scientific, and artistic figures.",
+      "themes": [
+        "urbanization",
+        "culture",
+        "environment"
+      ],
+      "place_names": [
+        "Mount Pleasant Cemetery",
+        "Yonge Street",
+        "York Township",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-ST-001",
+        "PLC-ST-003",
+        "PLC-ST-017"
+      ],
+      "entity_ids": [
+        "ENT-IE-032",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-BH-003",
+        "SRC-DE-027"
+      ]
+    },
+    {
+      "id": "EVT-DE-008",
+      "title": "Babe Ruth Hits His First Professional Home Run at Hanlan's Point Stadium",
+      "era": "industrial_rail",
+      "date_start": "1914-09-05",
+      "date_end": null,
+      "date_display": "September 5, 1914",
+      "date_precision": "exact_day",
+      "sort_year": 1914.68,
+      "summary": "On September 5, 1914, at Hanlan's Point Stadium on the Toronto Islands—home of the International League Toronto Maple Leafs since 1897—19-year-old rookie pitcher George Herman 'Babe' Ruth of the Providence Grays pitched a one-hit shutout and launched his first professional home run over the right-field fence into Lake Ontario.",
+      "significance": "Immortalized Toronto's ferry-accessible island amusement and sports complex in North American baseball history before the stadium closed in 1925 and the Toronto Island Airport reshaped Hanlan's Point.",
+      "themes": [
+        "culture",
+        "urbanization",
+        "transportation"
+      ],
+      "place_names": [
+        "Hanlan's Point",
+        "Toronto Islands",
+        "Lake Ontario",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-IC-018",
+        "PLC-PH-028",
+        "PLC-PH-038",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-IN-035",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-021",
+        "SRC-DE-033"
+      ]
+    },
+    {
+      "id": "EVT-DE-009",
+      "title": "Completion of Frank Barber's Old Mill Bridge over the Humber River",
+      "era": "industrial_rail",
+      "date_start": "1916",
+      "date_end": null,
+      "date_display": "1916",
+      "date_precision": "year",
+      "sort_year": 1916,
+      "summary": "Designed by York County consulting engineer James Franklin (Frank) Barber in architectural collaboration with Alfred H. Chapman and built by the Arnot Construction Company, the multi-span reinforced-concrete arch Old Mill Bridge opened across the Humber River in 1916 along Old Mill Road (just north of Bloor Street West, which crosses the river on a separate 1924–1925 bridge), clad in local Humber Valley stone to harmonize with Home Smith's picturesque Old Mill estate.",
+      "significance": "Exemplified Frank Barber's pioneering reinforced-concrete bridge engineering across York County and demonstrated remarkable hydraulic resilience by withstanding the catastrophic 1954 Hurricane Hazel flood.",
+      "themes": [
+        "infrastructure",
+        "transportation",
+        "watersheds"
+      ],
+      "place_names": [
+        "Old Mill Bridge",
+        "Old Mill Road",
+        "Humber River",
+        "Etobicoke Township",
+        "York Township"
+      ],
+      "place_ids": [
+        "PLC-PH-017",
+        "PLC-ST-001",
+        "PLC-ST-017",
+        "PLC-ST-018"
+      ],
+      "entity_ids": [
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-BH-003",
+        "SRC-DE-032"
+      ]
+    },
+    {
+      "id": "EVT-DE-010",
+      "title": "Opening of the Prince Edward (Bloor) Viaduct with Pre-Built Subway Deck",
+      "era": "industrial_rail",
+      "date_start": "1918-10-18",
+      "date_end": null,
+      "date_display": "October 18, 1918",
+      "date_precision": "exact_day",
+      "sort_year": 1918.79,
+      "summary": "Officially opened on October 18, 1918, after three years of construction over the Don Valley and Rosedale Ravine, the monumental steel-arch Prince Edward Viaduct—designed by architect Edmund Burke and engineered under Toronto Works Commissioner R. C. Harris—linked Bloor Street and Danforth Avenue. At Harris's insistence, the city spent extra funds to construct an enclosed lower rapid-transit deck that carried TTC Line 2 Bloor-Danforth subway trains 48 years later; in 2003, architect Dereck Revington's Luminous Veil steel-rod suicide barrier was completed along its deck.",
+      "significance": "Unleashed rapid east-end residential growth along the Danforth and remains Canada's most celebrated example of multi-generational municipal infrastructure foresight.",
+      "themes": [
+        "infrastructure",
+        "transportation",
+        "transit",
+        "urbanization"
+      ],
+      "place_names": [
+        "Prince Edward Viaduct",
+        "Don River Valley",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-PH-018",
+        "PLC-ST-001",
+        "PLC-ST-017"
+      ],
+      "entity_ids": [
+        "ENT-IE-025",
+        "ENT-IN-025",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-BH-003",
+        "SRC-DE-025",
+        "SRC-DE-032",
+        "SRC-IN-027"
+      ]
+    },
+    {
+      "id": "EVT-DE-011",
+      "title": "Inauguration of Sunnyside Amusement Park and Bathing Pavilion",
+      "era": "industrial_rail",
+      "date_start": "1922-06-28",
+      "date_end": "1955",
+      "date_display": "June 28, 1922–1955",
+      "date_precision": "exact_day",
+      "sort_year": 1922.49,
+      "summary": "Built on newly reclaimed Lake Ontario lakefill by the Toronto Harbour Commissioners and inaugurated with the Sunnyside Bathing Pavilion on June 28, 1922, Sunnyside Amusement Park combined a boardwalk, the heated Sunnyside Pool ('The Tank,' opened July 29, 1925, and renamed Gus Ryder Pool in 1984–1985), Palais Royale dance hall, and the Flyer roller coaster into Toronto's premier interwar working-class waterfront playground. Although the Bathing Pavilion, pool, and Palais Royale survived, the amusement park was demolished in 1955 to build the Gardiner Expressway.",
+      "significance": "Symbolized early-20th-century civic waterfront democratization and later stood as the poignant casualty of postwar automobile expressway clearance along Lake Ontario.",
+      "themes": [
+        "culture",
+        "urbanization",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Sunnyside",
+        "Lake Ontario",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-PH-028",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-IN-012",
+        "ENT-IN-035",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-026",
+        "SRC-DE-032"
+      ]
+    },
+    {
+      "id": "EVT-DE-012",
+      "title": "Opening of the Yonge Boulevard Bridge (1929) and Completion of St. Clair Reservoir (1931)",
+      "era": "industrial_rail",
+      "date_start": "1929-01-05",
+      "date_end": "1931",
+      "date_display": "January 5, 1929–1931",
+      "date_precision": "exact_day",
+      "sort_year": 1929.01,
+      "summary": "On January 5, 1929, Ontario opened the steel under-deck truss Yonge Boulevard Bridge across Hogg's Hollow (West Don Valley), bypassing steep Yonge Street hills to accelerate suburban access into North York. Simultaneously, between 1929 and 1931, Toronto Works Commissioner R. C. Harris oversaw construction of the 50-million-gallon covered concrete St. Clair Reservoir beneath Sir Winston Churchill Park atop the Davenport Escarpment.",
+      "significance": "Paired monumental ravine bridging with high-level subterranean water storage, establishing the twin physical foundations for mid-20th-century northern suburbanization above the Lake Iroquois bluff.",
+      "themes": [
+        "infrastructure",
+        "transportation",
+        "urbanization",
+        "watersheds"
+      ],
+      "place_names": [
+        "Hogg's Hollow",
+        "North York",
+        "St. Clair Reservoir",
+        "Lake Iroquois Shoreline",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-HV-017",
+        "PLC-MN-006",
+        "PLC-PH-006",
+        "PLC-PH-018",
+        "PLC-ST-001",
+        "PLC-ST-003"
+      ],
+      "entity_ids": [
+        "ENT-IN-025",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-032",
+        "SRC-EA-014"
+      ]
+    },
+    {
+      "id": "EVT-DE-013",
+      "title": "July 1936 Southern Ontario Heat Wave Sets Toronto's All-Time Temperature Record",
+      "era": "industrial_rail",
+      "date_start": "1936-07-08",
+      "date_end": "1936-07-14",
+      "date_display": "July 8–14, 1936",
+      "date_precision": "exact_day",
+      "sort_year": 1936.52,
+      "summary": "During the continental Dust Bowl drought of July 1936, a scorching stagnant high-pressure ridge baked southern Ontario for more than a week, driving downtown Toronto temperatures to an all-time official record of 40.6 °C across three consecutive days (July 8–10). Hundreds died of heatstroke and drowning across Ontario and Manitoba, including roughly 200 fatalities in Toronto alone, while pavements buckled and rural corridor crops withered.",
+      "significance": "Remains the deadliest extreme-heat disaster in Toronto and southern Ontario history, revealing the acute vulnerability of dense pre-air-conditioning brick cities to continental thermal extremes.",
+      "themes": [
+        "environment",
+        "demographics",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "Lake Ontario",
+        "Barrie"
+      ],
+      "place_ids": [
+        "PLC-PH-028",
+        "PLC-ST-001",
+        "PLC-ST-008"
+      ],
+      "entity_ids": [
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-015",
+        "SRC-DE-037"
+      ]
+    },
+    {
+      "id": "EVT-DE-014",
+      "title": "SS Noronic Fire at Pier 9 in Toronto Harbour and the Kellock Inquiry",
+      "era": "modern_corridor",
+      "date_start": "1949-09-17",
+      "date_end": "1949-11",
+      "date_display": "September 17, 1949",
+      "date_precision": "exact_day",
+      "sort_year": 1949.71,
+      "summary": "In the early morning hours of September 17, 1949, a fire originating in a linen closet rapidly engulfed the varnished wooden interiors of Canada Steamship Lines' luxury Great Lakes cruise liner SS Noronic while docked at Pier 9 in Toronto Harbour. With locked exits, unpressurized hoses, and delayed alarms, between 118 and 139 mostly American passengers perished—prompting a federal Court of Investigation chaired by Supreme Court Justice Roy L. Kellock.",
+      "significance": "The worst Great Lakes passenger disaster in Toronto history; Justice Kellock's scathing inquiry forced sweeping Canadian and U.S. marine fire-safety regulations and hastened the end of wooden Great Lakes overnight cruise ships.",
+      "themes": [
+        "transportation",
+        "governance",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Pier 9",
+        "Toronto Harbour",
+        "City of Toronto",
+        "Lake Ontario"
+      ],
+      "place_ids": [
+        "PLC-PH-028",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-IN-035",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-001",
+        "SRC-DE-016"
+      ]
+    },
+    {
+      "id": "EVT-DE-015",
+      "title": "Commissioning of the R. L. Hearn Generating Station in Toronto's Port Lands",
+      "era": "modern_corridor",
+      "date_start": "1951",
+      "date_end": "1983",
+      "date_display": "1951–1983",
+      "date_precision": "year",
+      "sort_year": 1951,
+      "summary": "As postwar industrial and suburban demand outstripped Niagara hydroelectric supply, the Hydro-Electric Power Commission of Ontario (Ontario Hydro) opened the coal-fired R. L. Hearn Generating Station on Unwin Avenue in Toronto's Port Lands in 1951, ultimately expanding it to eight units and 1,200 MW capacity (later partially converted to natural gas and capped by a 215-metre smokestack in 1971) before mothballing operations in 1983.",
+      "significance": "Signaled Ontario's pivot from purely hydroelectric power to large-scale thermal generation along Lake Ontario's cooling-water shoreline, leaving Toronto's most monumental industrial relic in the Port Lands.",
+      "themes": [
+        "industry",
+        "infrastructure",
+        "environment"
+      ],
+      "place_names": [
+        "Port Lands",
+        "Ashbridges Bay",
+        "Lake Ontario",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-IC-020",
+        "PLC-PH-028",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-IN-034",
+        "ENT-IN-035"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-019",
+        "SRC-DE-033",
+        "SRC-IN-027"
+      ]
+    },
+    {
+      "id": "EVT-DE-016",
+      "title": "Construction of the Highway 401 Hogg's Hollow Viaduct",
+      "era": "modern_corridor",
+      "date_start": "1952",
+      "date_end": null,
+      "date_display": "1952",
+      "date_precision": "year",
+      "sort_year": 1952,
+      "summary": "To carry the new four-lane Toronto Bypass (Highway 401) across the deep West Don River valley alongside the 1929 Yonge Boulevard Bridge, Ontario engineers erected a parallel multi-span steel deck-truss viaduct over Hogg's Hollow in 1952. Later widened into parallel collector-express bridges, the complex became the structural linchpin of North America's busiest freeway corridor.",
+      "significance": "Overcame one of the corridor's sharpest glacial-valley barriers to stitch together east-west postwar expressway commuting across northern Metropolitan Toronto.",
+      "themes": [
+        "transportation",
+        "infrastructure",
+        "urbanization"
+      ],
+      "place_names": [
+        "Hogg's Hollow",
+        "North York",
+        "Don River Valley"
+      ],
+      "place_ids": [
+        "PLC-HV-017",
+        "PLC-MN-006",
+        "PLC-PH-018"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-025",
+        "SRC-DE-032"
+      ]
+    },
+    {
+      "id": "EVT-DE-017",
+      "title": "Metropolitan Toronto Launches Toronto Islands Clearance Plan (1956) and Gibraltar Point Lighthouse Decommissioning (1957–1958)",
+      "era": "modern_corridor",
+      "date_start": "1956",
+      "date_end": "1958",
+      "date_display": "1956–1958",
+      "date_precision": "year",
+      "sort_year": 1956,
+      "summary": "In 1956, Metropolitan Toronto assumed jurisdictional control of the Toronto Islands under Chairman Fred Gardiner and initiated a phased demolition policy intended to replace all island cottages and year-round neighbourhoods with unified regional parkland. Shortly afterward, Gibraltar Point Lighthouse's beacon was extinguished following the 1957 shipping season and the landmark was formally decommissioned and transferred to municipal parks control in 1958 after nearly 149 years of active navigational watch.",
+      "significance": "Triggered a 37-year civic preservation battle as Ward's Island and Algonquin Island residents resisted Metro bulldozers—a conflict resolved only by provincial stewardship legislation in 1993.",
+      "themes": [
+        "governance",
+        "urbanization",
+        "culture",
+        "environment"
+      ],
+      "place_names": [
+        "Toronto Islands",
+        "Gibraltar Point",
+        "Metropolitan Toronto",
+        "Lake Ontario"
+      ],
+      "place_ids": [
+        "PLC-IC-018",
+        "PLC-MN-001",
+        "PLC-PH-028",
+        "PLC-PH-038"
+      ],
+      "entity_ids": [
+        "ENT-MD-001",
+        "ENT-MD-002"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-021",
+        "SRC-DE-032"
+      ]
+    },
+    {
+      "id": "EVT-DE-018",
+      "title": "Commissioning of Lakeview Generating Station ('Four Sisters') in Mississauga",
+      "era": "modern_corridor",
+      "date_start": "1962",
+      "date_end": "2006-06-12",
+      "date_display": "1962–April 30, 2005 (Demolished June 12, 2006)",
+      "date_precision": "year",
+      "sort_year": 1962,
+      "summary": "Opened by Ontario Hydro in 1962 on the Lake Ontario shoreline in Toronto Township (modern Mississauga), the eight-unit, 2,400 MW coal-fired Lakeview Generating Station became an unmistakable regional landmark defined by its four 150-metre smokestacks ('the Four Sisters'). Following rising public-health concern over GTA smog days, the plant closed permanently on April 30, 2005, and its four stacks were imploded on June 12, 2006, initiating brownfield conversion to Lakeview Village.",
+      "significance": "Served for four decades as the western GTA's coal-power workhorse before its 2005 closure and 2006 demolition became the iconic visual catalyst of Ontario's historic coal phase-out.",
+      "themes": [
+        "industry",
+        "infrastructure",
+        "environment"
+      ],
+      "place_names": [
+        "Lakeview",
+        "Toronto Township",
+        "Mississauga",
+        "Lake Ontario"
+      ],
+      "place_ids": [
+        "PLC-PH-028",
+        "PLC-ST-031"
+      ],
+      "entity_ids": [
+        "ENT-IN-034"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-019",
+        "SRC-DE-020",
+        "SRC-DE-033"
+      ]
+    },
+    {
+      "id": "EVT-DE-019",
+      "title": "Opening of Raymond Moriyama's Ontario Science Centre in Don Mills",
+      "era": "modern_corridor",
+      "date_start": "1969-09-26",
+      "date_end": null,
+      "date_display": "September 26, 1969",
+      "date_precision": "exact_day",
+      "sort_year": 1969.74,
+      "summary": "Conceived as Ontario's Centennial project and designed by Canadian architect Raymond Moriyama as a cascading trio of Brutalist concrete pavilions descending gracefully into the West Don River ravine at Don Mills Road and Eglinton Avenue, the Ontario Science Centre opened on September 26, 1969. Pioneering hands-on interactive science exhibitions worldwide, it welcomed tens of millions of students and visitors over five and a half decades.",
+      "significance": "A landmark of Canadian postwar civic modernism and informal STEM education whose ravine-integrated architecture later stood at the centre of the 2024–2026 provincial closure dispute.",
+      "themes": [
+        "culture",
+        "infrastructure",
+        "urbanization"
+      ],
+      "place_names": [
+        "Ontario Science Centre",
+        "Don Mills",
+        "North York",
+        "Don River Valley"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-006",
+        "PLC-MN-039",
+        "PLC-PH-018"
+      ],
+      "entity_ids": [
+        "ENT-IE-030",
+        "ENT-MD-001"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-BH-003",
+        "SRC-DE-011"
+      ]
+    },
+    {
+      "id": "EVT-DE-020",
+      "title": "Inauguration of Eberhard Zeidler's Ontario Place on Toronto's Central Waterfront",
+      "era": "modern_corridor",
+      "date_start": "1971-05-22",
+      "date_end": null,
+      "date_display": "May 22, 1971",
+      "date_precision": "exact_day",
+      "sort_year": 1971.39,
+      "summary": "Opened on May 22, 1971, by Premier Bill Davis on three man-made islands along Toronto's western Exhibition waterfront, Ontario Place showcased Eberhard Zeidler and Craig Zeidler Strong's futuristic steel-and-glass suspended Pods, the geodesic triodetic Cinesphere (the world's first permanent IMAX theatre), and Michael Hough's naturalistic island parklands.",
+      "significance": "Reclaimed Toronto's industrial-expressway lakefront for public recreation and international architectural modernism, establishing a beloved cultural landscape whose future became hotly contested after its 2012 partial closure.",
+      "themes": [
+        "culture",
+        "infrastructure",
+        "urbanization"
+      ],
+      "place_names": [
+        "Ontario Place",
+        "Lake Ontario",
+        "Metropolitan Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-PH-028"
+      ],
+      "entity_ids": [
+        "ENT-IE-029",
+        "ENT-MD-001",
+        "ENT-MD-010"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-BH-003",
+        "SRC-DE-009",
+        "SRC-DE-012"
+      ]
+    },
+    {
+      "id": "EVT-DE-021",
+      "title": "Commercial Launch of Pickering Nuclear Generating Station (Pickering A and B)",
+      "era": "modern_corridor",
+      "date_start": "1971",
+      "date_end": "1983",
+      "date_display": "1971 (Units 1–4) and 1983 (Units 5–8)",
+      "date_precision": "year",
+      "sort_year": 1971.5,
+      "summary": "Ontario Hydro brought the first four commercial CANDU heavy-water reactors of Pickering Nuclear Generating Station A into service beginning in 1971 along Lake Ontario's Durham shoreline, expanding the site with Pickering B Units 5–8 starting in 1983 to reach a 3,100 MW six-unit operating fleet (and 2,064 MW across Pickering B alone). Located just east of Scarborough, Pickering became one of North America's largest urban-adjacent nuclear stations.",
+      "significance": "Anchored Ontario's transition toward homegrown CANDU nuclear baseload power, enabling massive zero-carbon electricity supply for Toronto and York Region for more than half a century.",
+      "themes": [
+        "industry",
+        "infrastructure",
+        "environment"
+      ],
+      "place_names": [
+        "Pickering",
+        "Lake Ontario"
+      ],
+      "place_ids": [
+        "PLC-MN-023",
+        "PLC-PH-028"
+      ],
+      "entity_ids": [
+        "ENT-IN-034"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-014",
+        "SRC-DE-019",
+        "SRC-DE-030"
+      ]
+    },
+    {
+      "id": "EVT-DE-022",
+      "title": "Opening of the Metropolitan Toronto Zoo in the Rouge Valley",
+      "era": "modern_corridor",
+      "date_start": "1974-08-15",
+      "date_end": null,
+      "date_display": "August 15, 1974",
+      "date_precision": "exact_day",
+      "sort_year": 1974.62,
+      "summary": "Replacing the cramped Victorian Riverdale Zoo, the 710-acre Metropolitan Toronto Zoo officially opened on August 15, 1974, on conserved Rouge River Valley tablelands in northeastern Scarborough—a site selected through Raymond Moriyama's 1968 initial concept and feasibility study. Its 1974 zoogeographic pavilions and naturalized outdoor habitats were designed by the joint-venture architectural consortium of Ron Thom (The Thom Partnership), Clifford & Lawrie, and Crang & Boake, establishing Canada's largest zoological conservation institution.",
+      "significance": "Preserved a major ecological anchor within the Rouge watershed that later helped catalyze creation of Rouge National Urban Park and modern wildlife conservation research across the eastern GTA.",
+      "themes": [
+        "culture",
+        "ecology",
+        "environment",
+        "urbanization"
+      ],
+      "place_names": [
+        "Toronto Zoo",
+        "Rouge River Valley",
+        "Scarborough",
+        "Metropolitan Toronto"
+      ],
+      "place_ids": [
+        "PLC-FE-025",
+        "PLC-MN-001",
+        "PLC-MN-007",
+        "PLC-PH-020"
+      ],
+      "entity_ids": [
+        "ENT-IE-031",
+        "ENT-MD-001",
+        "ENT-MD-005"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-BH-003",
+        "SRC-DE-034"
+      ]
+    },
+    {
+      "id": "EVT-DE-023",
+      "title": "Mississauga Train Derailment, Mass Evacuation, and the Grange Inquiry",
+      "era": "modern_corridor",
+      "date_start": "1979-11-10",
+      "date_end": "1979-11-16",
+      "date_display": "November 10–16, 1979",
+      "date_precision": "exact_day",
+      "sort_year": 1979.86,
+      "summary": "At 11:53 p.m. on November 10, 1979, an overheated axle bearing ('hotbox') on the 33rd car derailed the 106-car eastbound Canadian Pacific freight train (CP Rail Train 54) at Mavis Road in Mississauga, rupturing propane, styrene, and liquid chlorine tank car CGTX 63597 in towering BLEVE fireballs. Coordinated by Peel Regional Police, Ontario authorities, and rookie Mayor Hazel McCallion, more than 200,000–250,000 residents were evacuated for up to six days with zero fatalities; Justice Samuel Grange's 1980 federal inquiry subsequently overhauled Canadian hazardous-goods rail safety.",
+      "significance": "The largest peacetime evacuation in North American history until Hurricane Katrina (2005), transforming railway roller-bearing requirements, dangerous-goods marshalling rules, and Canadian emergency management.",
+      "themes": [
+        "railways",
+        "transportation",
+        "governance",
+        "environment"
+      ],
+      "place_names": [
+        "Mavis Road",
+        "City of Mississauga",
+        "Regional Municipality of Peel"
+      ],
+      "place_ids": [
+        "PLC-MN-003",
+        "PLC-MN-020"
+      ],
+      "entity_ids": [
+        "ENT-IE-023",
+        "ENT-IE-024",
+        "ENT-IN-006",
+        "ENT-MD-014"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-002",
+        "SRC-DE-017"
+      ]
+    },
+    {
+      "id": "EVT-DE-024",
+      "title": "May 31, 1985 Barrie F4 Tornado and Central Ontario Outbreak",
+      "era": "modern_corridor",
+      "date_start": "1985-05-31",
+      "date_end": null,
+      "date_display": "May 31, 1985",
+      "date_precision": "exact_day",
+      "sort_year": 1985.41,
+      "summary": "Around 5:00 p.m. on May 31, 1985, a violent F4 tornado tore a 15-kilometre path across southern Barrie and Allandale toward Kempenfelt Bay during a severe central Ontario outbreak, destroying hundreds of homes, a dozen industrial facilities, and an elementary school. The outbreak killed 12 people across Ontario—8 in Barrie, 2 in Tottenham (Tecumseth Township), and 2 in Grand Valley—and injured over 150 residents in Barrie alone.",
+      "significance": "One of Canada's deadliest and costliest tornado disasters, driving major upgrades to Environment Canada's Doppler weather radar coverage (King City radar), tornado warning protocols, and Simcoe County emergency preparedness.",
+      "themes": [
+        "environment",
+        "urbanization",
+        "demographics"
+      ],
+      "place_names": [
+        "City of Barrie",
+        "Kempenfelt Bay",
+        "Tottenham",
+        "County of Simcoe"
+      ],
+      "place_ids": [
+        "PLC-MN-005",
+        "PLC-MN-032",
+        "PLC-PH-029",
+        "PLC-PH-030",
+        "PLC-ST-036"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-015",
+        "SRC-DE-018",
+        "SRC-DE-037"
+      ]
+    },
+    {
+      "id": "EVT-DE-025",
+      "title": "Commercial Commissioning of Darlington Nuclear Generating Station",
+      "era": "modern_corridor",
+      "date_start": "1990",
+      "date_end": "1993",
+      "date_display": "1990–1993",
+      "date_precision": "year",
+      "sort_year": 1990,
+      "summary": "Following protracted construction and severe cost escalations that reshaped provincial utility finances, Ontario Hydro commissioned the four-unit, 3,512 MW CANDU Darlington Nuclear Generating Station on the Lake Ontario shoreline in Durham Region between 1990 and 1993. Providing roughly 20 percent of Ontario's electricity, all four Darlington units subsequently completed a major mid-life refurbishment ahead of schedule and under budget by early 2026.",
+      "significance": "Cemented eastern Durham Region as the nuclear energy powerhouse of the Greater Golden Horseshoe while its 1990s construction debt directly precipitated the breakup of Ontario Hydro under the Electricity Act, 1998.",
+      "themes": [
+        "industry",
+        "infrastructure",
+        "environment"
+      ],
+      "place_names": [
+        "Darlington",
+        "Regional Municipality of Durham",
+        "Lake Ontario"
+      ],
+      "place_ids": [
+        "PLC-MN-004",
+        "PLC-PH-028"
+      ],
+      "entity_ids": [
+        "ENT-IN-034",
+        "ENT-MD-015"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-019",
+        "SRC-DE-030",
+        "SRC-OD-058"
+      ]
+    },
+    {
+      "id": "EVT-DE-026",
+      "title": "Enactment of the Toronto Islands Residential Community Stewardship Act, 1993",
+      "era": "modern_corridor",
+      "date_start": "1993-12-15",
+      "date_end": null,
+      "date_display": "December 15, 1993",
+      "date_precision": "exact_day",
+      "sort_year": 1993.96,
+      "summary": "Enacted by Premier Bob Rae's Ontario government as Bill 61 (S.O. 1993, c. 15) and taking effect on December 15, 1993, the Toronto Islands Residential Community Stewardship Act ended nearly four decades of Metropolitan Toronto eviction threats by granting 99-year land leases and establishing an independent Trust Corporation governing the 262 homes on Ward's Island and Algonquin Island.",
+      "significance": "Preserved North America's largest car-free urban island residential neighbourhood through an innovative non-speculative land-trust stewardship model balancing public parkland access with permanent community housing.",
+      "themes": [
+        "governance",
+        "settlement",
+        "culture",
+        "urbanization"
+      ],
+      "place_names": [
+        "Toronto Islands",
+        "Ward's Island",
+        "Algonquin Island",
+        "Metropolitan Toronto"
+      ],
+      "place_ids": [
+        "PLC-IC-018",
+        "PLC-MN-001",
+        "PLC-PH-038"
+      ],
+      "entity_ids": [
+        "ENT-CL-020",
+        "ENT-MD-001"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-006",
+        "SRC-DE-021"
+      ]
+    },
+    {
+      "id": "EVT-DE-027",
+      "title": "Founding of TorIX at 151 Front Street West (1997) and Enactment of Ontario's Electricity Act, 1998",
+      "era": "modern_corridor",
+      "date_start": "1997",
+      "date_end": "1998",
+      "date_display": "1997–1998",
+      "date_precision": "year",
+      "sort_year": 1997.5,
+      "summary": "In 1997, network operators Bill Campbell and Jason Lixfeld founded the Toronto Internet Exchange (TorIX) inside 151 Front Street West opposite Union Station, creating Canada's flagship neutral internet peering hub. One year later, Ontario enacted the Electricity Act, 1998 (S.O. 1998, c. 15, Sched. A), unbundling Ontario Hydro into Ontario Power Generation, Hydro One, and the Independent Electricity System Operator's predecessor.",
+      "significance": "Together established the institutional digital-peering and competitive electricity-grid architectures that now underpin Toronto's financial core and the rapidly growing GTA–Barrie data-centre corridor.",
+      "themes": [
+        "infrastructure",
+        "industry",
+        "governance",
+        "urbanization"
+      ],
+      "place_names": [
+        "151 Front Street West",
+        "Union Station",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-043"
+      ],
+      "entity_ids": [
+        "ENT-IE-026",
+        "ENT-IE-027",
+        "ENT-IE-028",
+        "ENT-IN-034",
+        "ENT-MD-017"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IE-009",
+        "SRC-OD-001",
+        "SRC-OD-058",
+        "SRC-OD-059"
+      ]
+    },
+    {
+      "id": "EVT-DE-028",
+      "title": "January 1999 Toronto Snowstorm and Canadian Armed Forces Deployment",
+      "era": "modern_corridor",
+      "date_start": "1999-01-02",
+      "date_end": "1999-01-15",
+      "date_display": "January 2–15, 1999",
+      "date_precision": "exact_day",
+      "sort_year": 1999.03,
+      "summary": "A rapid succession of winter storms between January 2 and January 15, 1999, buried Toronto under 118 centimetres of snow—exceeding an entire average winter's snowfall in two weeks—paralyzing TTC streetcars, arterial roads, and emergency medical access. Faced with exhausted municipal snow-clearing reserves in the newly amalgamated megacity, Mayor Mel Lastman controversially requested Canadian Armed Forces assistance, deploying roughly 400 troops from CFB Petawawa.",
+      "significance": "Tested the operational capacity of the newly amalgamated City of Toronto (1998) and prompted permanent reforms to regional snow-emergency routing, ambulance mobilization, and winter transit protocols.",
+      "themes": [
+        "environment",
+        "transportation",
+        "governance",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "York Region",
+        "Peel Region",
+        "Durham Region"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-002",
+        "PLC-MN-003",
+        "PLC-MN-004"
+      ],
+      "entity_ids": [
+        "ENT-MD-007",
+        "ENT-MD-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-037"
+      ]
+    },
+    {
+      "id": "EVT-DE-029",
+      "title": "August 14, 2003 Northeast Blackout Across Ontario and the Corridor",
+      "era": "modern_corridor",
+      "date_start": "2003-08-14",
+      "date_end": "2003-08-17",
+      "date_display": "August 14–17, 2003",
+      "date_precision": "exact_day",
+      "sort_year": 2003.62,
+      "summary": "Triggered by overgrown transmission lines and software alarm failures in Ohio just after 4:10 p.m. EDT on August 14, 2003, a cascading continental grid collapse plunged virtually all of southern and central Ontario—from Lake Ontario through York Region and Barrie—into darkness, halting subways, GO trains, traffic signals, water pumps, and commerce for one to several days across 50 million North Americans.",
+      "significance": "Exposed the tight cross-border electrical interdependence of the corridor's urban and digital economy, prompting mandatory enforceable NERC reliability standards and modernized IESO grid restoration protocols.",
+      "themes": [
+        "infrastructure",
+        "governance",
+        "transportation",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "York Region",
+        "Peel Region",
+        "Durham Region",
+        "County of Simcoe",
+        "City of Barrie"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-002",
+        "PLC-MN-003",
+        "PLC-MN-004",
+        "PLC-MN-005",
+        "PLC-MN-032"
+      ],
+      "entity_ids": [
+        "ENT-IE-027",
+        "ENT-MD-007",
+        "ENT-MD-008",
+        "ENT-MD-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-003",
+        "SRC-OD-058"
+      ]
+    },
+    {
+      "id": "EVT-DE-030",
+      "title": "Sunrise Propane Explosion in Downsview and the 2008 Propane Safety Review",
+      "era": "modern_corridor",
+      "date_start": "2008-08-10",
+      "date_end": "2008-11",
+      "date_display": "August 10, 2008",
+      "date_precision": "exact_day",
+      "sort_year": 2008.61,
+      "summary": "Just before 4:00 a.m. on August 10, 2008, an unauthorized truck-to-truck propane transfer at Sunrise Propane Industrial Gases on Murray Road in Downsview (North York) ignited a series of violent explosions, killing one plant worker and responding Toronto Fire District Chief Bob Leek while forcing the emergency evacuation of approximately 12,500 residents and scattering asbestos debris across neighbouring streets.",
+      "significance": "Exposed hazardous industrial-residential zoning conflicts inside postwar suburban Toronto and led to the November 2008 Birk–Katz Propane Safety Review's 40 regulatory and TSSA enforcement reforms.",
+      "themes": [
+        "industry",
+        "governance",
+        "urbanization",
+        "environment"
+      ],
+      "place_names": [
+        "Downsview",
+        "North York",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-006"
+      ],
+      "entity_ids": [
+        "ENT-MD-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-004"
+      ]
+    },
+    {
+      "id": "EVT-DE-031",
+      "title": "July 8, 2013 Toronto Flash Flood and Don Valley GO Train Rescue",
+      "era": "modern_corridor",
+      "date_start": "2013-07-08",
+      "date_end": null,
+      "date_display": "July 8, 2013",
+      "date_precision": "exact_day",
+      "sort_year": 2013.52,
+      "summary": "During the evening rush hour of July 8, 2013, a slow-moving convective storm system stalled over the western and central GTA, dropping 126 millimetres of rain at Toronto Pearson International Airport in a few hours—surpassing Hurricane Hazel's single-day Toronto rainfall record. Flash floods submerged the Don Valley Parkway, knocked out power to roughly 300,000 customers, caused nearly $1 billion in insured damages, and trapped a northbound Richmond Hill GO train carrying about 1,400 passengers in rising Don River floodwaters requiring emergency boat rescues.",
+      "significance": "Demonstrated the severe climate-change exposure of legacy combined sewers and valley-floor transportation corridors across the Humber and Don watersheds, spurring multi-billion-dollar basement-flooding and Port Lands flood-protection investments.",
+      "themes": [
+        "environment",
+        "watersheds",
+        "transportation",
+        "transit",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Don River Valley",
+        "Humber River",
+        "Toronto Pearson International Airport",
+        "City of Toronto",
+        "City of Mississauga"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-020",
+        "PLC-PH-017",
+        "PLC-PH-018"
+      ],
+      "entity_ids": [
+        "ENT-MD-005",
+        "ENT-MD-008",
+        "ENT-MD-009",
+        "ENT-MD-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-028",
+        "SRC-DE-037",
+        "SRC-IN-027"
+      ]
+    },
+    {
+      "id": "EVT-DE-032",
+      "title": "December 2013 Southern Ontario Ice Storm and Toronto Hydro Outages",
+      "era": "modern_corridor",
+      "date_start": "2013-12-20",
+      "date_end": "2013-12-22",
+      "date_display": "December 20–22, 2013",
+      "date_precision": "exact_day",
+      "sort_year": 2013.97,
+      "summary": "Between December 20 and 22, 2013, successive waves of freezing rain coated the Lake Ontario–Lake Simcoe corridor with roughly 30 to 33 millimetres of glaze ice, snapping mature urban tree canopies onto overhead distribution feeders and leaving over 300,000 Toronto Hydro customers—and hundreds of thousands more across York, Peel, and Durham—without electricity or heat into the sub-zero Christmas holidays.",
+      "significance": "Prompted the June 2014 Toronto Hydro Independent Review Panel recommendations on overhead grid hardening, urban forestry management, and climate-resilient emergency warming shelters.",
+      "themes": [
+        "environment",
+        "infrastructure",
+        "governance",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "York Region",
+        "Peel Region",
+        "Durham Region"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-002",
+        "PLC-MN-003",
+        "PLC-MN-004"
+      ],
+      "entity_ids": [
+        "ENT-MD-007",
+        "ENT-MD-013",
+        "ENT-MD-014",
+        "ENT-MD-015",
+        "ENT-MD-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-005",
+        "SRC-DE-037"
+      ]
+    },
+    {
+      "id": "EVT-DE-033",
+      "title": "Completion of Ontario's Coal Phase-Out and Enactment of the Ending Coal for Cleaner Air Act, 2015",
+      "era": "modern_corridor",
+      "date_start": "2014-04",
+      "date_end": "2015-11",
+      "date_display": "April 2014–November 2015",
+      "date_precision": "month",
+      "sort_year": 2015.85,
+      "summary": "Building on the 2005 closure of Mississauga's Lakeview Generating Station, Ontario ceased its last coal-fired electricity generation in April 2014 and permanently codified the prohibition under the Ending Coal for Cleaner Air Act, 2015 (S.O. 2015, c. 25), making Ontario the first jurisdiction in North America to ban coal-fired power generation by statute.",
+      "significance": "Delivered the single largest greenhouse-gas reduction initiative in North America at the time and dramatically slashed GTA smog advisories from dozens per summer in the early 2000s to near zero.",
+      "themes": [
+        "environment",
+        "governance",
+        "industry",
+        "infrastructure"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "City of Mississauga",
+        "Lake Ontario"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-020",
+        "PLC-PH-028"
+      ],
+      "entity_ids": [
+        "ENT-IE-026",
+        "ENT-MD-014",
+        "ENT-MD-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-008",
+        "SRC-DE-020",
+        "SRC-OD-058"
+      ]
+    },
+    {
+      "id": "EVT-DE-034",
+      "title": "July 15, 2021 Barrie EF2 Tornado and Northern Tornadoes Project Survey",
+      "era": "modern_corridor",
+      "date_start": "2021-07-15",
+      "date_end": null,
+      "date_display": "July 15, 2021",
+      "date_precision": "exact_day",
+      "sort_year": 2021.54,
+      "summary": "On the afternoon of July 15, 2021, an EF2 tornado with peak winds reaching 210 km/h cut a 5-kilometre destructive path across southern Barrie near the Innisfil border, severely damaging scores of residential roofs and vehicles and injuring 10 to 11 people—yet causing zero fatalities thanks to timely Environment Canada warnings. Western University's Northern Tornadoes Project subsequently conducted a forensic engineering assessment of suburban roof-to-wall connection failures.",
+      "significance": "Highlighted the persistent severe-convective vulnerability of Simcoe County's rapidly expanding southern suburbs while demonstrating the life-saving value of modern radar warnings and hurricane-strap building-code advocacy.",
+      "themes": [
+        "environment",
+        "urbanization",
+        "infrastructure"
+      ],
+      "place_names": [
+        "City of Barrie",
+        "Town of Innisfil",
+        "Kempenfelt Bay",
+        "County of Simcoe"
+      ],
+      "place_ids": [
+        "PLC-MN-005",
+        "PLC-MN-031",
+        "PLC-MN-032",
+        "PLC-PH-030"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-029",
+        "SRC-DE-037"
+      ]
+    },
+    {
+      "id": "EVT-DE-035",
+      "title": "Rebuilding Ontario Place Act (2023), Sudden Ontario Science Centre Closure (2024), and Auditor General Audits",
+      "era": "modern_corridor",
+      "date_start": "2023-11",
+      "date_end": "2026",
+      "date_display": "November 2023–2026",
+      "date_precision": "month",
+      "sort_year": 2024.47,
+      "summary": "Following passage of the Rebuilding Ontario Place Act, 2023 (S.O. 2023, c. 25, Sched. 2) to expedite West Island redevelopment with Austrian spa operator Therme and relocate the Ontario Science Centre, the Ontario government abruptly closed Raymond Moriyama's 1969 Don Mills Science Centre on June 21, 2024, citing a June 18, 2024 Rimkus Consulting Group RAAC roof-panel assessment. Subsequent December 2024 Auditor General findings reported Ontario Place redevelopment costs rising to roughly $2.2 billion while temporary Science Centre pop-ups operated at CF Sherway Gardens and Harbourfront Centre through 2026.",
+      "significance": "Ignited one of contemporary Ontario's fiercest public-heritage and infrastructure governance debates over postwar modernist architecture preservation, deferred maintenance, and private leasing of public waterfront parkland.",
+      "themes": [
+        "governance",
+        "culture",
+        "infrastructure",
+        "urbanization"
+      ],
+      "place_names": [
+        "Ontario Place",
+        "Ontario Science Centre",
+        "Don Mills",
+        "City of Toronto",
+        "Lake Ontario"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-006",
+        "PLC-MN-039",
+        "PLC-PH-018",
+        "PLC-PH-028"
+      ],
+      "entity_ids": [
+        "ENT-IE-029",
+        "ENT-IE-030",
+        "ENT-MD-016",
+        "ENT-MD-023",
+        "ENT-MD-033"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-009",
+        "SRC-DE-010",
+        "SRC-DE-011",
+        "SRC-DE-012"
+      ]
+    },
+    {
+      "id": "EVT-DE-036",
+      "title": "Pickering Nuclear A Retirement & B Refurbishment Approval (2024–2026) and Darlington BWRX-300 SMR Construction Milestones (2025–2026)",
+      "era": "modern_corridor",
+      "date_start": "2024-09-30",
+      "date_end": "2026-12",
+      "date_display": "September 2024–December 2026",
+      "date_precision": "exact_day",
+      "sort_year": 2025.26,
+      "summary": "Ontario Power Generation permanently retired Pickering A Units 1 (September 30, 2024) and 4 (December 31, 2024) while advancing a multi-billion-dollar refurbishment of Pickering B Units 5–8 (2,064 MW), taking them offline in September 2026 and receiving a renewed consolidated CNSC licence (PROL 48.00/2036 through December 31, 2036) on December 17, 2026. Simultaneously at Darlington—where the four-unit 3,512 MW CANDU refurbishment reached official completion in March 2026 (four months ahead of schedule and under budget, following Unit 4 construction completion in December 2025)—the CNSC issued a construction licence on April 4, 2025, for Canada's first grid-scale GE Vernova Hitachi BWRX-300 (300 MWe) Small Modular Reactor (part of a planned four-unit 1,200 MWe fleet), clearing the reactor foundation basemat hold point on March 30, 2026.",
+      "significance": "Anchors the Greater Toronto–Lake Simcoe corridor's 21st-century clean-baseload energy transition, pairing CANDU life-extension with North America's first commercial grid-scale SMR deployment to meet electrification and data-centre growth.",
+      "themes": [
+        "industry",
+        "infrastructure",
+        "environment",
+        "governance"
+      ],
+      "place_names": [
+        "Pickering",
+        "Darlington",
+        "Regional Municipality of Durham",
+        "Lake Ontario"
+      ],
+      "place_ids": [
+        "PLC-MN-004",
+        "PLC-MN-023",
+        "PLC-PH-028"
+      ],
+      "entity_ids": [
+        "ENT-IE-026",
+        "ENT-MD-015"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-013",
+        "SRC-DE-014",
+        "SRC-DE-030",
+        "SRC-OD-058"
+      ]
+    }
+  ]
+}

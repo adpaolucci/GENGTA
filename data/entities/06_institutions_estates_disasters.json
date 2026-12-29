@@ -1,0 +1,346 @@
+{
+  "schema_version": "1.0",
+  "shard": "06_institutions_estates_disasters",
+  "records": [
+    {
+      "id": "ENT-IE-001",
+      "name": "Langstaff Jail Farm (Toronto Municipal Farm / Men's Industrial Farm)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1911–1958",
+      "role": "City of Toronto minimum-security correctional and agricultural work farm",
+      "biography_or_summary": "Established by the City of Toronto after Controller (and future Mayor) Horatio Hocken and Properties Commissioner Roland Caldwell Harris inspected the initial 386-acre Russell farm in June 1911, the Langstaff Jail Farm opened in 1912 to relieve overcrowding at the Old Don Jail through outdoor agricultural, dairy, and labour rehabilitation for minor and non-violent offenders. Combined municipal farm holdings across Langstaff and nearby Concord eventually exceeded 940 acres; during economic downturns and wartime the grounds also sheltered unemployed veterans, transient labourers, and destitute seniors prior to final closure in 1958.",
+      "corridor_connection": "Occupied key Yonge Street and Highway 7 lands at the Markham–Vaughan–Richmond Hill tripoint, leaving its legacy in Langstaff Crossroads, Langstaff GO Station, and the Langstaff Gateway / Richmond Hill Centre transit-oriented hub.",
+      "source_ids": ["SRC-HV-007", "SRC-IE-016", "SRC-IN-028"]
+    },
+    {
+      "id": "ENT-IE-002",
+      "name": "Concord Women's Industrial Farm (Toronto Municipal Farm for Women)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1913–1935",
+      "role": "City of Toronto correctional and agricultural facility for women",
+      "biography_or_summary": "Acquired by the City of Toronto around 1913–1914 and opened operationally in 1915 under shared municipal management with the Langstaff men's farm, the Concord Women's Industrial Farm housed women and teenage girls sentenced for minor infractions, vagrancy, or moral offences alongside destitute or infirm residents lacking municipal welfare support. Investigated alongside Langstaff in a 1926 public inquiry over staffing and the detention of impoverished seniors, the women's farm ceased operations in 1935, ahead of Langstaff's 1939 initial phase-down and final 1958 closure.",
+      "corridor_connection": "Extended Toronto's municipal penal-welfare footprint across northern Steeles Avenue into Concord (Vaughan), illustrating early twentieth-century urban spillover onto York County farmland.",
+      "source_ids": ["SRC-HV-007", "SRC-IE-016"]
+    },
+    {
+      "id": "ENT-IE-003",
+      "name": "Central Prison (Toronto)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1874–1915",
+      "role": "Ontario provincial medium-security male penitentiary and industrial labour prison",
+      "biography_or_summary": "Designed by provincial architect Kivas Tully and opened in 1874 along King Street West in modern-day Liberty Village, the Central Prison confined short-term male convicts in a harsh industrial labour regime. Convict labour built neighbouring institutions including the Andrew Mercer Reformatory and operated brickyards before public outcry over brutality prompted its closure in 1915 and demolition around 1920, leaving only its Roman Catholic chapel standing.",
+      "corridor_connection": "Anchored Toronto's nineteenth-century southwestern institutional belt in Liberty Village and catalyzed Ontario's shift toward suburban industrial prison farms at Guelph, Mimico, and Langstaff.",
+      "source_ids": ["SRC-BH-001", "SRC-BH-019", "SRC-LP-025"]
+    },
+    {
+      "id": "ENT-IE-004",
+      "name": "Andrew Mercer Reformatory for Females",
+      "entity_type": "organization",
+      "lifespan_or_active": "1880–1969",
+      "role": "Canada's first dedicated provincial reformatory for women and girls",
+      "biography_or_summary": "Opened in August 1880 (first inmates received August 28) at King Street West and Liberty Street (site of modern Allan A. Lamport Stadium) with an attached Industrial Refuge for Girls, the Mercer Reformatory was championed by Inspector J. W. Langmuir to train incarcerated women in domestic labour. Over nearly nine decades more than 20,000 women and girls passed through its gates—many committed under vague moral-policing and incorrigibility statutes—amid forced labour, solitary confinement, and family separations documented in a scathing 1964 Grand Jury inquiry that led to its closure on April 3, 1969.",
+      "corridor_connection": "Defined ninety years of gendered policing and institutional reform in downtown Toronto's Liberty Village prior to its demolition and redevelopment into Lamport Stadium.",
+      "source_ids": ["SRC-BH-018", "SRC-BH-019", "SRC-LP-025"]
+    },
+    {
+      "id": "ENT-IE-005",
+      "name": "Mimico Reformatory / Ontario Brick and Tile Plant (Mimico Correctional Centre)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1913–2011",
+      "role": "Provincial reformatory, inmate shale brickworks, and correctional centre",
+      "biography_or_summary": "Established in 1913 in Etobicoke beside the 1887–1934 Victoria Industrial School for Boys on rich Georgian Bay shale deposits, the Ontario Reformatory – Mimico operated the Ontario Brick and Tile Plant where inmates quarried shale and manufactured bricks and structural tile for Ontario public buildings until labour-union pressure closed the brickworks in 1969. Parts of the grounds also functioned as WWII internment and POW Camp 22 (1940–1944); after reopening as the Mimico Correctional Centre, the historic complex closed permanently in 2011 and was demolished for the Toronto South Detention Centre (opened 2014).",
+      "corridor_connection": "Exploited west-corridor Etobicoke shale geology to supply masonry across provincial hospitals and public works while anchoring a 125-year continuum of correctional facilities along Horner and Kipling Avenues.",
+      "source_ids": ["SRC-HV-008", "SRC-LP-025"]
+    },
+    {
+      "id": "ENT-IE-006",
+      "name": "Provincial Lunatic Asylum / Centre for Addiction and Mental Health (CAMH)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1850–present",
+      "role": "Ontario's first permanent public psychiatric hospital and modern national mental health centre",
+      "biography_or_summary": "Designed by Toronto architect John George Howard and opened on January 26, 1850 at 999 Queen Street West with 211 patients transferred from a temporary King Street jail facility, the Provincial Lunatic Asylum (later the Toronto Hospital for the Insane and Queen Street Mental Health Centre) stood for over a century behind patient-built brick boundary walls. Following the demolition of the Victorian building in the mid-1970s and address change to 1001 Queen Street West in 1979, the hospital merged in 1998 with the Clarke Institute of Psychiatry, Addiction Research Foundation, and Donwood Institute to form the Centre for Addiction and Mental Health (CAMH).",
+      "corridor_connection": "Continuous 175-year landmark of psychiatric care, patient-labour heritage, and modern urban redevelopment on Queen Street West in Toronto.",
+      "source_ids": ["SRC-BH-001", "SRC-BH-019", "SRC-IE-001"]
+    },
+    {
+      "id": "ENT-IE-007",
+      "name": "Lakeshore Psychiatric Hospital (Mimico Branch Asylum)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1890–1979",
+      "role": "Provincial cottage-plan psychiatric hospital in south Etobicoke",
+      "biography_or_summary": "Opened in 1890 as the Mimico Branch Asylum to relieve chronic overcrowding at 999 Queen Street West, the institution pioneered Ontario's decentralized 'cottage system' layout, with patients performing extensive brickmaking, construction, and farm labour on the Lake Ontario shoreline. Renamed Lakeshore Psychiatric Hospital in 1964 and closed in 1979 during Ontario's deinstitutionalization shift, its heritage red-brick cottages and parkland were adaptively reused as the Lakeshore Campus of Humber College.",
+      "corridor_connection": "Preserves rare nineteenth-century cottage-plan institutional architecture along Etobicoke's Lake Ontario waterfront while exemplifying adaptive reuse into modern post-secondary education.",
+      "source_ids": ["SRC-BH-018", "SRC-HV-008", "SRC-IE-001"]
+    },
+    {
+      "id": "ENT-IE-008",
+      "name": "Ontario Hospital Whitby / Ontario Shores Centre for Mental Health Sciences",
+      "entity_type": "organization",
+      "lifespan_or_active": "1916–present",
+      "role": "Eastern corridor cottage-plan psychiatric hospital and modern mental health sciences centre",
+      "biography_or_summary": "Constructed beginning in 1913–1916 along Whitby's Lake Ontario shoreline as a cottage-style psychiatric campus connected by service tunnels, the newly completed grounds were requisitioned during the First World War as the Ontario Military Hospital (from February 1917) for returning wounded soldiers before opening as a provincial psychiatric hospital in 1919. Replaced by a modernized facility on the same waterfront campus in 1996 (Whitby Mental Health Centre), the hospital was officially renamed Ontario Shores Centre for Mental Health Sciences in 2009.",
+      "corridor_connection": "Anchors Durham Region's Lake Ontario institutional shoreline in Whitby, linking First World War convalescent heritage with specialized twenty-first-century mental health care.",
+      "source_ids": ["SRC-HV-023", "SRC-IN-021"]
+    },
+    {
+      "id": "ENT-IE-009",
+      "name": "Huronia Regional Centre (Orillia Asylum for Idiots)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1876–2009",
+      "role": "Provincial residential institution for people with developmental disabilities",
+      "biography_or_summary": "Opened in 1876 in Orillia on the shores of Lake Simcoe as the Orillia Asylum for Idiots (later Ontario Hospital School and Huronia Regional Centre), the facility operated for 133 years until its closure in 2009 as Ontario's oldest and largest residential institution for individuals with developmental disabilities. Following decades of documented abuse and neglect, former residents led by co-plaintiffs Marie Slark and Patricia Seth secured a landmark $35 million class-action settlement approved by Ontario Superior Court Justice Barbara Conway on December 3, 2013, followed by Premier Kathleen Wynne's formal legislative apology on December 9, 2013.",
+      "corridor_connection": "Marked the northern Lake Simcoe threshold of Ontario's institutional archipelago and catalyzed Canada's modern reckoning with institutionalization and disability rights.",
+      "source_ids": ["SRC-IE-002", "SRC-IN-008"]
+    },
+    {
+      "id": "ENT-IE-010",
+      "name": "Toronto Hospital for Consumptives / West Park Healthcare Centre (Weston Sanatorium)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1904–present",
+      "role": "Pioneer tuberculosis sanatorium and modern rehabilitation healthcare centre",
+      "biography_or_summary": "Founded in 1904 by philanthropist Sir William Gage and the National Sanitarium Association on Buttonwood Farm along the Humber River in Weston as the Toronto Free Hospital for the Consumptive Poor, the Weston Sanatorium provided open-air tuberculosis treatment to urban working-class patients—early on housing patients in tents and repurposed streetcar cabins after suburban opposition blocked closer urban sites. Evolving into West Park Healthcare Centre for respiratory and complex continuing care, it formally amalgamated with the University Health Network (UHN) on April 1, 2024.",
+      "corridor_connection": "Demonstrates how early twentieth-century public-health geography leveraged the forested Humber River valley bluffs of Weston to treat epidemic respiratory illness outside Toronto's dense core.",
+      "source_ids": ["SRC-CH-003", "SRC-HV-002"]
+    },
+    {
+      "id": "ENT-IE-011",
+      "name": "Exhibition Park First World War Internment Camp (Stanley Barracks)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1914–1916",
+      "role": "First World War federal receiving station and internment camp for 'enemy aliens'",
+      "biography_or_summary": "Operating between December 1914 and October 1916 inside Stanley Barracks (built 1840–1841) adjacent to Toronto's wartime Exhibition Camp under the War Measures Act, the facility functioned as a federal receiving and detention camp for immigrants classified as 'enemy aliens'—predominantly Austro-Hungarian subjects including Ukrainian Canadians and Germans—many detained for wartime destitution before transfer to remote northern forced-labour camps.",
+      "corridor_connection": "Reveals the wartime civil-liberties dimension of Toronto's lakefront Exhibition Grounds, now commemorated beside the surviving Stanley Barracks Officers' Quarters.",
+      "source_ids": ["SRC-IE-003", "SRC-IN-037"]
+    },
+    {
+      "id": "ENT-IE-012",
+      "name": "Hugh Carfrae",
+      "entity_type": "person",
+      "lifespan_or_active": "1771–1839",
+      "role": "Queen's Ranger, builder of York's 1798 King Street Log Gaol, and pioneer Markham Crown patentee",
+      "biography_or_summary": "Scottish-born veteran who enlisted in Lieutenant-Governor John Graves Simcoe's Queen's Rangers in 1791, Hugh Carfrae became an early public-works builder in the Town of York, constructing Upper Canada's first jail—the ten-cell 1798 King Street Log Gaol at King and Yonge Streets. On December 9, 1803 he received the 200-acre Crown patent for the northeast quadrant of future Cashel Crossroads in Markham Township before selling the parcel to Captain James Fenwick in June 1808.",
+      "corridor_connection": "Directly links the earliest civic infrastructure of colonial York (Toronto) with the 1803 Crown patent settlement frontier of rural Markham Township.",
+      "source_ids": ["SRC-HV-011", "SRC-OD-005"]
+    },
+    {
+      "id": "ENT-IE-013",
+      "name": "Captain James Fenwick",
+      "entity_type": "person",
+      "lifespan_or_active": "1777–1862",
+      "role": "Royal Navy and War of 1812 veteran, Markham miller, innkeeper, and landowner",
+      "biography_or_summary": "Scottish-born veteran of the Royal Navy and Captain in the 1st York Regiment during the War of 1812, James Fenwick assembled strategic landholdings surrounding the intersection of the 6th Line (Kennedy Road) and 18th Avenue (Elgin Mills Road East)—acquiring Hugh Carfrae's northeast farm in June 1808, northwest Rouge River tributary mill lands in 1814, and the southeast quadrant in 1815. Operating a pioneer sawmill, distillery, and roadside inn, he anchored the early hamlet known as Fenwick Corners before its mid-century renaming to Cashel.",
+      "corridor_connection": "Exemplifies how military land grants and water-powered Rouge tributary sawmills catalyzed early crossroads hamlets across northern Markham Township.",
+      "source_ids": ["SRC-HV-011", "SRC-OD-005"]
+    },
+    {
+      "id": "ENT-IE-014",
+      "name": "Thomas and John Peach (Peach Family of Markham)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1834–1916 (active Markham farmstead era)",
+      "role": "Pioneer English farming family, Primitive Methodist lay leaders, and heritage farmstead builders",
+      "biography_or_summary": "English immigrants Thomas ('Daddy') Peach—a farmer and Primitive Methodist lay preacher—and his wife Catharine arrived in Upper Canada in 1834 with their son John, establishing a lasting presence along McCowan Road and 18th Avenue ('Peach's Sideroad', now Elgin Mills Road East). Thomas Peach donated corner land in the early 1860s for Peach's Chapel (later Peach's United Church, Markham Heritage By-law 2024-118) with a free-burial covenant, while John Peach owned the eastern half of Lot 26, Concession 6 from 1863 to 1916 and erected the c. 1876 Ontario Classic brick John Peach House (designated under Markham Part IV Heritage By-law 2024-122 on June 26, 2024).",
+      "corridor_connection": "Embodies the multi-generational agricultural, religious, and vernacular architectural fabric of eastern Markham along the Cashel–Elgin Mills corridor.",
+      "source_ids": ["SRC-HV-011", "SRC-OD-005"]
+    },
+    {
+      "id": "ENT-IE-015",
+      "name": "Markham and Elgin Mills Plank Road Company",
+      "entity_type": "organization",
+      "lifespan_or_active": "1849–1868",
+      "role": "Chartered joint-stock timber plank turnpike company in Markham Township",
+      "biography_or_summary": "Incorporated by the Parliament of the Province of Canada on May 30, 1849 (12 Vict., c. 157) with Toronto and local backers including Gooderham & Worts, the company engaged surveyor David Gibson to lay out an 8.75-mile (14 km) single-lane timber plank toll road along Elgin Mills Road from macadamized Yonge Street eastward across seven concessions of sticky Peel Clay flats to the Markham & Scarborough Plank Road (Highway 48) at Milnesville. Operating three toll gates through the 1850s and 1860s, the road fuelled Cashel Crossroads' boom era before declining ahead of the 1871 Toronto and Nipissing Railway.",
+      "corridor_connection": "Solved the impassable glaciolacustrine clay-plain transport bottleneck between Yonge Street and eastern Markham during Upper Canada's mid-nineteenth-century wheat and barley export boom.",
+      "source_ids": ["SRC-FE-003", "SRC-HV-011", "SRC-OD-005"]
+    },
+    {
+      "id": "ENT-IE-016",
+      "name": "Windfields Farm (and Northern Dancer)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1936–2009",
+      "role": "World-renowned Canadian thoroughbred horse-breeding estate",
+      "biography_or_summary": "Originating on industrialist E. P. Taylor's North York estate along Bayview Avenue and shifting its primary breeding base to Oshawa after Taylor acquired Col. R. S. McLaughlin's Parkwood Stables in 1950 and subsequently expanded the Oshawa property to approximately 1,500 acres, Windfields Farm became one of the most influential thoroughbred breeding operations in international racing history. Its Oshawa Barn No. 6 foaled Northern Dancer in 1961—winner of the 1964 Kentucky Derby (in record time), Preakness Stakes, and Queen's Plate—who went on to sire the dominant global thoroughbred bloodline before Windfields closed in 2009 and portions of its Oshawa lands became Ontario Tech University and Durham College.",
+      "corridor_connection": "Spanned both North York's Bridle Path and northern Oshawa, linking corridor gentleman-farming estates with international equestrian renown and modern Durham post-secondary campuses.",
+      "source_ids": ["SRC-FE-027", "SRC-HV-006", "SRC-IN-008"]
+    },
+    {
+      "id": "ENT-IE-017",
+      "name": "Don Head Farms",
+      "entity_type": "organization",
+      "lifespan_or_active": "1930–2013",
+      "role": "Landmark Richmond Hill purebred Jersey and Aberdeen-Angus livestock breeding estate",
+      "biography_or_summary": "Established in 1930 by John D. Patterson on the historic 1851 Patterson & Bro. 'The Patch' site at the headwaters of the Don River in Richmond Hill and Vaughan, the roughly 500-acre estate was purchased in 1940–1941 by Dutch banker William ('Willy') Redelmeier and operated by his sons Ernest and Francis. At its peak maintaining Canada's largest Jersey cattle herd alongside prize Aberdeen-Angus livestock, the farm later transitioned into Southbrook Farms (and Southbrook Vineyards), closing its Richmond Hill farm market in early 2013 and donating its extensive herd archives to the University of Guelph.",
+      "corridor_connection": "Anchored elite purebred livestock breeding along the southern Oak Ridges Moraine slope and Don River headwaters between Richmond Hill and Vaughan prior to suburbanization.",
+      "source_ids": ["SRC-HV-007", "SRC-HV-022"]
+    },
+    {
+      "id": "ENT-IE-018",
+      "name": "University of Guelph Muck Crops Research Station",
+      "entity_type": "organization",
+      "lifespan_or_active": "1946–present",
+      "role": "Specialty organic-soil horticultural field research station (now Ontario Crops Research Centre – Bradford)",
+      "biography_or_summary": "Established in 1946 in the drained Holland Marsh near Kettleby and Bradford as a field station of the Ontario Agricultural College's Department of Horticulture (now part of the University of Guelph, harvesting its first experimental crop in 1947), the station conducts pioneering agronomic research on carrots, onions, celery, lettuce, integrated pest management, and organic peat-soil subsidence mitigation.",
+      "corridor_connection": "Provides the scientific foundation sustaining Ontario's premier specialty vegetable bowl across the Holland Marsh on the York–Simcoe boundary.",
+      "source_ids": ["SRC-EA-023", "SRC-IN-023", "SRC-IN-024"]
+    },
+    {
+      "id": "ENT-IE-019",
+      "name": "Koffler Scientific Reserve at Jokers Hill (University of Toronto)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1995–present",
+      "role": "University ecological field research station on the Oak Ridges Moraine",
+      "biography_or_summary": "Encompassing approximately 350 hectares (860–865 acres) of moraine forests, wetlands, and meadows in King Township, the Jokers Hill estate was donated by philanthropists Murray and Marvelle Koffler to the University of Toronto under a 1995 transfer agreement. Operating as a premier year-round biological field station, the reserve supports long-term biodiversity, climate-change, pollination, and forestry research across the northern GTA.",
+      "corridor_connection": "Protects a vital ecological research anchor atop the Oak Ridges Moraine in King Township within commuting reach of downtown Toronto's University of Toronto campuses.",
+      "source_ids": ["SRC-CH-019", "SRC-DT-025", "SRC-HV-009", "SRC-MD-007"]
+    },
+    {
+      "id": "ENT-IE-020",
+      "name": "Black Creek Pioneer Village (The Village at Black Creek)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1960–present",
+      "role": "Open-air living history museum operated by the Toronto and Region Conservation Authority",
+      "biography_or_summary": "Opened to the public in 1960 by the Metropolitan Toronto and Region Conservation Authority (TRCA) around the original 1816 squared-log homestead of Pennsylvania-German pioneers Daniel and Elizabeth Stong near Jane Street and Steeles Avenue, the museum assembled more than 40 restored nineteenth-century rural buildings from across southern Ontario. In late 2024 TRCA officially renamed the site The Village at Black Creek to broaden inclusive interpretation of nineteenth-century Indigenous and settler histories.",
+      "corridor_connection": "Preserves rare vernacular timber barns, mills, shops, and domestic structures salvaged from the path of postwar North York, Vaughan, and Peel suburbanization.",
+      "source_ids": ["SRC-DT-021", "SRC-HV-006", "SRC-IN-008"]
+    },
+    {
+      "id": "ENT-IE-021",
+      "name": "Royal Agricultural Winter Fair",
+      "entity_type": "organization",
+      "lifespan_or_active": "1922–present",
+      "role": "World's largest combined indoor agricultural fair and international equestrian competition",
+      "biography_or_summary": "Granted the 'Royal' prefix by King George V and inaugurated in November 1922 inside the newly completed Coliseum at Toronto's Exhibition Place (after construction delays postponed a planned 1921 opening), the Royal Agricultural Winter Fair grew into Canada's premier annual showcase of livestock genetics, field crops, food craftsmanship, and international show jumping.",
+      "corridor_connection": "Bridges urban Toronto's lakefront Exhibition Place with the agricultural hinterland of York, Peel, Durham, and Simcoe counties every November.",
+      "source_ids": ["SRC-CH-026", "SRC-IN-008"]
+    },
+    {
+      "id": "ENT-IE-022",
+      "name": "Markham Fair (Markham and East York Agricultural Society)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1844–present",
+      "role": "One of Canada's oldest continuous county agricultural societies and annual country fairs",
+      "biography_or_summary": "Established in 1844 by the Markham and East York Agricultural Society to promote improved crop cultivation, livestock breeding, and rural craftsmanship, Markham Fair has operated continuously each autumn on the weekend before Thanksgiving. In 1977 the fair relocated from historic Markham Village to its permanent modern fairgrounds at McCowan Road and Elgin Mills Road East.",
+      "corridor_connection": "Represents more than 180 years of unbroken agricultural civil society in York Region, anchoring northern Markham's living rural identity beside rapid suburban growth.",
+      "source_ids": ["SRC-HV-011", "SRC-OD-005"]
+    },
+    {
+      "id": "ENT-IE-023",
+      "name": "Hazel McCallion",
+      "entity_type": "person",
+      "lifespan_or_active": "1921–2023",
+      "role": "Mayor of Mississauga (1978–2014) and crisis leader of the 1979 Mississauga derailment evacuation",
+      "biography_or_summary": "Nicknamed 'Hurricane Hazel', Hazel McCallion served 36 consecutive years (twelve terms) as Mayor of Mississauga from 1978 to 2014 after earlier municipal service in Streetsville. One year into her mayoralty, she helped coordinate the peaceful evacuation of more than 200,000 residents following the November 10, 1979 Canadian Pacific propane and chlorine train derailment—achieved with zero fatalities—and thereafter oversaw Mississauga's transformation into Canada's sixth-largest city.",
+      "corridor_connection": "Shaped western GTA municipal politics, Peel Region fiscal governance, and suburban master-planning for nearly four decades.",
+      "source_ids": ["SRC-DE-002", "SRC-IE-007", "SRC-MD-004", "SRC-MD-035"]
+    },
+    {
+      "id": "ENT-IE-024",
+      "name": "Justice Samuel George McDougall Grange",
+      "entity_type": "person",
+      "lifespan_or_active": "1920–2005",
+      "role": "Supreme Court of Ontario Justice and Commissioner of the Mississauga Railway Accident Inquiry",
+      "biography_or_summary": "Born March 19, 1920 and died August 26, 2005, Ontario Supreme Court (later Court of Appeal) Justice Samuel G. M. Grange was appointed federal commissioner following the November 10, 1979 Mississauga train derailment. His landmark 1980–1981 Report of the Mississauga Railway Accident Inquiry recommended roller bearings, hot-box detectors, speed reductions, and stricter hazardous-goods placarding that permanently modernized North American rail safety.",
+      "corridor_connection": "Translated the lessons of Peel Region's largest industrial emergency into lasting national railway safety standards across Toronto–Mississauga freight lines.",
+      "source_ids": ["SRC-DE-002"]
+    },
+    {
+      "id": "ENT-IE-025",
+      "name": "Edmund Burke",
+      "entity_type": "person",
+      "lifespan_or_active": "1850–1919",
+      "role": "Toronto architect of the Prince Edward Viaduct and principal of Burke, Horwood & White",
+      "biography_or_summary": "Born in Toronto on October 31, 1850 and trained under his maternal uncle Henry Langley (becoming partner in Langley and Burke before founding Burke & Horwood in 1894 with John Charles Batstone (J. C. B.) Horwood—expanded to Burke, Horwood & White when Murray A. White became partner in 1908–1909), Edmund Burke served as president of the Ontario Association of Architects and designed major Toronto landmarks including the Robert Simpson department store and churches across Canada. Working alongside Works Commissioner R. C. Harris and designing engineer Thomas Taylor, Burke provided the architectural design for the iconic Prince Edward (Bloor) Viaduct across the Don Valley, opened October 18, 1918 shortly before his death on January 2, 1919.",
+      "corridor_connection": "Gave monumental civic architecture to Toronto's commercial core and the Don Valley crossing that later carried the Bloor–Danforth subway.",
+      "source_ids": ["SRC-BH-001", "SRC-BH-019", "SRC-IN-008"]
+    },
+    {
+      "id": "ENT-IE-026",
+      "name": "Ontario Power Generation (OPG)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1998–present",
+      "role": "Provincial Crown electricity-generating corporation operating Pickering and Darlington nuclear stations",
+      "biography_or_summary": "Incorporated December 1, 1998 under Ontario's Electricity Act, 1998 and commencing operations on April 1, 1999 as the electricity-generation successor to Ontario Hydro, Ontario Power Generation produces roughly half of Ontario's electricity across nuclear, hydroelectric, and thermal stations. OPG led Ontario's historic 2014 phase-out of coal-fired generation (including Lakeview and Nanticoke), operates Pickering and Darlington Nuclear Generating Stations along Durham Region's Lake Ontario shore, and received a Canadian Nuclear Safety Commission construction licence to build North America's first commercial grid-scale GE Vernova Hitachi BWRX-300 Small Modular Reactor at Darlington.",
+      "corridor_connection": "Anchors the eastern Lake Ontario energy corridor at Pickering and Darlington, supplying baseload low-carbon power to the entire GTA and Lake Simcoe region.",
+      "source_ids": ["SRC-IE-009", "SRC-IN-029"]
+    },
+    {
+      "id": "ENT-IE-027",
+      "name": "Independent Electricity System Operator (IESO)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1998–present",
+      "role": "Non-profit operator of Ontario's bulk electricity grid, wholesale market, and long-term resource planning",
+      "biography_or_summary": "Created under Part II of Ontario's Electricity Act, 1998 as the Independent Electricity Market Operator (IMO) to manage Ontario's integrated transmission grid and competitive wholesale electricity market following the breakup of Ontario Hydro, the organization was later renamed the Independent Electricity System Operator (IESO). In January 2015 the Ontario Power Authority (created in 2004) was formally merged into the IESO, unifying real-time grid reliability, wholesale market administration, and long-term supply forecasting and procurement.",
+      "corridor_connection": "Coordinates real-time electricity balancing, transmission planning, and clean-energy procurement across Greater Toronto, Durham, Peel, York, and Simcoe load zones.",
+      "source_ids": ["SRC-IE-009", "SRC-IN-029"]
+    },
+    {
+      "id": "ENT-IE-028",
+      "name": "Toronto Internet Exchange (TorIX)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1997–present",
+      "role": "Canada's largest not-for-profit Internet Exchange Point (IXP)",
+      "biography_or_summary": "Founded in 1997 and anchored inside Toronto's premier telecommunications carrier hotel at 151 Front Street West, the Toronto Internet Exchange (TorIX) operates neutral, high-capacity Layer 2 peering infrastructure interconnecting hundreds of Canadian and international internet service providers, cloud platforms, universities, financial institutions, and public-sector networks.",
+      "corridor_connection": "Forms the physical digital-communications crossroads of downtown Toronto, anchoring the GTA–Markham–Vaughan–Barrie fibre and data-centre corridor.",
+      "source_ids": ["SRC-OD-001", "SRC-OD-059"]
+    },
+    {
+      "id": "ENT-IE-029",
+      "name": "Ontario Place",
+      "entity_type": "organization",
+      "lifespan_or_active": "1971–present",
+      "role": "Provincial Lake Ontario waterfront cultural park, Cinesphere landmark, and Crown agency",
+      "biography_or_summary": "Designed by modernist architect Eberhard Zeidler (Craig, Zeidler and Strong) on three man-made islands along Toronto's western waterfront and opened on May 22, 1971 (with Ontario Place Corporation formally incorporated under S.O. 1972, c. 33), Ontario Place showcased suspended steel-and-glass pavilions, the world's first permanent IMAX theatre (the Cinesphere), marinas, and open parkland. Following the 2012 closure of its legacy theme-park attractions, the site became the focus of intense heritage and public-space debates over provincial redevelopment plans including a long-term Therme spa lease and proposed relocation of the Ontario Science Centre.",
+      "corridor_connection": "Iconic modernist landmark on Toronto's Lake Ontario waterfront directly opposite Exhibition Place and a focal point of twenty-first-century waterfront governance.",
+      "source_ids": ["SRC-BH-019", "SRC-IE-011", "SRC-MD-042"]
+    },
+    {
+      "id": "ENT-IE-030",
+      "name": "Ontario Science Centre",
+      "entity_type": "organization",
+      "lifespan_or_active": "1965–present",
+      "role": "Provincial interactive science museum incorporated as the Centennial Centre of Science and Technology",
+      "biography_or_summary": "Established as Ontario's flagship 1967 Confederation Centennial project under the Centennial Centre of Science and Technology Act (Bill 114, June 1965) and designed by architect Raymond Moriyama to cascade organically down the West Don River ravine at Don Mills Road and Eglinton Avenue, the Ontario Science Centre opened on September 26, 1969 as one of the world's first hands-on interactive science museums. On June 21, 2024 the provincial government abruptly closed the Don Mills complex citing roof-panel structural concerns amid controversial plans to relocate the institution to a redeveloped Ontario Place.",
+      "corridor_connection": "Pioneered ravine-integrated modernist civic architecture in Don Mills and educated generations of students across the GTA and Lake Simcoe corridor.",
+      "source_ids": ["SRC-BH-019", "SRC-IE-010", "SRC-MD-042"]
+    },
+    {
+      "id": "ENT-IE-031",
+      "name": "Toronto Zoo",
+      "entity_type": "organization",
+      "lifespan_or_active": "1974–present",
+      "role": "Canada's largest zoological park and wildlife conservation centre in the Rouge Valley",
+      "biography_or_summary": "Planned following a 1968 feasibility study by Raymond Moriyama to replace the cramped Victorian Riverdale Zoo with expansive zoogeographic habitats, the Metropolitan Toronto Zoo (now Toronto Zoo) opened on August 15, 1974 on 287 hectares in Scarborough's Rouge River valley. Today it operates as a major wildlife conservation, endangered-species breeding, and ecological education institution adjacent to Rouge National Urban Park.",
+      "corridor_connection": "Anchors eastern Toronto's Rouge Valley greenway where urban conservation interfaces directly with Rouge National Urban Park.",
+      "source_ids": ["SRC-DT-021", "SRC-MD-010", "SRC-MD-042"]
+    },
+    {
+      "id": "ENT-IE-032",
+      "name": "Mount Pleasant Group of Cemeteries",
+      "entity_type": "organization",
+      "lifespan_or_active": "1826–present",
+      "role": "Non-sectarian cemetery trust managing Toronto Necropolis, Mount Pleasant Cemetery, and GTA grounds",
+      "biography_or_summary": "Tracing its origins to an 1826 Upper Canada statute creating the York General Burying Ground ('Potter's Field') near Yonge and Bloor Streets as Toronto's first non-sectarian cemetery open to all faiths, the trust opened the picturesque Toronto Necropolis in Cabbagetown in 1850, was formally incorporated as the Trustees of the Toronto General Burying Grounds in 1871, and opened the landmark arboretum-style Mount Pleasant Cemetery in 1876. Today Mount Pleasant Group manages ten cemeteries across the GTA preserving monuments to key Canadian historical figures.",
+      "corridor_connection": "Preserves two centuries of civic memory, urban landscape design, and multi-faith burial heritage from downtown Riverdale and midtown Toronto across Peel, York, and Durham.",
+      "source_ids": ["SRC-BH-001", "SRC-BH-018", "SRC-IE-013"]
+    },
+    {
+      "id": "ENT-IE-033",
+      "name": "Oak Ridges Moraine Groundwater Program (ORMGP)",
+      "entity_type": "organization",
+      "lifespan_or_active": "2001–present",
+      "role": "Multi-agency regional hydrogeological monitoring, database, and 3D aquifer mapping partnership",
+      "biography_or_summary": "Established in 2001 as a collaborative partnership among the Regional Municipalities of York, Peel, and Durham, the City of Toronto, conservation authorities (including TRCA, LSRCA, and CVC), and provincial ministries, the Oak Ridges Moraine Groundwater Program maintains a unified subsurface geological database, water-well monitoring network, and open-access 3D hydrostratigraphic interpolants covering the moraine and surrounding Lake Ontario–Lake Simcoe watersheds.",
+      "corridor_connection": "Provides the shared scientific and open-data backbone protecting the glacial aquifers that feed drinking water and coldwater headwater streams between Lake Ontario and Lake Simcoe.",
+      "source_ids": ["SRC-DT-025", "SRC-IE-012", "SRC-MD-007"]
+    },
+    {
+      "id": "ENT-IE-034",
+      "name": "EyeEh-deep Open Canadian Content Repository (deep.eyeeh.ca)",
+      "entity_type": "organization",
+      "lifespan_or_active": "2026–present",
+      "role": "Open-access Canadian digital catalog, OpenAPI index, and Ontario geospatial resource hub",
+      "biography_or_summary": "Published under open Apache-2.0 tooling within the EyeEh ecosystem, EyeEh-deep (deep.eyeeh.ca) curates 1,371 verified Canadian datasets, archives, and technical resources across 27 collections and all 14 Canadian jurisdictions, including 451 Ontario entries spanning Toronto 3D massing models, provincial classified LiDAR, ORMGP hydrogeological surfaces, municipal open-data portals, transit GTFS feeds, and historical GIS repositories.",
+      "corridor_connection": "Serves as a machine-readable open-data discovery bridge connecting researchers and civic builders directly to primary Lake Ontario–Lake Simcoe geospatial, heritage, and infrastructure datasets.",
+      "source_ids": ["SRC-OD-001"]
+    }
+  ]
+}

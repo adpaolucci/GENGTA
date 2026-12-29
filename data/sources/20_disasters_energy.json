@@ -1,0 +1,430 @@
+{
+  "schema_version": "1.0",
+  "shard": "20_disasters_energy",
+  "records": [
+    {
+      "id": "SRC-DE-001",
+      "title": "Report of Court of Investigation into the Circumstances Attending the Loss of the S.S. Noronic, in Toronto Harbour, Ontario, on September 17, 1949",
+      "authors": [
+        "Roy L. Kellock"
+      ],
+      "year": 1949,
+      "publisher": "Edmond Cloutier, King's Printer and Controller of Stationery",
+      "source_type": "government_official",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": null,
+      "notes": "Federal Court of Investigation report chaired by Supreme Court of Canada Justice Roy L. Kellock examining the September 17, 1949 Pier 9 fire aboard Canada Steamship Lines' SS Noronic in Toronto Harbour, fire-safety failures, death toll findings, and marine-safety reforms."
+    },
+    {
+      "id": "SRC-DE-002",
+      "title": "Report of the Mississauga Railway Accident Inquiry",
+      "authors": [
+        "Samuel G. M. Grange"
+      ],
+      "year": 1980,
+      "publisher": "Canadian Government Publishing Centre",
+      "source_type": "government_official",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "ISBN 0-660-10814-3; Cat. No. T22-50/1981E",
+      "notes": "Official federal commission of inquiry report by Justice Samuel G. M. Grange into the November 10, 1979 CP Rail Train 54 hazardous-goods derailment at Mavis Road in Mississauga, the breached chlorine tank car CGTX 63597, the mass evacuation of over 200,000 residents, hotbox detection failures, and dangerous-goods rail regulations."
+    },
+    {
+      "id": "SRC-DE-003",
+      "title": "Final Report on the August 14, 2003 Blackout in the United States and Canada: Causes and Recommendations",
+      "authors": [
+        "U.S.-Canada Power System Outage Task Force"
+      ],
+      "year": 2004,
+      "publisher": "Natural Resources Canada and U.S. Department of Energy",
+      "source_type": "government_official",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": null,
+      "notes": "Bilateral technical investigation establishing the cascading grid failure sequence of August 14, 2003, Ontario bulk-power impacts across the Lake Ontario-Lake Simcoe corridor, and mandatory NERC reliability standards."
+    },
+    {
+      "id": "SRC-DE-004",
+      "title": "Report of the Propane Safety Review",
+      "authors": [
+        "A. Michael Birk",
+        "Susana Katz"
+      ],
+      "year": 2008,
+      "publisher": "Ontario Ministry of Government and Consumer Services",
+      "source_type": "government_official",
+      "tier": "tier1_primary",
+      "url": "https://www.ontario.ca",
+      "identifier": null,
+      "notes": "Independent provincial expert panel report submitted in November 2008 following the August 10, 2008 Sunrise Propane explosion in Downsview (North York), delivering 40 recommendations strengthening TSSA enforcement, setback distances, and municipal risk management."
+    },
+    {
+      "id": "SRC-DE-005",
+      "title": "The Response of Toronto Hydro-Electric System Limited to the December 2013 Ice Storm",
+      "authors": [
+        "Independent Review Panel"
+      ],
+      "year": 2014,
+      "publisher": "City of Toronto",
+      "source_type": "government_official",
+      "tier": "tier1_primary",
+      "url": "https://www.toronto.ca",
+      "identifier": null,
+      "notes": "June 2014 independent operational review evaluating Toronto Hydro's preparedness, grid restoration, tree-canopy damage, and customer communications during the December 20-22, 2013 freezing-rain ice storm."
+    },
+    {
+      "id": "SRC-DE-006",
+      "title": "Toronto Islands Residential Community Stewardship Act, 1993",
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
+      "year": 1993,
+      "publisher": "Government of Ontario",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": "https://www.ontario.ca/laws",
+      "identifier": "S.O. 1993, c. 15",
+      "notes": "Provincial statute (Bill 61, in force December 15, 1993) establishing the Toronto Islands Residential Community Trust Corporation and long-term 99-year land leases securing 262 homes on Ward's Island and Algonquin Island after decades of Metro Toronto clearance conflict."
+    },
+    {
+      "id": "SRC-DE-008",
+      "title": "Ending Coal for Cleaner Air Act, 2015",
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
+      "year": 2015,
+      "publisher": "Government of Ontario",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": "https://www.ontario.ca/laws",
+      "identifier": "S.O. 2015, c. 25",
+      "notes": "Ontario legislation permanently prohibiting coal-fired electricity generation across the province following the operational shutdown of Ontario's last coal-burning units in April 2014."
+    },
+    {
+      "id": "SRC-DE-009",
+      "title": "Rebuilding Ontario Place Act, 2023",
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
+      "year": 2023,
+      "publisher": "Government of Ontario",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": "https://www.ontario.ca/laws",
+      "identifier": "S.O. 2023, c. 25, Sched. 2",
+      "notes": "Provincial statute governing the redevelopment of Ontario Place, including statutory exemptions from municipal heritage and environmental assessment procedures for West Island spa redevelopment and Ontario Science Centre relocation."
+    },
+    {
+      "id": "SRC-DE-010",
+      "title": "Ontario Science Centre: Reinforced Autoclaved Aerated Concrete (RAAC) Roof Panel Engineering Assessment Reports (Buildings A, B, and C)",
+      "authors": [
+        "Rimkus Consulting Group"
+      ],
+      "year": 2024,
+      "publisher": "Infrastructure Ontario",
+      "source_type": "government_official",
+      "tier": "tier1_primary",
+      "url": "https://www.infrastructureontario.ca",
+      "identifier": null,
+      "notes": "Engineering assessment reports dated June 18, 2024 documenting water ingress and critical-risk Reinforced Autoclaved Aerated Concrete (RAAC) roof panels across Raymond Moriyama's 1969 Don Mills facility, cited by the Province of Ontario to justify immediate closure on June 21, 2024."
+    },
+    {
+      "id": "SRC-DE-011",
+      "title": "Value-for-Money Audit: Science Centres",
+      "authors": [
+        "Office of the Auditor General of Ontario"
+      ],
+      "year": 2023,
+      "publisher": "Office of the Auditor General of Ontario",
+      "source_type": "government_official",
+      "tier": "tier1_primary",
+      "url": "https://www.auditor.on.ca",
+      "identifier": null,
+      "notes": "December 2023 provincial performance audit examining deferred maintenance at the Ontario Science Centre, Infrastructure Ontario's preliminary relocation business case, and comparative lifecycle costs between Don Mills renewal and Ontario Place relocation."
+    },
+    {
+      "id": "SRC-DE-012",
+      "title": "Performance Audit: Redevelopment of Ontario Place (2024 Annual Report)",
+      "authors": [
+        "Office of the Auditor General of Ontario"
+      ],
+      "year": 2024,
+      "publisher": "Office of the Auditor General of Ontario",
+      "source_type": "government_official",
+      "tier": "tier1_primary",
+      "url": "https://www.auditor.on.ca",
+      "identifier": null,
+      "notes": "December 2024 audit scrutinizing the Ontario Place Call for Development, escalating public redevelopment costs reaching approximately $2.2 billion (including roughly $700 million for a relocated Ontario Science Centre), and governance transparency."
+    },
+    {
+      "id": "SRC-DE-013",
+      "title": "Record of Decision: Ontario Power Generation Application for a Licence to Construct One BWRX-300 Reactor at the Darlington New Nuclear Project Site",
+      "authors": [
+        "Canadian Nuclear Safety Commission"
+      ],
+      "year": 2025,
+      "publisher": "Canadian Nuclear Safety Commission",
+      "source_type": "government_official",
+      "tier": "tier1_primary",
+      "url": "https://www.cnsc-ccsn.gc.ca",
+      "identifier": null,
+      "notes": "Federal nuclear regulator licensing decision issued April 4, 2025 authorizing construction of Canada's first grid-scale GE Vernova Hitachi BWRX-300 (300 MWe) Small Modular Reactor at Darlington, followed by regulatory hold-point clearance for reactor foundation basemat work in March 2026."
+    },
+    {
+      "id": "SRC-DE-014",
+      "title": "Record of Decision: Renewal of Consolidated Power Reactor Operating Licence and Authorization for Pickering Nuclear Generating Station Units 5 to 8 Refurbishment",
+      "authors": [
+        "Canadian Nuclear Safety Commission"
+      ],
+      "year": 2026,
+      "publisher": "Canadian Nuclear Safety Commission",
+      "source_type": "government_official",
+      "tier": "tier1_primary",
+      "url": "https://www.cnsc-ccsn.gc.ca",
+      "identifier": "PROL 48.00/2036",
+      "notes": "December 17, 2026 CNSC regulatory decision renewing Pickering Nuclear Generating Station's consolidated power reactor operating licence (PROL 48.00/2036) through December 31, 2036 and authorizing full refurbishment of Pickering B Units 5-8 following the 2024 permanent retirement of Pickering A Units 1 and 4."
+    },
+    {
+      "id": "SRC-DE-015",
+      "title": "The Climates of Canada",
+      "authors": [
+        "David Phillips"
+      ],
+      "year": 1990,
+      "publisher": "Canadian Government Publishing Centre",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-660-13459-8",
+      "notes": "Authoritative climatological reference by Environment Canada senior climatologist David Phillips documenting southern Ontario's lake-effect snowbelts, the July 1936 record 40.6 C Toronto heat wave, severe convective storms, and historical meteorological extremes."
+    },
+    {
+      "id": "SRC-DE-016",
+      "title": "The Noronic Is Burning!",
+      "authors": [
+        "John Craig"
+      ],
+      "year": 1976,
+      "publisher": "General Publishing Co. Limited",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-7736-0054-6",
+      "notes": "Detailed historical reconstruction of the September 17, 1949 SS Noronic fire at Pier 9 in Toronto Harbour, drawing on survivor testimony, fire department records, and Kellock Inquiry transcripts."
+    },
+    {
+      "id": "SRC-DE-017",
+      "title": "Hot Box: The Mississauga Miracle",
+      "authors": [
+        "Jack Cahill"
+      ],
+      "year": 1980,
+      "publisher": "PaperJacks",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-7701-0130-5",
+      "notes": "Contemporary investigative account of the November 10, 1979 Mississauga CP Rail chlorine and propane derailment, Mayor Hazel McCallion's emergency leadership, and the zero-fatality evacuation of more than 200,000 Peel Region residents."
+    },
+    {
+      "id": "SRC-DE-018",
+      "title": "A Tornado Scenario for Barrie, Ontario",
+      "authors": [
+        "David Etkin",
+        "Soren E. Brun"
+      ],
+      "year": 2002,
+      "publisher": "Institute for Catastrophic Loss Reduction",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ICLR Research Paper Series No. 20",
+      "notes": "Severe-weather risk and historical impact study analyzing the May 31, 1985 Barrie F4 tornado (8 fatalities in Barrie, 12 across Ontario including Grand Valley and Tottenham) and southern Simcoe County tornado vulnerability."
+    },
+    {
+      "id": "SRC-DE-019",
+      "title": "The Politics of Power: Ontario Hydro and Its Government, 1906-1995",
+      "authors": [
+        "Neil B. Freeman"
+      ],
+      "year": 1996,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-7160-6",
+      "notes": "Standard scholarly history of Ontario Hydro's institutional evolution from Niagara hydroelectricity through thermal coal stations (R. L. Hearn, Lakeview) and the Pickering and Darlington CANDU nuclear megaprojects."
+    },
+    {
+      "id": "SRC-DE-020",
+      "title": "The End of Coal: Ontario's Coal Phase-Out",
+      "authors": [
+        "Melissa Harris",
+        "Marisa Beck",
+        "Ivetta Gerasimchuk"
+      ],
+      "year": 2015,
+      "publisher": "International Institute for Sustainable Development",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": "https://www.iisd.org",
+      "identifier": null,
+      "notes": "Policy case study documenting Ontario's 2003-2014 elimination of coal-fired electricity—beginning with the April 2005 closure of Mississauga's Lakeview Generating Station—and quantifying public-health, greenhouse-gas, and grid-reliability outcomes."
+    },
+    {
+      "id": "SRC-DE-021",
+      "title": "More Than an Island: A History of the Toronto Island",
+      "authors": [
+        "Sally Gibson"
+      ],
+      "year": 1984,
+      "publisher": "Irwin Publishing",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-7720-1446-7",
+      "notes": "Definitive historical study of the Toronto Peninsula and Islands from Gibraltar Point Lighthouse (1808-1809) and the April 13, 1858 Eastern Gap breach through Hanlan's Point Stadium and the post-1956 Metro Toronto residential-clearance struggle."
+    },
+    {
+      "id": "SRC-DE-025",
+      "title": "Unbuilt Toronto: A History of the City That Might Have Been",
+      "authors": [
+        "Mark Osbaldeston"
+      ],
+      "year": 2008,
+      "publisher": "Dundurn Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-55002-835-5",
+      "notes": "Urban-planning history illuminating unrealized civic, transit, and waterfront visions alongside realized landmark engineering decisions such as R. C. Harris's pre-built Prince Edward Viaduct subway deck."
+    },
+    {
+      "id": "SRC-DE-026",
+      "title": "I Remember Sunnyside: The Rise & Fall of a Magical Era",
+      "authors": [
+        "Mike Filey"
+      ],
+      "year": 1996,
+      "publisher": "Dundurn Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-55002-274-2",
+      "notes": "Illustrated social and infrastructural history of Sunnyside Amusement Park and the Sunnyside Bathing Pavilion (opened June 28, 1922) through its 1955 demolition to make way for the Gardiner Expressway."
+    },
+    {
+      "id": "SRC-DE-027",
+      "title": "Mount Pleasant Cemetery: An Illustrated Guide",
+      "authors": [
+        "Mike Filey"
+      ],
+      "year": 1999,
+      "publisher": "Dundurn Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-55002-322-0",
+      "notes": "Historical study of the Toronto General Burying Grounds Trust, the 1826-1855 Potter's Field at Bloor and Yonge, the 1850 Toronto Necropolis, and H. A. Engelhardt's 1876 Mount Pleasant rural garden cemetery."
+    },
+    {
+      "id": "SRC-DE-028",
+      "title": "July 8, 2013 Severe Storm Event Flood Summary and Watershed Analysis",
+      "authors": [
+        "Toronto and Region Conservation Authority"
+      ],
+      "year": 2013,
+      "publisher": "Toronto and Region Conservation Authority",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://trca.ca",
+      "identifier": null,
+      "notes": "Watershed hydrology and flood-event summary analyzing the slow-moving July 8, 2013 cloudburst (126 mm recorded at Pearson Airport), Don Valley Parkway and GO Rail corridor inundation, and urban stormwater vulnerability."
+    },
+    {
+      "id": "SRC-DE-029",
+      "title": "July 15, 2021 Barrie, Ontario EF2 Tornado Damage Survey and Event Summary",
+      "authors": [
+        "Northern Tornadoes Project"
+      ],
+      "year": 2021,
+      "publisher": "Western University",
+      "source_type": "peer_reviewed",
+      "tier": "tier2_scholarly",
+      "url": "https://www.uwo.ca/ntp/",
+      "identifier": null,
+      "notes": "High-resolution aerial and ground forensic engineering survey documenting the July 15, 2021 south-end Barrie EF2 tornado (maximum winds 210 km/h, 5 km track, 10-11 injuries, zero fatalities) and structural roofing failures."
+    },
+    {
+      "id": "SRC-DE-030",
+      "title": "Darlington Nuclear Refurbishment Completion and Darlington New Nuclear Project (BWRX-300 SMR) Project Documentation",
+      "authors": [
+        "Ontario Power Generation"
+      ],
+      "year": 2026,
+      "publisher": "Ontario Power Generation",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.opg.com",
+      "identifier": null,
+      "notes": "Official utility project records documenting the 3,512 MW four-unit Darlington CANDU refurbishment completion (2025-2026), Pickering Nuclear A retirement and Pickering B (2,064 MW) refurbishment, and the four-unit 1,200 MWe BWRX-300 SMR program."
+    },
+    {
+      "id": "SRC-DE-032",
+      "title": "City of Toronto Heritage Register and Civic Engineering Historical Assessments",
+      "authors": [
+        "City of Toronto Heritage Preservation Services"
+      ],
+      "year": 2024,
+      "publisher": "City of Toronto",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.toronto.ca",
+      "identifier": null,
+      "notes": "Municipal heritage designations and engineering dossiers covering Gibraltar Point Lighthouse (1808-1809), Frank Barber's Old Mill Bridge (1916), the Prince Edward Viaduct (1918) and Luminous Veil (2003), Yonge Boulevard Bridge (1929), and Rosehill and St. Clair Reservoirs."
+    },
+    {
+      "id": "SRC-DE-033",
+      "title": "Provincial Historical Plaques and Heritage Conservation Documentation (Corridor Landmarks)",
+      "authors": [
+        "Ontario Heritage Trust"
+      ],
+      "year": 2024,
+      "publisher": "Ontario Heritage Trust",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://www.heritagetrust.on.ca",
+      "identifier": null,
+      "notes": "Official provincial historical plaque texts and heritage property inventories documenting Gibraltar Point Lighthouse, St. James Cemetery (1844), Toronto Necropolis (1850), Hanlan's Point Stadium (1914 Babe Ruth milestone), and R. L. Hearn / Lakeview waterfront transitions."
+    },
+    {
+      "id": "SRC-DE-034",
+      "title": "Toronto Zoo Institutional History and Rouge Valley Conservation Record",
+      "authors": [
+        "Toronto Zoo"
+      ],
+      "year": 2025,
+      "publisher": "Toronto Zoo",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://www.torontozoo.com",
+      "identifier": null,
+      "notes": "Official institutional history detailing the August 15, 1974 opening of the 710-acre Metropolitan Toronto Zoo in Scarborough's Rouge River Valley, its zoogeographic pavilion master plan, and species conservation programs."
+    },
+    {
+      "id": "SRC-DE-037",
+      "title": "Canada's Top Ten Weather Stories and Historical Climate Extremes Archive",
+      "authors": [
+        "Environment and Climate Change Canada"
+      ],
+      "year": 2024,
+      "publisher": "Environment and Climate Change Canada",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.canada.ca/en/environment-climate-change.html",
+      "identifier": null,
+      "notes": "Federal meteorological records summarizing extreme corridor weather events including the July 1936 southern Ontario heat wave, May 31, 1985 Barrie tornado outbreak, January 1999 Toronto snowstorms (118 cm), July 8, 2013 flash flood, and December 2013 ice storm."
+    }
+  ]
+}

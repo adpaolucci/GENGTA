@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "shard": "22_wave6_entities_supplement",
+  "records": [
+    {
+      "id": "SRC-IE-001",
+      "title": "Remembrance of Patients Past: Patient Life at the Toronto Hospital for the Insane, 1870-1940",
+      "authors": ["Geoffrey Reaume"],
+      "year": 2000,
+      "publisher": "Oxford University Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-19-541538-4",
+      "notes": "Foundational patient-centred social history of the Provincial Lunatic Asylum / Toronto Hospital for the Insane at 999 Queen Street West (later CAMH), documenting institutional labour, daily life, and branch asylums (reissued by University of Toronto Press in 2009, ISBN 978-1-4426-1075-0)."
+    },
+    {
+      "id": "SRC-IE-002",
+      "title": "Dolmage v. Ontario: Huronia Regional Centre Class Action Settlement Approval",
+      "authors": ["Ontario Superior Court of Justice"],
+      "year": 2013,
+      "publisher": "Ontario Superior Court of Justice",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "2013 ONSC 6686; Settlement Approval Order, December 3, 2013 (written reasons December 5, 2013, Justice Barbara Conway)",
+      "notes": "Judicial approval of the $35 million class-action settlement compensating former residents of the Huronia Regional Centre in Orillia (1945-2009), followed by Premier Kathleen Wynne's formal apology in the Ontario Legislature on December 9, 2013."
+    },
+    {
+      "id": "SRC-IE-003",
+      "title": "In Fear of the Barbed Wire Fence: Canada's First National Internment Operations and the Ukrainian Canadians, 1914-1920",
+      "authors": ["Lubomyr Y. Luciuk"],
+      "year": 2001,
+      "publisher": "Kashtan Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-896354-22-4",
+      "notes": "Scholarly history of Canada's First World War national internment operations under the War Measures Act, including the Exhibition Park / Stanley Barracks receiving station and internment camp in Toronto (December 1914-October 1916)."
+    },
+    {
+      "id": "SRC-IE-007",
+      "title": "Her Worship: Hazel McCallion and the Development of Mississauga",
+      "authors": ["Tom Urbaniak"],
+      "year": 2009,
+      "publisher": "University of Toronto Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-8020-9602-9",
+      "notes": "Authoritative political biography of Hazel McCallion (1921-2023), Mayor of Mississauga (1978-2014), examining her leadership during the November 10, 1979 Mississauga train derailment and four decades of Peel suburban growth."
+    },
+    {
+      "id": "SRC-IE-009",
+      "title": "Electricity Act, 1998",
+      "authors": ["Legislative Assembly of Ontario"],
+      "year": 1998,
+      "publisher": "Queen's Printer for Ontario",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": "https://www.ontario.ca/laws/statute/98e15",
+      "identifier": "S.O. 1998, c. 15, Sched. A",
+      "notes": "Provincial statute restructuring Ontario Hydro effective April 1, 1999 into successor corporations including Ontario Power Generation Inc. (OPG), Hydro One Inc., and the Independent Electricity Market Operator / Independent Electricity System Operator (IESO)."
+    },
+    {
+      "id": "SRC-IE-010",
+      "title": "Centennial Centre of Science and Technology Act",
+      "authors": ["Legislative Assembly of Ontario"],
+      "year": 1965,
+      "publisher": "Queen's Printer for Ontario",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": "https://www.ontario.ca/laws/statute/90c05",
+      "identifier": "Bill 114 (June 1965); R.S.O. 1990, c. C.5",
+      "notes": "Enabling statute incorporating the Centennial Centre of Science and Technology (Ontario Science Centre), designed by Raymond Moriyama and opened in Don Mills on September 26, 1969."
+    },
+    {
+      "id": "SRC-IE-011",
+      "title": "Ontario Place Corporation Act",
+      "authors": ["Legislative Assembly of Ontario"],
+      "year": 1972,
+      "publisher": "Queen's Printer for Ontario",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": "https://www.ontario.ca/laws/statute/90o34",
+      "identifier": "S.O. 1972, c. 33; R.S.O. 1990, c. O.34",
+      "notes": "Provincial statute incorporating Ontario Place Corporation to manage the man-made Lake Ontario waterfront park and Cinesphere designed by Eberhard Zeidler (Craig, Zeidler and Strong), opened May 22, 1971."
+    },
+    {
+      "id": "SRC-IE-012",
+      "title": "Oak Ridges Moraine Groundwater Program (ORMGP): Regional Hydrogeological Database and Subsurface Mapping Portal",
+      "authors": ["Oak Ridges Moraine Groundwater Program"],
+      "year": 2026,
+      "publisher": "Oak Ridges Moraine Groundwater Program",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.oakridgeswater.ca/",
+      "identifier": "ORMGP Multi-Agency Partnership (est. 2001)",
+      "notes": "Official portal of the multi-municipal and conservation-authority hydrogeological partnership established in 2001 to monitor aquifers, water wells, and subsurface stratigraphy across the Oak Ridges Moraine and Greater Golden Horseshoe."
+    },
+    {
+      "id": "SRC-IE-013",
+      "title": "Mount Pleasant Group Corporate Heritage Archive: Potter's Field (1826), Toronto Necropolis (1850), and Mount Pleasant Cemetery (1876)",
+      "authors": ["Mount Pleasant Group of Cemeteries"],
+      "year": 2024,
+      "publisher": "Mount Pleasant Group",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://www.mountpleasantgroup.com/",
+      "identifier": "Trustees of the Toronto General Burying Grounds (est. 1826; inc. 1871)",
+      "notes": "Institutional heritage record of Toronto's non-sectarian cemetery trust from the 1826 York General Burying Ground (Potter's Field) through the 1850 Toronto Necropolis and 1876 Mount Pleasant Cemetery."
+    },
+    {
+      "id": "SRC-IE-016",
+      "title": "City of Vaughan Archives: Langstaff Industrial Farm and Concord Women's Industrial Farm Historical Files",
+      "authors": ["City of Vaughan Archives"],
+      "year": 2024,
+      "publisher": "City of Vaughan",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://www.vaughan.ca/",
+      "identifier": "Vaughan Archives Municipal Farm Collections (1911-1958)",
+      "notes": "Municipal archival documentation of the City of Toronto's acquisition of the initial 386-acre Russell farm in June 1911 (Langstaff Jail Farm, opened 1912, closed 1958) and the companion Concord Women's Industrial Farm (1913-1935)."
+    }
+  ]
+}

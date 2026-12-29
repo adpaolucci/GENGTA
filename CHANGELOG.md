@@ -2,6 +2,23 @@
 
 All notable construction waves, adversarial verification audits, tooling milestones, and release changes to **GENGTA** (*Historical Reference & Knowledge Base for the Lake Ontario–Lake Simcoe Corridor*) are documented here.
 
+## [1.3.0] — 2026-12-29
+
+### Wave 6: Institutional Landscapes, Heritage Farmsteads, Disasters/Energy & Open Geospatial Directory
+
+- **Monograph 10 — Institutional Farms, Asylums, Reformatories, Sanatoria & Internment Landscapes (1837–2026)**: Added `docs/themes/10-institutional-farms-asylums-and-reformatories.md` (8,248 prose words, 287 inline citations), `data/sources/18_institutional_landscapes.json`, `data/places/06_institutions_estates_landmarks.json`, `data/entities/06_institutions_estates_disasters.json`, and `data/timeline/10_institutions_disasters_landmarks.json`, featuring dedicated archival coverage of **Langstaff Jail Farm** (including `farm.paolucci.ca` open-heritage linkages), provincial asylums, reformatories, sanatoria, and wartime internment sites.
+- **Monograph 11 — Heritage Farmsteads, Country Estates, and Rural Crossroads (1794–2026)**: Added `docs/themes/11-heritage-farmsteads-estates-and-rural-crossroads.md` (10,428 prose words, 423 inline citations), `data/sources/19_farmsteads_estates.json`, and `data/places/07_farmsteads_estates.json`, documenting rural heritage farmsteads, country estates, and crossroads across York, Peel, Durham, and Simcoe with strict residential privacy hygiene.
+- **Monograph 12 — Major Disasters, Extreme Weather, Energy Transitions, and Civic Engineering Landmarks (1808–2026)**: Added `docs/themes/12-disasters-energy-and-engineering-landmarks.md` (11,519 prose words, 436 inline citations), `data/sources/20_disasters_energy.json`, and `data/timeline/11_disasters_energy_landmarks.json`.
+- **Gazetteer 8 — Open Data, Geospatial, 3D Digital Twin, and Digital Humanities Resource Directory**: Added `docs/gazetteer/open-data-geospatial-and-digital-resources.md` (7,960 prose words, 283 inline citations) and `data/sources/21_open_data_digital_resources.json`, cataloging municipal/provincial open-data portals, LiDAR/orthophoto archives, and corridor geospatial / 3D digital-twin initiatives including `deep.eyeeh.ca` (`EyeEh-deep`) and `farm.paolucci.ca`.
+- **Wave 6 Disputes, Supplemental Sources, Cross-Era Linking & 100% Unified Source Deduplication**: Added `data/disputes/wave6_disputes.json` (6 new disputes, `DSP-023`–`DSP-028`) and `data/sources/22_wave6_entities_supplement.json`, enriched `data/timeline/06_modern_1945_2026.json` and all Wave 6 timelines with cross-era `place_ids`/`entity_ids` (2,731 total graph links), completed 100% cross-shard source deduplication across all 22 source shards (821 unique sources, 0 orphans), and passed full adversarial verification with 0 errors and 0 warnings.
+- **Web Atlas (`gengta.eyeeh.ca`) & OG Card Polish**: Updated `scripts/build_web.py` (`og-card.svg` pill layout displaying live `26 Volumes`, `203,474 words`, `821 Sources`, `2,054 structured records`, and `430 Events & 296 Places` without overflow) and deployed all 26 lazy-loaded volumes and updated Open Data downloads live to `https://gengta.eyeeh.ca`.
+
+### Final v1.3.0 Verified Totals
+
+- **26 Volumes** (6 Era Volumes + 8 Gazetteers + 12 Thematic Monographs): **199,557** prose words (**203,474** total words), **8,001** inline `[SRC-...]` citations (`40.1` per 1,000 prose words), `0` Markdown hygiene issues.
+- **2,054 Structured Records across 51 JSON Shards**: **821** unique sources (**65.5% Tier 1+2**: 251 T1, 287 T2, 254 T3, 29 T4), **430** events, **296** places, **238** entities, **33** protected archaeology sites, **22** treaties/claims, **186** census rows, **28** historiographical disputes/myths.
+- **2,731 Cross-Era Links**: **1,944** event-to-place links (`429/430` events) + **787** event-to-entity links (`362/430` events).
+
 ## [1.2.0] — 2026-12-29
 
 ### Public Website (`https://gengta.eyeeh.ca`) & Canonical SHA-256 GitHub Release

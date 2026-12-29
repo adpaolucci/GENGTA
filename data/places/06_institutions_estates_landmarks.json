@@ -1,0 +1,743 @@
+{
+  "schema_version": "1.0",
+  "shard": "06_institutions_estates_landmarks",
+  "records": [
+    {
+      "id": "PLC-IL-001",
+      "name": "Langstaff Jail Farm (Toronto Municipal Farm / Langstaff Industrial Farm)",
+      "alternate_names": [
+        "Toronto Industrial Farm (Men's)",
+        "Langstaff Industrial Farm",
+        "Toronto Municipal Farm"
+      ],
+      "place_type": "landmark",
+      "lat": 43.8465,
+      "lon": -79.4135,
+      "coord_precision": "approximate",
+      "watershed": "Don River Watershed (East Don)",
+      "municipality_modern": "City of Richmond Hill / City of Markham",
+      "historic_jurisdiction": "Markham Township, York County",
+      "era_active": "1911-1958 (land disposed 1982-1984)",
+      "description": "Minimum-security municipal agricultural prison farm acquired by the City of Toronto in 1911-1912 (initially 386 acres from the Russell farm, expanding with companion holdings to ~940-1,000 acres bounded broadly by Yonge Street, Bayview Avenue, Highway 7, and 16th Avenue) to relieve Don Jail overcrowding through farm, dairy, and quarry labour; closed 1958 and sold for suburban redevelopment starting in 1982-1984.",
+      "source_ids": [
+        "SRC-IE-016",
+        "SRC-IL-006",
+        "SRC-IL-008",
+        "SRC-IL-013",
+        "SRC-IL-033"
+      ]
+    },
+    {
+      "id": "PLC-IL-002",
+      "name": "Historic Langstaff Crossroads (Yonge Street and Highway 7)",
+      "alternate_names": [
+        "Langstaff Corners",
+        "Langstaff Village"
+      ],
+      "place_type": "hamlet_village",
+      "lat": 43.8414,
+      "lon": -79.4296,
+      "coord_precision": "exact",
+      "watershed": "Don River Watershed",
+      "municipality_modern": "City of Vaughan / City of Markham / City of Richmond Hill",
+      "historic_jurisdiction": "Vaughan and Markham Townships, York County",
+      "era_active": "c. 1804-present",
+      "description": "Historic Yonge Street crossroads named for New Jersey-born pioneer settler John Langstaff (1774-1865) at the municipal tripoint of Vaughan, Markham, and Richmond Hill, anchoring early stagecoach taverns, the adjacent 1912-1958 Langstaff Jail Farm, and modern regional transit corridors.",
+      "source_ids": [
+        "SRC-IE-016",
+        "SRC-IL-033"
+      ]
+    },
+    {
+      "id": "PLC-IL-003",
+      "name": "Langstaff GO Station",
+      "alternate_names": [
+        "101 Red Maple Road GO Station"
+      ],
+      "place_type": "infrastructure",
+      "lat": 43.8375,
+      "lon": -79.4225,
+      "coord_precision": "exact",
+      "watershed": "Don River Watershed (East Don)",
+      "municipality_modern": "City of Richmond Hill",
+      "historic_jurisdiction": "Markham Township, York County",
+      "era_active": "May 1, 1978-present",
+      "description": "Regional commuter rail and bus hub on the GO Transit Richmond Hill Line opened May 1, 1978 on the southern margin of the former Langstaff Jail Farm lands near Highway 7 and Red Maple Road.",
+      "source_ids": [
+        "SRC-IL-030",
+        "SRC-IL-033"
+      ]
+    },
+    {
+      "id": "PLC-IL-004",
+      "name": "Langstaff Gateway Secondary Plan Urban Growth Centre",
+      "alternate_names": [
+        "Langstaff Gateway Secondary Plan District",
+        "Markham Langstaff Urban Growth Centre"
+      ],
+      "place_type": "infrastructure",
+      "lat": 43.833,
+      "lon": -79.419,
+      "coord_precision": "approximate",
+      "watershed": "Don River Watershed (East Don)",
+      "municipality_modern": "City of Markham",
+      "historic_jurisdiction": "Markham Township, York County",
+      "era_active": "2010-present",
+      "description": "47-hectare (116-acre) high-density transit-oriented urban growth centre in Markham adopted under the 2010 Langstaff Gateway Secondary Plan between Yonge Street, Highway 7, Highway 407, and Bayview Avenue on former Langstaff institutional and industrial corridor lands.",
+      "source_ids": [
+        "SRC-IL-030",
+        "SRC-IL-033"
+      ]
+    },
+    {
+      "id": "PLC-IL-005",
+      "name": "Langstaff EcoPark and Keffer Marsh",
+      "alternate_names": [
+        "Langstaff EcoPark",
+        "Keffer Marsh"
+      ],
+      "place_type": "wetland",
+      "lat": 43.8123,
+      "lon": -79.4854,
+      "coord_precision": "approximate",
+      "watershed": "Don River Watershed (Upper West Don)",
+      "municipality_modern": "City of Vaughan",
+      "historic_jurisdiction": "Vaughan Township, York County",
+      "era_active": "Late 20th century-present",
+      "description": "Engineered wetland restoration and riparian regeneration zone along the Upper West Don River and Bartley Smith Greenway near Langstaff Road in Vaughan, providing flood attenuation and wildlife habitat.",
+      "source_ids": [
+        "SRC-IL-031"
+      ]
+    },
+    {
+      "id": "PLC-IL-006",
+      "name": "German Mills Meadow and Natural Habitat",
+      "alternate_names": [
+        "German Mills Meadow"
+      ],
+      "place_type": "landmark",
+      "lat": 43.8172,
+      "lon": -79.3732,
+      "coord_precision": "approximate",
+      "watershed": "Don River Watershed (German Mills Creek)",
+      "municipality_modern": "City of Markham",
+      "historic_jurisdiction": "Markham Township, York County",
+      "era_active": "1970s remediation-present",
+      "description": "26-hectare naturalized meadow and bird-habitat reserve south of John Street and west of Leslie Street in Markham, reclaimed from a mid-twentieth-century aggregate pit and capped municipal landfill near historic German Mills.",
+      "source_ids": [
+        "SRC-IL-032"
+      ]
+    },
+    {
+      "id": "PLC-IL-007",
+      "name": "Concord Women's Industrial Farm",
+      "alternate_names": [
+        "Women's Farm at Concord",
+        "Toronto Municipal Farm for Women"
+      ],
+      "place_type": "landmark",
+      "lat": 43.802,
+      "lon": -79.458,
+      "coord_precision": "approximate",
+      "watershed": "Don River Watershed (Upper West Don)",
+      "municipality_modern": "City of Vaughan",
+      "historic_jurisdiction": "Vaughan Township, York County",
+      "era_active": "1915-1935 (land acquired c. 1913-1914)",
+      "description": "200-acre sister municipal correctional farm established by the City of Toronto in Concord (Vaughan, north of Steeles Avenue between Bathurst and Dufferin Streets) to house female petty offenders, worked jointly with daily male inmate details from Langstaff and investigated alongside Langstaff in the 1926 provincial inquiry.",
+      "source_ids": [
+        "SRC-IE-016",
+        "SRC-IL-006",
+        "SRC-IL-008"
+      ]
+    },
+    {
+      "id": "PLC-IL-008",
+      "name": "Toronto Central Prison and Surviving Roman Catholic Chapel",
+      "alternate_names": [
+        "Central Prison Chapel",
+        "Ontario Central Prison",
+        "70 East Liberty Street"
+      ],
+      "place_type": "landmark",
+      "lat": 43.6385,
+      "lon": -79.4151,
+      "coord_precision": "exact",
+      "watershed": "Lake Ontario Direct Drainage (Garrison Creek)",
+      "municipality_modern": "City of Toronto",
+      "historic_jurisdiction": "City of Toronto, York County",
+      "era_active": "1874-1915 (1877 chapel preserved)",
+      "description": "Notorious provincial adult-male industrial prison west of Strachan Avenue in Liberty Village designed by Kivas Tully (authorized 1871, opened June 1874, closed 1915), famed for brutal convict labour and surviving through its inmate-built 1877 Roman Catholic Chapel.",
+      "source_ids": [
+        "SRC-IL-002",
+        "SRC-IL-019",
+        "SRC-LP-025"
+      ]
+    },
+    {
+      "id": "PLC-IL-009",
+      "name": "Andrew Mercer Reformatory for Females Site (Lamport Stadium)",
+      "alternate_names": [
+        "1155 King Street West",
+        "Mercer Reformatory"
+      ],
+      "place_type": "landmark",
+      "lat": 43.6382,
+      "lon": -79.4231,
+      "coord_precision": "exact",
+      "watershed": "Lake Ontario Direct Drainage",
+      "municipality_modern": "City of Toronto",
+      "historic_jurisdiction": "City of Toronto, York County",
+      "era_active": "August 28, 1880-April 1969",
+      "description": "Site of Canada's first dedicated prison for women at 1155 King Street West (now Allan A. Lamport Stadium), designed by Kivas Tully and built with Central Prison convict labour; housed over 20,000 women and girls before the November 1964 York County Grand Jury abuse exposé precipitated its April 1969 closure.",
+      "source_ids": [
+        "SRC-IL-004",
+        "SRC-IL-009",
+        "SRC-IL-010",
+        "SRC-IL-016",
+        "SRC-IL-017",
+        "SRC-IL-018"
+      ]
+    },
+    {
+      "id": "PLC-IL-010",
+      "name": "Victoria Industrial School, Ontario Brick and Tile Plant, and Toronto South Detention Centre Site",
+      "alternate_names": [
+        "Mimico Reformatory",
+        "Mimico Correctional Centre",
+        "160 Horner Avenue"
+      ],
+      "place_type": "landmark",
+      "lat": 43.6099,
+      "lon": -79.5162,
+      "coord_precision": "exact",
+      "watershed": "Mimico Creek Watershed",
+      "municipality_modern": "City of Toronto (Etobicoke)",
+      "historic_jurisdiction": "Etobicoke Township, York County",
+      "era_active": "1887-present",
+      "description": "Continuous 140-year carceral complex along Horner Avenue in Mimico/Etobicoke encompassing the Victoria Industrial School for Boys (May 1887-1935), the inmate-operated Ontario Brick and Tile Plant (1887/1913), WWII POW Camp 22, Mimico Correctional Centre (1968-2011), and the 1,650-bed Toronto South Detention Centre and Toronto Intermittent Centre (opened January 2014).",
+      "source_ids": [
+        "SRC-IL-003",
+        "SRC-IL-019",
+        "SRC-IL-020",
+        "SRC-IL-028",
+        "SRC-IL-037"
+      ]
+    },
+    {
+      "id": "PLC-IL-011",
+      "name": "Toronto (Don) Jail and Riverdale Isolation Hospital (Bridgepoint Campus)",
+      "alternate_names": [
+        "550 Gerrard Street East",
+        "14 St. Matthews Road",
+        "Hennick Bridgepoint Hospital"
+      ],
+      "place_type": "landmark",
+      "lat": 43.6663,
+      "lon": -79.3544,
+      "coord_precision": "exact",
+      "watershed": "Don River Watershed",
+      "municipality_modern": "City of Toronto",
+      "historic_jurisdiction": "City of Toronto, York County",
+      "era_active": "1864-present",
+      "description": "Historic east-Don Valley institutional campus uniting William Thomas's 1864 Renaissance Revival Don Jail (old wing closed 1977; 1958 east wing closed December 2013) with the adjacent 1891 Riverdale Isolation Hospital for smallpox, scarlet fever, and diphtheria, now integrated into Hennick Bridgepoint Hospital (opened March 2013).",
+      "source_ids": [
+        "SRC-IL-024",
+        "SRC-LP-025"
+      ]
+    },
+    {
+      "id": "PLC-IL-012",
+      "name": "Provincial Lunatic Asylum / 999 Queen Street West (CAMH)",
+      "alternate_names": [
+        "1001 Queen Street West",
+        "Toronto Hospital for the Insane",
+        "Queen Street Mental Health Centre"
+      ],
+      "place_type": "landmark",
+      "lat": 43.6435,
+      "lon": -79.4173,
+      "coord_precision": "exact",
+      "watershed": "Lake Ontario Direct Drainage (Garrison Creek)",
+      "municipality_modern": "City of Toronto",
+      "historic_jurisdiction": "City of Toronto, York County",
+      "era_active": "January 26, 1850-present",
+      "description": "Upper Canada's first permanent public psychiatric asylum, authorized in 1839 (2 Vict., c. 11), designed by John George Howard, and opened January 26, 1850; famed for its surviving 1860-1889 patient-built brick boundary walls, renumbered 1001 Queen Street West in 1979, and merged into the Centre for Addiction and Mental Health (CAMH) in 1998.",
+      "source_ids": [
+        "SRC-IE-001",
+        "SRC-IL-001",
+        "SRC-IL-014",
+        "SRC-IL-015"
+      ]
+    },
+    {
+      "id": "PLC-IL-013",
+      "name": "Lakeshore Psychiatric Hospital (Humber College Lakeshore Campus)",
+      "alternate_names": [
+        "Mimico Branch Asylum",
+        "Ontario Hospital, New Toronto",
+        "3199 Lake Shore Boulevard West"
+      ],
+      "place_type": "landmark",
+      "lat": 43.5978,
+      "lon": -79.5158,
+      "coord_precision": "exact",
+      "watershed": "Lake Ontario Direct Drainage (Etobicoke Shoreline)",
+      "municipality_modern": "City of Toronto (Etobicoke)",
+      "historic_jurisdiction": "New Toronto / Etobicoke Township, York County",
+      "era_active": "January 21, 1890-1979 (Humber College 1991-present)",
+      "description": "Pioneering cottage-plan psychiatric hospital designed by Kivas Tully as the Mimico Branch Asylum to relieve overcrowding at 999 Queen Street West; constructed largely with patient labour (including underground service tunnels), operated 1890-1979, and adaptively reused since 1991 as Humber Polytechnic's Lakeshore Campus.",
+      "source_ids": [
+        "SRC-IE-001",
+        "SRC-IL-014",
+        "SRC-IL-034"
+      ]
+    },
+    {
+      "id": "PLC-IL-014",
+      "name": "Lakeshore Psychiatric Hospital Cemetery",
+      "alternate_names": [
+        "Mimico Asylum Cemetery",
+        "231 Evans Avenue"
+      ],
+      "place_type": "landmark",
+      "lat": 43.6172,
+      "lon": -79.5184,
+      "coord_precision": "exact",
+      "watershed": "Mimico Creek Watershed",
+      "municipality_modern": "City of Toronto (Etobicoke)",
+      "historic_jurisdiction": "Etobicoke Township, York County",
+      "era_active": "1890-1974 (preserved heritage cemetery)",
+      "description": "Segregated institutional burial ground near Horner and Evans Avenues in Etobicoke holding the remains of 1,511 Lakeshore Psychiatric Hospital patients who died between 1890 and 1974 without family claim or private burial funds.",
+      "source_ids": [
+        "SRC-IE-001",
+        "SRC-IL-034"
+      ]
+    },
+    {
+      "id": "PLC-IL-015",
+      "name": "Ontario Hospital Whitby / Whitby Psychiatric Hospital (Ontario Shores)",
+      "alternate_names": [
+        "Whitby Hospital for the Insane",
+        "700 Gordon Street, Whitby",
+        "Ontario Shores Centre for Mental Health Sciences"
+      ],
+      "place_type": "landmark",
+      "lat": 43.8483,
+      "lon": -78.9457,
+      "coord_precision": "exact",
+      "watershed": "Lynde Creek / Lake Ontario Direct Drainage",
+      "municipality_modern": "Town of Whitby",
+      "historic_jurisdiction": "Whitby Township, Ontario County",
+      "era_active": "1916-present",
+      "description": "Expansive lakefront cottage-plan psychiatric campus designed by architect James Govan (1911-1916), serving first as a First World War Military Convalescent Hospital (1917-1919) before operating as Ontario Hospital, Whitby until its 1996 modernization as Whitby Mental Health Centre (renamed Ontario Shores Centre for Mental Health Sciences in 2009).",
+      "source_ids": [
+        "SRC-IL-014",
+        "SRC-IL-035"
+      ]
+    },
+    {
+      "id": "PLC-IL-016",
+      "name": "Huronia Regional Centre (Orillia Asylum for Idiots)",
+      "alternate_names": [
+        "Ontario Hospital School, Orillia",
+        "Memorial Avenue, Orillia"
+      ],
+      "place_type": "landmark",
+      "lat": 44.5798,
+      "lon": -79.4283,
+      "coord_precision": "exact",
+      "watershed": "Lake Simcoe Watershed",
+      "municipality_modern": "City of Orillia",
+      "historic_jurisdiction": "Orillia Township, Simcoe County",
+      "era_active": "September 25, 1876-March 31, 2009",
+      "description": "Canada's oldest and largest residential institution for people with developmental disabilities, opened September 25, 1876 on Lake Simcoe's western shore and closed March 31, 2009 amid systemic abuse exposés culminating in the $35 million Dolmage v. Ontario (2013 ONSC 6686) class-action settlement and Premier Kathleen Wynne's December 9, 2013 apology.",
+      "source_ids": [
+        "SRC-IE-002",
+        "SRC-IL-012",
+        "SRC-IL-022",
+        "SRC-IL-023"
+      ]
+    },
+    {
+      "id": "PLC-IL-017",
+      "name": "Huronia Regional Centre Cemetery and Survivors Memorial Monument",
+      "alternate_names": [
+        "Huronia Cemetery, Memorial Avenue"
+      ],
+      "place_type": "landmark",
+      "lat": 44.5815,
+      "lon": -79.4342,
+      "coord_precision": "approximate",
+      "watershed": "Lake Simcoe Watershed",
+      "municipality_modern": "City of Orillia",
+      "historic_jurisdiction": "Orillia Township, Simcoe County",
+      "era_active": "1876-present (monument unveiled August 24, 2019)",
+      "description": "Institutional burial ground west of Memorial Avenue in Orillia containing over 2,000 former Huronia Regional Centre residents interred in unmarked or number-coded graves; commemorated by the survivor-led Survivors Memorial Monument unveiled August 24, 2019.",
+      "source_ids": [
+        "SRC-IE-002",
+        "SRC-IL-023",
+        "SRC-IL-038"
+      ]
+    },
+    {
+      "id": "PLC-IL-018",
+      "name": "Toronto Free Hospital for the Consumptive Poor / Weston Sanatorium (West Park)",
+      "alternate_names": [
+        "Weston Sanatorium",
+        "82 Buttonwood Avenue",
+        "West Park Healthcare Centre"
+      ],
+      "place_type": "landmark",
+      "lat": 43.689,
+      "lon": -79.5083,
+      "coord_precision": "exact",
+      "watershed": "Humber River Watershed",
+      "municipality_modern": "City of Toronto (York / Mount Dennis)",
+      "historic_jurisdiction": "York Township, York County",
+      "era_active": "September 1904-present",
+      "description": "Pioneering free tuberculosis sanatorium opened in September 1904 by Sir William Gage's National Sanitarium Association on the 40-acre Buttonwood Farm overlooking the Humber River after urban NIMBY opposition blocked central Toronto sites; initially housed patients in repurposed streetcars and evolved into West Park Healthcare Centre (amalgamated with UHN with a new hospital opening in 2024).",
+      "source_ids": [
+        "SRC-IL-024",
+        "SRC-IL-036"
+      ]
+    },
+    {
+      "id": "PLC-IL-019",
+      "name": "Stanley Barracks (WWI Exhibition Park Internment Camp)",
+      "alternate_names": [
+        "New Fort York",
+        "Toronto Internment Receiving Station"
+      ],
+      "place_type": "fort_post",
+      "lat": 43.6326,
+      "lon": -79.4126,
+      "coord_precision": "exact",
+      "watershed": "Lake Ontario Direct Drainage",
+      "municipality_modern": "City of Toronto",
+      "historic_jurisdiction": "City of Toronto, York County",
+      "era_active": "1841-present (internment camp Dec. 14, 1914-Oct. 2, 1916)",
+      "description": "1841 limestone British military barracks at Exhibition Place whose West Block operated from December 14, 1914 to October 2, 1916 under the War Measures Act as Toronto's First World War receiving and detention station for interned Ukrainian, Austro-Hungarian, and German civilians prior to transfer to remote labour camps.",
+      "source_ids": [
+        "SRC-IE-003",
+        "SRC-IL-007",
+        "SRC-IL-027",
+        "SRC-IL-028",
+        "SRC-OD-079"
+      ]
+    },
+    {
+      "id": "PLC-IL-020",
+      "name": "Dr. Barnardo's Boys' Receiving Home (50 Peter Street)",
+      "alternate_names": [
+        "50-52 Peter Street Barnardo Home",
+        "Toronto Barnardo Boys' Home"
+      ],
+      "place_type": "landmark",
+      "lat": 43.6468,
+      "lon": -79.3935,
+      "coord_precision": "exact",
+      "watershed": "Lake Ontario Direct Drainage",
+      "municipality_modern": "City of Toronto",
+      "historic_jurisdiction": "City of Toronto, York County",
+      "era_active": "1909-1922",
+      "description": "Toronto Canadian headquarters and receiving hub for Dr. Thomas Barnardo's child emigration scheme (succeeding 214 Farley Avenue), through which thousands of impoverished British Home Children were processed for farm apprenticeship and domestic service across York, Peel, Ontario, and Simcoe counties.",
+      "source_ids": [
+        "SRC-IL-025",
+        "SRC-IL-026"
+      ]
+    },
+    {
+      "id": "PLC-IL-021",
+      "name": "Toronto House of Industry (87 Elm Street)",
+      "alternate_names": [
+        "Elm Street Poorhouse",
+        "87 Elm Street"
+      ],
+      "place_type": "landmark",
+      "lat": 43.6567,
+      "lon": -79.3862,
+      "coord_precision": "exact",
+      "watershed": "Lake Ontario Direct Drainage",
+      "municipality_modern": "City of Toronto",
+      "historic_jurisdiction": "City of Toronto, York County",
+      "era_active": "1848-present (institution founded 1837)",
+      "description": "Nineteenth-century Toronto's premier public-private poor relief and work-test institution, founded in 1837 and housed since 1848 in architect William Thomas's brick building at Elm and Elizabeth Streets in St. John's Ward.",
+      "source_ids": [
+        "SRC-IL-021",
+        "SRC-LP-025"
+      ]
+    },
+    {
+      "id": "PLC-IL-022",
+      "name": "Home for Incurables / E. W. Bickle Centre (130 Dunn Avenue)",
+      "alternate_names": [
+        "Queen Elizabeth Hospital",
+        "130 Dunn Avenue"
+      ],
+      "place_type": "landmark",
+      "lat": 43.6366,
+      "lon": -79.4309,
+      "coord_precision": "exact",
+      "watershed": "Lake Ontario Direct Drainage",
+      "municipality_modern": "City of Toronto (Parkdale)",
+      "historic_jurisdiction": "Parkdale / City of Toronto, York County",
+      "era_active": "1880-present (founded 1874)",
+      "description": "Long-term chronic-care hospital founded in 1874 for patients with untreatable chronic illness excluded from acute general hospitals, relocated to 130 Dunn Avenue in Parkdale in 1880 and continuing today as Toronto Rehab's E. W. Bickle Centre.",
+      "source_ids": [
+        "SRC-IL-021",
+        "SRC-IL-024"
+      ]
+    },
+    {
+      "id": "PLC-IL-023",
+      "name": "Vanier Centre for Women (Original Brampton Campus, 1969-2003)",
+      "alternate_names": [
+        "Vanier Institute for Women",
+        "McLaughlin Road South, Brampton (adjacent to 109 McLaughlin Road South)"
+      ],
+      "place_type": "landmark",
+      "lat": 43.6696,
+      "lon": -79.7657,
+      "coord_precision": "approximate",
+      "watershed": "Credit River / Fletcher's Creek Watershed",
+      "municipality_modern": "City of Brampton",
+      "historic_jurisdiction": "Chinguacousy Township / Town of Brampton, Peel County",
+      "era_active": "January 29, 1969-2003",
+      "description": "Cottage-style provincial women's correctional facility on McLaughlin Road South in Brampton (adjacent to the Ontario Correctional Institute at 109 McLaughlin Road South) opened January 29, 1969 to replace Toronto's scandal-ridden Andrew Mercer Reformatory, operating until provincial women's corrections moved to Milton in 2003.",
+      "source_ids": [
+        "SRC-IL-010",
+        "SRC-IL-018"
+      ]
+    },
+    {
+      "id": "PLC-IL-024",
+      "name": "York County Industrial Home (York Manor, Newmarket)",
+      "alternate_names": [
+        "York County House of Refuge",
+        "194 Eagle Street, Newmarket"
+      ],
+      "place_type": "landmark",
+      "lat": 44.0455,
+      "lon": -79.4688,
+      "coord_precision": "exact",
+      "watershed": "Holland River Watershed (East Holland)",
+      "municipality_modern": "Town of Newmarket",
+      "historic_jurisdiction": "Whitchurch Township / Newmarket, York County",
+      "era_active": "1883-present (modernized as Newmarket Health Centre)",
+      "description": "York County's municipal poorhouse and institutional farm erected on Eagle Street in Newmarket in 1883 to shelter indigent, elderly, and homeless county residents outside county jails.",
+      "source_ids": [
+        "SRC-IL-005",
+        "SRC-LP-025"
+      ]
+    },
+    {
+      "id": "PLC-IL-025",
+      "name": "Peel County House of Refuge (Peel Manor, Brampton)",
+      "alternate_names": [
+        "Peel Manor",
+        "525 Main Street North, Brampton"
+      ],
+      "place_type": "landmark",
+      "lat": 43.7029,
+      "lon": -79.7832,
+      "coord_precision": "exact",
+      "watershed": "Etobicoke Creek Watershed",
+      "municipality_modern": "City of Brampton",
+      "historic_jurisdiction": "Chinguacousy Township / Brampton, Peel County",
+      "era_active": "1898-present",
+      "description": "Peel County's municipal House of Refuge opened in 1898 under Ontario's 1890 Houses of Refuge Act to relocate poor and elderly wards out of the Peel County Jail; evolved continuously into Peel Manor seniors' campus.",
+      "source_ids": [
+        "SRC-IL-005",
+        "SRC-LP-025"
+      ]
+    },
+    {
+      "id": "PLC-IL-026",
+      "name": "Simcoe County House of Refuge (Simcoe Manor, Beeton)",
+      "alternate_names": [
+        "Simcoe Manor",
+        "5988 8th Line, Beeton"
+      ],
+      "place_type": "landmark",
+      "lat": 44.0814,
+      "lon": -79.7777,
+      "coord_precision": "exact",
+      "watershed": "Nottawasaga River Watershed (Beeton Creek)",
+      "municipality_modern": "Town of New Tecumseth",
+      "historic_jurisdiction": "Tecumseth Township, Simcoe County",
+      "era_active": "1898-present",
+      "description": "100-acre municipal poorhouse farm opened near Beeton in 1898 under the Houses of Refuge Act with capacity for up to 200 indigent and elderly Simcoe County residents, evolving into Simcoe Manor.",
+      "source_ids": [
+        "SRC-IL-005",
+        "SRC-LP-025"
+      ]
+    },
+    {
+      "id": "PLC-IL-027",
+      "name": "Ontario County House of Refuge (High Street Manor, Whitby)",
+      "alternate_names": [
+        "Fairview Lodge Predecessor",
+        "300 High Street, Whitby"
+      ],
+      "place_type": "landmark",
+      "lat": 43.8803,
+      "lon": -78.9499,
+      "coord_precision": "exact",
+      "watershed": "Lynde Creek Watershed",
+      "municipality_modern": "Town of Whitby",
+      "historic_jurisdiction": "Town of Whitby, Ontario County",
+      "era_active": "1903-present",
+      "description": "Ontario County's municipal poorhouse constructed on High Street in Whitby between 1901 and 1903 under the Houses of Refuge Act, preserved today as High Street Manor.",
+      "source_ids": [
+        "SRC-IL-005",
+        "SRC-LP-025"
+      ]
+    },
+    {
+      "id": "PLC-IL-028",
+      "name": "Bowmanville Boys' Training School and WWII Camp 30",
+      "alternate_names": [
+        "Camp 30 (Bowmanville POW Camp)",
+        "Pine Ridge School",
+        "2020 Lambs Road, Bowmanville"
+      ],
+      "place_type": "landmark",
+      "lat": 43.9269,
+      "lon": -78.6667,
+      "coord_precision": "exact",
+      "watershed": "Bowmanville Creek Watershed",
+      "municipality_modern": "Municipality of Clarington",
+      "historic_jurisdiction": "Darlington Township / Bowmanville, Durham County",
+      "era_active": "1925-1980s (Camp 30 1941-1945; National Historic Site)",
+      "description": "Progressive cottage-plan juvenile training school established in 1925 on land donated by J. H. H. Jury that replaced Mimico's Victoria Industrial School model, converted during the Second World War (1941-1945) into Camp 30 holding senior German officers.",
+      "source_ids": [
+        "SRC-IL-020",
+        "SRC-IL-028",
+        "SRC-IL-029"
+      ]
+    },
+    {
+      "id": "PLC-IL-029",
+      "name": "Toronto General Hospital (University Avenue / Elizabeth Street)",
+      "alternate_names": [
+        "200 Elizabeth Street",
+        "York General Hospital"
+      ],
+      "place_type": "landmark",
+      "lat": 43.6596,
+      "lon": -79.3883,
+      "coord_precision": "exact",
+      "watershed": "Lake Ontario Direct Drainage",
+      "municipality_modern": "City of Toronto",
+      "historic_jurisdiction": "City of Toronto, York County",
+      "era_active": "1829-present (chartered 1819; College St. campus 1913)",
+      "description": "Ontario's flagship teaching hospital (chartered 1819, opened 1829 at King and John, relocated to Gerrard East 1856 and College/University in 1913), anchoring downtown Toronto's Hospital Row alongside SickKids and the 1848 House of Industry.",
+      "source_ids": [
+        "SRC-IL-021",
+        "SRC-IL-024"
+      ]
+    },
+    {
+      "id": "PLC-IL-030",
+      "name": "The Hospital for Sick Children (SickKids)",
+      "alternate_names": [
+        "555 University Avenue",
+        "SickKids"
+      ],
+      "place_type": "landmark",
+      "lat": 43.6573,
+      "lon": -79.3872,
+      "coord_precision": "exact",
+      "watershed": "Lake Ontario Direct Drainage",
+      "municipality_modern": "City of Toronto",
+      "historic_jurisdiction": "City of Toronto, York County",
+      "era_active": "April 1875-present",
+      "description": "Canada's premier pediatric hospital and research centre founded in April 1875 by Elizabeth McMaster and a committee of Toronto women in a rented house with six iron cots, anchoring Toronto's Hospital Row.",
+      "source_ids": [
+        "SRC-IL-021",
+        "SRC-IL-024"
+      ]
+    },
+    {
+      "id": "PLC-IL-031",
+      "name": "Osgoode Hall (Law Society and Court of Appeal for Ontario)",
+      "alternate_names": [
+        "130 Queen Street West"
+      ],
+      "place_type": "landmark",
+      "lat": 43.6522,
+      "lon": -79.3856,
+      "coord_precision": "exact",
+      "watershed": "Lake Ontario Direct Drainage",
+      "municipality_modern": "City of Toronto",
+      "historic_jurisdiction": "Town of York / City of Toronto, York County",
+      "era_active": "1829-present",
+      "description": "Landmark neoclassical seat of the Law Society of Ontario and the Court of Appeal for Ontario on Queen Street West (built 1829-1832 by John Ewart, expanded 1844-1846 by H. B. Lane and 1856-1859 by Cumberland & Storm, fenced 1866-1867).",
+      "source_ids": [
+        "SRC-LP-020",
+        "SRC-LP-022"
+      ]
+    },
+    {
+      "id": "PLC-IL-032",
+      "name": "Peel County Courthouse and Jail (PAMA)",
+      "alternate_names": [
+        "9 Wellington Street East, Brampton",
+        "Peel Art Gallery, Museum and Archives"
+      ],
+      "place_type": "landmark",
+      "lat": 43.6849,
+      "lon": -79.7576,
+      "coord_precision": "exact",
+      "watershed": "Etobicoke Creek Watershed",
+      "municipality_modern": "City of Brampton",
+      "historic_jurisdiction": "Brampton, Peel County",
+      "era_active": "January 1867-present",
+      "description": "Venetian Gothic / Italianate county courthouse and stone gaol designed by William Kauffmann and opened in January 1867 upon Peel County's separation from York County; preserved as the Peel Art Gallery, Museum and Archives (PAMA).",
+      "source_ids": [
+        "SRC-LP-024",
+        "SRC-LP-025"
+      ]
+    },
+    {
+      "id": "PLC-IL-033",
+      "name": "Ontario County Courthouse (Whitby Centennial Building)",
+      "alternate_names": [
+        "416 Centre Street South, Whitby"
+      ],
+      "place_type": "landmark",
+      "lat": 43.8754,
+      "lon": -78.9438,
+      "coord_precision": "exact",
+      "watershed": "Lynde Creek Watershed",
+      "municipality_modern": "Town of Whitby",
+      "historic_jurisdiction": "Whitby, Ontario County",
+      "era_active": "1854-present",
+      "description": "Classical Revival brick and limestone courthouse designed by Frederic Cumberland and William Storm (1852-1854) serving as the judicial seat of Ontario County for over a century; preserved as Whitby's Centennial Building.",
+      "source_ids": [
+        "SRC-LP-024",
+        "SRC-LP-041"
+      ]
+    },
+    {
+      "id": "PLC-IL-034",
+      "name": "Simcoe County Courthouse (Court House Hill, Barrie)",
+      "alternate_names": [
+        "75 Mulcaster Street, Barrie"
+      ],
+      "place_type": "landmark",
+      "lat": 44.3925,
+      "lon": -79.6847,
+      "coord_precision": "exact",
+      "watershed": "Lake Simcoe Watershed (Kempenfelt Bay)",
+      "municipality_modern": "City of Barrie",
+      "historic_jurisdiction": "Simcoe District / Simcoe County",
+      "era_active": "1843-present",
+      "description": "Historic judicial ridge overlooking Kempenfelt Bay where Simcoe District erected its 1843 stone courthouse and Thomas Young-designed gaol, expanded in 1877 and continuing today as Simcoe County's modern courthouse at 75 Mulcaster Street.",
+      "source_ids": [
+        "SRC-LP-024",
+        "SRC-LP-025"
+      ]
+    }
+  ]
+}

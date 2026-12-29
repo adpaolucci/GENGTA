@@ -28,9 +28,9 @@ Every non-source record (`event`, `place`, `treaty`, `archaeology`, `entity`, `d
 "source_ids": ["SRC-UPC-001", "SRC-TRT-004"]
 ```
 
-### Narrative Chapters (`docs/**/*.md`)
+### Narrative Chapters (`docs/eras/`, `docs/gazetteer/`, `docs/themes/`)
 
-Inline citations in Markdown prose reference canonical source IDs inside square brackets:
+Inline citations in Markdown prose—spanning Era Volumes (`docs/eras/*.md`), Gazetteer reference guides (`docs/gazetteer/*.md`), and Thematic Monographs (`docs/themes/*.md`)—reference canonical source IDs inside square brackets:
 
 - Single source: `[SRC-GEO-001]`
 - Multiple sources: `[SRC-GEO-001; SRC-GEO-004]` or `[SRC-GEO-001, SRC-GEO-004]`
@@ -55,7 +55,7 @@ Each bibliographic entry in `data/sources/*.json` stores:
 
 ## 4. Markdown Currency Formatting Convention
 
-When citing historical monetary figures in Markdown prose or tables (such as treaty payments, railway subsidies, or census property valuations), always escape literal dollar signs (`\$1,700`, `\$145 million`) or wrap monetary tokens in backticks (`` `$10` ``) so Markdown renderers with KaTeX math support do not misinterpret paired dollar signs as inline LaTeX equations.
+When citing historical monetary figures in Markdown prose or tables (such as treaty payments, railway subsidies, or census property valuations), always escape literal dollar signs (`\$1,700`, `\$145 million`) or wrap monetary tokens in backticks (`` `$10` ``) so Markdown renderers with KaTeX math support do not misinterpret paired dollar signs as inline LaTeX equations. Inside inline code spans (backticks), `$` already renders literally—do **not** add a backslash inside backticks (write `` `$145 million` ``, never `` `\$145 million` ``). Run `python scripts/audit_corpus.py` to check for both unescaped `$` traps and backtick-wrapped literal backslash traps.
 
 ## 5. How to Cite GENGTA
 

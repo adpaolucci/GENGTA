@@ -24,6 +24,7 @@ SCRIPTS_DIR = REPO_ROOT / "scripts"
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
+import audit_corpus  # noqa: E402
 import build_db  # noqa: E402
 import build_site  # noqa: E402
 import query_kb  # noqa: E402
@@ -331,6 +332,13 @@ def _create_synthetic_repo(base: Path, *, object_format: str = "sha256") -> Path
         "````\n",
         encoding="utf-8",
     )
+    theme_path = base / "docs" / "themes" / "01_watershed_ecology.md"
+    theme_path.parent.mkdir(parents=True, exist_ok=True)
+    theme_path.write_text(
+        "# Watersheds & Hydrogeology Monograph\n\n"
+        "The Oak Ridges Moraine feeds the Humber, Don, and Holland rivers [SRC-GEO-001].\n",
+        encoding="utf-8",
+    )
     return base
 
 
@@ -374,7 +382,8 @@ class TestSyntheticPipeline(unittest.TestCase):
             report = validate_kb.validate_repository(root, strict=True, check_git=True)
             self.assertTrue(report["ok"], f"Errors: {report['errors']} Warnings: {report['warnings']}")
             self.assertEqual(report["git_object_format"], "sha256")
-            self.assertEqual(report["doc_citations_checked"], 2)
+            self.assertEqual(report["doc_citations_checked"], 3)
+            self.assertEqual(report["docs_by_category"].get("themes"), 1)
             self.assertEqual(report["orphan_source_count"], 0)
 
             buf = io.StringIO()
@@ -476,7 +485,8 @@ class TestSyntheticPipeline(unittest.TestCase):
             self.assertTrue(out_db.is_file())
             self.assertEqual(manifest["counts"]["events"], 2)
             self.assertEqual(manifest["counts"]["places"], 3)
-            self.assertEqual(manifest["counts"]["doc_chapters"], 1)
+            self.assertEqual(manifest["counts"]["doc_chapters"], 2)
+            self.assertEqual(manifest["doc_category_counts"].get("themes"), 1)
             for fname in (
                 "sources.json",
                 "events.json",
@@ -531,6 +541,8 @@ class TestSyntheticPipeline(unittest.TestCase):
                 ["--db", str(out_db), "--json", "demographics", "--jurisdiction", "Toronto"],
                 ["--db", str(out_db), "--json", "source", "SRC-TRT-001"],
                 ["--db", str(out_db), "source", "SRC-GEO-001"],
+                ["--db", str(out_db), "--json", "docs"],
+                ["--db", str(out_db), "--json", "docs", "--category", "themes"],
             ]
             for argv in commands:
                 buf = io.StringIO()
@@ -598,10 +610,136 @@ class TestSyntheticPipeline(unittest.TestCase):
                 "function safeHref(",
                 "function norm(",
                 "function fmtCoords(",
+                "function formatChicago(",
+                "function formatBibTeX(",
+                "function openEntityDossier(",
+                "function zoomMap(",
+                'id="panel-themes"',
+                'id="entity-modal"',
+                'id="btn-copy-chicago"',
+                'id="btn-copy-bibtex"',
+                'id="layer-iroquois"',
+                'id="layer-escarpment"',
+                'id="layer-yonge"',
+                'id="layer-rail1853"',
+                'id="layer-highways"',
+                'id="map-zoom-in"',
                 "Oak Ridges Moraine",
                 "Mantle Site",
             ):
                 self.assertIn(marker, content, f"Missing expected site marker: {marker}")
+
+            # Verify thematic monograph embedded with category 'themes'
+            theme_docs = [d for d in kb_payload["docs"] if d["category"] == "themes"]
+            self.assertEqual(len(theme_docs), 1)
+            self.assertIn("Hydrogeology Monograph", theme_docs[0]["title"])
+
+            # Verify generated JS parses & bundles cleanly with bun (when available)
+            if shutil.which("bun"):
+                m = re.search(r"<script>(.*)</script>", content, re.S)
+                self.assertIsNotNone(m)
+                js_path = out_html.parent / "verify_bundle.js"
+                js_path.write_text(m.group(1), encoding="utf-8")
+                res = subprocess.run(
+                    ["bun", "build", str(js_path), "--outdir", str(out_html.parent / "bun_out")],
+                    capture_output=True,
+                    text=True,
+                    check=False,
+                )
+                self.assertEqual(res.returncode, 0, f"bun build failed: {res.stdout}\n{res.stderr}")
+
+    def test_audit_corpus_diagnostics_suggest_links_and_hygiene(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = _create_synthetic_repo(Path(tmp) / "gengta_audit")
+
+            # Add an event after 1790 with a >20y gap (1805 -> 1853) and unlinked Fort Rouille mention
+            _write_json(
+                root / "data" / "timeline" / "rail.json",
+                {
+                    "schema_version": "1.0",
+                    "shard": "rail",
+                    "records": [
+                        {
+                            "id": "EVT-IN-001",
+                            "title": "Northern Railway Reaches Holland Landing near Fort Rouillé",
+                            "era": "industrial_rail",
+                            "date_start": "1853-06-13",
+                            "date_end": None,
+                            "date_display": "13 June 1853",
+                            "date_precision": "exact_day",
+                            "sort_year": 1853,
+                            "summary": "Tracks reached Holland Landing while Étienne Brûlé's legacy remained famous near Fort Rouillé.",
+                            "significance": "Linked Lake Ontario to Lake Simcoe by steam rail.",
+                            "themes": ["railways", "transportation"],
+                            "place_names": ["Holland Landing", "Fort Rouillé"],
+                            "place_ids": [],
+                            "entity_ids": [],
+                            "confidence": "verified",
+                            "source_ids": ["SRC-GEO-001"],
+                        }
+                    ],
+                },
+            )
+
+            # Add a second place shard overlapping Fort Rouille + a backtick `\$145M` trap in a theme doc
+            _write_json(
+                root / "data" / "places" / "overlap.json",
+                {
+                    "schema_version": "1.0",
+                    "shard": "overlap",
+                    "records": [
+                        {
+                            "id": "PLC-OV-001",
+                            "name": "Fort Rouille",
+                            "alternate_names": ["Fort Toronto"],
+                            "place_type": "fort_post",
+                            "lat": 43.6312,
+                            "lon": -79.4234,
+                            "coord_precision": "exact",
+                            "watershed": "Humber / Lake Ontario Waterfront",
+                            "municipality_modern": "Toronto",
+                            "historic_jurisdiction": "York Township",
+                            "era_active": "1750–1759",
+                            "description": "Synthetic overlap test.",
+                            "source_ids": ["SRC-TRT-001"],
+                        }
+                    ],
+                },
+            )
+            bad_theme = root / "docs" / "themes" / "02_hygiene_test.md"
+            bad_theme.write_text(
+                "# Hygiene Monograph\n\n"
+                "Backtick literal trap: `\\$145M` should be flagged [SRC-TRT-001].\n",
+                encoding="utf-8",
+            )
+
+            report = audit_corpus.run_corpus_audit(root, suggest_links=True, gap_years=20)
+            self.assertIn("core", report["source_tiers_by_shard"])
+            self.assertEqual(report["doc_categories"].get("themes"), 2)
+            self.assertGreater(report["chapters"]["overall_citations_per_1000_words"], 0)
+            self.assertTrue(
+                any(g["gap_years"] == 48.0 for g in report["timeline_coverage"]["multi_decade_gaps_post_1790"])
+            )
+            self.assertGreaterEqual(len(report["overlaps"]["place_name_overlaps"]), 1)
+            self.assertGreaterEqual(len(report["overlaps"]["place_coordinate_proximity_overlaps"]), 1)
+            hyg_kinds = {iss["kind"] for iss in report["markdown_hygiene"]["issues"]}
+            self.assertIn("backtick_escaped_dollar", hyg_kinds)
+
+            sugg_by_ev = {s["event_id"]: s for s in report["link_suggestions"]["suggestions"]}
+            self.assertIn("EVT-IN-001", sugg_by_ev)
+            sp_ids = {p["id"] for p in sugg_by_ev["EVT-IN-001"]["suggested_place_ids"]}
+            se_ids = {e["id"] for e in sugg_by_ev["EVT-IN-001"]["suggested_entity_ids"]}
+            self.assertIn("PLC-UPC-001", sp_ids)
+            self.assertIn("PLC-CON-001", sp_ids)
+            self.assertIn("ENT-CON-001", se_ids)
+
+            # Verify CLI --json --suggest-links exits 0
+            buf = io.StringIO()
+            with redirect_stdout(buf):
+                rc = audit_corpus.main(["--root", str(root), "--suggest-links", "--json"])
+            self.assertEqual(rc, 0)
+            parsed = json.loads(buf.getvalue())
+            self.assertIn("link_suggestions", parsed)
 
     def test_regression_nan_url_scheme_arch_coords_and_md_bom(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

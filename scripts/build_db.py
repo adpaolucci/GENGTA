@@ -214,6 +214,12 @@ def load_corpus(root: Path) -> dict[str, Any]:
     if docs_dir.is_dir():
         for md_path in sorted(docs_dir.rglob("*.md")):
             docs.append(parse_markdown_doc(root, md_path))
+    cat_rank = {"eras": 0, "gazetteer": 1, "themes": 2}
+    docs.sort(key=lambda d: (cat_rank.get(d["category"], 99), d["rel_path"]))
+
+    doc_category_counts: dict[str, int] = {}
+    for d in docs:
+        doc_category_counts[d["category"]] = doc_category_counts.get(d["category"], 0) + 1
 
     git_fmt, git_commit = _git_info(root)
     era_counts: dict[str, int] = {}
@@ -246,6 +252,7 @@ def load_corpus(root: Path) -> dict[str, Any]:
         },
         "era_counts": era_counts,
         "source_tier_counts": tier_counts,
+        "doc_category_counts": doc_category_counts,
         "shards": shards_loaded,
     }
 

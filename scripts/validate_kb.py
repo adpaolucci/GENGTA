@@ -828,13 +828,17 @@ def validate_repository(
         if eid not in entity_ids_defined:
             errors.append(f"{ctx}: unresolved entity_id '{eid}'")
 
-    # Scan docs/**/*.md for BOM, [SRC-...] citations, and unescaped $ currency traps
+    # Scan docs/**/*.md (eras/, gazetteer/, themes/, etc.) for BOM, [SRC-...] citations, and unescaped $ traps
     docs_dir = root / "docs"
     doc_files_scanned = 0
     doc_citations_checked = 0
+    docs_by_category: dict[str, int] = {}
     if docs_dir.is_dir():
         for md_path in sorted(docs_dir.rglob("*.md")):
             doc_files_scanned += 1
+            rel_under_docs = md_path.relative_to(docs_dir)
+            category = rel_under_docs.parts[0] if len(rel_under_docs.parts) > 1 else "general"
+            docs_by_category[category] = docs_by_category.get(category, 0) + 1
             rel_md = _rel(root, md_path)
             has_bom, cites, traps = _scan_markdown_file(md_path, check_citations=True)
             if has_bom:
@@ -877,6 +881,7 @@ def validate_repository(
         "counts": counts,
         "shard_counts": shard_counts,
         "docs_scanned": doc_files_scanned,
+        "docs_by_category": docs_by_category,
         "doc_citations_checked": doc_citations_checked,
         "orphan_source_count": len(orphan_sources),
         "error_count": len(errors),
@@ -930,8 +935,10 @@ def main(argv: list[str] | None = None) -> int:
             print(f"Git object format: {report['git_object_format']}")
         counts_str = ", ".join(f"{k}={v}" for k, v in report["counts"].items())
         print(f"Records: {counts_str}")
+        cat_str = ", ".join(f"{k}={v}" for k, v in sorted(report["docs_by_category"].items()))
+        cat_suffix = f" [{cat_str}]" if cat_str else ""
         print(
-            f"Docs scanned: {report['docs_scanned']} "
+            f"Docs scanned: {report['docs_scanned']}{cat_suffix} "
             f"(citations checked: {report['doc_citations_checked']})"
         )
         print(f"Errors: {report['error_count']} | Warnings: {report['warning_count']}")

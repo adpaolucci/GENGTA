@@ -773,21 +773,81 @@ table.data-table tbody tr:hover { background: #faf8f4; }
   border-color: transparent;
 }
 
-/* Modal for source inspection */
-dialog#src-modal {
-  max-width: 660px;
+/* Modal for source & entity inspection */
+dialog#src-modal, dialog#entity-modal {
+  max-width: 720px;
   width: 92vw;
+  max-height: 86vh;
+  overflow-y: auto;
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 20px 24px;
   box-shadow: 0 12px 36px rgba(0,0,0,0.28);
 }
-dialog#src-modal::backdrop { background: rgba(19, 41, 61, 0.55); }
+dialog#src-modal::backdrop, dialog#entity-modal::backdrop { background: rgba(19, 41, 61, 0.55); }
 .modal-head {
   display: flex;
   justify-content: space-between;
   align-items: start;
   gap: 12px;
+}
+.cite-export-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+.cite-preview {
+  margin: 10px 0 0;
+  padding: 10px 12px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+  display: none;
+}
+.dossier-event {
+  border-left: 3px solid var(--accent);
+  background: var(--surface-alt);
+  padding: 8px 11px;
+  border-radius: 0 6px 6px 0;
+  margin: 8px 0;
+  font-size: 0.86rem;
+}
+.map-zoom-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 14px;
+}
+.map-zoom-bar span {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  min-width: 38px;
+  text-align: center;
+  color: var(--ink-muted);
+}
+.chapter-group-lbl {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+  margin: 10px 0 6px;
+}
+.entity-card-clickable {
+  cursor: pointer;
+  transition: border-color 0.14s, transform 0.12s;
+}
+.entity-card-clickable:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
 }
 .empty-state {
   padding: 28px;
@@ -831,7 +891,8 @@ footer {
     <button data-tab="demographics">Demographics</button>
     <button data-tab="disputes">Historiography &amp; Myths</button>
     <button data-tab="entities">Entities</button>
-    <button data-tab="chapters">Era Chapters</button>
+    <button data-tab="chapters">Era Volumes &amp; Gazetteers</button>
+    <button data-tab="themes">Thematic Monographs</button>
     <button data-tab="bibliography">Bibliography</button>
     <button data-tab="search" id="search-tab-btn" style="display:none;">Search Results</button>
   </nav>
@@ -872,7 +933,7 @@ footer {
     </div>
   </section>
 
-  <!-- INTERACTIVE SVG CORRIDOR MAP -->
+  <!-- INTERACTIVE SVG CORRIDOR MAP v2 -->
   <section id="panel-map" class="panel">
     <div class="card">
       <div class="filters">
@@ -882,31 +943,37 @@ footer {
         <label>Watershed
           <select id="map-watershed"><option value="">All Watersheds</option></select>
         </label>
-        <label style="flex-direction:row;align-items:center;gap:6px;margin-top:14px;">
-          <input type="checkbox" id="layer-moraine" checked /> Oak Ridges Moraine
-        </label>
-        <label style="flex-direction:row;align-items:center;gap:6px;margin-top:14px;">
-          <input type="checkbox" id="layer-rivers" checked /> Rivers
-        </label>
-        <label style="flex-direction:row;align-items:center;gap:6px;margin-top:14px;">
-          <input type="checkbox" id="layer-trails" checked /> Carrying-Place / Yonge Axis
-        </label>
-        <label style="flex-direction:row;align-items:center;gap:6px;margin-top:14px;">
-          <input type="checkbox" id="layer-labels" /> Place Labels
-        </label>
+        <div class="map-zoom-bar" aria-label="Map zoom controls">
+          <button type="button" class="btn" id="map-zoom-in" title="Zoom in">+</button>
+          <span id="map-zoom-readout">1.0&times;</span>
+          <button type="button" class="btn" id="map-zoom-out" title="Zoom out">&minus;</button>
+          <button type="button" class="btn" id="map-zoom-reset" title="Reset pan and zoom">Reset</button>
+        </div>
         <button type="button" class="btn" id="map-reset-types" style="margin-top:14px;">All Types</button>
+      </div>
+      <div class="filters" style="padding:8px 14px;gap:12px;">
+        <strong style="font-size:0.78rem;color:var(--ink-muted);text-transform:uppercase;letter-spacing:0.04em;">Layers:</strong>
+        <label style="flex-direction:row;align-items:center;gap:5px;"><input type="checkbox" id="layer-moraine" checked /> Oak Ridges Moraine</label>
+        <label style="flex-direction:row;align-items:center;gap:5px;"><input type="checkbox" id="layer-iroquois" checked /> Lake Iroquois Shoreline</label>
+        <label style="flex-direction:row;align-items:center;gap:5px;"><input type="checkbox" id="layer-escarpment" checked /> Niagara Escarpment</label>
+        <label style="flex-direction:row;align-items:center;gap:5px;"><input type="checkbox" id="layer-rivers" checked /> Rivers</label>
+        <label style="flex-direction:row;align-items:center;gap:5px;"><input type="checkbox" id="layer-trails" checked /> Carrying-Place Trails</label>
+        <label style="flex-direction:row;align-items:center;gap:5px;"><input type="checkbox" id="layer-yonge" checked /> Yonge Street</label>
+        <label style="flex-direction:row;align-items:center;gap:5px;"><input type="checkbox" id="layer-rail1853" checked /> 1853 Northern Railway</label>
+        <label style="flex-direction:row;align-items:center;gap:5px;"><input type="checkbox" id="layer-highways" checked /> Hwys 400/401/404/407</label>
+        <label style="flex-direction:row;align-items:center;gap:5px;"><input type="checkbox" id="layer-labels" /> Place Labels</label>
       </div>
       <div class="map-layout">
         <div>
           <div class="map-stage" id="map-stage">
-            <svg id="corridor-svg" viewBox="0 0 720 770" role="img" aria-label="Interactive Geographic Map of the Lake Ontario to Lake Simcoe Corridor"></svg>
+            <svg id="corridor-svg" viewBox="0 0 720 770" style="cursor:grab;" role="img" aria-label="Interactive Geographic Map of the Lake Ontario to Lake Simcoe Corridor"></svg>
             <div class="map-tooltip" id="map-tooltip"></div>
           </div>
           <div class="legend-pills" id="map-legend"></div>
         </div>
-        <div class="card" style="margin-bottom:0;" id="place-inspector">
-          <h3>Select a Corridor Place</h3>
-          <p class="muted">Click any marker on the SVG corridor map to inspect its coordinates, watershed, modern and historic jurisdictions, alternate names, linked timeline events, and primary citations.</p>
+        <div class="card" style="margin-bottom:0;max-height:790px;overflow-y:auto;" id="place-inspector">
+          <h3>Place Dossier</h3>
+          <p class="muted">Drag to pan and use +/&minus;/scroll to zoom. Click any marker on the corridor map to open its full Place Dossier with coordinates, watershed, jurisdictions, linked timeline events across all eras, and citations.</p>
           <p class="muted" id="map-count-summary"></p>
         </div>
       </div>
@@ -1070,15 +1137,28 @@ footer {
     <div id="ent-list"></div>
   </section>
 
-  <!-- CHAPTERS -->
+  <!-- ERA VOLUMES & GAZETTEERS -->
   <section id="panel-chapters" class="panel">
     <div class="chapters-layout">
       <div class="card" style="padding:14px;">
-        <h3 style="margin-bottom:10px;">Narrative Chapters</h3>
+        <h3 style="margin-bottom:8px;">Era Volumes &amp; Gazetteers</h3>
         <div class="chapter-list" id="chapter-list"></div>
       </div>
       <div class="card chapter-prose" id="chapter-view">
-        <div class="empty-state">Select a chapter to read.</div>
+        <div class="empty-state">Select a volume or gazetteer to read.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THEMATIC MONOGRAPHS (docs/themes/) -->
+  <section id="panel-themes" class="panel">
+    <div class="chapters-layout">
+      <div class="card" style="padding:14px;">
+        <h3 style="margin-bottom:8px;">Thematic Monographs</h3>
+        <div class="chapter-list" id="themes-list"></div>
+      </div>
+      <div class="card chapter-prose" id="themes-view">
+        <div class="empty-state">Thematic monographs under <code>docs/themes/</code> will appear here.</div>
       </div>
     </div>
   </section>
@@ -1115,6 +1195,21 @@ footer {
     <button type="button" class="btn" id="modal-close">Close</button>
   </div>
   <div id="modal-src-body" style="margin-top:12px;"></div>
+  <div class="cite-export-bar" id="modal-cite-bar" style="display:none;">
+    <strong style="font-size:0.8rem;color:var(--ink-muted);">Export Citation:</strong>
+    <button type="button" class="btn" id="btn-copy-chicago">Copy Chicago</button>
+    <button type="button" class="btn" id="btn-copy-bibtex">Copy BibTeX</button>
+    <span id="modal-copy-status" class="muted" style="font-size:0.8rem;"></span>
+  </div>
+  <pre id="modal-cite-preview" class="cite-preview"></pre>
+</dialog>
+
+<dialog id="entity-modal">
+  <div class="modal-head">
+    <h3 id="modal-ent-title" style="margin:0;font-family:var(--font-serif);"></h3>
+    <button type="button" class="btn" id="ent-modal-close">Close</button>
+  </div>
+  <div id="modal-ent-body" style="margin-top:12px;"></div>
 </dialog>
 
 <footer>
@@ -1212,23 +1307,129 @@ function fmtNum(n) {
   return Number(n || 0).toLocaleString("en-US");
 }
 
-/* Source Modal */
+/* Offline Citation Generators (Chicago 17th & BibTeX) + Source Modal */
+function formatChicago(s) {
+  const authors = (s.authors || []).filter(Boolean);
+  let authorStr = "Unknown Author";
+  if (authors.length === 1) authorStr = authors[0];
+  else if (authors.length === 2) authorStr = `${authors[0]} and ${authors[1]}`;
+  else if (authors.length > 2) authorStr = `${authors.slice(0, -1).join(", ")}, and ${authors[authors.length - 1]}`;
+  if (!authorStr.endsWith(".")) authorStr += ".";
+
+  const isArticle = s.source_type === "peer_reviewed" || s.source_type === "news_contemporary";
+  const titleStr = isArticle ? `"${s.title}."` : `${s.title}.`;
+  const pubParts = [s.publisher, String(s.year)].filter(Boolean).join(", ");
+  const extras = [];
+  if (s.identifier) extras.push(s.identifier);
+  const href = safeHref(s.url);
+  if (href) extras.push(href);
+  return [authorStr, titleStr, pubParts ? pubParts + "." : "", extras.join(". ")].filter(Boolean).join(" ").trim();
+}
+
+function bibEsc(str) {
+  return String(str == null ? "" : str)
+    .replace(/\\/g, "\\textbackslash{}")
+    .replace(/([{}%&#_])/g, "\\$1");
+}
+
+function formatBibTeX(s) {
+  const typeMap = {
+    peer_reviewed: "article",
+    academic_monograph: "book",
+    archaeological_report: "techreport",
+    government_official: "techreport",
+    reference_encyclopedia: "incollection"
+  };
+  const entryType = typeMap[s.source_type] || "misc";
+  const key = "gengta_" + String(s.id || "src").toLowerCase().replace(/[^a-z0-9]+/g, "_");
+  const fields = [
+    `  author = {${bibEsc((s.authors || []).join(" and ") || "Unknown")}}`,
+    `  title = {{${bibEsc(s.title)}}}`,
+    `  year = {${bibEsc(s.year)}}`
+  ];
+  if (s.publisher) {
+    const pubField = entryType === "article" ? "journal" : (entryType === "techreport" ? "institution" : "publisher");
+    fields.push(`  ${pubField} = {${bibEsc(s.publisher)}}`);
+  }
+  if (s.identifier) {
+    const ident = String(s.identifier).trim();
+    if (/^doi:/i.test(ident)) fields.push(`  doi = {${bibEsc(ident.replace(/^doi:\s*/i, ""))}}`);
+    else if (/^10\.\d{4,9}\//.test(ident)) fields.push(`  doi = {${bibEsc(ident)}}`);
+    else if (/^isbn/i.test(ident)) fields.push(`  isbn = {${bibEsc(ident.replace(/^isbn[-:\s]*/i, ""))}}`);
+    else fields.push(`  note = {${bibEsc(ident)}}`);
+  }
+  const href = safeHref(s.url);
+  if (href) fields.push(`  url = {${bibEsc(href)}}`);
+  return `@${entryType}{${key},\n${fields.join(",\n")}\n}`;
+}
+
+async function copyOfflineText(text) {
+  if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+    try {
+      await navigator.clipboard.writeText(text);
+      return true;
+    } catch (_) { /* fall back to execCommand below */ }
+  }
+  const ta = document.createElement("textarea");
+  ta.value = text;
+  ta.setAttribute("readonly", "");
+  ta.style.position = "fixed";
+  ta.style.opacity = "0";
+  document.body.appendChild(ta);
+  ta.select();
+  let ok = false;
+  try { ok = document.execCommand("copy"); } catch (_) { ok = false; }
+  document.body.removeChild(ta);
+  return ok;
+}
+
 const srcModal = document.getElementById("src-modal");
+let activeModalSource = null;
 document.getElementById("modal-close").addEventListener("click", () => srcModal.close());
 srcModal.addEventListener("click", e => { if (e.target === srcModal) srcModal.close(); });
+
+document.getElementById("btn-copy-chicago").addEventListener("click", async () => {
+  if (!activeModalSource) return;
+  const txt = formatChicago(activeModalSource);
+  const pre = document.getElementById("modal-cite-preview");
+  pre.textContent = txt;
+  pre.style.display = "block";
+  const ok = await copyOfflineText(txt);
+  document.getElementById("modal-copy-status").textContent = ok ? "Copied Chicago citation!" : "Ready to copy below.";
+});
+
+document.getElementById("btn-copy-bibtex").addEventListener("click", async () => {
+  if (!activeModalSource) return;
+  const txt = formatBibTeX(activeModalSource);
+  const pre = document.getElementById("modal-cite-preview");
+  pre.textContent = txt;
+  pre.style.display = "block";
+  const ok = await copyOfflineText(txt);
+  document.getElementById("modal-copy-status").textContent = ok ? "Copied BibTeX entry!" : "Ready to copy below.";
+});
+
 document.addEventListener("click", e => {
   const btn = e.target.closest(".cite-chip[data-src]");
   if (!btn) return;
+  e.stopPropagation();
   openSourceModal(btn.getAttribute("data-src"));
 });
 
 function openSourceModal(id) {
   const s = SOURCE_MAP[id];
+  activeModalSource = s || null;
   const titleEl = document.getElementById("modal-src-title");
   const bodyEl = document.getElementById("modal-src-body");
+  const barEl = document.getElementById("modal-cite-bar");
+  const preEl = document.getElementById("modal-cite-preview");
+  document.getElementById("modal-copy-status").textContent = "";
+  preEl.style.display = "none";
+  preEl.textContent = "";
+
   if (!s) {
     titleEl.textContent = id;
     bodyEl.innerHTML = "<p>Source metadata not found in compiled index.</p>";
+    barEl.style.display = "none";
   } else {
     titleEl.textContent = `${s.id}: ${s.title}`;
     const href = safeHref(s.url);
@@ -1247,8 +1448,93 @@ function openSourceModal(id) {
       <p><strong>Notes:</strong> ${esc(s.notes)}</p>
       <p class="muted">Referenced ${SOURCE_CITE_COUNT[s.id] || 0} time(s) across GENGTA.</p>
     `;
+    barEl.style.display = "flex";
   }
-  srcModal.showModal();
+  if (!srcModal.open) srcModal.showModal();
+}
+
+/* Entity Dossier Modal */
+const entityModal = document.getElementById("entity-modal");
+document.getElementById("ent-modal-close").addEventListener("click", () => entityModal.close());
+entityModal.addEventListener("click", e => { if (e.target === entityModal) entityModal.close(); });
+
+function jumpToTimelineEvent(eventId) {
+  if (entityModal.open) entityModal.close();
+  switchTab("timeline");
+  let target = document.getElementById(`rec-${eventId}`);
+  if (!target) {
+    resetTabFilters("timeline");
+    target = document.getElementById(`rec-${eventId}`);
+  }
+  if (target) target.scrollIntoView({ behavior: "smooth", block: "center" });
+}
+
+function getLinkedEventsForEntity(ent) {
+  const baseName = norm(String(ent.name || "").replace(/\s*\([^)]*\)\s*/g, " ").trim());
+  const fullName = norm(ent.name || "");
+  const cands = [...new Set([fullName, baseName])].filter(x => x.length >= 5);
+  const res = [];
+  for (const ev of KB.events) {
+    const isDirect = (ev.entity_ids || []).includes(ent.id);
+    let isMention = false;
+    if (!isDirect && cands.length) {
+      const hay = norm(`${ev.title} ${ev.summary} ${ev.significance}`);
+      isMention = cands.some(c => {
+        const idx = hay.indexOf(c);
+        if (idx === -1) return false;
+        const before = idx === 0 ? " " : hay[idx - 1];
+        const after = idx + c.length >= hay.length ? " " : hay[idx + c.length];
+        return !/[a-z0-9]/.test(before) && !/[a-z0-9]/.test(after);
+      });
+    }
+    if (isDirect || isMention) {
+      res.push({ ev, matchType: isDirect ? "Direct Link" : "Cross-Era Mention" });
+    }
+  }
+  return res;
+}
+
+function openEntityDossier(entId) {
+  const ent = KB.entities.find(x => x.id === entId);
+  if (!ent) return;
+  const linked = getLinkedEventsForEntity(ent);
+  const allSources = [...new Set([...(ent.source_ids || []), ...linked.flatMap(x => x.ev.source_ids || [])])];
+
+  document.getElementById("modal-ent-title").textContent = ent.name;
+  const evHtml = linked.length
+    ? linked.map(({ ev, matchType }) => `
+        <div class="dossier-event">
+          <div class="event-head">
+            <strong>${esc(ev.date_display)} &mdash; ${esc(ev.title)}</strong>
+            <div>
+              <span class="pill era-${esc(ev.era)}">${esc(ERA_LABELS[ev.era] || ev.era)}</span>
+              <span class="pill">${esc(matchType)}</span>
+            </div>
+          </div>
+          <p style="margin:4px 0;">${esc(ev.summary)}</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
+            <div>${citeButtons(ev.source_ids)}</div>
+            <button type="button" class="btn ent-jump-ev" data-evid="${esc(ev.id)}" style="padding:3px 8px;font-size:0.76rem;">View in Timeline</button>
+          </div>
+        </div>
+      `).join("")
+    : '<p class="muted">No timeline events currently linked to this entity.</p>';
+
+  const bodyEl = document.getElementById("modal-ent-body");
+  bodyEl.innerHTML = `
+    <p><span class="pill">${esc(ent.id)}</span> <span class="pill">${esc(ent.entity_type.replace(/_/g, " "))}</span> <span class="pill">${esc(ent.lifespan_or_active)}</span></p>
+    <p><strong>Role:</strong> ${esc(ent.role)}</p>
+    <p>${esc(ent.biography_or_summary)}</p>
+    <p class="muted"><strong>Corridor Connection:</strong> ${esc(ent.corridor_connection)}</p>
+    <p><strong>Primary Entity Sources:</strong> ${citeButtons(ent.source_ids)}</p>
+    <h4 style="margin:14px 0 6px;font-family:var(--font-serif);">Linked Timeline Events Across Eras (${linked.length})</h4>
+    ${evHtml}
+    ${allSources.length > (ent.source_ids || []).length ? `<p style="margin-top:12px;"><strong>All Dossier Sources (${allSources.length}):</strong> ${citeButtons(allSources)}</p>` : ""}
+  `;
+  bodyEl.querySelectorAll(".ent-jump-ev").forEach(btn => {
+    btn.addEventListener("click", () => jumpToTimelineEvent(btn.getAttribute("data-evid")));
+  });
+  if (!entityModal.open) entityModal.showModal();
 }
 
 /* Tab switching */
@@ -1270,6 +1556,8 @@ document.getElementById("nav-tabs").addEventListener("click", e => {
 /* 1. OVERVIEW */
 function renderOverview() {
   const c = KB.manifest.counts;
+  const themeDocs = KB.docs.filter(d => d.category === "themes");
+  const coreDocs = KB.docs.filter(d => d.category !== "themes");
   const kpis = [
     { val: c.events, lbl: "Timeline Events", tab: "timeline" },
     { val: c.places, lbl: "Corridor Places", tab: "map" },
@@ -1279,7 +1567,8 @@ function renderOverview() {
     { val: c.demographics, lbl: "Census Data Points", tab: "demographics" },
     { val: c.disputes, lbl: "Disputes & Myths", tab: "disputes" },
     { val: c.sources, lbl: "Verified Sources", tab: "bibliography" },
-    { val: c.doc_chapters, lbl: `Chapters (${fmtNum(c.doc_words)} words)`, tab: "chapters" }
+    { val: coreDocs.length, lbl: `Era & Gazetteer Docs (${fmtNum(c.doc_words)} words)`, tab: "chapters" },
+    { val: themeDocs.length, lbl: "Thematic Monographs", tab: "themes" }
   ];
   document.getElementById("kpi-grid").innerHTML = kpis.map(k => `
     <div class="kpi" data-jump="${k.tab}">
@@ -1377,15 +1666,68 @@ const RIVERS = [
   { name: "Black River", pts: [[44.08,-79.26],[44.20,-79.32],[44.32,-79.35]] },
   { name: "Pefferlaw River", pts: [[44.11,-79.06],[44.23,-79.16],[44.33,-79.22]] }
 ];
-const CARRYING_PLACE = [
+const LAKE_IROQUOIS_SHORE = [
+  [43.44, -79.80], [43.51, -79.71], [43.57, -79.63], [43.62, -79.55],
+  [43.66, -79.48], [43.68, -79.41], [43.69, -79.35], [43.71, -79.28],
+  [43.73, -79.22], [43.79, -79.15], [43.84, -79.07], [43.88, -78.96],
+  [43.91, -78.84], [43.94, -78.68], [43.97, -78.52]
+];
+const CARRYING_PLACE_WEST = [
   [43.63,-79.47],[43.73,-79.54],[43.85,-79.61],[43.96,-79.56],[44.08,-79.52],[44.15,-79.51]
 ];
+const CARRYING_PLACE_EAST = [
+  [43.79,-79.12],[43.87,-79.22],[43.96,-79.30],[44.05,-79.41],[44.12,-79.49],[44.15,-79.51]
+];
 const YONGE_AXIS = [
-  [43.64,-79.38],[43.76,-79.41],[43.88,-79.44],[44.00,-79.47],[44.10,-79.49]
+  [43.64,-79.38],[43.76,-79.41],[43.88,-79.44],[44.00,-79.47],[44.10,-79.49],[44.12,-79.56],[44.38,-79.69]
+];
+const NORTHERN_RAILWAY_1853 = [
+  [43.64,-79.38],[43.70,-79.52],[43.85,-79.51],[43.93,-79.52],[44.00,-79.46],
+  [44.05,-79.46],[44.10,-79.49],[44.11,-79.56],[44.26,-79.56],[44.37,-79.69],
+  [44.41,-79.88],[44.47,-80.08]
+];
+const HIGHWAYS = [
+  { name: "Highway 401", pts: [[43.52,-79.96],[43.62,-79.68],[43.71,-79.53],[43.75,-79.41],[43.78,-79.26],[43.83,-79.08],[43.87,-78.94],[43.89,-78.82],[43.92,-78.52]] },
+  { name: "Highway 400", pts: [[43.71,-79.53],[43.82,-79.54],[43.95,-79.57],[44.11,-79.61],[44.25,-79.66],[44.39,-79.70],[44.55,-79.72]] },
+  { name: "Highway 404", pts: [[43.77,-79.34],[43.85,-79.37],[43.96,-79.40],[44.06,-79.42],[44.17,-79.44]] },
+  { name: "Highway 407 ETR", pts: [[43.53,-79.84],[43.66,-79.74],[43.78,-79.60],[43.83,-79.44],[43.86,-79.24],[43.91,-79.06],[43.95,-78.88],[43.97,-78.70]] }
 ];
 
 const activePlaceTypes = new Set(Object.keys(PLACE_COLORS));
 let selectedPlaceId = null;
+let mapZoom = 1;
+let mapPanX = 0;
+let mapPanY = 0;
+let isPanning = false;
+let panMoved = false;
+let panStartClientX = 0;
+let panStartClientY = 0;
+let panStartX = 0;
+let panStartY = 0;
+
+function clampMapView() {
+  mapZoom = Math.min(6, Math.max(1, mapZoom));
+  const vw = SVG_W / mapZoom;
+  const vh = SVG_H / mapZoom;
+  mapPanX = Math.min(SVG_W - vw, Math.max(0, mapPanX));
+  mapPanY = Math.min(SVG_H - vh, Math.max(0, mapPanY));
+}
+
+function zoomMap(factor, anchorSvgX = null, anchorSvgY = null) {
+  const prevW = SVG_W / mapZoom;
+  const prevH = SVG_H / mapZoom;
+  const cx = anchorSvgX == null ? (mapPanX + prevW / 2) : anchorSvgX;
+  const cy = anchorSvgY == null ? (mapPanY + prevH / 2) : anchorSvgY;
+  const relX = (cx - mapPanX) / prevW;
+  const relY = (cy - mapPanY) / prevH;
+  mapZoom = Math.min(6, Math.max(1, mapZoom * factor));
+  const nextW = SVG_W / mapZoom;
+  const nextH = SVG_H / mapZoom;
+  mapPanX = cx - relX * nextW;
+  mapPanY = cy - relY * nextH;
+  clampMapView();
+  renderMap();
+}
 
 function initMapControls() {
   const wsSel = document.getElementById("map-watershed");
@@ -1426,21 +1768,83 @@ function initMapControls() {
     renderMap();
   });
 
-  ["map-search", "map-watershed", "layer-moraine", "layer-rivers", "layer-trails", "layer-labels"].forEach(id => {
+  document.getElementById("map-zoom-in").addEventListener("click", () => zoomMap(1.35));
+  document.getElementById("map-zoom-out").addEventListener("click", () => zoomMap(1 / 1.35));
+  document.getElementById("map-zoom-reset").addEventListener("click", () => {
+    mapZoom = 1; mapPanX = 0; mapPanY = 0; renderMap();
+  });
+
+  const svgEl = document.getElementById("corridor-svg");
+  svgEl.addEventListener("wheel", ev => {
+    ev.preventDefault();
+    const rect = svgEl.getBoundingClientRect();
+    const fracX = (ev.clientX - rect.left) / Math.max(1, rect.width);
+    const fracY = (ev.clientY - rect.top) / Math.max(1, rect.height);
+    const anchorX = mapPanX + fracX * (SVG_W / mapZoom);
+    const anchorY = mapPanY + fracY * (SVG_H / mapZoom);
+    zoomMap(ev.deltaY < 0 ? 1.2 : 1 / 1.2, anchorX, anchorY);
+  }, { passive: false });
+
+  svgEl.addEventListener("mousedown", ev => {
+    if (ev.button !== 0) return;
+    isPanning = true;
+    panMoved = false;
+    panStartClientX = ev.clientX;
+    panStartClientY = ev.clientY;
+    panStartX = mapPanX;
+    panStartY = mapPanY;
+    svgEl.style.cursor = "grabbing";
+  });
+  window.addEventListener("mousemove", ev => {
+    if (!isPanning) return;
+    const dxPx = ev.clientX - panStartClientX;
+    const dyPx = ev.clientY - panStartClientY;
+    if (Math.abs(dxPx) > 3 || Math.abs(dyPx) > 3) panMoved = true;
+    const rect = svgEl.getBoundingClientRect();
+    const scaleX = (SVG_W / mapZoom) / Math.max(1, rect.width);
+    const scaleY = (SVG_H / mapZoom) / Math.max(1, rect.height);
+    mapPanX = panStartX - dxPx * scaleX;
+    mapPanY = panStartY - dyPx * scaleY;
+    clampMapView();
+    svgEl.setAttribute("viewBox", `${mapPanX.toFixed(1)} ${mapPanY.toFixed(1)} ${(SVG_W / mapZoom).toFixed(1)} ${(SVG_H / mapZoom).toFixed(1)}`);
+  });
+  window.addEventListener("mouseup", () => {
+    if (!isPanning) return;
+    isPanning = false;
+    svgEl.style.cursor = "grab";
+    if (panMoved) renderMap();
+  });
+
+  [
+    "map-search", "map-watershed", "layer-moraine", "layer-iroquois",
+    "layer-escarpment", "layer-rivers", "layer-trails", "layer-yonge",
+    "layer-rail1853", "layer-highways", "layer-labels"
+  ].forEach(id => {
     document.getElementById(id).addEventListener("input", renderMap);
     document.getElementById(id).addEventListener("change", renderMap);
   });
 }
 
 function renderMap() {
+  clampMapView();
   const svg = document.getElementById("corridor-svg");
   const tooltip = document.getElementById("map-tooltip");
   tooltip.style.display = "none";
+  const vw = SVG_W / mapZoom;
+  const vh = SVG_H / mapZoom;
+  svg.setAttribute("viewBox", `${mapPanX.toFixed(1)} ${mapPanY.toFixed(1)} ${vw.toFixed(1)} ${vh.toFixed(1)}`);
+  document.getElementById("map-zoom-readout").textContent = `${mapZoom.toFixed(1)}×`;
+
   const q = norm(document.getElementById("map-search").value.trim());
   const ws = document.getElementById("map-watershed").value;
   const showMoraine = document.getElementById("layer-moraine").checked;
+  const showIroquois = document.getElementById("layer-iroquois").checked;
+  const showEscarpment = document.getElementById("layer-escarpment").checked;
   const showRivers = document.getElementById("layer-rivers").checked;
   const showTrails = document.getElementById("layer-trails").checked;
+  const showYonge = document.getElementById("layer-yonge").checked;
+  const showRail = document.getElementById("layer-rail1853").checked;
+  const showHighways = document.getElementById("layer-highways").checked;
   const showLabels = document.getElementById("layer-labels").checked;
 
   const filtered = KB.places.filter(p => {
@@ -1456,57 +1860,83 @@ function renderMap() {
   document.getElementById("map-count-summary").textContent =
     `Showing ${filtered.length} of ${KB.places.length} corridor places.`;
 
+  const invS = 1 / Math.sqrt(mapZoom);
   const parts = [];
-  // Background & clip
   parts.push(`<defs><clipPath id="map-clip"><rect x="${PAD_L}" y="${PAD_T}" width="${SVG_W - PAD_L - PAD_R}" height="${SVG_H - PAD_T - PAD_B}" /></clipPath></defs>`);
-  parts.push(`<rect x="${PAD_L}" y="${PAD_T}" width="${SVG_W - PAD_L - PAD_R}" height="${SVG_H - PAD_T - PAD_B}" fill="#f5f3ec" stroke="#b9b2a2" stroke-width="1.2" />`);
+  parts.push(`<rect x="${PAD_L}" y="${PAD_T}" width="${SVG_W - PAD_L - PAD_R}" height="${SVG_H - PAD_T - PAD_B}" fill="#f5f3ec" stroke="#b9b2a2" stroke-width="${(1.2 * invS).toFixed(2)}" />`);
 
   // Graticule
   for (let lat = 43.50; lat <= 44.75; lat += 0.25) {
     const [, y] = proj(lat, MAP_BOUNDS.lonMin);
-    parts.push(`<line x1="${PAD_L}" y1="${y}" x2="${SVG_W - PAD_R}" y2="${y}" stroke="#e2ddd2" stroke-dasharray="3,4" />`);
-    parts.push(`<text x="${PAD_L - 6}" y="${y + 3}" text-anchor="end" font-size="10" fill="#64748b">${lat.toFixed(2)}°N</text>`);
+    parts.push(`<line x1="${PAD_L}" y1="${y}" x2="${SVG_W - PAD_R}" y2="${y}" stroke="#e2ddd2" stroke-width="${invS.toFixed(2)}" stroke-dasharray="3,4" />`);
+    parts.push(`<text x="${PAD_L - 6}" y="${y + 3}" text-anchor="end" font-size="${(10 * invS).toFixed(1)}" fill="#64748b">${lat.toFixed(2)}°N</text>`);
   }
   for (let lon = -80.0; lon <= -78.5; lon += 0.5) {
     const [x] = proj(MAP_BOUNDS.latMin, lon);
-    parts.push(`<line x1="${x}" y1="${PAD_T}" x2="${x}" y2="${SVG_H - PAD_B}" stroke="#e2ddd2" stroke-dasharray="3,4" />`);
-    parts.push(`<text x="${x}" y="${SVG_H - PAD_B + 15}" text-anchor="middle" font-size="10" fill="#64748b">${Math.abs(lon).toFixed(1)}°W</text>`);
+    parts.push(`<line x1="${x}" y1="${PAD_T}" x2="${x}" y2="${SVG_H - PAD_B}" stroke="#e2ddd2" stroke-width="${invS.toFixed(2)}" stroke-dasharray="3,4" />`);
+    parts.push(`<text x="${x}" y="${SVG_H - PAD_B + 15}" text-anchor="middle" font-size="${(10 * invS).toFixed(1)}" fill="#64748b">${Math.abs(lon).toFixed(1)}°W</text>`);
   }
 
   parts.push(`<g clip-path="url(#map-clip)">`);
-  // Escarpment
-  parts.push(`<path d="${ptsToPath(ESCARPMENT)}" fill="none" stroke="#a69a88" stroke-width="2.2" stroke-dasharray="6,4" />`);
-  const [ex, ey] = proj(43.95, -80.06);
-  parts.push(`<text x="${ex + 6}" y="${ey}" font-size="10" fill="#7c7060" transform="rotate(-82 ${ex + 6} ${ey})">Niagara Escarpment</text>`);
+  // Niagara Escarpment
+  if (showEscarpment) {
+    parts.push(`<path d="${ptsToPath(ESCARPMENT)}" fill="none" stroke="#a69a88" stroke-width="${(2.2 * invS).toFixed(2)}" stroke-dasharray="6,4"><title>Niagara Escarpment Western Flank</title></path>`);
+    const [ex, ey] = proj(43.95, -80.06);
+    parts.push(`<text x="${ex + 6}" y="${ey}" font-size="${(10 * invS).toFixed(1)}" fill="#7c7060" transform="rotate(-82 ${ex + 6} ${ey})">Niagara Escarpment</text>`);
+  }
 
   // Oak Ridges Moraine
   if (showMoraine) {
-    parts.push(`<path d="${ptsToPath(OAK_RIDGES_MORAINE, true)}" fill="#d9dfc8" fill-opacity="0.72" stroke="#859668" stroke-width="1.2" />`);
+    parts.push(`<path d="${ptsToPath(OAK_RIDGES_MORAINE, true)}" fill="#d9dfc8" fill-opacity="0.72" stroke="#859668" stroke-width="${(1.2 * invS).toFixed(2)}"><title>Oak Ridges Moraine</title></path>`);
     const [mx, my] = proj(44.01, -79.22);
-    parts.push(`<text x="${mx}" y="${my}" text-anchor="middle" font-size="10.5" font-weight="600" fill="#4f6036" letter-spacing="1">OAK RIDGES MORAINE</text>`);
+    parts.push(`<text x="${mx}" y="${my}" text-anchor="middle" font-size="${(10.5 * invS).toFixed(1)}" font-weight="600" fill="#4f6036" letter-spacing="1">OAK RIDGES MORAINE</text>`);
+  }
+
+  // Glacial Lake Iroquois Shoreline
+  if (showIroquois) {
+    parts.push(`<path d="${ptsToPath(LAKE_IROQUOIS_SHORE)}" fill="none" stroke="#b5832d" stroke-width="${(2.0 * invS).toFixed(2)}" stroke-dasharray="7,3,2,3" opacity="0.88"><title>Glacial Lake Iroquois Shoreline (c. 12.5–11.8 ka)</title></path>`);
+    const [ix, iy] = proj(43.90, -78.92);
+    parts.push(`<text x="${ix}" y="${iy - 5}" text-anchor="middle" font-size="${(8.8 * invS).toFixed(1)}" fill="#8f6318">Lake Iroquois Bluff</text>`);
   }
 
   // Lakes
-  parts.push(`<path d="${ptsToPath(LAKE_ONTARIO, true)}" fill="#c8e1f0" stroke="#5a90b5" stroke-width="1.4" />`);
+  parts.push(`<path d="${ptsToPath(LAKE_ONTARIO, true)}" fill="#c8e1f0" stroke="#5a90b5" stroke-width="${(1.4 * invS).toFixed(2)}" />`);
   const [ox, oy] = proj(43.52, -79.10);
-  parts.push(`<text x="${ox}" y="${oy}" text-anchor="middle" font-size="14" font-family="Georgia,serif" font-style="italic" fill="#2a5c7d" letter-spacing="2">LAKE ONTARIO</text>`);
+  parts.push(`<text x="${ox}" y="${oy}" text-anchor="middle" font-size="${(14 * invS).toFixed(1)}" font-family="Georgia,serif" font-style="italic" fill="#2a5c7d" letter-spacing="2">LAKE ONTARIO</text>`);
 
-  parts.push(`<path d="${ptsToPath(LAKE_SIMCOE, true)}" fill="#c8e1f0" stroke="#5a90b5" stroke-width="1.4" />`);
-  parts.push(`<path d="${ptsToPath(GEORGINA_ISLAND, true)}" fill="#e5e2d5" stroke="#5a90b5" stroke-width="1" />`);
+  parts.push(`<path d="${ptsToPath(LAKE_SIMCOE, true)}" fill="#c8e1f0" stroke="#5a90b5" stroke-width="${(1.4 * invS).toFixed(2)}" />`);
+  parts.push(`<path d="${ptsToPath(GEORGINA_ISLAND, true)}" fill="#e5e2d5" stroke="#5a90b5" stroke-width="${invS.toFixed(2)}" />`);
   const [sx, sy] = proj(44.44, -79.35);
-  parts.push(`<text x="${sx}" y="${sy}" text-anchor="middle" font-size="12.5" font-family="Georgia,serif" font-style="italic" fill="#2a5c7d" letter-spacing="1.4">LAKE SIMCOE</text>`);
+  parts.push(`<text x="${sx}" y="${sy}" text-anchor="middle" font-size="${(12.5 * invS).toFixed(1)}" font-family="Georgia,serif" font-style="italic" fill="#2a5c7d" letter-spacing="1.4">LAKE SIMCOE</text>`);
 
   // Rivers
   if (showRivers) {
     for (const rv of RIVERS) {
-      parts.push(`<path d="${ptsToPath(rv.pts)}" fill="none" stroke="#5b96bd" stroke-width="1.8" stroke-linecap="round" opacity="0.85"><title>${esc(rv.name)}</title></path>`);
+      parts.push(`<path d="${ptsToPath(rv.pts)}" fill="none" stroke="#5b96bd" stroke-width="${(1.8 * invS).toFixed(2)}" stroke-linecap="round" opacity="0.85"><title>${esc(rv.name)}</title></path>`);
     }
   }
 
-  // Carrying-Place & Yonge Street Axis
+  // Highways 400 / 401 / 404 / 407
+  if (showHighways) {
+    for (const hw of HIGHWAYS) {
+      parts.push(`<path d="${ptsToPath(hw.pts)}" fill="none" stroke="#64748b" stroke-width="${(1.7 * invS).toFixed(2)}" opacity="0.55"><title>${esc(hw.name)}</title></path>`);
+    }
+  }
+
+  // Carrying-Place Trails (Western Humber-Holland & Eastern Rouge-Holland)
   if (showTrails) {
-    parts.push(`<path d="${ptsToPath(CARRYING_PLACE)}" fill="none" stroke="#b35a1f" stroke-width="2.2" stroke-dasharray="5,4" opacity="0.85"><title>Toronto Carrying-Place Trail (Humber-Holland Portage)</title></path>`);
-    parts.push(`<path d="${ptsToPath(YONGE_AXIS)}" fill="none" stroke="#7f1d1d" stroke-width="1.8" stroke-dasharray="2,3" opacity="0.78"><title>Yonge Street Historic Corridor Axis</title></path>`);
+    parts.push(`<path d="${ptsToPath(CARRYING_PLACE_WEST)}" fill="none" stroke="#b35a1f" stroke-width="${(2.2 * invS).toFixed(2)}" stroke-dasharray="5,4" opacity="0.88"><title>Toronto Carrying-Place Trail (Western Humber–Holland Branch)</title></path>`);
+    parts.push(`<path d="${ptsToPath(CARRYING_PLACE_EAST)}" fill="none" stroke="#b35a1f" stroke-width="${(1.8 * invS).toFixed(2)}" stroke-dasharray="4,4" opacity="0.72"><title>Toronto Carrying-Place Trail (Eastern Rouge–Holland Branch)</title></path>`);
+  }
+
+  // Yonge Street (1796)
+  if (showYonge) {
+    parts.push(`<path d="${ptsToPath(YONGE_AXIS)}" fill="none" stroke="#8b1e24" stroke-width="${(1.8 * invS).toFixed(2)}" stroke-dasharray="2,3" opacity="0.82"><title>Yonge Street Historic Military Road (1796)</title></path>`);
+  }
+
+  // 1853 Northern Railway (Ontario, Simcoe & Huron)
+  if (showRail) {
+    parts.push(`<path d="${ptsToPath(NORTHERN_RAILWAY_1853)}" fill="none" stroke="#312e81" stroke-width="${(1.8 * invS).toFixed(2)}" stroke-dasharray="8,3" opacity="0.82"><title>1853 Ontario, Simcoe &amp; Huron / Northern Railway</title></path>`);
   }
 
   // Plotted Places: draw non-selected pins first, then selected pin + label LAST on top
@@ -1518,30 +1948,37 @@ function renderMap() {
     const [x, y] = proj(p.lat, p.lon);
     const color = PLACE_COLORS[p.place_type] || "#13293d";
     const isSel = p.id === selectedPlaceId;
-    const r = isSel ? 7.5 : 5.2;
+    const r = (isSel ? 7.5 : 5.2) * invS;
     parts.push(
-      `<circle class="map-pin" data-pid="${esc(p.id)}" cx="${x}" cy="${y}" r="${r}" fill="${color}" stroke="${isSel ? "#f59e0b" : "#ffffff"}" stroke-width="${isSel ? 2.5 : 1.4}" style="cursor:pointer;" />`
+      `<circle class="map-pin" data-pid="${esc(p.id)}" cx="${x}" cy="${y}" r="${r.toFixed(2)}" fill="${color}" stroke="${isSel ? "#f59e0b" : "#ffffff"}" stroke-width="${((isSel ? 2.5 : 1.4) * invS).toFixed(2)}" style="cursor:pointer;" />`
     );
     if (showLabels || isSel) {
-      parts.push(`<text x="${x + 8}" y="${y + 3}" font-size="10.5" font-weight="${isSel ? "700" : "500"}" fill="#1a2430" stroke="#f5f3ec" stroke-width="2.5" paint-order="stroke" pointer-events="none">${esc(p.name)}</text>`);
+      parts.push(`<text x="${(x + 8 * invS).toFixed(1)}" y="${(y + 3 * invS).toFixed(1)}" font-size="${(10.5 * invS).toFixed(1)}" font-weight="${isSel ? "700" : "500"}" fill="#1a2430" stroke="#f5f3ec" stroke-width="${(2.5 * invS).toFixed(2)}" paint-order="stroke" pointer-events="none">${esc(p.name)}</text>`);
     }
   }
   parts.push(`</g>`);
 
-  // North arrow & 20 km scale bar (true horizontal & vertical scale: 20 km = 94.1 px)
-  const [p0] = proj(44.075, -79.50);
-  const [p1] = proj(44.075, -79.50 + (20 / (111.32 * Math.cos(44.075 * Math.PI / 180))));
-  const barW = Math.round(p1 - p0);
-  const sbX = SVG_W - PAD_R - barW - 22;
-  const sbY = SVG_H - PAD_B - 24;
-  parts.push(`<g transform="translate(${sbX}, ${sbY})">`);
-  parts.push(`<rect x="-10" y="-17" width="${barW + 20}" height="32" rx="5" fill="rgba(255,255,255,0.9)" stroke="#d9d3c7" />`);
-  parts.push(`<line x1="0" y1="2" x2="${barW}" y2="2" stroke="#1a2430" stroke-width="2.4" />`);
-  parts.push(`<line x1="0" y1="-2" x2="0" y2="6" stroke="#1a2430" stroke-width="1.5" />`);
-  parts.push(`<line x1="${barW}" y1="-2" x2="${barW}" y2="6" stroke="#1a2430" stroke-width="1.5" />`);
-  parts.push(`<text x="${barW / 2}" y="-4" text-anchor="middle" font-size="9.5" fill="#1a2430">20 km</text>`);
+  // Zoom-aware North arrow & Scale bar anchored strictly inside both the plot frame and active viewport
+  const kmPerUnit = 135.96 / (SVG_W - PAD_L - PAD_R);
+  const targetKm = mapZoom >= 4 ? 5 : (mapZoom >= 2 ? 10 : 20);
+  const barW = targetKm / kmPerUnit;
+  const hudScale = 1 / mapZoom;
+  const hudRight = Math.min(mapPanX + vw, SVG_W - PAD_R);
+  const hudBottom = Math.min(mapPanY + vh, SVG_H - PAD_B);
+  const hudTop = Math.max(mapPanY, PAD_T);
+  const sbX = hudRight - barW - 22 * hudScale;
+  const sbY = hudBottom - 24 * hudScale;
+  parts.push(`<g transform="translate(${sbX.toFixed(1)}, ${sbY.toFixed(1)})">`);
+  parts.push(`<rect x="${(-9 * hudScale).toFixed(1)}" y="${(-16 * hudScale).toFixed(1)}" width="${(barW + 18 * hudScale).toFixed(1)}" height="${(30 * hudScale).toFixed(1)}" rx="${(4 * hudScale).toFixed(1)}" fill="rgba(255,255,255,0.92)" stroke="#d9d3c7" stroke-width="${hudScale.toFixed(2)}" />`);
+  parts.push(`<line x1="0" y1="${(2 * hudScale).toFixed(1)}" x2="${barW.toFixed(1)}" y2="${(2 * hudScale).toFixed(1)}" stroke="#1a2430" stroke-width="${(2.2 * hudScale).toFixed(2)}" />`);
+  parts.push(`<line x1="0" y1="${(-2 * hudScale).toFixed(1)}" x2="0" y2="${(6 * hudScale).toFixed(1)}" stroke="#1a2430" stroke-width="${(1.4 * hudScale).toFixed(2)}" />`);
+  parts.push(`<line x1="${barW.toFixed(1)}" y1="${(-2 * hudScale).toFixed(1)}" x2="${barW.toFixed(1)}" y2="${(6 * hudScale).toFixed(1)}" stroke="#1a2430" stroke-width="${(1.4 * hudScale).toFixed(2)}" />`);
+  parts.push(`<text x="${(barW / 2).toFixed(1)}" y="${(-4 * hudScale).toFixed(1)}" text-anchor="middle" font-size="${(9.5 * hudScale).toFixed(1)}" fill="#1a2430">${targetKm} km</text>`);
   parts.push(`</g>`);
-  parts.push(`<g transform="translate(${SVG_W - PAD_R - 24}, ${PAD_T + 28})">`);
+
+  const naX = hudRight - 22 * hudScale;
+  const naY = hudTop + 26 * hudScale;
+  parts.push(`<g transform="translate(${naX.toFixed(1)}, ${naY.toFixed(1)}) scale(${hudScale.toFixed(3)})">`);
   parts.push(`<polygon points="0,-16 6,4 0,0 -6,4" fill="#13293d" />`);
   parts.push(`<text x="0" y="16" text-anchor="middle" font-size="10" font-weight="700" fill="#13293d">N</text>`);
   parts.push(`</g>`);
@@ -1553,6 +1990,7 @@ function renderMap() {
     const pid = pin.getAttribute("data-pid");
     const place = KB.places.find(x => x.id === pid);
     pin.addEventListener("mouseenter", ev => {
+      if (isPanning) return;
       const rect = stage.getBoundingClientRect();
       tooltip.innerHTML = `<strong>${esc(place.name)}</strong><br/>${esc(place.place_type.replace(/_/g, " "))} &bull; ${esc(place.watershed)}`;
       tooltip.style.left = Math.min(rect.width - 210, Math.max(8, ev.clientX - rect.left + 12)) + "px";
@@ -1560,7 +1998,9 @@ function renderMap() {
       tooltip.style.display = "block";
     });
     pin.addEventListener("mouseleave", () => { tooltip.style.display = "none"; });
-    pin.addEventListener("click", () => {
+    pin.addEventListener("click", ev => {
+      if (panMoved) return;
+      ev.stopPropagation();
       tooltip.style.display = "none";
       selectedPlaceId = pid;
       inspectPlace(place);
@@ -1569,17 +2009,46 @@ function renderMap() {
   });
 }
 
+function getLinkedEventsForPlace(p) {
+  const normNames = new Set([p.name, ...(p.alternate_names || [])].map(norm).filter(x => x.length >= 3));
+  const res = [];
+  for (const ev of KB.events) {
+    const isDirect = (ev.place_ids || []).includes(p.id);
+    const isNameMatch = !isDirect && (ev.place_names || []).some(pn => normNames.has(norm(pn)));
+    if (isDirect || isNameMatch) {
+      res.push({ ev, matchType: isDirect ? "Direct Link" : "Place Name Match" });
+    }
+  }
+  return res;
+}
+
 function inspectPlace(p) {
-  const linkedEvents = KB.events.filter(e => (e.place_ids || []).includes(p.id));
-  const evHtml = linkedEvents.length
-    ? `<p><strong>Linked Timeline Events (${linkedEvents.length}):</strong></p><ul>` +
-      linkedEvents.map(e => `<li><strong>${esc(e.date_display)}</strong> — ${esc(e.title)}</li>`).join("") +
-      `</ul>`
-    : "";
+  const linked = getLinkedEventsForPlace(p);
+  const allSources = [...new Set([...(p.source_ids || []), ...linked.flatMap(x => x.ev.source_ids || [])])];
+  const evHtml = linked.length
+    ? `<h4 style="margin:12px 0 6px;font-family:var(--font-serif);">Linked Timeline Events Across Eras (${linked.length})</h4>` +
+      linked.map(({ ev, matchType }) => `
+        <div class="dossier-event">
+          <div class="event-head">
+            <strong>${esc(ev.date_display)} &mdash; ${esc(ev.title)}</strong>
+            <div>
+              <span class="pill era-${esc(ev.era)}">${esc(ERA_LABELS[ev.era] || ev.era)}</span>
+              <span class="pill">${esc(matchType)}</span>
+            </div>
+          </div>
+          <p style="margin:4px 0;">${esc(ev.summary)}</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
+            <div>${citeButtons(ev.source_ids)}</div>
+            <button type="button" class="btn plc-jump-ev" data-evid="${esc(ev.id)}" style="padding:3px 8px;font-size:0.76rem;">View in Timeline</button>
+          </div>
+        </div>
+      `).join("")
+    : `<p class="muted" style="margin-top:10px;">No timeline events explicitly linked to this place yet.</p>`;
   const alts = (p.alternate_names || []).length
     ? `<p><strong>Alternate Names:</strong> ${esc(p.alternate_names.join("; "))}</p>`
     : "";
-  document.getElementById("place-inspector").innerHTML = `
+  const box = document.getElementById("place-inspector");
+  box.innerHTML = `
     <span class="pill">${esc(p.id)}</span>
     <span class="pill" style="background:${PLACE_COLORS[p.place_type] || "#13293d"};color:#fff;">${esc(p.place_type.replace(/_/g, " "))}</span>
     <span class="pill">${esc(p.coord_precision)}</span>
@@ -1591,9 +2060,13 @@ function inspectPlace(p) {
        <strong>Historic Jurisdiction:</strong> ${esc(p.historic_jurisdiction)}<br/>
        <strong>Era Active:</strong> ${esc(p.era_active)}</p>
     <p>${esc(p.description)}</p>
+    <div><strong>Place Sources:</strong> ${citeButtons(p.source_ids)}</div>
     ${evHtml}
-    <div><strong>Sources:</strong> ${citeButtons(p.source_ids)}</div>
+    ${allSources.length > (p.source_ids || []).length ? `<div style="margin-top:10px;"><strong>All Dossier Sources (${allSources.length}):</strong> ${citeButtons(allSources)}</div>` : ""}
   `;
+  box.querySelectorAll(".plc-jump-ev").forEach(btn => {
+    btn.addEventListener("click", () => jumpToTimelineEvent(btn.getAttribute("data-evid")));
+  });
 }
 
 /* 3. TIMELINE */
@@ -1984,10 +2457,14 @@ function renderEntities() {
     return;
   }
   el.innerHTML = list.map(e => `
-    <article class="card" id="rec-${esc(e.id)}">
+    <article class="card entity-card-clickable" id="rec-${esc(e.id)}" data-entid="${esc(e.id)}">
       <div class="event-head">
         <h3 style="margin:0;">${esc(e.name)}</h3>
-        <div><span class="pill">${esc(e.id)}</span><span class="pill">${esc(e.entity_type.replace(/_/g, " "))}</span></div>
+        <div>
+          <span class="pill">${esc(e.id)}</span>
+          <span class="pill">${esc(e.entity_type.replace(/_/g, " "))}</span>
+          <button type="button" class="btn open-ent-dossier" data-entid="${esc(e.id)}" style="padding:3px 9px;font-size:0.78rem;">Open Dossier</button>
+        </div>
       </div>
       <p class="muted" style="margin:4px 0 8px;"><strong>Active:</strong> ${esc(e.lifespan_or_active)} &bull; <strong>Role:</strong> ${esc(e.role)}</p>
       <p>${esc(e.biography_or_summary)}</p>
@@ -1995,42 +2472,89 @@ function renderEntities() {
       <div>${citeButtons(e.source_ids)}</div>
     </article>
   `).join("");
+  el.querySelectorAll(".entity-card-clickable").forEach(card => {
+    card.addEventListener("click", ev => {
+      if (ev.target.closest(".cite-chip")) return;
+      openEntityDossier(card.getAttribute("data-entid"));
+    });
+  });
 }
 
-/* 9. CHAPTERS */
+/* 9. ERA VOLUMES, GAZETTEERS & THEMATIC MONOGRAPHS */
+function _renderDocView(viewEl, doc) {
+  viewEl.innerHTML = `
+    <div style="margin-bottom:12px;">
+      <span class="pill">${esc(doc.category)}</span>
+      <span class="pill">${esc(doc.rel_path)}</span>
+      <span class="pill">${fmtNum(doc.word_count)} words</span>
+      <span class="pill">${(doc.source_ids || []).length} unique sources</span>
+    </div>
+    ${doc.html}
+  `;
+}
+
 function initChapters() {
   const listEl = document.getElementById("chapter-list");
   const viewEl = document.getElementById("chapter-view");
-  if (!KB.docs.length) {
-    listEl.innerHTML = '<p class="muted">No narrative chapters present yet.</p>';
-    viewEl.innerHTML = '<div class="empty-state">Narrative chapters under docs/ will appear here once built.</div>';
-    return;
-  }
-  listEl.innerHTML = KB.docs.map((d, i) => `
-    <button type="button" class="${i === 0 ? "active" : ""}" data-slug="${esc(d.slug)}">
-      <div>${esc(d.title)}</div>
-      <div class="muted" style="font-size:0.75rem;">${esc(d.category)} &bull; ${fmtNum(d.word_count)} words &bull; ${(d.source_ids || []).length} citations</div>
-    </button>
-  `).join("");
-  function openChapter(slug) {
-    const doc = KB.docs.find(x => x.slug === slug);
-    if (!doc) return;
-    listEl.querySelectorAll("button").forEach(b => b.classList.toggle("active", b.dataset.slug === slug));
-    viewEl.innerHTML = `
-      <div style="margin-bottom:12px;">
-        <span class="pill">${esc(doc.category)}</span>
-        <span class="pill">${esc(doc.rel_path)}</span>
-        <span class="pill">${fmtNum(doc.word_count)} words</span>
-      </div>
-      ${doc.html}
+  const coreDocs = KB.docs.filter(d => d.category !== "themes");
+  if (!coreDocs.length) {
+    listEl.innerHTML = '<p class="muted">No era volumes or gazetteers present yet.</p>';
+    viewEl.innerHTML = '<div class="empty-state">Era volumes and gazetteers under <code>docs/eras/</code> and <code>docs/gazetteer/</code> will appear here.</div>';
+  } else {
+    const eraDocs = coreDocs.filter(d => d.category === "eras");
+    const gazDocs = coreDocs.filter(d => d.category !== "eras");
+    const renderBtn = d => `
+      <button type="button" data-slug="${esc(d.slug)}">
+        <div>${esc(d.title)}</div>
+        <div class="muted" style="font-size:0.75rem;">${esc(d.category)} &bull; ${fmtNum(d.word_count)} words &bull; ${(d.source_ids || []).length} citations</div>
+      </button>
     `;
+    let html = "";
+    if (eraDocs.length) html += `<div class="chapter-group-lbl">Era Volumes (${eraDocs.length})</div>` + eraDocs.map(renderBtn).join("");
+    if (gazDocs.length) html += `<div class="chapter-group-lbl">Gazetteers &amp; Guides (${gazDocs.length})</div>` + gazDocs.map(renderBtn).join("");
+    listEl.innerHTML = html;
+
+    function openChapter(slug) {
+      const doc = coreDocs.find(x => x.slug === slug);
+      if (!doc) return;
+      listEl.querySelectorAll("button").forEach(b => b.classList.toggle("active", b.dataset.slug === slug));
+      _renderDocView(viewEl, doc);
+    }
+    listEl.addEventListener("click", e => {
+      const btn = e.target.closest("button[data-slug]");
+      if (btn) openChapter(btn.dataset.slug);
+    });
+    openChapter(coreDocs[0].slug);
+    window._openChapter = openChapter;
   }
-  listEl.addEventListener("click", e => {
-    const btn = e.target.closest("button[data-slug]");
-    if (btn) openChapter(btn.dataset.slug);
-  });
-  openChapter(KB.docs[0].slug);
-  window._openChapter = openChapter;
+
+  // Thematic Monographs (docs/themes/)
+  const tListEl = document.getElementById("themes-list");
+  const tViewEl = document.getElementById("themes-view");
+  const themeDocs = KB.docs.filter(d => d.category === "themes");
+  if (!themeDocs.length) {
+    tListEl.innerHTML = '<p class="muted">No thematic monographs loaded yet.</p>';
+    tViewEl.innerHTML = '<div class="empty-state">Deep-dive thematic monographs under <code>docs/themes/</code> will appear here automatically upon rebuild.</div>';
+  } else {
+    tListEl.innerHTML = themeDocs.map(d => `
+      <button type="button" data-slug="${esc(d.slug)}">
+        <div>${esc(d.title)}</div>
+        <div class="muted" style="font-size:0.75rem;">monograph &bull; ${fmtNum(d.word_count)} words &bull; ${(d.source_ids || []).length} citations</div>
+      </button>
+    `).join("");
+    function openMonograph(slug) {
+      const doc = themeDocs.find(x => x.slug === slug);
+      if (!doc) return;
+      tListEl.querySelectorAll("button").forEach(b => b.classList.toggle("active", b.dataset.slug === slug));
+      _renderDocView(tViewEl, doc);
+    }
+    tListEl.addEventListener("click", e => {
+      const btn = e.target.closest("button[data-slug]");
+      if (btn) openMonograph(btn.dataset.slug);
+    });
+    openMonograph(themeDocs[0].slug);
+    window._openMonograph = openMonograph;
+  }
 }
 
 /* 10. BIBLIOGRAPHY */
@@ -2113,8 +2637,11 @@ function buildSearchIndex() {
   }
   for (const s of KB.sources) push({ type: "Source", tab: "bibliography", id: s.id, title: `${s.id} — ${s.title}`, body: `${(s.authors || []).join(" ")} ${s.year} ${s.publisher} ${s.identifier || ""} ${s.source_type} ${s.tier} ${s.notes}` });
   for (const doc of KB.docs) {
+    const isTheme = doc.category === "themes";
+    const label = isTheme ? "Monograph" : (doc.category === "eras" ? "Era Volume" : "Gazetteer");
+    const tab = isTheme ? "themes" : "chapters";
     for (const sec of (doc.sections || [])) {
-      push({ type: "Chapter", tab: "chapters", id: doc.slug, title: `${doc.title} — ${sec.heading}`, body: sec.search_text, excerpt: sec.excerpt });
+      push({ type: label, tab, id: doc.slug, title: `${doc.title} — ${sec.heading}`, body: sec.search_text, excerpt: sec.excerpt });
     }
   }
 }
@@ -2203,6 +2730,16 @@ searchInput.addEventListener("input", () => {
         }
       } else if (hit.tab === "chapters" && window._openChapter) {
         window._openChapter(hit.id);
+      } else if (hit.tab === "themes" && window._openMonograph) {
+        window._openMonograph(hit.id);
+      } else if (hit.tab === "entities") {
+        let target = document.getElementById(`rec-${hit.id}`);
+        if (!target) {
+          resetTabFilters("entities");
+          target = document.getElementById(`rec-${hit.id}`);
+        }
+        if (target) target.scrollIntoView({ behavior: "smooth", block: "center" });
+        openEntityDossier(hit.id);
       } else {
         let target = document.getElementById(`rec-${hit.id}`);
         if (!target) {

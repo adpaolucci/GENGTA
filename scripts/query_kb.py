@@ -106,6 +106,11 @@ def cmd_stats(conn: sqlite3.Connection, as_json: bool) -> int:
             "SELECT period, COUNT(*) FROM archaeology GROUP BY period ORDER BY COUNT(*) DESC, period"
         ).fetchall()
     )
+    docs_by_category = dict(
+        conn.execute(
+            "SELECT category, COUNT(*) FROM doc_chapters GROUP BY category ORDER BY category"
+        ).fetchall()
+    )
 
     payload = {
         "git_object_format": meta.get("git_object_format", ""),
@@ -117,6 +122,7 @@ def cmd_stats(conn: sqlite3.Connection, as_json: bool) -> int:
         "places_by_type": places_by_type,
         "treaties_by_status": treaties_by_status,
         "archaeology_by_period": arch_by_period,
+        "docs_by_category": docs_by_category,
     }
     if as_json:
         print(json.dumps(payload, indent=2, ensure_ascii=False))
@@ -143,6 +149,7 @@ def cmd_stats(conn: sqlite3.Connection, as_json: bool) -> int:
     _print_group("Places by Type", places_by_type)
     _print_group("Treaties by Status", treaties_by_status)
     _print_group("Archaeology by Period", arch_by_period)
+    _print_group("Chapters by Category", docs_by_category)
     return 0
 
 
@@ -487,6 +494,36 @@ def cmd_demographics(
     return 0
 
 
+def cmd_docs(conn: sqlite3.Connection, category: str | None, as_json: bool) -> int:
+    sql = "SELECT slug, rel_path, category, title, word_count, source_ids_json FROM doc_chapters"
+    params: list[Any] = []
+    if category:
+        sql += " WHERE category = ?"
+        params.append(category)
+    sql += " ORDER BY CASE category WHEN 'eras' THEN 0 WHEN 'gazetteer' THEN 1 WHEN 'themes' THEN 2 ELSE 9 END, rel_path ASC"
+
+    rows = []
+    for row in conn.execute(sql, params).fetchall():
+        d = dict(row)
+        d["source_ids"] = _load_json(d.pop("source_ids_json"))
+        rows.append(d)
+
+    if as_json:
+        print(json.dumps({"count": len(rows), "docs": rows}, indent=2, ensure_ascii=False))
+        return 0
+
+    print(f"Narrative Chapters ({len(rows)} document(s)):")
+    if not rows:
+        print("  (no documents)")
+        return 0
+    for d in rows:
+        print(
+            f"  [{d['category']:<9}] {d['title']} ({d['word_count']:,} words, "
+            f"{len(d['source_ids'])} unique sources) — {d['rel_path']}"
+        )
+    return 0
+
+
 def cmd_source(conn: sqlite3.Connection, source_id: str, as_json: bool) -> int:
     row = conn.execute(
         "SELECT * FROM sources WHERE upper(id) = upper(?)",
@@ -595,6 +632,9 @@ def build_parser() -> argparse.ArgumentParser:
     p_src = sub.add_parser("source", help="Inspect a bibliographic source and its reverse citations.")
     p_src.add_argument("id", help="Canonical source ID (e.g., SRC-GEO-001).")
 
+    p_docs = sub.add_parser("docs", help="List narrative chapters across eras, gazetteer, and themes.")
+    p_docs.add_argument("--category", default=None, help="Filter by category (eras, gazetteer, themes).")
+
     return parser
 
 
@@ -638,6 +678,8 @@ def main(argv: list[str] | None = None) -> int:
             return cmd_demographics(conn, args.jurisdiction, args.source_type, args.as_json)
         if args.command == "source":
             return cmd_source(conn, args.id, args.as_json)
+        if args.command == "docs":
+            return cmd_docs(conn, args.category, args.as_json)
         return 1
     finally:
         conn.close()

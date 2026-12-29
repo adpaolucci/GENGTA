@@ -62,9 +62,9 @@ Unauthorized disclosure of exact archaeological site coordinates accelerates loo
 
 Popular corridor history contains durable myths (for example, oversimplified etymologies of "Toronto", claims that Yonge Street is the "longest street in the world", misrepresentations of the 1787/1805 Toronto Purchase, or outdated dates for Wendat village abandonments). Rather than silently ignoring popular claims, GENGTA documents them transparently in `data/disputes/*.json` with competing positions, primary evidence, scholarly consensus, and open questions.
 
-## 7. Automated Verification Workflow
+## 7. Automated Verification & Corpus Diagnostics Workflow
 
-Before any release or wave integration, all data and prose pass through automated validation (`python scripts/validate_kb.py --strict`) and unit tests (`python -m unittest discover -s tests`):
+Before any release or wave integration, all data and prose (across `docs/eras/`, `docs/gazetteer/`, and `docs/themes/`) pass through automated validation (`python scripts/validate_kb.py --strict`), read-only corpus diagnostics (`python scripts/audit_corpus.py --suggest-links`), and unit tests (`python -m unittest discover -s tests`):
 
 1. **Cryptographic Repo Integrity**: Confirms Git object format is strictly `sha256`.
 2. **Schema Conformance**: Validates shard envelopes (`schema_version: "1.0"`, `shard`, `records`), required fields, data types, allowed enums, and canonical ID regexes across all 8 domains.

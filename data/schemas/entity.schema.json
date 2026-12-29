@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gengta.local/schemas/entity.schema.json",
+  "title": "GENGTA Entity Shard",
+  "description": "Schema for people, Indigenous nations, governments, transit/railway companies, organizations, military units, and religious communities under data/entities/*.json.",
+  "type": "object",
+  "required": ["schema_version", "shard", "records"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "shard": {
+      "type": "string",
+      "minLength": 1
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/entity"
+      }
+    }
+  },
+  "$defs": {
+    "entity": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "entity_type",
+        "lifespan_or_active",
+        "role",
+        "biography_or_summary",
+        "corridor_connection",
+        "source_ids"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^ENT-[A-Z]{2,4}-\\d{3}$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entity_type": {
+          "type": "string",
+          "enum": [
+            "person",
+            "indigenous_nation",
+            "municipality_gov",
+            "railway_transit",
+            "organization",
+            "military_unit",
+            "religious_community"
+          ]
+        },
+        "lifespan_or_active": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string"
+        },
+        "biography_or_summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "corridor_connection": {
+          "type": "string"
+        },
+        "source_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^SRC-[A-Z]{2,4}-\\d{3}$"
+          }
+        }
+      }
+    }
+  }
+}

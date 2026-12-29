@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gengta.local/schemas/place.schema.json",
+  "title": "GENGTA Place Gazetteer Shard",
+  "description": "Schema for corridor gazetteer place shards under data/places/*.json.",
+  "type": "object",
+  "required": ["schema_version", "shard", "records"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "shard": {
+      "type": "string",
+      "minLength": 1
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/place"
+      }
+    }
+  },
+  "$defs": {
+    "place": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "alternate_names",
+        "place_type",
+        "lat",
+        "lon",
+        "coord_precision",
+        "watershed",
+        "municipality_modern",
+        "historic_jurisdiction",
+        "era_active",
+        "description",
+        "source_ids"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^PLC-[A-Z]{2,4}-\\d{3}$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "alternate_names": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "place_type": {
+          "type": "string",
+          "enum": [
+            "watershed",
+            "waterbody",
+            "landform",
+            "wetland",
+            "indigenous_settlement",
+            "portage_trail",
+            "fort_post",
+            "historic_township",
+            "hamlet_village",
+            "municipality",
+            "region_county",
+            "infrastructure",
+            "landmark",
+            "reserve_first_nation"
+          ]
+        },
+        "lat": {
+          "type": "number",
+          "minimum": 43.4,
+          "maximum": 44.75
+        },
+        "lon": {
+          "type": "number",
+          "minimum": -80.2,
+          "maximum": -78.5
+        },
+        "coord_precision": {
+          "type": "string",
+          "enum": [
+            "exact",
+            "approximate",
+            "watershed_generalized"
+          ]
+        },
+        "watershed": {
+          "type": "string"
+        },
+        "municipality_modern": {
+          "type": "string"
+        },
+        "historic_jurisdiction": {
+          "type": "string"
+        },
+        "era_active": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^SRC-[A-Z]{2,4}-\\d{3}$"
+          }
+        }
+      }
+    }
+  }
+}

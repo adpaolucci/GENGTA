@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gengta.local/schemas/archaeology.schema.json",
+  "title": "GENGTA Archaeology Shard",
+  "description": "Schema for protected archaeological site summaries under data/archaeology/*.json. Precise coordinates are intentionally omitted.",
+  "type": "object",
+  "required": ["schema_version", "shard", "records"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "shard": {
+      "type": "string",
+      "minLength": 1
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/archaeology"
+      }
+    }
+  },
+  "$defs": {
+    "archaeology": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "alternate_names",
+        "borden_number",
+        "period",
+        "cultural_affiliation",
+        "date_range_display",
+        "sort_year",
+        "watershed",
+        "general_location",
+        "key_findings",
+        "excavation_history",
+        "chronology_notes",
+        "heritage_status",
+        "source_ids"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^ARC-\\d{3}$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "alternate_names": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "borden_number": {
+          "type": ["string", "null"]
+        },
+        "period": {
+          "type": "string",
+          "enum": [
+            "Paleo-Indian",
+            "Archaic",
+            "Early Woodland",
+            "Middle Woodland",
+            "Late Woodland / Ancestral Wendat",
+            "Contact / Haudenosaunee",
+            "Historic Indigenous / Colonial"
+          ]
+        },
+        "cultural_affiliation": {
+          "type": "string"
+        },
+        "date_range_display": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sort_year": {
+          "type": "number"
+        },
+        "watershed": {
+          "type": "string"
+        },
+        "general_location": {
+          "type": "string"
+        },
+        "key_findings": {
+          "type": "string",
+          "minLength": 1
+        },
+        "excavation_history": {
+          "type": "string"
+        },
+        "chronology_notes": {
+          "type": "string"
+        },
+        "heritage_status": {
+          "type": "string"
+        },
+        "source_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^SRC-[A-Z]{2,4}-\\d{3}$"
+          }
+        }
+      }
+    }
+  }
+}

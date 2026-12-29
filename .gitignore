@@ -1,0 +1,32 @@
+# GENGTA .gitignore
+# Build outputs in dist/ (dist/gengta.sqlite, dist/compiled/, dist/site/) are
+# deterministically reproducible via `python scripts/build_db.py` and
+# `python scripts/build_site.py` and are intentionally kept out of Git history
+# to prevent binary SQLite bloat and redundant generated diffs.
+dist/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+
+# SQLite transient journals (if created anywhere outside dist/)
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Temporary, editor, and OS artifacts
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

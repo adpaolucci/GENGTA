@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gengta.local/schemas/source.schema.json",
+  "title": "GENGTA Source Shard",
+  "description": "Schema for bibliographic source shards under data/sources/*.json.",
+  "type": "object",
+  "required": ["schema_version", "shard", "records"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "shard": {
+      "type": "string",
+      "minLength": 1
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "authors",
+        "year",
+        "publisher",
+        "source_type",
+        "tier",
+        "url",
+        "identifier",
+        "notes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^SRC-[A-Z]{2,4}-\\d{3}$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authors": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "year": {
+          "type": ["integer", "string"]
+        },
+        "publisher": {
+          "type": "string"
+        },
+        "source_type": {
+          "type": "string",
+          "enum": [
+            "primary_archive",
+            "treaty_legal",
+            "peer_reviewed",
+            "archaeological_report",
+            "government_official",
+            "academic_monograph",
+            "reference_encyclopedia",
+            "museum_heritage",
+            "news_contemporary"
+          ]
+        },
+        "tier": {
+          "type": "string",
+          "enum": [
+            "tier1_primary",
+            "tier2_scholarly",
+            "tier3_official",
+            "tier4_reference"
+          ]
+        },
+        "url": {
+          "type": ["string", "null"]
+        },
+        "identifier": {
+          "type": ["string", "null"]
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

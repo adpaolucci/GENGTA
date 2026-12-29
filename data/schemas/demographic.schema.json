@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gengta.local/schemas/demographic.schema.json",
+  "title": "GENGTA Demographic Shard",
+  "description": "Schema for historical population and census series shards under data/demographics/*.json.",
+  "type": "object",
+  "required": ["schema_version", "shard", "records"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "shard": {
+      "type": "string",
+      "minLength": 1
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/demographic"
+      }
+    }
+  },
+  "$defs": {
+    "demographic": {
+      "type": "object",
+      "required": [
+        "id",
+        "jurisdiction",
+        "year",
+        "population",
+        "boundary_note",
+        "source_type",
+        "source_ids"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^DEM-\\d{3}$"
+        },
+        "jurisdiction": {
+          "type": "string",
+          "minLength": 1
+        },
+        "year": {
+          "type": "integer"
+        },
+        "population": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "boundary_note": {
+          "type": "string"
+        },
+        "source_type": {
+          "type": "string",
+          "enum": [
+            "census_official",
+            "colonial_estimate",
+            "archaeological_estimate"
+          ]
+        },
+        "source_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^SRC-[A-Z]{2,4}-\\d{3}$"
+          }
+        }
+      }
+    }
+  }
+}

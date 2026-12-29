@@ -5,7 +5,12 @@
     {
       "id": "SRC-CT-001",
       "title": "The Works of Samuel de Champlain (6 vols.)",
-      "authors": ["Samuel de Champlain", "H. P. Biggar (ed.)"],
+      "authors": [
+        "Samuel de Champlain",
+        "H. P. Biggar (ed.)",
+        "H. H. Langton (trans.)",
+        "W. F. Ganong (trans.)"
+      ],
       "year": "1922-1936",
       "publisher": "The Champlain Society",
       "source_type": "primary_archive",
@@ -17,7 +22,9 @@
     {
       "id": "SRC-CT-002",
       "title": "The Jesuit Relations and Allied Documents: Travels and Explorations of the Jesuit Missionaries in New France, 1610-1791 (73 vols.)",
-      "authors": ["Reuben Gold Thwaites (ed.)"],
+      "authors": [
+        "Reuben Gold Thwaites (ed.)"
+      ],
       "year": "1896-1901",
       "publisher": "Burrows Brothers Company",
       "source_type": "primary_archive",
@@ -29,7 +36,10 @@
     {
       "id": "SRC-CT-003",
       "title": "The Long Journey to the Country of the Hurons (Le Grand Voyage du pays des Hurons, 1632)",
-      "authors": ["Gabriel Sagard", "George M. Wrong (ed.)"],
+      "authors": [
+        "Gabriel Sagard",
+        "George M. Wrong (ed.)"
+      ],
       "year": 1939,
       "publisher": "The Champlain Society",
       "source_type": "primary_archive",
@@ -41,7 +51,9 @@
     {
       "id": "SRC-CT-004",
       "title": "The Children of Aataentsic: A History of the Huron People to 1660 (2 vols.)",
-      "authors": ["Bruce G. Trigger"],
+      "authors": [
+        "Bruce G. Trigger"
+      ],
       "year": 1976,
       "publisher": "McGill-Queen's University Press",
       "source_type": "academic_monograph",
@@ -53,7 +65,9 @@
     {
       "id": "SRC-CT-005",
       "title": "Huronia: A History and Geography of the Huron Indians, 1600-1650",
-      "authors": ["Conrad E. Heidenreich"],
+      "authors": [
+        "Conrad E. Heidenreich"
+      ],
       "year": 1971,
       "publisher": "McClelland and Stewart",
       "source_type": "academic_monograph",
@@ -64,20 +78,25 @@
     },
     {
       "id": "SRC-CT-006",
-      "title": "Toronto During the French Regime: A History of the Toronto Region from Brule to Simcoe, 1615-1793 (2nd ed.)",
-      "authors": ["Percy J. Robinson"],
+      "title": "Toronto During the French Régime: A History of the Toronto Region from Brûlé to Simcoe, 1615-1793 (2nd ed.)",
+      "authors": [
+        "Percy J. Robinson"
+      ],
       "year": 1965,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
       "tier": "tier2_scholarly",
       "url": null,
-      "identifier": "Originally published 1933 (Ryerson Press)",
+      "identifier": "ISBN 978-0-8020-6042-6 (originally published 1933, Ryerson Press)",
       "notes": "Primary documentary reconstruction of the Toronto Carrying-Place, Seneca villages Teiaiagon and Ganatsekwyagon, Sulpician and La Salle expeditions, Magasin Royal (1720), Fort Toronto (1750), Fort Rouille (1750-1759), and Jean-Baptiste Rousseau."
     },
     {
       "id": "SRC-CT-007",
       "title": "Exploration of the Great Lakes, 1669-1670, by Dollier de Casson and de Brehant de Galinee",
-      "authors": ["Rene de Brehant de Galinee", "James H. Coyne (ed.)"],
+      "authors": [
+        "Rene de Brehant de Galinee",
+        "James H. Coyne (ed.)"
+      ],
       "year": 1903,
       "publisher": "Ontario Historical Society",
       "source_type": "primary_archive",
@@ -89,7 +108,9 @@
     {
       "id": "SRC-CT-008",
       "title": "A New Discovery of a Vast Country in America",
-      "authors": ["Louis Hennepin"],
+      "authors": [
+        "Louis Hennepin"
+      ],
       "year": 1698,
       "publisher": "M. Bentley, J. Tonson, H. Bonwick, T. Goodwin, and S. Manship (London)",
       "source_type": "primary_archive",
@@ -101,19 +122,23 @@
     {
       "id": "SRC-CT-009",
       "title": "An Iroquois Frontier: The North Shore of Lake Ontario During the Late Seventeenth Century",
-      "authors": ["Victor Konrad"],
+      "authors": [
+        "Victor Konrad"
+      ],
       "year": 1981,
       "publisher": "Journal of Historical Geography",
       "source_type": "peer_reviewed",
       "tier": "tier2_scholarly",
-      "url": null,
-      "identifier": "Journal of Historical Geography 7(2): 129-144",
+      "url": "https://doi.org/10.1016/0305-7488(81)90116-X",
+      "identifier": "Journal of Historical Geography 7(2): 129-144; DOI:10.1016/0305-7488(81)90116-X",
       "notes": "Peer-reviewed historical geography of the seven Iroquois du Nord settlements along the north shore of Lake Ontario (c. 1665-1687), analyzing strategic control over portages to Lake Simcoe and the Kawarthas."
     },
     {
       "id": "SRC-CT-010",
       "title": "Toronto: A Short Illustrated History of Its First 12,000 Years",
-      "authors": ["Ronald F. Williamson (ed.)"],
+      "authors": [
+        "Ronald F. Williamson (ed.)"
+      ],
       "year": 2008,
       "publisher": "James Lorimer & Company",
       "source_type": "academic_monograph",
@@ -125,7 +150,9 @@
     {
       "id": "SRC-CT-011",
       "title": "The Great Peace of Montreal of 1701: French-Native Diplomacy in the Seventeenth Century",
-      "authors": ["Gilles Havard"],
+      "authors": [
+        "Gilles Havard"
+      ],
       "year": 2001,
       "publisher": "McGill-Queen's University Press",
       "source_type": "academic_monograph",
@@ -137,7 +164,9 @@
     {
       "id": "SRC-CT-012",
       "title": "A Dish with One Spoon: The Shared Hunting Grounds Agreement in the Great Lakes and St. Lawrence Valley Region",
-      "authors": ["Victor P. Lytwyn"],
+      "authors": [
+        "Victor P. Lytwyn"
+      ],
       "year": 1997,
       "publisher": "Papers of the Twenty-Eighth Algonquian Conference, University of Manitoba",
       "source_type": "peer_reviewed",
@@ -149,7 +178,10 @@
     {
       "id": "SRC-CT-013",
       "title": "Naagan ge bezhig emkwaan: A Dish with One Spoon Reconsidered",
-      "authors": ["Dean M. Jacobs", "Victor P. Lytwyn"],
+      "authors": [
+        "Dean M. Jacobs",
+        "Victor P. Lytwyn"
+      ],
       "year": 2020,
       "publisher": "Ontario History (Ontario Historical Society)",
       "source_type": "peer_reviewed",
@@ -161,7 +193,9 @@
     {
       "id": "SRC-CT-014",
       "title": "The Ojibwa of Southern Ontario",
-      "authors": ["Peter S. Schmalz"],
+      "authors": [
+        "Peter S. Schmalz"
+      ],
       "year": 1991,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
@@ -173,7 +207,9 @@
     {
       "id": "SRC-CT-015",
       "title": "Sacred Feathers: The Reverend Peter Jones (Kahkewaquonaby) and the Mississauga Indians (2nd ed.)",
-      "authors": ["Donald B. Smith"],
+      "authors": [
+        "Donald B. Smith"
+      ],
       "year": 2013,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
@@ -185,7 +221,9 @@
     {
       "id": "SRC-CT-016",
       "title": "Mississauga Portraits: Ojibwe Voices from Nineteenth-Century Canada",
-      "authors": ["Donald B. Smith"],
+      "authors": [
+        "Donald B. Smith"
+      ],
       "year": 2013,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
@@ -197,7 +235,10 @@
     {
       "id": "SRC-CT-017",
       "title": "The Royal Proclamation of October 7, 1763",
-      "authors": ["King George III", "Crown of Great Britain"],
+      "authors": [
+        "King George III",
+        "Crown of Great Britain"
+      ],
       "year": 1763,
       "publisher": "King's Printer (London); reprinted in RSC 1985, App. II, No. 1",
       "source_type": "treaty_legal",
@@ -209,7 +250,9 @@
     {
       "id": "SRC-CT-018",
       "title": "Wampum at Niagara: The Royal Proclamation, Canadian Legal History, and Self-Government",
-      "authors": ["John Borrows"],
+      "authors": [
+        "John Borrows"
+      ],
       "year": 1997,
       "publisher": "UBC Press (in Aboriginal and Treaty Rights in Canada, ed. Michael Asch)",
       "source_type": "peer_reviewed",
@@ -221,7 +264,9 @@
     {
       "id": "SRC-CT-019",
       "title": "The Quebec Act, 1774 (14 Geo. III, c. 83) and Constitutional Act, 1791 (31 Geo. III, c. 31)",
-      "authors": ["Parliament of Great Britain"],
+      "authors": [
+        "Parliament of Great Britain"
+      ],
       "year": "1774-1791",
       "publisher": "Statutes of Great Britain",
       "source_type": "treaty_legal",
@@ -233,7 +278,11 @@
     {
       "id": "SRC-CT-020",
       "title": "Indian Treaties and Surrenders, from 1680 to 1890 (3 vols.) and Record Group 10 (RG10) Treaty Files",
-      "authors": ["Government of Canada", "Department of Indian Affairs", "Library and Archives Canada"],
+      "authors": [
+        "Government of Canada",
+        "Department of Indian Affairs",
+        "Library and Archives Canada"
+      ],
       "year": "1891-1912",
       "publisher": "King's Printer / Library and Archives Canada",
       "source_type": "treaty_legal",
@@ -245,7 +294,9 @@
     {
       "id": "SRC-CT-021",
       "title": "Indian Land Surrenders in Ontario, 1763-1867",
-      "authors": ["Robert J. Surtees"],
+      "authors": [
+        "Robert J. Surtees"
+      ],
       "year": 1984,
       "publisher": "Research Branch, Indian and Northern Affairs Canada",
       "source_type": "government_official",
@@ -257,7 +308,9 @@
     {
       "id": "SRC-CT-022",
       "title": "Mississaugas of the New Credit First Nation Inquiry: Toronto Purchase Claim",
-      "authors": ["Indian Claims Commission (Canada)"],
+      "authors": [
+        "Indian Claims Commission (Canada)"
+      ],
       "year": 2003,
       "publisher": "Indian Claims Commission / Government of Canada",
       "source_type": "treaty_legal",
@@ -269,31 +322,38 @@
     {
       "id": "SRC-CT-023",
       "title": "Toronto Purchase and Brant Tract Specific Claim Settlement (2010) and Treaty History",
-      "authors": ["Mississaugas of the Credit First Nation", "Crown-Indigenous Relations and Northern Affairs Canada"],
+      "authors": [
+        "Mississaugas of the Credit First Nation",
+        "Crown-Indigenous Relations and Northern Affairs Canada"
+      ],
       "year": 2010,
       "publisher": "Mississaugas of the Credit First Nation / Government of Canada",
-      "source_type": "government_official",
-      "tier": "tier3_official",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
       "url": "https://mncfn.ca/",
       "identifier": "Toronto Purchase Settlement (June 8, 2010)",
-      "notes": "Official records of the $145 million settlement ratified in May 2010 and finalized June 8, 2010 between Canada and the Mississaugas of the Credit First Nation resolving the Toronto Purchase and Brant Tract specific claims."
+      "notes": "Official records of the $145 million settlement ratified in May 2010 and finalized June 8, 2010 between Canada and the Mississaugas of the Credit First Nation resolving the Toronto Purchase and Brant Tract specific claims. Resolved historical grievances arising from the 1787 blank deed, the 1805 Treaty No. 13 underpayment and boundary disputes (including the Toronto Islands), and the Brant Tract."
     },
     {
       "id": "SRC-CT-024",
       "title": "Lament for a First Nation: The Williams Treaties of Southern Ontario",
-      "authors": ["Peggy J. Blair"],
+      "authors": [
+        "Peggy J. Blair"
+      ],
       "year": 2008,
       "publisher": "UBC Press",
       "source_type": "academic_monograph",
       "tier": "tier2_scholarly",
       "url": null,
-      "identifier": "ISBN 978-0-7748-1513-0",
+      "identifier": "ISBN 978-0-7748-1512-3 (hc); ISBN 978-0-7748-1513-0 (pb)",
       "notes": "Definitive legal-historical examination of the 1923 Williams Treaties Commission, the improper extinguishment clause regarding off-reserve harvesting rights, and the consequences of R. v. Howard (1994)."
     },
     {
       "id": "SRC-CT-025",
       "title": "R. v. Howard, [1994] 2 S.C.R. 299",
-      "authors": ["Supreme Court of Canada"],
+      "authors": [
+        "Supreme Court of Canada"
+      ],
       "year": 1994,
       "publisher": "Supreme Court Reports (Canada)",
       "source_type": "treaty_legal",
@@ -305,7 +365,11 @@
     {
       "id": "SRC-CT-026",
       "title": "Williams Treaties First Nations Settlement Agreement and Formal Crown Apologies (2018)",
-      "authors": ["Crown-Indigenous Relations and Northern Affairs Canada", "Government of Ontario", "Williams Treaties First Nations"],
+      "authors": [
+        "Crown-Indigenous Relations and Northern Affairs Canada",
+        "Government of Ontario",
+        "Williams Treaties First Nations"
+      ],
       "year": 2018,
       "publisher": "Government of Canada / Province of Ontario",
       "source_type": "government_official",
@@ -317,19 +381,25 @@
     {
       "id": "SRC-CT-027",
       "title": "Coldwater-Narrows Specific Claim Settlement Agreement (2012)",
-      "authors": ["Chippewa Tri-Council (Rama, Georgina Island, Beausoleil)", "Chippewas of Nawash Unceded First Nation", "Government of Canada"],
+      "authors": [
+        "Chippewa Tri-Council (Rama, Georgina Island, Beausoleil)",
+        "Chippewas of Nawash Unceded First Nation",
+        "Government of Canada"
+      ],
       "year": 2012,
       "publisher": "Government of Canada / Aboriginal Affairs and Northern Development Canada",
-      "source_type": "government_official",
-      "tier": "tier3_official",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
       "url": "https://www.canada.ca/",
-      "identifier": "Coldwater-Narrows Settlement ($307 million, 2012)",
+      "identifier": "Coldwater-Narrows Settlement ($307 million, 2012); Treaty No. 48 (Nov. 26, 1836)",
       "notes": "Official federal and First Nation documentation of the $307 million specific claim settlement resolving Sir Francis Bond Head's coercive November 26, 1836 surrender of the 1830 Coldwater-Narrows Reserve (~9,800 acres)."
     },
     {
       "id": "SRC-CT-028",
       "title": "R. v. Sioui, [1990] 1 S.C.R. 1025 (Huron-British Treaty of September 5, 1760)",
-      "authors": ["Supreme Court of Canada"],
+      "authors": [
+        "Supreme Court of Canada"
+      ],
       "year": 1990,
       "publisher": "Supreme Court Reports (Canada)",
       "source_type": "treaty_legal",
@@ -341,7 +411,11 @@
     {
       "id": "SRC-CT-029",
       "title": "Rouge River Valley Tract Settlement Agreement (2025-2026) and Treaties 22 & 23 Specific Claim Advance Payment (2025)",
-      "authors": ["Mississaugas of the Credit First Nation", "Crown-Indigenous Relations and Northern Affairs Canada", "Government of Ontario"],
+      "authors": [
+        "Mississaugas of the Credit First Nation",
+        "Crown-Indigenous Relations and Northern Affairs Canada",
+        "Government of Ontario"
+      ],
       "year": "2025-2026",
       "publisher": "Government of Canada / Mississaugas of the Credit First Nation",
       "source_type": "government_official",
@@ -353,7 +427,9 @@
     {
       "id": "SRC-CT-030",
       "title": "Aboriginal Title Claim to Water within Traditional Territory (2016)",
-      "authors": ["Mississaugas of the Credit First Nation"],
+      "authors": [
+        "Mississaugas of the Credit First Nation"
+      ],
       "year": 2016,
       "publisher": "Mississaugas of the Credit First Nation",
       "source_type": "treaty_legal",
@@ -365,7 +441,9 @@
     {
       "id": "SRC-CT-031",
       "title": "Map of Ontario Treaties and Reserves",
-      "authors": ["Government of Ontario, Ministry of Indigenous Affairs and First Nations Economic Reconciliation"],
+      "authors": [
+        "Government of Ontario, Ministry of Indigenous Affairs and First Nations Economic Reconciliation"
+      ],
       "year": 2024,
       "publisher": "Government of Ontario",
       "source_type": "government_official",
@@ -377,7 +455,10 @@
     {
       "id": "SRC-CT-032",
       "title": "Dictionary of Canadian Biography (Biographies of Brule, Champlain, Brebeuf, Fenelon, Jolliet, La Salle, Denonville, Douville, Portneuf, Rousseau, Wabakinine, Yellowhead, Snake, Aisance, Peter Jones)",
-      "authors": ["University of Toronto", "Universite Laval"],
+      "authors": [
+        "University of Toronto",
+        "Universite Laval"
+      ],
       "year": "1966-2025",
       "publisher": "University of Toronto Press / Les Presses de l'Universite Laval",
       "source_type": "reference_encyclopedia",
@@ -389,7 +470,9 @@
     {
       "id": "SRC-CT-033",
       "title": "The Canadian Encyclopedia: Indigenous Peoples, Fur Trade, Toronto Purchase, Williams Treaties, and Wendat Entries",
-      "authors": ["Historica Canada"],
+      "authors": [
+        "Historica Canada"
+      ],
       "year": "2015-2025",
       "publisher": "Historica Canada",
       "source_type": "reference_encyclopedia",
@@ -401,7 +484,9 @@
     {
       "id": "SRC-CT-034",
       "title": "Chippewas of Georgina Island First Nation: History and Governance",
-      "authors": ["Chippewas of Georgina Island First Nation"],
+      "authors": [
+        "Chippewas of Georgina Island First Nation"
+      ],
       "year": 2024,
       "publisher": "Chippewas of Georgina Island First Nation",
       "source_type": "government_official",
@@ -413,7 +498,10 @@
     {
       "id": "SRC-CT-035",
       "title": "Chippewas of Rama First Nation (Mnjikaning) and Beausoleil First Nation Historical Archives",
-      "authors": ["Chippewas of Rama First Nation", "Beausoleil First Nation"],
+      "authors": [
+        "Chippewas of Rama First Nation",
+        "Beausoleil First Nation"
+      ],
       "year": 2024,
       "publisher": "Chippewas of Rama First Nation / Beausoleil First Nation",
       "source_type": "government_official",
@@ -425,7 +513,9 @@
     {
       "id": "SRC-CT-036",
       "title": "Rouge National Urban Park: First Nations Advisory Circle and Bead Hill National Historic Site",
-      "authors": ["Parks Canada"],
+      "authors": [
+        "Parks Canada"
+      ],
       "year": "2015-2025",
       "publisher": "Parks Canada Agency, Government of Canada",
       "source_type": "government_official",
@@ -437,7 +527,10 @@
     {
       "id": "SRC-CT-037",
       "title": "Mnjikaning Fish Weirs National Historic Site of Canada and Sainte-Marie among the Hurons National Historic Site",
-      "authors": ["Parks Canada", "Historic Sites and Monuments Board of Canada"],
+      "authors": [
+        "Parks Canada",
+        "Historic Sites and Monuments Board of Canada"
+      ],
       "year": 2023,
       "publisher": "Parks Canada Agency / Directory of Federal Heritage Designations",
       "source_type": "museum_heritage",
@@ -449,7 +542,11 @@
     {
       "id": "SRC-CT-038",
       "title": "Thonnakona: The 2013 Repatriation and Reburial of 1,760 Huron-Wendat Ancestors in Kleinburg, Ontario",
-      "authors": ["Nation huronne-wendat (Huron-Wendat Nation)", "Ronald F. Williamson", "Susan Pfeiffer"],
+      "authors": [
+        "Nation huronne-wendat (Huron-Wendat Nation)",
+        "Ronald F. Williamson",
+        "Susan Pfeiffer"
+      ],
       "year": 2013,
       "publisher": "Huron-Wendat Nation / University of Toronto / Ontario Archaeological Society",
       "source_type": "archaeological_report",
@@ -461,7 +558,11 @@
     {
       "id": "SRC-CT-039",
       "title": "Native Canadian Centre of Toronto and Anishnawbe Health Toronto Indigenous Hub",
-      "authors": ["Native Canadian Centre of Toronto", "Anishnawbe Health Toronto", "City of Toronto Indigenous Affairs Office"],
+      "authors": [
+        "Native Canadian Centre of Toronto",
+        "Anishnawbe Health Toronto",
+        "City of Toronto Indigenous Affairs Office"
+      ],
       "year": "2021-2025",
       "publisher": "NCCT / Anishnawbe Health Toronto / City of Toronto",
       "source_type": "museum_heritage",
@@ -473,7 +574,10 @@
     {
       "id": "SRC-CT-040",
       "title": "Upper Canada Land Surrender #76 (June 5, 1856): Surrender of Islands in Lake Simcoe, Lake Couchiching, and Georgian Bay",
-      "authors": ["Chippewas of Lakes Huron and Simcoe", "Crown of Great Britain (Province of Canada)"],
+      "authors": [
+        "Chippewas of Lakes Huron and Simcoe",
+        "Crown of Great Britain (Province of Canada)"
+      ],
       "year": 1856,
       "publisher": "Library and Archives Canada (RG10) / Indian Treaties and Surrenders Vol. 1",
       "source_type": "treaty_legal",
@@ -485,7 +589,12 @@
     {
       "id": "SRC-CT-041",
       "title": "Williams Treaties First Nations: Alderville, Curve Lake, Hiawatha, and Mississaugas of Scugog Island Community Histories",
-      "authors": ["Alderville First Nation", "Curve Lake First Nation", "Hiawatha First Nation", "Mississaugas of Scugog Island First Nation"],
+      "authors": [
+        "Alderville First Nation",
+        "Curve Lake First Nation",
+        "Hiawatha First Nation",
+        "Mississaugas of Scugog Island First Nation"
+      ],
       "year": 2024,
       "publisher": "Williams Treaties First Nations",
       "source_type": "government_official",
@@ -495,16 +604,47 @@
       "notes": "Historical documentation of the four Michi Saagiig (Mississauga) signatories to Treaty 20 (1818) and the 1923 Williams Treaties, including their nineteenth-century reserve foundations along Rice Lake, the Kawarthas, and Lake Scugog."
     },
     {
-      "id": "SRC-CT-042",
-      "title": "The Toronto Carrying Place: Rediscovering Toronto's Most Ancient Trail",
-      "authors": ["Glenn Turner"],
-      "year": 2015,
-      "publisher": "Dundurn Press",
-      "source_type": "academic_monograph",
-      "tier": "tier2_scholarly",
+      "id": "SRC-CT-043",
+      "title": "Collins Purchase Carrying-Place Agreement (August 9, 1785, Lake Simcoe to Matchedash Bay)",
+      "authors": [
+        "John Collins (Deputy Surveyor General)",
+        "Chippewa and Mississauga Chiefs of Lake Simcoe"
+      ],
+      "year": 1785,
+      "publisher": "Library and Archives Canada (RG10) / Crown-Indigenous Relations and Northern Affairs Canada",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
       "url": null,
-      "identifier": "ISBN 978-1-4597-3046-5",
-      "notes": "Detailed historical-cartographic reconstruction of the Humber-Holland and Rouge-Holland portage trails, French cartographic records (Galinee, Jolliet, Franquelin, Bellin), and British transition surveys from 1615 to 1793."
+      "identifier": "Collins Purchase (August 9, 1785) — Pre-Confederation Right-of-Way Agreement",
+      "notes": "Primary colonial survey and treaty record of Deputy Surveyor General John Collins's August 9, 1785 carrying-place right-of-way agreement from northwestern Lake Simcoe toward Matchedash Bay / Georgian Bay, preserved as an incomplete deed with chiefs' totem marks and later superseded by Treaty No. 16 (1815)."
+    },
+    {
+      "id": "SRC-CT-044",
+      "title": "An Act to encourage the gradual Civilization of the Indian Tribes in this Province, and to amend the Laws respecting Indians (Gradual Civilization Act)",
+      "authors": [
+        "Parliament of the Province of Canada"
+      ],
+      "year": 1857,
+      "publisher": "Queen's Printer",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "20 Vict., c. 26 (Royal Assent June 10, 1857)",
+      "notes": "Pre-Confederation assimilation statute establishing formal enfranchisement mechanisms stripping Indigenous legal status and tribal ties in exchange for individual land allotments up to 50 acres and colonial voting rights."
+    },
+    {
+      "id": "SRC-CT-045",
+      "title": "An Act to amend and consolidate the laws respecting Indians (Indian Act, 1876)",
+      "authors": [
+        "Parliament of Canada"
+      ],
+      "year": 1876,
+      "publisher": "Queen's Printer (Ottawa)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "39 Vict., c. 18 (Royal Assent April 12, 1876)",
+      "notes": "Foundational federal statute consolidating the 1857 Gradual Civilization Act and 1869 Gradual Enfranchisement Act, codifying federal control over Indian status, reserve lands, band governance, trust funds, and voluntary/involuntary enfranchisement across Ontario First Nations."
     }
   ]
 }

@@ -296,7 +296,9 @@
       "place_ids": [
         "PLC-ST-001"
       ],
-      "entity_ids": [],
+      "entity_ids": [
+        "ENT-IE-040"
+      ],
       "confidence": "verified",
       "source_ids": [
         "SRC-CH-025",
@@ -360,6 +362,7 @@
         "PLC-ST-001"
       ],
       "entity_ids": [
+        "ENT-IE-038",
         "ENT-IN-027"
       ],
       "confidence": "verified",
@@ -631,7 +634,9 @@
       "place_ids": [
         "PLC-ST-001"
       ],
-      "entity_ids": [],
+      "entity_ids": [
+        "ENT-IE-038"
+      ],
       "confidence": "verified",
       "source_ids": [
         "SRC-CH-027",
@@ -660,7 +665,9 @@
       "place_ids": [
         "PLC-ST-001"
       ],
-      "entity_ids": [],
+      "entity_ids": [
+        "ENT-IE-039"
+      ],
       "confidence": "verified",
       "source_ids": [
         "SRC-CH-036"
@@ -735,6 +742,39 @@
       ]
     },
     {
+      "id": "EVT-CH-024",
+      "title": "CBLT Toronto Launches English-Speaking Canada's First Television Broadcasts",
+      "era": "modern_corridor",
+      "date_start": "1952-09-08",
+      "date_end": null,
+      "date_display": "September 8, 1952",
+      "date_precision": "exact_day",
+      "sort_year": 1952.69,
+      "summary": "Two days after CBFT Montreal launched Canada's first television station on September 6, 1952, CBC's flagship station CBLT went on the air from Jarvis Street in Toronto on September 8, 1952 as English-speaking Canada's first television broadcaster.",
+      "significance": "Launched Toronto's postwar television production industry, beaming national news, variety, drama, and Hockey Night in Canada across the rapidly suburbanizing Lake Ontario–Lake Simcoe corridor.",
+      "themes": [
+        "culture",
+        "infrastructure",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-PH-028",
+        "PLC-PH-029",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-036"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-033",
+        "SRC-CH-034"
+      ]
+    },
+    {
       "id": "EVT-CH-023",
       "title": "Connaught's Medium 199, the 'Toronto Method,' and Global Mass Production of the 1955 Salk Polio Vaccine",
       "era": "modern_corridor",
@@ -770,36 +810,36 @@
       ]
     },
     {
-      "id": "EVT-CH-024",
-      "title": "CBLT Toronto Launches English-Speaking Canada's First Television Broadcasts",
+      "id": "EVT-CH-033",
+      "title": "Expropriation of Old Chinatown for New City Hall and Relocation to Spadina and Dundas",
       "era": "modern_corridor",
-      "date_start": "1952-09-08",
-      "date_end": null,
-      "date_display": "September 8, 1952",
-      "date_precision": "exact_day",
-      "sort_year": 1952.69,
-      "summary": "Two days after CBFT Montreal launched Canada's first television station on September 6, 1952, CBC's flagship station CBLT went on the air from Jarvis Street in Toronto on September 8, 1952 as English-speaking Canada's first television broadcaster.",
-      "significance": "Launched Toronto's postwar television production industry, beaming national news, variety, drama, and Hockey Night in Canada across the rapidly suburbanizing Lake Ontario–Lake Simcoe corridor.",
+      "date_start": "1958",
+      "date_end": "1965",
+      "date_display": "1958–1965 (New City Hall opened September 13, 1965)",
+      "date_precision": "year",
+      "sort_year": 1958.5,
+      "summary": "Beginning in 1958, the City of Toronto under Mayor Nathan Phillips expropriated and demolished roughly two-thirds of historic Old Chinatown along Elizabeth Street in the former St. John's Ward to clear the site for Finnish architect Viljo Revell's modernist New City Hall and Nathan Phillips Square (opened September 13, 1965). Displaced Chinese merchants, restaurants, and families relocated westward to establish the vibrant Spadina Avenue and Dundas Street West Chinatown while civic activism ('Save Chinatown') halted further demolition of the surviving Dundas–Elizabeth block.",
+      "significance": "Catalyzed both the enduring Spadina–Dundas urban Chinatown and later Chinese-Canadian civic organizing that subsequently reshaped Agincourt (Scarborough), Markham, and Richmond Hill.",
       "themes": [
+        "demographics",
         "culture",
-        "infrastructure",
-        "urbanization"
+        "urbanization",
+        "governance"
       ],
       "place_names": [
         "City of Toronto"
       ],
       "place_ids": [
-        "PLC-PH-028",
-        "PLC-PH-029",
-        "PLC-ST-001"
+        "PLC-MN-001"
       ],
       "entity_ids": [
-        "ENT-CL-036"
+        "ENT-CL-018",
+        "ENT-CL-029"
       ],
       "confidence": "verified",
       "source_ids": [
-        "SRC-CH-033",
-        "SRC-CH-034"
+        "SRC-CH-044",
+        "SRC-MD-047"
       ]
     },
     {
@@ -879,6 +919,38 @@
       "source_ids": [
         "SRC-CH-021",
         "SRC-CH-039"
+      ]
+    },
+    {
+      "id": "EVT-CH-034",
+      "title": "Inaugural Caribana Festival (Toronto Caribbean Carnival) Launches for Canada's Centennial",
+      "era": "modern_corridor",
+      "date_start": "1967-08-05",
+      "date_end": null,
+      "date_display": "August 5, 1967",
+      "date_precision": "exact_day",
+      "sort_year": 1967.59,
+      "summary": "Organized by Toronto's Caribbean Cultural Committee as a multicultural gift to Canada during its 1967 Centennial, the first Caribana festival launched on August 5, 1967 with a costumed parade departing Varsity Stadium down Yonge Street and celebrations extending across Lake Ontario to Olympic Island, drawing tens of thousands of spectators.",
+      "significance": "Grew into North America's largest annual Caribbean cultural street festival (now Toronto Caribbean Carnival), visibly marking the arrival of post-1967 Caribbean migration in the public life of the Toronto–Simcoe corridor.",
+      "themes": [
+        "culture",
+        "demographics",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "Toronto Islands"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-PH-028",
+        "PLC-PH-038"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-042",
+        "SRC-MD-040"
       ]
     },
     {
@@ -977,6 +1049,38 @@
       ]
     },
     {
+      "id": "EVT-CH-035",
+      "title": "Kensington Market Designated a National Historic Site of Canada",
+      "era": "modern_corridor",
+      "date_start": "2006-11-27",
+      "date_end": null,
+      "date_display": "November 27, 2006",
+      "date_precision": "exact_day",
+      "sort_year": 2006.91,
+      "summary": "On November 27, 2006, the Government of Canada designated Toronto's Kensington Market (bounded roughly by College Street, Spadina Avenue, Dundas Street West, and Bathurst Street) a National Historic Site of Canada on the recommendation of the Historic Sites and Monuments Board of Canada.",
+      "significance": "Formally recognized the 19th-century Victorian neighbourhood's unique adaptation by successive Eastern European Jewish, Italian, Portuguese, Caribbean, East Asian, and Latin American immigrant communities as a living emblem of Canadian urban multiculturalism.",
+      "themes": [
+        "culture",
+        "demographics",
+        "settlement",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001"
+      ],
+      "entity_ids": [
+        "ENT-MD-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-043",
+        "SRC-MD-046"
+      ]
+    },
+    {
       "id": "EVT-CH-030",
       "title": "Truth and Reconciliation Commission Final Report (2015) and McLean Indian Day Schools Settlement (2019)",
       "era": "modern_corridor",
@@ -998,17 +1102,17 @@
         "City of Toronto"
       ],
       "place_ids": [
+        "PLC-IC-014",
+        "PLC-IC-015",
         "PLC-IC-026",
-        "PLC-MN-001",
-        "PLC-MN-037",
-        "PLC-MN-038"
+        "PLC-MN-001"
       ],
       "entity_ids": [
+        "ENT-IC-006",
+        "ENT-IC-007",
+        "ENT-IC-008",
         "ENT-IC-036",
-        "ENT-IC-037",
-        "ENT-MD-024",
-        "ENT-MD-025",
-        "ENT-MD-026"
+        "ENT-IC-037"
       ],
       "confidence": "verified",
       "source_ids": [
@@ -1066,6 +1170,40 @@
       ]
     },
     {
+      "id": "EVT-CH-036",
+      "title": "City of Toronto Cultural Districts Framework and Little Jamaica Heritage Recognition",
+      "era": "modern_corridor",
+      "date_start": "2021",
+      "date_end": "2024",
+      "date_display": "2021–2024",
+      "date_precision": "year",
+      "sort_year": 2021.5,
+      "summary": "Following a decade of severe commercial disruption to Black- and Caribbean-owned businesses along Eglinton Avenue West during Line 5 Eglinton Crosstown LRT construction, grassroots mobilization led Toronto City Council in 2021 to launch a municipal Cultural Districts Program and the 2022 Little Jamaica/Oakwood Vaughan Cultural Heritage Resource Assessment recognizing Little Jamaica's historic role as a North American hub of Jamaican diaspora life, reggae recording studios, and Reggae Lane.",
+      "significance": "Established Toronto's formal policy framework for safeguarding living ethnocultural commercial corridors against transit-construction displacement and gentrification.",
+      "themes": [
+        "culture",
+        "demographics",
+        "governance",
+        "urbanization"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "Former City of York"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-009"
+      ],
+      "entity_ids": [
+        "ENT-MD-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-045",
+        "SRC-MD-040"
+      ]
+    },
+    {
       "id": "EVT-CH-032",
       "title": "2021–2026 Civic, Biomanufacturing, and Medical-Education Expansion Across the Corridor",
       "era": "modern_corridor",
@@ -1098,6 +1236,7 @@
         "ENT-CL-009",
         "ENT-CL-010",
         "ENT-CL-011",
+        "ENT-IE-038",
         "ENT-MD-016"
       ],
       "confidence": "verified",

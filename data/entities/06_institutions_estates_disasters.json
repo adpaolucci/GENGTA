@@ -341,6 +341,96 @@
       "biography_or_summary": "Published under open Apache-2.0 tooling within the EyeEh ecosystem, EyeEh-deep (deep.eyeeh.ca) curates 1,371 verified Canadian datasets, archives, and technical resources across 27 collections and all 14 Canadian jurisdictions, including 451 Ontario entries spanning Toronto 3D massing models, provincial classified LiDAR, ORMGP hydrogeological surfaces, municipal open-data portals, transit GTFS feeds, and historical GIS repositories.",
       "corridor_connection": "Serves as a machine-readable open-data discovery bridge connecting researchers and civic builders directly to primary Lake Ontario–Lake Simcoe geospatial, heritage, and infrastructure datasets.",
       "source_ids": ["SRC-OD-001"]
+    },
+    {
+      "id": "ENT-IE-035",
+      "name": "William Peyton Hubbard",
+      "entity_type": "person",
+      "lifespan_or_active": "1842–1935",
+      "role": "Toronto's first Black elected official, Ward 4 alderman, Board of Control member, and Acting Mayor",
+      "biography_or_summary": "Born in Toronto to parents who had escaped slavery in Virginia, baker, inventor, and municipal reformer William Peyton Hubbard won election as alderman for Ward 4 on January 1, 1894—becoming Toronto's first Black elected official—and served as alderman (1894–1903, 1913), member and vice-chairman of Toronto's powerful Board of Control (1898–1907), and frequently as Acting Mayor of Toronto. A tireless champion of public ownership, clean water, and municipal integrity, Hubbard allied closely with Sir Adam Beck to advance the public hydroelectric movement that led to the creation of the Toronto Hydro-Electric System.",
+      "corridor_connection": "Pioneered Black civic leadership in Toronto City Hall and helped anchor Ontario's municipal public-power movement across the downtown and corridor grid.",
+      "source_ids": ["SRC-BH-018", "SRC-IN-044"]
+    },
+    {
+      "id": "ENT-IE-036",
+      "name": "Dr. Anderson Ruffin Abbott",
+      "entity_type": "person",
+      "lifespan_or_active": "1837–1913",
+      "role": "First Canadian-born Black physician, American Civil War Union surgeon, coroner, and civil rights writer",
+      "biography_or_summary": "Born April 7, 1837 in Toronto to prominent free Black parents Wilson Ruffin Abbott and Ellen Toyer, Anderson Ruffin Abbott studied at the Buxton school, Toronto Academy, Oberlin College, and the Toronto School of Medicine under Dr. Alexander Thomas Augusta before receiving his medical licence from the Medical Board of Upper Canada in 1861. Serving as one of a handful of Black civilian surgeons in the Union Army (1863–1865) in Washington, D.C.—attending Freedmen's Hospital and keeping vigil after President Lincoln's assassination—Abbott returned to Ontario as Kent County's first Black coroner (1874), led the Wilberforce Educational Institute against segregated schools, served as medical superintendent of Chicago's Provident Hospital, and died in Toronto on December 29, 1913 (buried at the Toronto Necropolis).",
+      "corridor_connection": "Links Toronto's nineteenth-century Black professional community, early medical training, and the Toronto Necropolis with transatlantic abolitionist and medical history.",
+      "source_ids": ["SRC-CH-003", "SRC-IE-017"]
+    },
+    {
+      "id": "ENT-IE-037",
+      "name": "Research Enterprises Limited (REL)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1940–1946",
+      "role": "Second World War federal Crown corporation manufacturing Allied radar systems and precision optical glass",
+      "biography_or_summary": "Established as a wartime federal Crown corporation in 1940 on a 55-acre campus in Leaside (Toronto) under president and general manager Lt.-Col. William Eric (W. E.) Phillips, Research Enterprises Limited partnered closely with the National Research Council's Radio Branch following the 1940 Tizard Mission to mass-produce Allied radar systems, cathode-ray tubes, gun-sights, rangefinders, and high-grade 7x50 military optical binoculars. Employing more than 7,500 workers at its wartime peak—roughly half of them women—REL operated around-the-clock shifts before winding down and transferring its Leaside facilities to private industry in 1945–1946.",
+      "corridor_connection": "Transformed suburban Leaside into one of the British Commonwealth's foremost Second World War high-technology electronics and precision optics manufacturing hubs.",
+      "source_ids": ["SRC-IE-018", "SRC-IN-036"]
+    },
+    {
+      "id": "ENT-IE-038",
+      "name": "Massey Hall",
+      "entity_type": "organization",
+      "lifespan_or_active": "1894–present",
+      "role": "Historic downtown Toronto concert hall and National Historic Site of Canada",
+      "biography_or_summary": "Gifted to the citizens of Toronto by agricultural-implement industrialist Hart Almerrin Massey in memory of his son Charles Albert Massey and designed by architect Sidney R. Badgley, Massey Hall opened on June 14, 1894 at Shuter and Victoria Streets. Celebrated for its Moorish-inspired auditorium acoustics and hosting everything from the Toronto Symphony Orchestra and international classical soloists to jazz legends and folk-rock milestones, the landmark underwent a multi-year heritage revitalization and expansion into the Allied Music Centre reopening in 2021.",
+      "corridor_connection": "Enduring cultural flagship of downtown Toronto's civic core and philanthropic legacy of the Massey industrial family.",
+      "source_ids": ["SRC-BH-001", "SRC-CH-027", "SRC-CH-036"]
+    },
+    {
+      "id": "ENT-IE-039",
+      "name": "Maple Leaf Gardens",
+      "entity_type": "organization",
+      "lifespan_or_active": "1931–present",
+      "role": "Art Deco hockey cathedral, concert arena, and landmark urban adaptive-reuse site",
+      "biography_or_summary": "Designed by Montreal architects Ross and Macdonald and constructed in just over five months at Carlton and Church Streets under managing director Conn Smythe, Maple Leaf Gardens opened on November 12, 1931 as home of the Toronto Maple Leafs and Canada's premier indoor sports and entertainment venue. Following the Maple Leafs' final game on February 13, 1999, the Art Deco landmark underwent a pioneering 2011–2012 adaptive reuse preserving its historic dome and exterior while housing a flagship Loblaws market and Toronto Metropolitan University's Mattamy Athletic Centre.",
+      "corridor_connection": "Iconic twentieth-century cultural and sporting monument in downtown Toronto linking Depression-era construction with twenty-first-century mixed-use heritage preservation.",
+      "source_ids": ["SRC-BH-019", "SRC-CH-036"]
+    },
+    {
+      "id": "ENT-IE-040",
+      "name": "OCAD University (Ontario College of Art and Design University)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1876–present",
+      "role": "Canada's oldest and largest art, design, and digital media university",
+      "biography_or_summary": "Founded in 1876 by the Ontario Society of Artists as the Ontario School of Art and incorporated by provincial charter as the Ontario College of Art (OCA) in 1912—later renamed the Ontario College of Art & Design (OCAD) in 1996 before gaining full university designation as OCAD University in 2010—the institution trained generations of Canadian visual artists, architects, and industrial designers, including members of the Group of Seven. In 2004 it opened Will Alsop's iconic tabletop Sharp Centre for Design elevated above McCaul Street beside Grange Park and the Art Gallery of Ontario.",
+      "corridor_connection": "Anchors downtown Toronto's McCaul Street arts-and-design district immediately adjacent to the Art Gallery of Ontario and Grange Park.",
+      "source_ids": ["SRC-BH-019", "SRC-CH-025"]
+    },
+    {
+      "id": "ENT-IE-041",
+      "name": "Toronto Pearson International Airport / Greater Toronto Airports Authority (GTAA)",
+      "entity_type": "organization",
+      "lifespan_or_active": "1937–present",
+      "role": "Canada's busiest international airport and non-profit airport operating authority",
+      "biography_or_summary": "Established as Malton Airport in 1937 across thirteen former Peel County farms and opening for scheduled operations in 1938–1939 alongside wartime aviation plants at Malton, Toronto's main airport grew through postwar jet-age expansions (including John B. Parkin's 1964 Aeroquay Terminal 1) and was renamed Lester B. Pearson International Airport in 1984. On December 2, 1996, the non-profit Greater Toronto Airports Authority (GTAA) assumed operations from Transport Canada, spearheading the multi-billion-dollar Terminal 1 redevelopment and rail link via the 2015 Union Pearson Express.",
+      "corridor_connection": "Forms the global aviation gateway of the Greater Golden Horseshoe on the Mississauga–Toronto (Etobicoke) border along Etobicoke and Mimico creeks.",
+      "source_ids": ["SRC-IN-041", "SRC-MD-004"]
+    },
+    {
+      "id": "ENT-IE-042",
+      "name": "The Queen's Own Rifles of Canada",
+      "entity_type": "military_unit",
+      "lifespan_or_active": "1860–present",
+      "role": "Canada's oldest continuously serving infantry regiment (Primary Reserve, Toronto)",
+      "biography_or_summary": "Authorized in Toronto on April 26, 1860 as the Second Battalion Volunteer Militia Rifles of Canada, The Queen's Own Rifles of Canada first saw combat at the Battle of Ridgeway (June 2, 1866) during the Fenian Raids and later served in the North-West Resistance, South African War, and First World War. As Toronto's D-Day assault battalion on June 6, 1944, the regiment landed at Juno Beach (Nan White sector, Bernieres-sur-Mer), suffering heavy casualties while achieving its D-Day objective; its regimental museum and archives are housed inside Casa Loma.",
+      "corridor_connection": "Deeply woven into Toronto's civic, military, and architectural memory from University Avenue Armouries and Moss Park Armoury to Sir Henry Pellatt's Casa Loma.",
+      "source_ids": ["SRC-BH-019", "SRC-IE-019"]
+    },
+    {
+      "id": "ENT-IE-043",
+      "name": "The Ontario Regiment (RCAC)",
+      "entity_type": "military_unit",
+      "lifespan_or_active": "1866–present",
+      "role": "Historic Durham Region Primary Reserve armoured regiment headquartered in Oshawa",
+      "biography_or_summary": "Authorized on September 14, 1866 in Whitby and Oshawa as the 34th 'Ontario Battalion of Infantry' from independent Ontario County militia companies in response to the Fenian Raids, the unit converted to armour during the Second World War as the 11th Army Tank Regiment (The Ontario Regiment). Landing in Sicily on July 13, 1943 and mainland Italy on September 3, 1943 with 1st Canadian Armoured Brigade, the regiment supported Allied offensives across the Liri Valley, Gothic Line, and Northwest Europe before returning to the Oshawa Armoury (paired today with the Ontario Regiment RCAC Museum).",
+      "corridor_connection": "Anchors more than 160 years of Durham Region militia heritage across Whitby and Oshawa alongside the eastern corridor's wartime automotive-armour industrial complex.",
+      "source_ids": ["SRC-IE-020", "SRC-IN-008"]
     }
   ]
 }

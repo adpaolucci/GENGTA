@@ -5,7 +5,9 @@
     {
       "id": "SRC-BI-001",
       "title": "William Osler: A Life in Medicine",
-      "authors": ["Michael Bliss"],
+      "authors": [
+        "Michael Bliss"
+      ],
       "year": 1999,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
@@ -17,7 +19,9 @@
     {
       "id": "SRC-BI-002",
       "title": "Emily Stowe: Doctor and Suffragist",
-      "authors": ["Mary Beacock Fryer"],
+      "authors": [
+        "Mary Beacock Fryer"
+      ],
       "year": 1990,
       "publisher": "Hannah Institute for the History of Medicine / Dundurn Press",
       "source_type": "academic_monograph",
@@ -29,7 +33,9 @@
     {
       "id": "SRC-BI-003",
       "title": "John Strachan: 1778-1867",
-      "authors": ["J. L. H. Henderson"],
+      "authors": [
+        "J. L. H. Henderson"
+      ],
       "year": 1969,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
@@ -41,7 +47,9 @@
     {
       "id": "SRC-BI-004",
       "title": "Brown of the Globe (2 vols.)",
-      "authors": ["J. M. S. Careless"],
+      "authors": [
+        "J. M. S. Careless"
+      ],
       "year": "1959-1963",
       "publisher": "Macmillan of Canada",
       "source_type": "academic_monograph",
@@ -53,7 +61,9 @@
     {
       "id": "SRC-BI-005",
       "title": "Sir Oliver Mowat",
-      "authors": ["A. Margaret Evans"],
+      "authors": [
+        "A. Margaret Evans"
+      ],
       "year": 1992,
       "publisher": "University of Toronto Press (Ontario Historical Studies Series)",
       "source_type": "academic_monograph",
@@ -65,7 +75,9 @@
     {
       "id": "SRC-BI-006",
       "title": "From Protest to Power: Personal Reflections on a Life in Politics",
-      "authors": ["Bob Rae"],
+      "authors": [
+        "Bob Rae"
+      ],
       "year": 1996,
       "publisher": "Viking Canada / Penguin",
       "source_type": "primary_archive",
@@ -77,7 +89,9 @@
     {
       "id": "SRC-BI-007",
       "title": "Toronto Waterfront Revitalization Corporation Act, 2002",
-      "authors": ["Legislative Assembly of Ontario"],
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
       "year": 2002,
       "publisher": "Queen's Printer for Ontario (Statutes of Ontario)",
       "source_type": "treaty_legal",

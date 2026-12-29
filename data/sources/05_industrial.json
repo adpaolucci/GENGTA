@@ -344,20 +344,6 @@
       "notes": "Local archival records of Bradford's transformation from a Northern Railway lumber and grain depot to the commercial capital of Ontario's vegetable muck-farming basin."
     },
     {
-      "id": "SRC-IN-025",
-      "title": "Toronto to 1918: An Illustrated History",
-      "authors": [
-        "J. M. S. Careless"
-      ],
-      "year": 1984,
-      "publisher": "James Lorimer & Company / National Museum of Man",
-      "source_type": "academic_monograph",
-      "tier": "tier2_scholarly",
-      "url": null,
-      "identifier": "ISBN 0-88862-665-7",
-      "notes": "Foundational scholarly synthesis of Toronto's 19th- and early 20th-century metropolitan industrialization, annexations (1883–1912), Gooderham & Worts, Massey-Harris, Eaton's, and Great Fire of 1904."
-    },
-    {
       "id": "SRC-IN-026",
       "title": "Toronto the Way It Was",
       "authors": [
@@ -609,6 +595,62 @@
       "url": "https://www.york.ca/",
       "identifier": "Bill 5 (S.O. 2021, c. 30, following Bill 306); Supporting Growth and Housing in York and Durham Regions Act, 2022; MECP Approval (April 22, 2024)",
       "notes": "Regional utility records documenting the 1969 Duffin Creek decision, 1975 Metro–York drinking water supply, phased 1975–early-1980s YDSS commissioning, 1999 Durham West water EA, 2013 Duffin Creek Phase 3 expansion, enacted Bill 5 (York Region Wastewater Act, 2021, S.O. 2021, c. 30, following Bill 306) and the Supporting Growth and Housing in York and Durham Regions Act, 2022 governing the April 22, 2024 York Region Sewage Works MECP approval, plus Consumers' Gas (1848) / Enbridge / TC Energy natural gas corridors."
+    },
+    {
+      "id": "SRC-IN-043",
+      "title": "Scientists at War",
+      "authors": [
+        "Wilfrid Eggleston"
+      ],
+      "year": 1950,
+      "publisher": "Oxford University Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": null,
+      "notes": "Official wartime scientific history detailing the National Research Council's mobilization and Research Enterprises Limited (REL) in Leaside (established July 1940 under W. E. Phillips; peak workforce >7,500, roughly half women; ~$220 million in Allied radar sets and precision optical glass)."
+    },
+    {
+      "id": "SRC-IN-044",
+      "title": "Against All Odds: The Story of William Peyton Hubbard: Black Leader and Municipal Reformer",
+      "authors": [
+        "Stephen L. Hubbard"
+      ],
+      "year": 1987,
+      "publisher": "Dundurn Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-55002-015-1",
+      "notes": "Authoritative biography of William Peyton Hubbard (1842-1935), elected Ward 4 alderman on January 1, 1894 as Toronto's first Black elected official, who served on Council and the Board of Control, acted as Acting Mayor, and championed municipal public hydro alongside Sir Adam Beck."
+    },
+    {
+      "id": "SRC-IN-045",
+      "title": "First Official Airmail Flight in Canada (June 24, 1918, Montreal-Leaside Aerodrome) Commemorative Heritage Record",
+      "authors": [
+        "Parks Canada"
+      ],
+      "year": 2024,
+      "publisher": "Parks Canada",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://parks.canada.ca",
+      "identifier": null,
+      "notes": "Federal heritage documentation of Canada's first official airmail flight on June 24, 1918, flown by Royal Air Force Capt. Brian Peck and Cpl. C. W. Mathers in a Curtiss JN-4 'Canuck' from Montreal's Bois Franc Polo Grounds to Leaside Aerodrome in Toronto carrying approximately 120 post-office-authorized letters."
+    },
+    {
+      "id": "SRC-IN-046",
+      "title": "No. 20 Elementary Flying Training School (Oshawa, 1941-1944) and British Commonwealth Air Training Plan Historical Commemoration",
+      "authors": [
+        "Canadian Society for Civil Engineering"
+      ],
+      "year": 2024,
+      "publisher": "Canadian Society for Civil Engineering",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://csce.ca",
+      "identifier": null,
+      "notes": "Heritage engineering documentation (originally commemorated by CSCE's 1999 National Historic Civil Engineering Site plaque dedication at Oshawa Airport) of Oshawa's WWII BCATP No. 20 Elementary Flying Training School (June 1941-December 1944), where Allied aircrew trained on Canadian-built de Havilland DH.82C Tiger Moths at the site of modern Oshawa Executive Airport."
     }
   ]
 }

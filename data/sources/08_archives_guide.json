@@ -348,7 +348,7 @@
       "publisher": "First Nations Information Governance Centre (Ottawa / Akwesasne)",
       "source_type": "government_official",
       "tier": "tier3_official",
-      "url": null,
+      "url": "https://fnigc.ca/ocap-training/",
       "identifier": "FNIGC OCAP® Principles (Coined 1998; FNIGC Inc. 2010)",
       "notes": "Foundational Canadian First Nations data-sovereignty standard (coined 1998 by the National Steering Committee formed in 1996; trademarked by FNIGC, incorporated 2010) governing collective ownership, research control, access governance, and physical possession of First Nations knowledge and oral history."
     },
@@ -483,20 +483,6 @@
       "notes": "Serial alphabetical and street-by-street residential/commercial directories linking personal names to exact street numbers, occupations, and rural concession/lot locations—including Walton's 1833-34 York Commercial Directory, Brown's 1846-47 Home District Directory, Mitchell's 1866 York & Peel Gazetteer, Fisher & Taylor (1874-76), and Might's long-running Toronto City Directories."
     },
     {
-      "id": "SRC-AR-032",
-      "title": "Map of the County of York, Canada West (1860)",
-      "authors": [
-        "George R. Tremaine"
-      ],
-      "year": 1860,
-      "publisher": "Geo. C. Tremaine (Toronto)",
-      "source_type": "primary_archive",
-      "tier": "tier1_primary",
-      "url": null,
-      "identifier": "Tremaine's Map of the County of York (1860)",
-      "notes": "Large-scale mid-19th-century wall map compiled from actual surveys showing rural land ownership by lot and concession across York County, residences, schools, churches, subscriber directories, and an early Toronto urban inset."
-    },
-    {
       "id": "SRC-AR-033",
       "title": "Late-19th-Century Illustrated Historical County Atlases (1871-1881) and McGill University's Canadian County Atlas Digital Project",
       "authors": [
@@ -514,20 +500,6 @@
       "url": null,
       "identifier": "Hogg (Simcoe 1871); Beers (Ontario 1877); Walker & Miles (Peel 1877); Miles (York 1878); Belden (Simcoe 1881)",
       "notes": "Core corridor landowner maps and subscription county atlases (1871-1881), searchable by name and township through McGill University's Canadian County Atlas Digital Project; must be read critically for subscriber-list selection bias."
-    },
-    {
-      "id": "SRC-AR-034",
-      "title": "Toronto Fire Insurance Plans (1880+) and Atlas of the City of Toronto and Vicinity (1884-1924)",
-      "authors": [
-        "Charles E. Goad"
-      ],
-      "year": "1880-1924",
-      "publisher": "Chas. E. Goad Co. (Montreal / Toronto / London)",
-      "source_type": "primary_archive",
-      "tier": "tier1_primary",
-      "url": null,
-      "identifier": "Goad's Fire Insurance Plans of Toronto (1880+; Atlases 1884, 1890, 1903, 1910, 1913, 1924)",
-      "notes": "Large-scale urban fire-underwriting plans (begun in Toronto in 1880, with bound Atlas of the City of Toronto and Vicinity editions spanning 1884-1924) recording exact building footprints, construction materials (brick, stone, wood frame), storeys, street renumberings, water mains, and industrial hazards."
     },
     {
       "id": "SRC-AR-035",
@@ -553,7 +525,7 @@
       "year": "2000s-present",
       "publisher": "Archives Association of Ontario (Toronto)",
       "source_type": "reference_encyclopedia",
-      "tier": "tier4_reference",
+      "tier": "tier3_official",
       "url": "https://www.archeion.ca/",
       "identifier": "AAO Archeion Union Archival Portal",
       "notes": "Province-wide online union catalogue maintained by the Archives Association of Ontario enabling cross-repository discovery of fonds, series, and item descriptions held across Ontario municipal, university, religious, and museum archives."

@@ -1,0 +1,410 @@
+{
+  "schema_version": "1.0",
+  "shard": "12_farmsteads_estates_and_open_data",
+  "records": [
+    {
+      "id": "EVT-FE-001",
+      "title": "Cashel Crossroads Crown Patents: Hugh Carfrae and Capt. James Fenwick's Markham Settlement",
+      "era": "upper_canada",
+      "date_start": "1803-12-09",
+      "date_end": "1815",
+      "date_display": "December 9, 1803 – 1815",
+      "date_precision": "exact_day",
+      "sort_year": 1803.94,
+      "summary": "Following Abraham Iredell and John Stegmann's 1794 survey of Markham Township, former Queen's Ranger and York King Street Gaol builder Hugh Carfrae received the 200-acre Crown patent for Lot 26, Concession 6 (the northeast quadrant of future Cashel Crossroads) on December 9, 1803. In June 1808 he sold the parcel to Royal Navy and War of 1812 veteran Capt. James Fenwick, who expanded his holdings across the intersection by 1814-1815 and built a roadside inn, distillery, and Rouge-tributary sawmill ('Fenwick Corners').",
+      "significance": "Illustrates how early York County Crown grants linked colonial York's governing and military circles—including Carfrae, Fenwick, and the Baldwin trusteeship for Laurent Quetton St. George's estate—directly to interior agricultural milling crossroads.",
+      "themes": [
+        "settlement",
+        "agriculture",
+        "governance",
+        "trade"
+      ],
+      "place_names": [
+        "Cashel Crossroads",
+        "Markham Township"
+      ],
+      "place_ids": [
+        "PLC-FE-001",
+        "PLC-ST-021"
+      ],
+      "entity_ids": [
+        "ENT-IE-012",
+        "ENT-IE-013"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-FE-011",
+        "SRC-HV-011",
+        "SRC-OD-006"
+      ]
+    },
+    {
+      "id": "EVT-FE-002",
+      "title": "Founding of the Markham Fair (Markham and East York Agricultural Society)",
+      "era": "upper_canada",
+      "date_start": "1844",
+      "date_end": null,
+      "date_display": "1844 (relocated to McCowan & Elgin Mills fairgrounds in 1977)",
+      "date_precision": "year",
+      "sort_year": 1844,
+      "summary": "Local farmers organized the Township of Markham Agricultural Society in 1844, launching the annual Markham Fair—one of Canada's oldest continuously operating country agricultural exhibitions. After more than a century in Markham Village, the Markham and East York Agricultural Society relocated in 1977 to its permanent 104-acre fairgrounds at McCowan Road and Elgin Mills Road East.",
+      "significance": "Anchored 19th-century rural agricultural improvement, livestock breeding, and autumn community life across York County and continues to connect urbanizing northern Markham with corridor farming.",
+      "themes": [
+        "agriculture",
+        "culture",
+        "settlement"
+      ],
+      "place_names": [
+        "Markham Fairgrounds",
+        "Markham Township"
+      ],
+      "place_ids": [
+        "PLC-FE-006",
+        "PLC-ST-021"
+      ],
+      "entity_ids": [
+        "ENT-IE-022"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-FE-025",
+        "SRC-FE-039",
+        "SRC-HV-011"
+      ]
+    },
+    {
+      "id": "EVT-FE-003",
+      "title": "Charter and Operation of the Markham and Elgin Mills Plank Road (12 Vict., c. 157)",
+      "era": "upper_canada",
+      "date_start": "1849-05-30",
+      "date_end": "1868",
+      "date_display": "May 30, 1849 – 1868",
+      "date_precision": "exact_day",
+      "sort_year": 1849.41,
+      "summary": "Enacted on May 30, 1849 alongside Upper Canada's Joint Stock Road Companies Act (12 Vict., c. 84), statute 12 Vict., c. 157 chartered the Markham and Elgin Mills Plank Road Company (£4,000–£8,000 capital backed by Gooderham & Worts and local millers). Surveyed by David Gibson, the ~8.75-mile timber plank toll road bridged seven concessions of heavy Peel Clay between Yonge Street (Elgin Mills) and Highway 48 (Milnesville) via three toll gates—including Toll Gate No. 2 beside John Doner's c. 1843 'Toll House'—propelling Cashel's mid-century commercial boom.",
+      "significance": "Demonstrates how private joint-stock timber turnpikes overcame Peel Plain mud to unlock interior York County wheat and barley exports prior to the 1871 railway era.",
+      "themes": [
+        "transportation",
+        "infrastructure",
+        "agriculture",
+        "trade"
+      ],
+      "place_names": [
+        "Elgin Mills Crossroads",
+        "Markham and Elgin Mills Plank Road — Toll Gate No. 2",
+        "Cashel Crossroads",
+        "Milnesville Crossroads"
+      ],
+      "place_ids": [
+        "PLC-FE-001",
+        "PLC-FE-004",
+        "PLC-FE-005",
+        "PLC-FE-007"
+      ],
+      "entity_ids": [
+        "ENT-IE-015",
+        "ENT-IN-031",
+        "ENT-UC-037"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-FE-003",
+        "SRC-FE-004",
+        "SRC-FE-009",
+        "SRC-OD-006"
+      ]
+    },
+    {
+      "id": "EVT-FE-004",
+      "title": "Cashel Postal Renaming, Peach's Primitive Methodist Chapel (1864), and Construction of the John Peach House (c. 1876)",
+      "era": "industrial_rail",
+      "date_start": "1856-11",
+      "date_end": "1876",
+      "date_display": "1856–1876 (Cashel Post Office 1851–1928)",
+      "date_precision": "month",
+      "sort_year": 1856.83,
+      "summary": "Official Canada Post Office Department schedules confirm Crosby's Corners was renamed Cashel between November 1, 1856 and March 1, 1857. Immediately east on Lot 26, Concession 6, Primitive Methodist leader Thomas ('Daddy') Peach donated the corner for Peach's Chapel and free-burial cemetery (opened January 10, 1864; brick Gothic Revival rebuild 1890), while his son John Peach acquired the 100-acre eastern farm in April 1863 and built the surviving c. 1876 Ontario Classic brick farmhouse during Markham's 'Barley Days' zenith—even as the September 14, 1871 Toronto and Nipissing Railway bypass initiated Markham Township's 40.7% rural contraction (8,152 in 1871 to 4,837 in 1911).",
+      "significance": "Captures the peak vernacular built heritage and religious community life of interior York County immediately at the hinge between plank-road prosperity and railway-bypass rural depopulation.",
+      "themes": [
+        "settlement",
+        "agriculture",
+        "culture",
+        "demographics"
+      ],
+      "place_names": [
+        "Cashel Crossroads",
+        "John Peach House Heritage Farmstead",
+        "Peach's United Church and Cemetery"
+      ],
+      "place_ids": [
+        "PLC-FE-001",
+        "PLC-FE-002",
+        "PLC-FE-003"
+      ],
+      "entity_ids": [
+        "ENT-IE-014"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-FE-012",
+        "SRC-FE-013",
+        "SRC-OD-005",
+        "SRC-OD-006",
+        "SRC-OD-007",
+        "SRC-OD-009"
+      ]
+    },
+    {
+      "id": "EVT-FE-005",
+      "title": "Inauguration of the Royal Agricultural Winter Fair at Exhibition Place Coliseum",
+      "era": "industrial_rail",
+      "date_start": "1922-11-22",
+      "date_end": null,
+      "date_display": "November 22, 1922",
+      "date_precision": "exact_day",
+      "sort_year": 1922.89,
+      "summary": "The inaugural Royal Agricultural Winter Fair opened on November 22, 1922 inside the newly completed Beaux-Arts Coliseum (built 1921) at Toronto's Exhibition Place, uniting national livestock breeders, crop growers, dairy associations, and international equestrian competitors under one roof.",
+      "significance": "Established the world's largest combined indoor agricultural fair and international equestrian championship, forging an enduring institutional bridge between corridor purebred farms and urban Toronto.",
+      "themes": [
+        "agriculture",
+        "culture",
+        "trade",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Royal Agricultural Winter Fair Coliseum (Exhibition Place)",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-FE-029",
+        "PLC-MN-001"
+      ],
+      "entity_ids": [
+        "ENT-IE-021"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CH-026",
+        "SRC-FE-029"
+      ]
+    },
+    {
+      "id": "EVT-FE-006",
+      "title": "Founding of Don Head Farms and the Patterson–Redelmeier Purebred Livestock Legacy",
+      "era": "industrial_rail",
+      "date_start": "1930",
+      "date_end": "2013",
+      "date_display": "1930–2013 (primary herd archive 1930–1995)",
+      "date_precision": "year",
+      "sort_year": 1930,
+      "summary": "On ~500 acres along the upper East Don River in Vaughan (originally settled by implement makers Peter and Thomas Patterson in the 1850s), John D. Patterson founded Don Head Farm in 1930 for champion Aberdeen-Angus cattle and Southdown sheep. Purchased in 1940 by Dutch-Jewish refugee banker William Redelmeier and operated by OAC-trained sons Ernest and Francis, Don Head built Canada's largest and most internationally renowned Jersey dairy herd before successor Southbrook Farms operated on the property until 2013.",
+      "significance": "Exemplifies how corridor agricultural estates combined immigrant entrepreneurship, Guelph agronomic science, and international livestock genetics along the urbanizing northern edge of Toronto.",
+      "themes": [
+        "agriculture",
+        "settlement",
+        "industry"
+      ],
+      "place_names": [
+        "Don Head Farms",
+        "City of Vaughan"
+      ],
+      "place_ids": [
+        "PLC-FE-012",
+        "PLC-MN-011"
+      ],
+      "entity_ids": [
+        "ENT-IE-017"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-FE-015",
+        "SRC-FE-031",
+        "SRC-HV-007"
+      ]
+    },
+    {
+      "id": "EVT-FE-007",
+      "title": "Establishment of the University of Guelph Muck Crops Research Station in the Holland Marsh",
+      "era": "modern_corridor",
+      "date_start": "1946",
+      "date_end": null,
+      "date_display": "1946 (first experimental crop 1947)",
+      "date_precision": "year",
+      "sort_year": 1946,
+      "summary": "Established in 1946 at Kettleby in King Township on the reclaimed organic peat soils of the Holland Marsh (first experimental crop 1947), the Muck Crops Research Station (now the University of Guelph / ARIO Ontario Crops Research Centre — Bradford) launched dedicated research into muck vegetable cultivars, integrated pest management, cold storage, and organic-soil subsidence.",
+      "significance": "Provided the scientific backbone sustaining Canada's premier cool-season specialty vegetable basin across eight decades of peat oxidation and changing climate conditions.",
+      "themes": [
+        "agriculture",
+        "environment",
+        "watersheds"
+      ],
+      "place_names": [
+        "University of Guelph Muck Crops Research Station",
+        "Holland Marsh"
+      ],
+      "place_ids": [
+        "PLC-FE-021",
+        "PLC-PH-033"
+      ],
+      "entity_ids": [
+        "ENT-IE-018"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EA-022",
+        "SRC-EA-023",
+        "SRC-FE-032"
+      ]
+    },
+    {
+      "id": "EVT-FE-008",
+      "title": "Opening of Black Creek Pioneer Village on the Historic 1816 Stong Farmstead",
+      "era": "modern_corridor",
+      "date_start": "1960",
+      "date_end": null,
+      "date_display": "1960",
+      "date_precision": "year",
+      "sort_year": 1960,
+      "summary": "The Metropolitan Toronto and Region Conservation Authority (TRCA) opened Black Creek Pioneer Village (today The Village at Black Creek) in North York in 1960 around Daniel and Elizabeth Stong's original 1816 Pennsylvania-German log homestead and the relocated 1809 Dalziel timber-frame overshoot barn, assembling over 40 rescued 19th-century southern Ontario buildings.",
+      "significance": "Pioneered open-air living-history preservation of rural York County farm architecture and artisan craft just as postwar suburbanization rapidly converted surrounding concession farms.",
+      "themes": [
+        "culture",
+        "settlement",
+        "agriculture",
+        "environment"
+      ],
+      "place_names": [
+        "Black Creek Pioneer Village (Stong Farmstead and Dalziel Barn)",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-FE-024",
+        "PLC-MN-001"
+      ],
+      "entity_ids": [
+        "ENT-IE-020",
+        "ENT-MD-005"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-FE-023",
+        "SRC-FE-034",
+        "SRC-HV-006"
+      ]
+    },
+    {
+      "id": "EVT-FE-009",
+      "title": "Windfields Farm's Northern Dancer Wins the Kentucky Derby in Record Time (2:00)",
+      "era": "modern_corridor",
+      "date_start": "1964-05-02",
+      "date_end": null,
+      "date_display": "May 2, 1964",
+      "date_precision": "exact_day",
+      "sort_year": 1964.33,
+      "summary": "Foaled on May 27, 1961 in Barn No. 6 at E. P. Taylor's Oshawa thoroughbred farm (acquired from Col. R. S. McLaughlin's Parkwood Stables in 1950, progressively expanded to ~1,500 acres, and renamed Windfields Farm in 1968), Northern Dancer became the first Canadian-bred horse to win the Kentucky Derby on May 2, 1964 in a track-record 2 minutes flat, followed by victories in the Preakness Stakes and Queen's Plate.",
+      "significance": "Crowned the global thoroughbred breeding dynasty rooted in North York and Oshawa; Northern Dancer became the 20th century's most influential thoroughbred sire before his 1990 burial at Windfields Farm.",
+      "themes": [
+        "agriculture",
+        "culture",
+        "industry"
+      ],
+      "place_names": [
+        "Windfields Farm (Oshawa Division)",
+        "Windfields Estate (North York)"
+      ],
+      "place_ids": [
+        "PLC-FE-010",
+        "PLC-FE-011"
+      ],
+      "entity_ids": [
+        "ENT-IE-016",
+        "ENT-MD-004"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-FE-027",
+        "SRC-FE-028"
+      ]
+    },
+    {
+      "id": "EVT-FE-010",
+      "title": "Donation of Jokers Hill to Establish the University of Toronto's Koffler Scientific Reserve",
+      "era": "modern_corridor",
+      "date_start": "1995",
+      "date_end": null,
+      "date_display": "1995 (academic field programs launched 1995–1996)",
+      "date_precision": "year",
+      "sort_year": 1995,
+      "summary": "Philanthropists Murray and Marvelle Koffler donated their 350-hectare Oak Ridges Moraine equestrian estate ('Jokers Hill') in King Township to the University of Toronto in 1995, creating the Koffler Scientific Reserve for long-term ecological, evolutionary, biodiversity, and watershed research.",
+      "significance": "Marked a landmark institutional transition from private moraine estate agriculture to permanent university-stewarded ecological science ahead of the 2001 Oak Ridges Moraine Conservation Act.",
+      "themes": [
+        "ecology",
+        "environment",
+        "watersheds",
+        "governance"
+      ],
+      "place_names": [
+        "Koffler Scientific Reserve at Jokers Hill",
+        "Oak Ridges Moraine"
+      ],
+      "place_ids": [
+        "PLC-FE-022",
+        "PLC-PH-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-010",
+        "ENT-IE-019"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-FE-033",
+        "SRC-MD-007"
+      ]
+    },
+    {
+      "id": "EVT-FE-011",
+      "title": "Markham Part IV Heritage Designations Along the Cashel–Elgin Mills Corridor and Launch of Open Corridor Digital Archives",
+      "era": "modern_corridor",
+      "date_start": "2024-02-28",
+      "date_end": "2026-12-29",
+      "date_display": "2024–2026",
+      "date_precision": "exact_day",
+      "sort_year": 2024.16,
+      "summary": "Between February 2024 and January 2025, the City of Markham enacted a wave of Part IV Ontario Heritage Act by-laws protecting surviving Cashel–Elgin Mills rural properties alongside North Markham's Future Urban Area—including McKinnon Homestead (By-law 2024-34), Peach's United Church (By-law 2024-118), Summerfeldt-Toole House (By-law 2024-120/207), John Peach House (By-law 2024-122), and John Doner's Toll House (By-law 2025-10)—paralleled in 2026 by public digital heritage and open-data initiatives including farm.paolucci.ca and the EyeEh-deep Open Canadian Content Repository (deep.eyeeh.ca, indexing 451 Ontario open-data resources).",
+      "significance": "Demonstrates the convergence of statutory municipal heritage protection, open geospatial/3D civic data, and digitized primary-source rural archives safeguarding corridor memory at the urban boundary.",
+      "themes": [
+        "governance",
+        "culture",
+        "urbanization",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Cashel Crossroads",
+        "John Peach House Heritage Farmstead",
+        "Peach's United Church and Cemetery",
+        "Markham and Elgin Mills Plank Road — Toll Gate No. 2"
+      ],
+      "place_ids": [
+        "PLC-FE-001",
+        "PLC-FE-002",
+        "PLC-FE-003",
+        "PLC-FE-004"
+      ],
+      "entity_ids": [
+        "ENT-IE-014",
+        "ENT-IE-034"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-FE-009",
+        "SRC-FE-050",
+        "SRC-FE-051",
+        "SRC-OD-001",
+        "SRC-OD-005",
+        "SRC-OD-006",
+        "SRC-OD-007",
+        "SRC-OD-009"
+      ]
+    }
+  ]
+}

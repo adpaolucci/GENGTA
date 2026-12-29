@@ -331,6 +331,36 @@
       "disputes_and_settlements": "Active unresolved claim shaping modern provincial, federal, and municipal consultation on waterfront redevelopment, port infrastructure, watershed protection, and environmental assessments across the Greater Toronto Area.",
       "status": "disputed_active",
       "source_ids": ["SRC-CT-029", "SRC-CT-030"]
+    },
+    {
+      "id": "TRT-023",
+      "name": "Collins Purchase (Lake Simcoe-Matchedash Carrying-Place Agreement)",
+      "official_number": null,
+      "date_signed": "1785-08-09",
+      "sort_year": 1785.61,
+      "parties_indigenous": ["Chippewa and Mississauga Chiefs of Lake Simcoe and Georgian Bay"],
+      "parties_crown": ["British Crown (Deputy Surveyor General John Collins)"],
+      "geographic_scope": "Carrying-place transit corridor extending from the northwestern shore of Lake Simcoe to Matchedash Bay on Georgian Bay (precursor right-of-way linking the Toronto Carrying-Place northward to Lake Huron)",
+      "area_reported": "Undefined right-of-way corridor (no formal bounded acreage completed on parchment)",
+      "consideration_terms": "Negotiated as a passage and road-survey right-of-way rather than a full territorial surrender; chiefs declined to set a fixed cash price, stating their people needed clothing and leaving gift quantities to King George III's discretion.",
+      "disputes_and_settlements": "Documented only by a survey plan and an incomplete blank indenture bearing chiefs' totem marks in the Surveyor General's Office, creating decades of boundary ambiguity that preceded the 1787 Toronto Purchase (TRT-007) and required formal land surrenders under Treaty No. 16 (November 18, 1815, TRT-014).",
+      "status": "historical_surrender_settled",
+      "source_ids": ["SRC-CT-021", "SRC-CT-033", "SRC-CT-043"]
+    },
+    {
+      "id": "TRT-024",
+      "name": "New Credit Reserve No. 40A Relocation (1847), Enfranchisement Statutes (1857/1876) & Williams Treaties Additions to Reserve (2018)",
+      "official_number": "IR 40A / 20 Vict., c. 26 / 39 Vict., c. 18",
+      "date_signed": "1847-05-01",
+      "sort_year": 1847.33,
+      "parties_indigenous": ["Mississaugas of the Credit First Nation", "Six Nations of the Grand River (1847 land grant)", "Williams Treaties First Nations (2018 ATR entitlement)"],
+      "parties_crown": ["Province of Canada", "Government of Canada", "Province of Ontario"],
+      "geographic_scope": "New Credit Indian Reserve No. 40A in Tuscarora and Oneida Townships near Hagersville (adjacent to/outside the Lake Ontario-Lake Simcoe corridor map bbox), plus corridor-wide statutory enfranchisement affecting Credit and Lake Simcoe bands and modern 2018 Additions to Reserve (ATR) rights across the seven Williams Treaties First Nations (including adjacent reserves Christian Island 30, Alderville IR 37, Curve Lake IR 35, and Hiawatha)",
+      "area_reported": "4,800 acres initially granted by Six Nations in Tuscarora Twp. (May 1847), expanded by 1,200 acres in Oneida Twp. (1865) to 6,000 acres total; up to 11,000 acres per nation (77,000 acres collectively) eligible under 2018 Williams Treaties ATR",
+      "consideration_terms": "Six Nations offered 4,800 acres (later 6,000 acres) as reciprocal goodwill refuge in 1847; Mississaugas of the Credit formally paid Six Nations $10,000 on June 15, 1903 to secure outright permanent occupancy. Colonial assimilation statutes—the Gradual Civilization Act (June 10, 1857, 20 Vict., c. 26) and federal Indian Act (April 12, 1876, 39 Vict., c. 18)—targeted Credit and Lake Simcoe communities with voluntary and involuntary enfranchisement stripping Indian status. Under the September 2018 Williams Treaties Settlement, each of the seven signatory nations gained entitlement to acquire and add up to 11,000 acres to reserve status via federal ATR policy.",
+      "disputes_and_settlements": "New Credit Reserve No. 40A remains the permanent land base of the Mississaugas of the Credit First Nation while MCFN exercises active treaty stewardship across Toronto, Peel, and Halton; coercive enfranchisement provisions were gradually repealed in the twentieth century (including Bill C-31 in 1985); Williams Treaties First Nations actively implement their 11,000-acre-per-nation ATR land restoration entitlements.",
+      "status": "reserve_creation",
+      "source_ids": ["SRC-CT-015", "SRC-CT-026", "SRC-CT-041", "SRC-CT-044", "SRC-CT-045"]
     }
   ]
 }

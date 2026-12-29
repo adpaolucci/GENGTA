@@ -434,6 +434,45 @@
       ]
     },
     {
+      "id": "EVT-DT-017",
+      "title": "Glacial Lake Iroquois Carves the Davenport Bluff and Toronto Gravel Spits",
+      "era": "deep_time",
+      "date_start": "-14700",
+      "date_end": "-13000",
+      "date_display": "ca. 14,700-13,000 cal BP (~12,500-11,700 uncalibrated 14C yr BP)",
+      "date_precision": "millennium",
+      "sort_year": -11500,
+      "summary": "With the retreating Laurentide ice still damming the St. Lawrence Valley, meltwater in the Ontario basin rose ~40-50 metres above modern Lake Ontario, draining southeast via Rome and the Mohawk Valley to the Hudson River. Wave erosion cut the steep Davenport Escarpment bluff across Toronto and built massive gravel barrier bars across the ancestral Humber and Don bays.",
+      "significance": "Sculpted the Iroquois Plain, capped the Don Valley Brick Works and Scarborough Bluffs with shoreline sands, and left dry sandy terraces and a continuous bluff crest that later anchored High Park's oak savannah and Davenport's Indigenous trail.",
+      "themes": [
+        "geology",
+        "glaciation",
+        "watersheds"
+      ],
+      "place_names": [
+        "Glacial Lake Iroquois Shoreline (Davenport Escarpment)",
+        "Iroquois Plain",
+        "Don Valley Brick Works Geological Section",
+        "Scarborough Bluffs"
+      ],
+      "place_ids": [
+        "PLC-PH-005",
+        "PLC-PH-006",
+        "PLC-PH-007",
+        "PLC-PH-008",
+        "PLC-PH-037"
+      ],
+      "entity_ids": [],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DT-001",
+        "SRC-DT-002",
+        "SRC-DT-004",
+        "SRC-DT-014",
+        "SRC-DT-017"
+      ]
+    },
+    {
       "id": "EVT-DT-014",
       "title": "Interlobate Genesis of the Oak Ridges Moraine",
       "era": "deep_time",
@@ -545,45 +584,6 @@
         "SRC-DT-016",
         "SRC-PC-008",
         "SRC-PC-009"
-      ]
-    },
-    {
-      "id": "EVT-DT-017",
-      "title": "Glacial Lake Iroquois Carves the Davenport Bluff and Toronto Gravel Spits",
-      "era": "deep_time",
-      "date_start": "-14700",
-      "date_end": "-13000",
-      "date_display": "ca. 14,700-13,000 cal BP (~12,500-11,700 uncalibrated 14C yr BP)",
-      "date_precision": "millennium",
-      "sort_year": -11500,
-      "summary": "With the retreating Laurentide ice still damming the St. Lawrence Valley, meltwater in the Ontario basin rose ~40-50 metres above modern Lake Ontario, draining southeast via Rome and the Mohawk Valley to the Hudson River. Wave erosion cut the steep Davenport Escarpment bluff across Toronto and built massive gravel barrier bars across the ancestral Humber and Don bays.",
-      "significance": "Sculpted the Iroquois Plain, capped the Don Valley Brick Works and Scarborough Bluffs with shoreline sands, and left dry sandy terraces and a continuous bluff crest that later anchored High Park's oak savannah and Davenport's Indigenous trail.",
-      "themes": [
-        "geology",
-        "glaciation",
-        "watersheds"
-      ],
-      "place_names": [
-        "Glacial Lake Iroquois Shoreline (Davenport Escarpment)",
-        "Iroquois Plain",
-        "Don Valley Brick Works Geological Section",
-        "Scarborough Bluffs"
-      ],
-      "place_ids": [
-        "PLC-PH-005",
-        "PLC-PH-006",
-        "PLC-PH-007",
-        "PLC-PH-008",
-        "PLC-PH-037"
-      ],
-      "entity_ids": [],
-      "confidence": "verified",
-      "source_ids": [
-        "SRC-DT-001",
-        "SRC-DT-002",
-        "SRC-DT-004",
-        "SRC-DT-014",
-        "SRC-DT-017"
       ]
     },
     {
@@ -908,7 +908,6 @@
         "Don River Watershed"
       ],
       "place_ids": [
-        "PLC-IC-018",
         "PLC-IC-020",
         "PLC-PH-007",
         "PLC-PH-018",

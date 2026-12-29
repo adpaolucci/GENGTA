@@ -5,7 +5,9 @@
     {
       "id": "SRC-IE-001",
       "title": "Remembrance of Patients Past: Patient Life at the Toronto Hospital for the Insane, 1870-1940",
-      "authors": ["Geoffrey Reaume"],
+      "authors": [
+        "Geoffrey Reaume"
+      ],
       "year": 2000,
       "publisher": "Oxford University Press",
       "source_type": "academic_monograph",
@@ -17,7 +19,9 @@
     {
       "id": "SRC-IE-002",
       "title": "Dolmage v. Ontario: Huronia Regional Centre Class Action Settlement Approval",
-      "authors": ["Ontario Superior Court of Justice"],
+      "authors": [
+        "Ontario Superior Court of Justice"
+      ],
       "year": 2013,
       "publisher": "Ontario Superior Court of Justice",
       "source_type": "treaty_legal",
@@ -29,7 +33,9 @@
     {
       "id": "SRC-IE-003",
       "title": "In Fear of the Barbed Wire Fence: Canada's First National Internment Operations and the Ukrainian Canadians, 1914-1920",
-      "authors": ["Lubomyr Y. Luciuk"],
+      "authors": [
+        "Lubomyr Y. Luciuk"
+      ],
       "year": 2001,
       "publisher": "Kashtan Press",
       "source_type": "academic_monograph",
@@ -41,7 +47,9 @@
     {
       "id": "SRC-IE-007",
       "title": "Her Worship: Hazel McCallion and the Development of Mississauga",
-      "authors": ["Tom Urbaniak"],
+      "authors": [
+        "Tom Urbaniak"
+      ],
       "year": 2009,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
@@ -53,7 +61,9 @@
     {
       "id": "SRC-IE-009",
       "title": "Electricity Act, 1998",
-      "authors": ["Legislative Assembly of Ontario"],
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
       "year": 1998,
       "publisher": "Queen's Printer for Ontario",
       "source_type": "treaty_legal",
@@ -65,7 +75,9 @@
     {
       "id": "SRC-IE-010",
       "title": "Centennial Centre of Science and Technology Act",
-      "authors": ["Legislative Assembly of Ontario"],
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
       "year": 1965,
       "publisher": "Queen's Printer for Ontario",
       "source_type": "treaty_legal",
@@ -77,7 +89,9 @@
     {
       "id": "SRC-IE-011",
       "title": "Ontario Place Corporation Act",
-      "authors": ["Legislative Assembly of Ontario"],
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
       "year": 1972,
       "publisher": "Queen's Printer for Ontario",
       "source_type": "treaty_legal",
@@ -89,7 +103,9 @@
     {
       "id": "SRC-IE-012",
       "title": "Oak Ridges Moraine Groundwater Program (ORMGP): Regional Hydrogeological Database and Subsurface Mapping Portal",
-      "authors": ["Oak Ridges Moraine Groundwater Program"],
+      "authors": [
+        "Oak Ridges Moraine Groundwater Program"
+      ],
       "year": 2026,
       "publisher": "Oak Ridges Moraine Groundwater Program",
       "source_type": "government_official",
@@ -101,7 +117,9 @@
     {
       "id": "SRC-IE-013",
       "title": "Mount Pleasant Group Corporate Heritage Archive: Potter's Field (1826), Toronto Necropolis (1850), and Mount Pleasant Cemetery (1876)",
-      "authors": ["Mount Pleasant Group of Cemeteries"],
+      "authors": [
+        "Mount Pleasant Group of Cemeteries"
+      ],
       "year": 2024,
       "publisher": "Mount Pleasant Group",
       "source_type": "museum_heritage",
@@ -113,7 +131,9 @@
     {
       "id": "SRC-IE-016",
       "title": "City of Vaughan Archives: Langstaff Industrial Farm and Concord Women's Industrial Farm Historical Files",
-      "authors": ["City of Vaughan Archives"],
+      "authors": [
+        "City of Vaughan Archives"
+      ],
       "year": 2024,
       "publisher": "City of Vaughan",
       "source_type": "museum_heritage",
@@ -121,6 +141,62 @@
       "url": "https://www.vaughan.ca/",
       "identifier": "Vaughan Archives Municipal Farm Collections (1911-1958)",
       "notes": "Municipal archival documentation of the City of Toronto's acquisition of the initial 386-acre Russell farm in June 1911 (Langstaff Jail Farm, opened 1912, closed 1958) and the companion Concord Women's Industrial Farm (1913-1935)."
+    },
+    {
+      "id": "SRC-IE-017",
+      "title": "Abbott, Anderson Ruffin — Dictionary of Canadian Biography, Volume XIV (1911-1920)",
+      "authors": [
+        "Owen Andrew Thomas"
+      ],
+      "year": 1998,
+      "publisher": "University of Toronto Press / Les Presses de l'Universite Laval",
+      "source_type": "reference_encyclopedia",
+      "tier": "tier2_scholarly",
+      "url": "https://www.biographi.ca/en/bio/abbott_anderson_ruffin_14E.html",
+      "identifier": "DCB / DBC Vol. XIV (1911-1920)",
+      "notes": "Peer-reviewed biographical entry documenting Toronto-born Dr. Anderson Ruffin Abbott (1837-1913), the first Canadian-born Black physician licensed by the Medical Board of Upper Canada (1861), Union Army Civil War surgeon, Kent County coroner (1874), and Provident Hospital Chicago medical superintendent."
+    },
+    {
+      "id": "SRC-IE-018",
+      "title": "Radar Development in Canada: The Radio Branch of the National Research Council of Canada 1939-1946",
+      "authors": [
+        "W. E. Knowles Middleton"
+      ],
+      "year": 1981,
+      "publisher": "Wilfrid Laurier University Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-88920-106-4",
+      "notes": "Authoritative scholarly history of Second World War Canadian radar research and mass manufacturing, detailing the Leaside Crown corporation Research Enterprises Limited (REL, 1940-1946) led by W. E. Phillips producing Allied radar sets and precision optical glass."
+    },
+    {
+      "id": "SRC-IE-019",
+      "title": "Official Lineages, Volume 3, Part 2: Infantry Regiments — The Queen's Own Rifles of Canada",
+      "authors": [
+        "Directorate of History and Heritage, Department of National Defence"
+      ],
+      "year": 2010,
+      "publisher": "Department of National Defence, Government of Canada",
+      "source_type": "government_official",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Insignia and Lineages of the Canadian Forces, Vol. 3, Part 2",
+      "notes": "Official Canadian Forces lineage record for The Queen's Own Rifles of Canada, organized in Toronto on April 26, 1860, tracing combat service from the Battle of Ridgeway (June 2, 1866) through WWI and D-Day at Juno Beach (June 6, 1944)."
+    },
+    {
+      "id": "SRC-IE-020",
+      "title": "Official Lineages, Volume 3, Part 1: Armour, Artillery and Field Engineer Regiments — The Ontario Regiment (RCAC)",
+      "authors": [
+        "Directorate of History and Heritage, Department of National Defence"
+      ],
+      "year": 2010,
+      "publisher": "Department of National Defence, Government of Canada",
+      "source_type": "government_official",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Insignia and Lineages of the Canadian Forces, Vol. 3, Part 1",
+      "notes": "Official Canadian Forces lineage record for The Ontario Regiment (RCAC), authorized September 14, 1866 as the 34th 'Ontario Battalion of Infantry' in Whitby/Oshawa and mobilized in WWII as the 11th Army Tank Regiment fighting across Sicily, Italy, and Northwest Europe."
     }
   ]
 }

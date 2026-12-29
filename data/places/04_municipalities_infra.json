@@ -5,142 +5,216 @@
     {
       "id": "PLC-MN-001",
       "name": "City of Toronto",
-      "alternate_names": ["Metropolitan Toronto (1954–1997)", "Town of York (1793–1834)", "Megacity Toronto"],
+      "alternate_names": [
+        "Metropolitan Toronto (1954–1997)",
+        "Town of York (1793–1834)",
+        "Megacity Toronto"
+      ],
       "place_type": "municipality",
       "lat": 43.6532,
       "lon": -79.3832,
       "coord_precision": "exact",
-      "watershed": "Don, Humber, Rouge, Etobicoke, Mimico, and Highland Creek Watersheds",
+      "watershed": "Multi-Watershed Corridor",
       "municipality_modern": "City of Toronto",
       "historic_jurisdiction": "York County / Metropolitan Toronto (1954–1997)",
       "era_active": "1793–present (amalgamated single-tier city since January 1, 1998)",
       "description": "Canada's largest city and the southern anchor of the Lake Ontario–Lake Simcoe corridor. Evolved from the 1793 Town of York and 1834 City of Toronto through the 1954–1997 two-tier Metropolitan Toronto federation into the single-tier amalgamated city created by Bill 103 in 1998 (2021 population: 2,794,356).",
-      "source_ids": ["SRC-MD-001", "SRC-MD-006", "SRC-MD-031", "SRC-MD-033"]
+      "source_ids": [
+        "SRC-MD-001",
+        "SRC-MD-006",
+        "SRC-MD-031",
+        "SRC-MD-033"
+      ]
     },
     {
       "id": "PLC-MN-002",
       "name": "Regional Municipality of York",
-      "alternate_names": ["York Region", "York County (pre-1971)"],
+      "alternate_names": [
+        "York Region",
+        "York County (pre-1971)"
+      ],
       "place_type": "region_county",
       "lat": 44.0442,
       "lon": -79.4801,
       "coord_precision": "exact",
-      "watershed": "Humber, Don, Rouge, Duffins, Holland, Black, and Maskinonge Watersheds",
+      "watershed": "Multi-Watershed Corridor",
       "municipality_modern": "Regional Municipality of York",
       "historic_jurisdiction": "York County (Home District)",
       "era_active": "January 1, 1971–present",
       "description": "Upper-tier regional municipality spanning the entire central core of the Lake Ontario–Lake Simcoe corridor from Steeles Avenue north across the Oak Ridges Moraine to Lake Simcoe. Comprises nine local municipalities plus Chippewas of Georgina Island (2021 population: 1,173,334).",
-      "source_ids": ["SRC-MD-003", "SRC-MD-031", "SRC-MD-034"]
+      "source_ids": [
+        "SRC-MD-003",
+        "SRC-MD-031",
+        "SRC-MD-034"
+      ]
     },
     {
       "id": "PLC-MN-003",
       "name": "Regional Municipality of Peel",
-      "alternate_names": ["Peel Region", "Peel County (pre-1974)"],
+      "alternate_names": [
+        "Peel Region",
+        "Peel County (pre-1974)"
+      ],
       "place_type": "region_county",
       "lat": 43.6833,
       "lon": -79.7667,
       "coord_precision": "approximate",
-      "watershed": "Credit River, Etobicoke Creek, Mimico Creek, and Humber River Watersheds",
+      "watershed": "Multi-Watershed Corridor",
       "municipality_modern": "Regional Municipality of Peel",
       "historic_jurisdiction": "Peel County (separated from York County 1851/1867)",
       "era_active": "January 1, 1974–present",
       "description": "Upper-tier regional municipality bounding the western edge of the corridor, formed in 1974 from Peel County and comprising Mississauga, Brampton, and Caledon (2021 population: 1,451,022).",
-      "source_ids": ["SRC-MD-004", "SRC-MD-031", "SRC-MD-035"]
+      "source_ids": [
+        "SRC-MD-004",
+        "SRC-MD-031",
+        "SRC-MD-035"
+      ]
     },
     {
       "id": "PLC-MN-004",
       "name": "Regional Municipality of Durham",
-      "alternate_names": ["Durham Region", "Ontario County & Durham County (pre-1974)"],
+      "alternate_names": [
+        "Durham Region",
+        "Ontario County & Durham County (pre-1974)"
+      ],
       "place_type": "region_county",
-      "lat": 43.9090,
-      "lon": -78.9380,
+      "lat": 43.909,
+      "lon": -78.938,
       "coord_precision": "exact",
-      "watershed": "Rouge, Duffins, Carruthers, Lynde, Oshawa, Nonquon, and Beaver River Watersheds",
+      "watershed": "Multi-Watershed Corridor",
       "municipality_modern": "Regional Municipality of Durham",
       "historic_jurisdiction": "Ontario County and Durham County",
       "era_active": "January 1, 1974–present",
       "description": "Upper-tier regional municipality flanking the eastern corridor from Lake Ontario across the eastern Oak Ridges Moraine to Lake Simcoe's eastern shore in Brock Township (2021 population: 696,992).",
-      "source_ids": ["SRC-MD-005", "SRC-MD-031", "SRC-MD-035"]
+      "source_ids": [
+        "SRC-MD-005",
+        "SRC-MD-031",
+        "SRC-MD-035"
+      ]
     },
     {
       "id": "PLC-MN-005",
       "name": "County of Simcoe (South and Central Corridor)",
-      "alternate_names": ["Simcoe County"],
+      "alternate_names": [
+        "Simcoe County"
+      ],
       "place_type": "region_county",
       "lat": 44.4167,
       "lon": -79.6833,
       "coord_precision": "approximate",
-      "watershed": "Lake Simcoe, Holland River, Innisfil Creek, and Nottawasaga River Watersheds",
+      "watershed": "Multi-Watershed Corridor",
       "municipality_modern": "County of Simcoe",
       "historic_jurisdiction": "Simcoe County (Home District / Simcoe District)",
       "era_active": "1843–present",
-      "description": "Upper-tier county governing the northern corridor around western and northern Lake Simcoe, including Bradford West Gwillimbury, Innisfil, New Tecumseth, Essa, and Oro-Medonte, while enclosing the separated cities of Barrie and Orillia.",
-      "source_ids": ["SRC-MD-031", "SRC-MD-035"]
+      "description": "Upper-tier county governing the northern corridor around western, northern, and eastern Lake Simcoe—including Bradford West Gwillimbury, Innisfil, New Tecumseth, Essa, Adjala-Tosorontio, Springwater, Oro-Medonte, Severn, and Ramara—while enclosing the separated cities of Barrie and Orillia (2021 Simcoe Census Division: 533,169; Simcoe CD excluding separated cities: 351,929, comprising 350,222 across 16 member municipalities plus 1,707 on-reserve residents).",
+      "source_ids": [
+        "SRC-MD-031",
+        "SRC-MD-035"
+      ]
     },
     {
       "id": "PLC-MN-006",
       "name": "North York",
-      "alternate_names": ["Township of North York", "Borough of North York (1967–1979)", "City of North York (1979–1997)"],
+      "alternate_names": [
+        "Township of North York",
+        "Borough of North York (1967–1979)",
+        "City of North York (1979–1997)"
+      ],
       "place_type": "municipality",
       "lat": 43.7674,
       "lon": -79.4134,
       "coord_precision": "exact",
-      "watershed": "Don River and Humber River Watersheds",
+      "watershed": "Don River Watershed",
       "municipality_modern": "City of Toronto",
       "historic_jurisdiction": "York Township (split 1922) / Metropolitan Toronto",
       "era_active": "1922–1997 (now community council district of Toronto)",
       "description": "Former suburban powerhouse of Metropolitan Toronto, home to Don Mills, York University, Downsview, and the Yonge–Sheppard/Willowdale corridor; became a city in 1979 and reached 589,653 residents by the 1996 Census before amalgamation.",
-      "source_ids": ["SRC-MD-001", "SRC-MD-002", "SRC-MD-030", "SRC-MD-033"]
+      "source_ids": [
+        "SRC-MD-001",
+        "SRC-MD-002",
+        "SRC-MD-030",
+        "SRC-MD-033"
+      ]
     },
     {
       "id": "PLC-MN-007",
       "name": "Scarborough",
-      "alternate_names": ["Township of Scarborough", "Borough of Scarborough (1967–1983)", "City of Scarborough (1983–1997)"],
+      "alternate_names": [
+        "Township of Scarborough",
+        "Borough of Scarborough (1967–1983)",
+        "City of Scarborough (1983–1997)"
+      ],
       "place_type": "municipality",
       "lat": 43.7731,
       "lon": -79.2578,
       "coord_precision": "exact",
-      "watershed": "Highland Creek, Rouge River, and Don River Watersheds",
+      "watershed": "Multi-Watershed Corridor",
       "municipality_modern": "City of Toronto",
       "historic_jurisdiction": "York County / Metropolitan Toronto",
       "era_active": "1793/1850–1997 (now community council district of Toronto)",
       "description": "Eastern district of Toronto extending from Victoria Park Avenue to the Rouge River; transformed from agricultural township into a major postwar industrial and multicultural suburb (1996 population: 558,960).",
-      "source_ids": ["SRC-MD-001", "SRC-MD-002", "SRC-MD-030", "SRC-MD-033"]
+      "source_ids": [
+        "SRC-MD-001",
+        "SRC-MD-002",
+        "SRC-MD-030",
+        "SRC-MD-033"
+      ]
     },
     {
       "id": "PLC-MN-008",
       "name": "Etobicoke",
-      "alternate_names": ["Township of Etobicoke", "Borough of Etobicoke (1967–1983)", "City of Etobicoke (1983–1997)"],
+      "alternate_names": [
+        "Township of Etobicoke",
+        "Borough of Etobicoke (1967–1983)",
+        "City of Etobicoke (1983–1997)"
+      ],
       "place_type": "municipality",
       "lat": 43.6435,
       "lon": -79.5656,
       "coord_precision": "exact",
-      "watershed": "Humber River, Mimico Creek, and Etobicoke Creek Watersheds",
+      "watershed": "Multi-Watershed Corridor",
       "municipality_modern": "City of Toronto",
       "historic_jurisdiction": "York County / Metropolitan Toronto",
       "era_active": "1793/1850–1997 (now community council district of Toronto)",
       "description": "Western district of Toronto bounded by the Humber River and Etobicoke Creek; absorbed the lakeshore towns/villages of Mimico, New Toronto, and Long Branch in 1967, became a city on June 29, 1983, and housed Rexdale's postwar boom (1996 population: 328,718).",
-      "source_ids": ["SRC-MD-002", "SRC-MD-030", "SRC-MD-033"]
+      "source_ids": [
+        "SRC-MD-002",
+        "SRC-MD-030",
+        "SRC-MD-033"
+      ]
     },
     {
       "id": "PLC-MN-009",
       "name": "Former City of York",
-      "alternate_names": ["Township of York", "Borough of York (1967–1983)", "City of York (1983–1997)", "Weston"],
+      "alternate_names": [
+        "Township of York",
+        "Borough of York (1967–1983)",
+        "City of York (1983–1997)",
+        "Weston"
+      ],
       "place_type": "municipality",
       "lat": 43.6957,
       "lon": -79.4504,
       "coord_precision": "exact",
-      "watershed": "Humber River and Black Creek Watersheds",
+      "watershed": "Humber River Watershed",
       "municipality_modern": "City of Toronto",
       "historic_jurisdiction": "York Township (1793) / Metropolitan Toronto",
       "era_active": "1793–1997 (amalgamated into Toronto 1998)",
       "description": "Remnant inner-suburban core of historic York Township after successive annexations and the 1922/1924 separations of North York and East York; absorbed the Town of Weston in 1967 and reached city status in 1983 (1996 population: 146,534).",
-      "source_ids": ["SRC-MD-002", "SRC-MD-030", "SRC-MD-033"]
+      "source_ids": [
+        "SRC-MD-002",
+        "SRC-MD-030",
+        "SRC-MD-033"
+      ]
     },
     {
       "id": "PLC-MN-010",
       "name": "East York",
-      "alternate_names": ["Township of East York (1924–1966)", "Borough of East York (1967–1997)", "Leaside"],
+      "alternate_names": [
+        "Township of East York (1924–1966)",
+        "Borough of East York (1967–1997)",
+        "Leaside"
+      ],
       "place_type": "municipality",
       "lat": 43.6912,
       "lon": -79.3278,
@@ -150,432 +224,670 @@
       "historic_jurisdiction": "York Township (split 1924) / Metropolitan Toronto",
       "era_active": "1924–1997 (amalgamated into Toronto 1998)",
       "description": "Formed in 1924 and merged with the planned railway-industrial Town of Leaside in 1967; remained Canada's sole municipal borough until the 1998 amalgamation (1996 population: 107,822).",
-      "source_ids": ["SRC-MD-002", "SRC-MD-030", "SRC-MD-033"]
+      "source_ids": [
+        "SRC-MD-002",
+        "SRC-MD-030",
+        "SRC-MD-033"
+      ]
     },
     {
       "id": "PLC-MN-011",
       "name": "City of Vaughan",
-      "alternate_names": ["Township of Vaughan", "Town of Vaughan (1971–1990)", "Woodbridge", "Maple", "Kleinburg", "Concord", "Thornhill West"],
+      "alternate_names": [
+        "Township of Vaughan",
+        "Town of Vaughan (1971–1990)",
+        "Woodbridge",
+        "Maple",
+        "Kleinburg",
+        "Concord",
+        "Thornhill West"
+      ],
       "place_type": "municipality",
       "lat": 43.8361,
       "lon": -79.4983,
       "coord_precision": "exact",
-      "watershed": "Humber River and Don River Watersheds",
+      "watershed": "Humber River Watershed",
       "municipality_modern": "City of Vaughan",
       "historic_jurisdiction": "Vaughan Township & Village of Woodbridge (York County)",
       "era_active": "1850–present (Town 1971; City January 1, 1991)",
       "description": "First municipality in York Region to attain city status (1991), formed in 1971 by uniting Vaughan Township, the Village of Woodbridge, and western Thornhill. Grew twentyfold from 16,189 (1971) to 323,103 (2021), anchored by logistics parks, Italian-Canadian and Jewish communities, Canada's Wonderland, and Vaughan Metropolitan Centre.",
-      "source_ids": ["SRC-MD-003", "SRC-MD-031", "SRC-MD-034", "SRC-MD-038"]
+      "source_ids": [
+        "SRC-MD-003",
+        "SRC-MD-031",
+        "SRC-MD-034",
+        "SRC-MD-038"
+      ]
     },
     {
       "id": "PLC-MN-012",
       "name": "City of Markham",
-      "alternate_names": ["Township of Markham", "Town of Markham (1971–2012)", "Unionville", "Buttonville", "Milliken", "Thornhill East"],
+      "alternate_names": [
+        "Township of Markham",
+        "Town of Markham (1971–2012)",
+        "Unionville",
+        "Buttonville",
+        "Milliken",
+        "Thornhill East"
+      ],
       "place_type": "municipality",
       "lat": 43.8561,
-      "lon": -79.3370,
+      "lon": -79.337,
       "coord_precision": "exact",
-      "watershed": "Rouge River and Don River Watersheds",
+      "watershed": "Rouge River Watershed",
       "municipality_modern": "City of Markham",
       "historic_jurisdiction": "Markham Township & Village of Markham (York County)",
       "era_active": "1850–present (Town 1971; City July 1, 2012)",
       "description": "Most populous municipality in York Region (2021 population: 338,503), united in 1971 from Markham Township, Markham Village, Unionville, Buttonville, and eastern Thornhill. Major Canadian high-technology hub and Canada's most diverse large city (82.1% visible minority in 2021).",
-      "source_ids": ["SRC-MD-003", "SRC-MD-031", "SRC-MD-032", "SRC-MD-034"]
+      "source_ids": [
+        "SRC-MD-003",
+        "SRC-MD-031",
+        "SRC-MD-032",
+        "SRC-MD-034"
+      ]
     },
     {
       "id": "PLC-MN-013",
       "name": "City of Richmond Hill",
-      "alternate_names": ["Village of Richmond Hill (1873–1956)", "Town of Richmond Hill (1957–2019)", "Oak Ridges", "Langstaff", "Gormley"],
+      "alternate_names": [
+        "Village of Richmond Hill (1873–1956)",
+        "Town of Richmond Hill (1957–2019)",
+        "Oak Ridges",
+        "Langstaff",
+        "Gormley"
+      ],
       "place_type": "municipality",
       "lat": 43.8828,
       "lon": -79.4403,
       "coord_precision": "exact",
-      "watershed": "Don River, Rouge River, and Humber River Headwaters (Oak Ridges Moraine)",
+      "watershed": "Oak Ridges Moraine Divide",
       "municipality_modern": "City of Richmond Hill",
       "historic_jurisdiction": "York County (parts of Vaughan, Markham, King, and Whitchurch Townships)",
       "era_active": "1873–present (enlarged 1971; City March 2019)",
       "description": "Yonge Street corridor city straddling the Oak Ridges Moraine, expanded in 1971 to absorb Oak Ridges and adjacent Vaughan/Markham strips. Focal point of the 1999–2001 Oak Ridges Moraine conservation struggle and future terminus area of the Yonge North Subway Extension (2021 population: 202,022).",
-      "source_ids": ["SRC-MD-003", "SRC-MD-007", "SRC-MD-031", "SRC-MD-034", "SRC-MD-045"]
+      "source_ids": [
+        "SRC-MD-003",
+        "SRC-MD-007",
+        "SRC-MD-031",
+        "SRC-MD-034",
+        "SRC-MD-045"
+      ]
     },
     {
       "id": "PLC-MN-014",
       "name": "Town of Aurora",
-      "alternate_names": ["Machell's Corners", "Village of Aurora (1863–1888)"],
+      "alternate_names": [
+        "Machell's Corners",
+        "Village of Aurora (1863–1888)"
+      ],
       "place_type": "municipality",
       "lat": 44.0065,
       "lon": -79.4504,
       "coord_precision": "exact",
-      "watershed": "East Holland River (Lake Simcoe) and Oak Ridges Moraine",
+      "watershed": "Holland River Watershed",
       "municipality_modern": "Town of Aurora",
       "historic_jurisdiction": "King and Whitchurch Townships (York County)",
       "era_active": "1863–present (expanded 1971)",
       "description": "Historic Yonge Street and Northern Railway town situated along the northern flank of the Oak Ridges Moraine; expanded in 1971 with adjacent King and Whitchurch lands and now a major GO Barrie Line commuter town (2021 population: 62,057).",
-      "source_ids": ["SRC-MD-003", "SRC-MD-031", "SRC-MD-034"]
+      "source_ids": [
+        "SRC-MD-003",
+        "SRC-MD-031",
+        "SRC-MD-034"
+      ]
     },
     {
       "id": "PLC-MN-015",
       "name": "Town of Newmarket",
-      "alternate_names": ["Village of Newmarket (1857–1880)", "York Region Administrative Seat"],
+      "alternate_names": [
+        "Village of Newmarket (1857–1880)",
+        "York Region Administrative Seat"
+      ],
       "place_type": "municipality",
       "lat": 44.0592,
       "lon": -79.4613,
       "coord_precision": "exact",
-      "watershed": "East Holland River (Lake Simcoe Watershed)",
+      "watershed": "Holland River Watershed",
       "municipality_modern": "Town of Newmarket",
       "historic_jurisdiction": "Whitchurch and East Gwillimbury Townships (York County)",
       "era_active": "1857–present (expanded 1971)",
       "description": "Administrative headquarters of York Region since 1971 and historic Quaker market town on the East Holland River, serving as the commercial and healthcare hub of northern York Region (2021 population: 87,942).",
-      "source_ids": ["SRC-MD-003", "SRC-MD-031", "SRC-MD-034"]
+      "source_ids": [
+        "SRC-MD-003",
+        "SRC-MD-031",
+        "SRC-MD-034"
+      ]
     },
     {
       "id": "PLC-MN-016",
       "name": "Township of King",
-      "alternate_names": ["King Township", "King City", "Nobleton", "Schomberg", "Kettleby", "Lloydtown"],
+      "alternate_names": [
+        "King Township",
+        "King City",
+        "Nobleton",
+        "Schomberg",
+        "Kettleby",
+        "Lloydtown"
+      ],
       "place_type": "municipality",
       "lat": 43.9288,
-      "lon": -79.5270,
+      "lon": -79.527,
       "coord_precision": "approximate",
-      "watershed": "Humber River and West/Schomberg Holland River Watersheds",
+      "watershed": "Humber River Watershed",
       "municipality_modern": "Township of King",
       "historic_jurisdiction": "King Township (York County)",
       "era_active": "1850–present",
       "description": "Predominantly rural and agricultural township straddling the Oak Ridges Moraine and southern Holland Marsh, anchored by King City, Nobleton, and Schomberg, with over 95% of its land area protected by the Oak Ridges Moraine and Greenbelt Plans (2021 population: 27,333).",
-      "source_ids": ["SRC-MD-003", "SRC-MD-007", "SRC-MD-031", "SRC-MD-034"]
+      "source_ids": [
+        "SRC-MD-003",
+        "SRC-MD-007",
+        "SRC-MD-031",
+        "SRC-MD-034"
+      ]
     },
     {
       "id": "PLC-MN-017",
       "name": "Town of Whitchurch-Stouffville",
-      "alternate_names": ["Whitchurch Township", "Village of Stouffville", "Ballantrae", "Gormley", "Vandorf"],
+      "alternate_names": [
+        "Whitchurch Township",
+        "Village of Stouffville",
+        "Ballantrae",
+        "Gormley",
+        "Vandorf"
+      ],
       "place_type": "municipality",
       "lat": 43.9711,
       "lon": -79.2449,
       "coord_precision": "exact",
-      "watershed": "Rouge River, Duffins Creek, and Lake Simcoe Headwaters",
+      "watershed": "Multi-Watershed Corridor",
       "municipality_modern": "Town of Whitchurch-Stouffville",
       "historic_jurisdiction": "Whitchurch Township & Village of Stouffville (York County)",
       "era_active": "January 1, 1971–present",
       "description": "Formed in 1971 by amalgamating Whitchurch Township and Stouffville Village; spans the Oak Ridges Moraine crest and serves as the northern rail terminus corridor of the Stouffville GO Line (2021 population: 49,864).",
-      "source_ids": ["SRC-MD-003", "SRC-MD-031", "SRC-MD-034"]
+      "source_ids": [
+        "SRC-MD-003",
+        "SRC-MD-031",
+        "SRC-MD-034"
+      ]
     },
     {
       "id": "PLC-MN-018",
       "name": "Town of East Gwillimbury",
-      "alternate_names": ["Township of East Gwillimbury", "Holland Landing", "Sharon", "Mount Albert", "Queensville"],
+      "alternate_names": [
+        "Township of East Gwillimbury",
+        "Holland Landing",
+        "Sharon",
+        "Mount Albert",
+        "Queensville"
+      ],
       "place_type": "municipality",
       "lat": 44.1167,
       "lon": -79.4333,
       "coord_precision": "approximate",
-      "watershed": "East Holland River and Maskinonge River (Lake Simcoe Watershed)",
+      "watershed": "Holland River Watershed",
       "municipality_modern": "Town of East Gwillimbury",
       "historic_jurisdiction": "East Gwillimbury Township (York County)",
       "era_active": "1850–present (Town since 1971)",
       "description": "Rapidly growing northern York Region town encompassing historic Yonge Street terminus Holland Landing, Sharon, Queensville, and Mount Albert; grew 44.4% between 2016 and 2021 (reaching 34,637) following the 2014 Highway 404 extension.",
-      "source_ids": ["SRC-MD-003", "SRC-MD-029", "SRC-MD-031", "SRC-MD-034"]
+      "source_ids": [
+        "SRC-MD-003",
+        "SRC-MD-029",
+        "SRC-MD-031",
+        "SRC-MD-034"
+      ]
     },
     {
       "id": "PLC-MN-019",
       "name": "Town of Georgina",
-      "alternate_names": ["Township of Georgina (1971–1986)", "North Gwillimbury", "Sutton", "Keswick", "Jackson's Point", "Pefferlaw"],
+      "alternate_names": [
+        "Township of Georgina (1971–1986)",
+        "North Gwillimbury",
+        "Sutton",
+        "Keswick",
+        "Jackson's Point",
+        "Pefferlaw"
+      ],
       "place_type": "municipality",
       "lat": 44.2953,
       "lon": -79.4333,
       "coord_precision": "approximate",
-      "watershed": "Lake Simcoe South Shore (Maskinonge, Black, and Pefferlaw Rivers)",
+      "watershed": "Lake Simcoe Basin",
       "municipality_modern": "Town of Georgina",
       "historic_jurisdiction": "North Gwillimbury Twp, Georgina Twp, and Village of Sutton (York County)",
       "era_active": "January 1, 1971–present (Town since 1986)",
       "description": "York Region's Lake Simcoe shoreline municipality, created in 1971 by uniting North Gwillimbury Township, Georgina Township, and Sutton Village (attaining town status in 1986); encompasses Keswick, Sutton, Jackson's Point, and Pefferlaw (2021 population: 47,642).",
-      "source_ids": ["SRC-MD-003", "SRC-MD-031", "SRC-MD-034"]
+      "source_ids": [
+        "SRC-MD-003",
+        "SRC-MD-031",
+        "SRC-MD-034"
+      ]
     },
     {
       "id": "PLC-MN-020",
       "name": "City of Mississauga",
-      "alternate_names": ["Toronto Township (pre-1968)", "Town of Mississauga (1968–1973)", "Port Credit", "Streetsville", "Malton"],
+      "alternate_names": [
+        "Toronto Township (pre-1968)",
+        "Town of Mississauga (1968–1973)",
+        "Port Credit",
+        "Streetsville",
+        "Malton"
+      ],
       "place_type": "municipality",
-      "lat": 43.5890,
+      "lat": 43.589,
       "lon": -79.6441,
       "coord_precision": "exact",
-      "watershed": "Credit River, Etobicoke Creek, and Mimico Creek Watersheds",
+      "watershed": "Credit River Watershed",
       "municipality_modern": "City of Mississauga",
       "historic_jurisdiction": "Toronto Township, Port Credit, and Streetsville (Peel County)",
       "era_active": "1968–present (City January 1, 1974)",
       "description": "Canada's seventh-largest city and home to Toronto Pearson International Airport (Malton); formed from Toronto Township in 1968 and enlarged into a city in 1974 by absorbing Port Credit and Streetsville (2021 population: 717,961).",
-      "source_ids": ["SRC-MD-004", "SRC-MD-031", "SRC-MD-035"]
+      "source_ids": [
+        "SRC-MD-004",
+        "SRC-MD-031",
+        "SRC-MD-035"
+      ]
     },
     {
       "id": "PLC-MN-021",
       "name": "City of Brampton",
-      "alternate_names": ["Chinguacousy Township", "Toronto Gore Township", "Bramalea"],
+      "alternate_names": [
+        "Chinguacousy Township",
+        "Toronto Gore Township",
+        "Bramalea"
+      ],
       "place_type": "municipality",
       "lat": 43.7315,
       "lon": -79.7624,
       "coord_precision": "exact",
-      "watershed": "Etobicoke Creek, Credit River, and Humber River Watersheds",
+      "watershed": "Multi-Watershed Corridor",
       "municipality_modern": "City of Brampton",
       "historic_jurisdiction": "Town of Brampton, Chinguacousy Twp, and Toronto Gore Twp (Peel County)",
       "era_active": "1853–present (amalgamated City January 1, 1974)",
       "description": "Major Peel Region city enlarged in 1974 by merging historic Brampton with Chinguacousy Township (including the planned satellite city of Bramalea) and Toronto Gore; one of Canada's fastest-growing and most diverse cities (2021 population: 656,480; 80.6% visible minority).",
-      "source_ids": ["SRC-MD-004", "SRC-MD-031", "SRC-MD-032", "SRC-MD-035"]
+      "source_ids": [
+        "SRC-MD-004",
+        "SRC-MD-031",
+        "SRC-MD-032",
+        "SRC-MD-035"
+      ]
     },
     {
       "id": "PLC-MN-022",
       "name": "Town of Caledon",
-      "alternate_names": ["Albion Township", "Caledon Township", "Bolton", "Caledon East", "Palgrave"],
+      "alternate_names": [
+        "Albion Township",
+        "Caledon Township",
+        "Bolton",
+        "Caledon East",
+        "Palgrave"
+      ],
       "place_type": "municipality",
-      "lat": 43.8590,
-      "lon": -79.8660,
+      "lat": 43.859,
+      "lon": -79.866,
       "coord_precision": "approximate",
-      "watershed": "Humber River and Credit River Headwaters (Oak Ridges Moraine & Niagara Escarpment)",
+      "watershed": "Multi-Watershed Corridor",
       "municipality_modern": "Town of Caledon",
       "historic_jurisdiction": "Albion Twp, Caledon Twp, northern Chinguacousy, and Village of Bolton (Peel County)",
       "era_active": "January 1, 1974–present",
       "description": "Large rural-suburban northern municipality of Peel Region where the Oak Ridges Moraine meets the Niagara Escarpment, combining Albion and Caledon townships with Bolton; directly intersected by the Highway 413 corridor (2021 population: 76,581).",
-      "source_ids": ["SRC-MD-004", "SRC-MD-013", "SRC-MD-031", "SRC-MD-035"]
+      "source_ids": [
+        "SRC-MD-004",
+        "SRC-MD-013",
+        "SRC-MD-031",
+        "SRC-MD-035"
+      ]
     },
     {
       "id": "PLC-MN-023",
       "name": "City of Pickering",
-      "alternate_names": ["Township of Pickering", "Town of Pickering (1974–1999)", "Brougham", "Claremont", "Whitevale", "Seaton"],
+      "alternate_names": [
+        "Township of Pickering",
+        "Town of Pickering (1974–1999)",
+        "Brougham",
+        "Claremont",
+        "Whitevale",
+        "Seaton"
+      ],
       "place_type": "municipality",
       "lat": 43.8384,
       "lon": -79.0868,
       "coord_precision": "exact",
-      "watershed": "Rouge River, Duffins Creek, and Petticoat Creek Watersheds",
+      "watershed": "Rouge River Watershed",
       "municipality_modern": "City of Pickering",
       "historic_jurisdiction": "Pickering Township (Ontario County)",
       "era_active": "1850–present (Town 1974; City 2000)",
       "description": "Western gateway to Durham Region, site of the Pickering Nuclear Generating Station (1971), the 1972 federal airport expropriation lands (officially cancelled 2025), and eastern Rouge National Urban Park (2021 population: 99,186).",
-      "source_ids": ["SRC-MD-005", "SRC-MD-017", "SRC-MD-031", "SRC-MD-035", "SRC-MD-044"]
+      "source_ids": [
+        "SRC-MD-005",
+        "SRC-MD-017",
+        "SRC-MD-031",
+        "SRC-MD-035",
+        "SRC-MD-044"
+      ]
     },
     {
       "id": "PLC-MN-024",
       "name": "Town of Ajax",
-      "alternate_names": ["Defence Industries Limited (DIL) Townsite", "Pickering Village"],
+      "alternate_names": [
+        "Defence Industries Limited (DIL) Townsite",
+        "Pickering Village"
+      ],
       "place_type": "municipality",
       "lat": 43.8509,
       "lon": -79.0204,
       "coord_precision": "exact",
-      "watershed": "Duffins Creek and Carruthers Creek Watersheds",
+      "watershed": "Duffins Creek Watershed",
       "municipality_modern": "Town of Ajax",
       "historic_jurisdiction": "Pickering Township (Ontario County)",
       "era_active": "1941–present (Improvement District 1950; Town 1955; enlarged 1974)",
       "description": "Born in 1941 around the wartime Defence Industries Limited shell-filling plant and incorporated as a town in 1955; absorbed historic Pickering Village in 1974 and evolved into Durham Region's most ethnoculturally diverse suburb (2021 population: 126,666; 64.6% visible minority).",
-      "source_ids": ["SRC-MD-005", "SRC-MD-031", "SRC-MD-032", "SRC-MD-035"]
+      "source_ids": [
+        "SRC-MD-005",
+        "SRC-MD-031",
+        "SRC-MD-032",
+        "SRC-MD-035"
+      ]
     },
     {
       "id": "PLC-MN-025",
       "name": "Town of Whitby",
-      "alternate_names": ["County Seat of Ontario County", "Brooklin", "Port Whitby"],
+      "alternate_names": [
+        "County Seat of Ontario County",
+        "Brooklin",
+        "Port Whitby"
+      ],
       "place_type": "municipality",
       "lat": 43.8975,
       "lon": -78.9429,
       "coord_precision": "exact",
-      "watershed": "Lynde Creek and Pringle Creek Watersheds",
+      "watershed": "Lynde Creek Watershed",
       "municipality_modern": "Town of Whitby",
       "historic_jurisdiction": "Town of Whitby & Whitby Township (Ontario County)",
       "era_active": "1855–present (merged with Whitby Twp 1968; Durham Region seat 1974)",
       "description": "Historic county seat of Ontario County and modern administrative headquarters of Durham Region, encompassing Brooklin on the southern moraine slope and Port Whitby on Lake Ontario (2021 population: 138,501).",
-      "source_ids": ["SRC-MD-005", "SRC-MD-031", "SRC-MD-035"]
+      "source_ids": [
+        "SRC-MD-005",
+        "SRC-MD-031",
+        "SRC-MD-035"
+      ]
     },
     {
       "id": "PLC-MN-026",
       "name": "City of Oshawa",
-      "alternate_names": ["East Whitby Township", "Motor City of Canada"],
+      "alternate_names": [
+        "East Whitby Township",
+        "Motor City of Canada"
+      ],
       "place_type": "municipality",
       "lat": 43.8971,
       "lon": -78.8658,
       "coord_precision": "exact",
-      "watershed": "Oshawa Creek, Harmony Creek, and Farewell Creek Watersheds",
+      "watershed": "Oshawa Creek Watershed",
       "municipality_modern": "City of Oshawa",
       "historic_jurisdiction": "East Whitby Township (Ontario County)",
       "era_active": "1850–present (City 1924; enlarged 1974)",
       "description": "Durham Region's largest city (2021 population: 175,383) and eastern terminus of the Lakeshore East GO rail line; historically anchored by General Motors automotive manufacturing and increasingly diversified around Ontario Tech University, Durham College, and health services.",
-      "source_ids": ["SRC-MD-005", "SRC-MD-031", "SRC-MD-035", "SRC-MD-042"]
+      "source_ids": [
+        "SRC-MD-005",
+        "SRC-MD-031",
+        "SRC-MD-035",
+        "SRC-MD-042"
+      ]
     },
     {
       "id": "PLC-MN-027",
       "name": "Township of Uxbridge",
-      "alternate_names": ["Scott Township", "Town of Uxbridge", "Goodwood", "Zephyr"],
+      "alternate_names": [
+        "Scott Township",
+        "Town of Uxbridge",
+        "Goodwood",
+        "Zephyr"
+      ],
       "place_type": "municipality",
       "lat": 44.1095,
       "lon": -79.1205,
       "coord_precision": "approximate",
-      "watershed": "Uxbridge Brook (Lake Simcoe) and Duffins Creek Watersheds",
+      "watershed": "Black River Watershed",
       "municipality_modern": "Township of Uxbridge",
       "historic_jurisdiction": "Town of Uxbridge, Uxbridge Twp, and Scott Twp (Ontario County)",
       "era_active": "January 1, 1974–present",
       "description": "Trail-rich rural township in northwestern Durham Region formed in 1974 by merging Uxbridge Town, Uxbridge Township, and Scott Township; spans the Oak Ridges Moraine watershed divide and forms part of Rouge National Urban Park's northern reach (2021 population: 21,556).",
-      "source_ids": ["SRC-MD-005", "SRC-MD-007", "SRC-MD-010", "SRC-MD-031", "SRC-MD-035"]
+      "source_ids": [
+        "SRC-MD-005",
+        "SRC-MD-007",
+        "SRC-MD-010",
+        "SRC-MD-031",
+        "SRC-MD-035"
+      ]
     },
     {
       "id": "PLC-MN-028",
       "name": "Township of Scugog",
-      "alternate_names": ["Reach Township", "Cartwright Township", "Port Perry", "Scugog Island"],
+      "alternate_names": [
+        "Reach Township",
+        "Cartwright Township",
+        "Port Perry",
+        "Scugog Island"
+      ],
       "place_type": "municipality",
-      "lat": 44.1030,
-      "lon": -78.9450,
+      "lat": 44.103,
+      "lon": -78.945,
       "coord_precision": "approximate",
-      "watershed": "Lake Scugog / Nonquon River (Trent-Severn) and Oak Ridges Moraine",
+      "watershed": "Scugog River & Lake Scugog Watershed",
       "municipality_modern": "Township of Scugog",
       "historic_jurisdiction": "Port Perry, Reach Twp, Scugog Twp, and Cartwright Twp (Ontario & Durham Counties)",
       "era_active": "January 1, 1974–present",
       "description": "Eastern moraine and Lake Scugog township created in 1974 from Port Perry, Reach, Scugog, and Cartwright townships, enclosing Mississaugas of Scugog Island First Nation (2021 population: 21,581).",
-      "source_ids": ["SRC-MD-005", "SRC-MD-031", "SRC-MD-035"]
+      "source_ids": [
+        "SRC-MD-005",
+        "SRC-MD-031",
+        "SRC-MD-035"
+      ]
     },
     {
       "id": "PLC-MN-029",
       "name": "Township of Brock",
-      "alternate_names": ["Thorah Township", "Beaverton", "Cannington", "Sunderland"],
+      "alternate_names": [
+        "Thorah Township",
+        "Beaverton",
+        "Cannington",
+        "Sunderland"
+      ],
       "place_type": "municipality",
       "lat": 44.3333,
       "lon": -79.0833,
       "coord_precision": "approximate",
-      "watershed": "Beaver River and Talbot River (Lake Simcoe East Shore)",
+      "watershed": "Beaver River Watershed",
       "municipality_modern": "Township of Brock",
       "historic_jurisdiction": "Brock Twp, Thorah Twp, Beaverton, and Cannington (Ontario County)",
       "era_active": "January 1, 1974–present",
       "description": "Northernmost Durham Region municipality fronting the eastern shoreline of Lake Simcoe, uniting Brock and Thorah townships with Beaverton and Cannington in 1974 (2021 population: 12,567).",
-      "source_ids": ["SRC-MD-005", "SRC-MD-031", "SRC-MD-035"]
+      "source_ids": [
+        "SRC-MD-005",
+        "SRC-MD-031",
+        "SRC-MD-035"
+      ]
     },
     {
       "id": "PLC-MN-030",
       "name": "Town of Bradford West Gwillimbury",
-      "alternate_names": ["Town of Bradford", "Township of West Gwillimbury", "Bond Head", "Holland Marsh"],
+      "alternate_names": [
+        "Town of Bradford",
+        "Township of West Gwillimbury",
+        "Bond Head",
+        "Holland Marsh"
+      ],
       "place_type": "municipality",
       "lat": 44.1145,
       "lon": -79.5634,
       "coord_precision": "exact",
-      "watershed": "West Holland River / Holland Marsh (Lake Simcoe Watershed)",
+      "watershed": "Holland River Watershed",
       "municipality_modern": "Town of Bradford West Gwillimbury",
       "historic_jurisdiction": "Town of Bradford & West Gwillimbury Township (Simcoe County)",
       "era_active": "January 1, 1991–present",
       "description": "Southern Simcoe County gateway formed on January 1, 1991 by amalgamating the Town of Bradford and West Gwillimbury Township; encompasses the heart of the Holland Marsh agricultural bowl, a major GO Barrie Line station, and the western section of the Bradford Bypass (2021 population: 42,880).",
-      "source_ids": ["SRC-MD-014", "SRC-MD-030", "SRC-MD-031", "SRC-MD-035"]
+      "source_ids": [
+        "SRC-MD-014",
+        "SRC-MD-030",
+        "SRC-MD-031",
+        "SRC-MD-035"
+      ]
     },
     {
       "id": "PLC-MN-031",
       "name": "Town of Innisfil",
-      "alternate_names": ["Township of Innisfil", "Alcona", "Stroud", "Lefroy", "Cookstown", "Innisfil Orbit"],
+      "alternate_names": [
+        "Township of Innisfil",
+        "Alcona",
+        "Stroud",
+        "Lefroy",
+        "Cookstown",
+        "Innisfil Orbit"
+      ],
       "place_type": "municipality",
-      "lat": 44.3000,
+      "lat": 44.3,
       "lon": -79.5833,
       "coord_precision": "approximate",
-      "watershed": "Lake Simcoe West Shore and Innisfil Creek Watersheds",
+      "watershed": "Lake Simcoe Basin",
       "municipality_modern": "Town of Innisfil",
       "historic_jurisdiction": "Innisfil Township & Village of Cookstown (Simcoe County)",
       "era_active": "1850–present (Town January 1, 1991)",
       "description": "Lake Simcoe western-shore municipality between Bradford and Barrie, elevated to town status in 1991 when amalgamated with Cookstown; experiencing major GTA commuter growth and planning the radial 'Orbit' transit-oriented community around a future Barrie Line GO station (2021 population: 43,326).",
-      "source_ids": ["SRC-MD-030", "SRC-MD-031", "SRC-MD-035", "SRC-MD-043"]
+      "source_ids": [
+        "SRC-MD-030",
+        "SRC-MD-031",
+        "SRC-MD-035",
+        "SRC-MD-043"
+      ]
     },
     {
       "id": "PLC-MN-032",
       "name": "City of Barrie",
-      "alternate_names": ["Kempenfelt Bay", "Allandale"],
+      "alternate_names": [
+        "Kempenfelt Bay",
+        "Allandale",
+        "Kempenfelt",
+        "Barrie",
+        "Head of Kempenfelt Bay"
+      ],
       "place_type": "municipality",
       "lat": 44.3894,
       "lon": -79.6903,
       "coord_precision": "exact",
-      "watershed": "Kempenfelt Bay (Lake Simcoe) and Lovers Creek Watersheds",
+      "watershed": "Lake Simcoe Basin",
       "municipality_modern": "City of Barrie",
-      "historic_jurisdiction": "Simcoe County (separated city January 1, 1959)",
-      "era_active": "1853–present (Separated City January 1, 1959)",
-      "description": "Northern urban anchor of the Lake Ontario–Lake Simcoe corridor at the head of Kempenfelt Bay. Separated from Simcoe County in 1959 and expanded through annexations from Vespra and Innisfil townships; connected to Toronto by Highway 400 (1952) and the GO Barrie Line (1982/2007–2012 extensions to Barrie South and Allandale Waterfront) (2021 population: 147,829).",
-      "source_ids": ["SRC-MD-027", "SRC-MD-029", "SRC-MD-030", "SRC-MD-031", "SRC-MD-035"]
+      "historic_jurisdiction": "Vespra Township, Simcoe County, Home District (Simcoe District town 1843; separated city January 1, 1959)",
+      "era_active": "1793–present (Town plot 1833; Town 1853; Separated City January 1, 1959)",
+      "description": "Northern urban anchor of the Lake Ontario–Lake Simcoe corridor at the head of Kempenfelt Bay. Separated from Simcoe County in 1959 and expanded through annexations from Vespra and Innisfil townships; connected to Toronto by Highway 400 (1952) and the GO Barrie Line (1982/2007–2012 extensions to Barrie South and Allandale Waterfront) (2021 population: 147,829) Originally the eastern terminus of the Nine Mile Portage and a War of 1812 supply depot, surveyed as the town plot of Barrie in 1833 (named for Sir Robert Barrie) and proclaimed district town of Simcoe District in 1843.",
+      "source_ids": [
+        "SRC-MD-027",
+        "SRC-MD-029",
+        "SRC-MD-030",
+        "SRC-MD-031",
+        "SRC-MD-035",
+        "SRC-UC-004",
+        "SRC-UC-029",
+        "SRC-UC-034",
+        "SRC-UC-040"
+      ]
     },
     {
       "id": "PLC-MN-033",
       "name": "Town of New Tecumseth",
-      "alternate_names": ["Alliston", "Beeton", "Tottenham", "Tecumseth Township"],
+      "alternate_names": [
+        "Alliston",
+        "Beeton",
+        "Tottenham",
+        "Tecumseth Township"
+      ],
       "place_type": "municipality",
-      "lat": 44.1500,
+      "lat": 44.15,
       "lon": -79.8667,
       "coord_precision": "approximate",
-      "watershed": "Nottawasaga River / Innisfil Creek and Beeton Creek Watersheds",
+      "watershed": "Nottawasaga River Watershed",
       "municipality_modern": "Town of New Tecumseth",
       "historic_jurisdiction": "Alliston, Beeton, Tottenham, and Tecumseth Twp (Simcoe County)",
       "era_active": "January 1, 1991–present",
       "description": "Southwestern Simcoe County town created on January 1, 1991 from Alliston, Beeton, Tottenham, and Tecumseth Township; major automotive manufacturing anchor (Honda of Canada Mfg. in Alliston) and rapid residential growth corridor (2021 population: 43,948).",
-      "source_ids": ["SRC-MD-031", "SRC-MD-035"]
+      "source_ids": [
+        "SRC-MD-031",
+        "SRC-MD-035"
+      ]
     },
     {
       "id": "PLC-MN-034",
       "name": "Township of Essa",
-      "alternate_names": ["Angus", "Thornton", "Baxter", "CFB Borden"],
+      "alternate_names": [
+        "Angus",
+        "Thornton",
+        "Baxter",
+        "CFB Borden"
+      ],
       "place_type": "municipality",
-      "lat": 44.2500,
+      "lat": 44.25,
       "lon": -79.7833,
       "coord_precision": "approximate",
-      "watershed": "Nottawasaga River and Pine River Watersheds",
+      "watershed": "Nottawasaga River Watershed",
       "municipality_modern": "Township of Essa",
       "historic_jurisdiction": "Essa Township (Simcoe County)",
       "era_active": "1850–present",
       "description": "Simcoe County township immediately west of Barrie and Innisfil, encompassing Angus, Thornton, and Canadian Forces Base Borden (2021 population: 22,970).",
-      "source_ids": ["SRC-MD-031", "SRC-MD-035"]
+      "source_ids": [
+        "SRC-MD-031",
+        "SRC-MD-035"
+      ]
     },
     {
       "id": "PLC-MN-035",
       "name": "Township of Oro-Medonte",
-      "alternate_names": ["Oro Township", "Medonte Township", "Hawkestone", "Shanty Bay", "Craighurst", "Oro African Methodist Episcopal Church"],
+      "alternate_names": [
+        "Oro Township",
+        "Medonte Township",
+        "Hawkestone",
+        "Shanty Bay",
+        "Craighurst",
+        "Oro African Methodist Episcopal Church"
+      ],
       "place_type": "municipality",
       "lat": 44.5667,
-      "lon": -79.5500,
+      "lon": -79.55,
       "coord_precision": "approximate",
-      "watershed": "Lake Simcoe North-West Shore and Coldwater/North River Watersheds",
+      "watershed": "Lake Simcoe Basin",
       "municipality_modern": "Township of Oro-Medonte",
       "historic_jurisdiction": "Oro Township and Medonte Township (Simcoe County)",
       "era_active": "January 1, 1994–present",
       "description": "Created on January 1, 1994 by uniting Oro and Medonte townships along the northwest shore of Lake Simcoe between Barrie and Orillia; preserves the Oro Moraine and historic 19th-century Black Loyalist settlement heritage (2021 population: 23,017).",
-      "source_ids": ["SRC-MD-031", "SRC-MD-035"]
+      "source_ids": [
+        "SRC-MD-031",
+        "SRC-MD-035"
+      ]
     },
     {
       "id": "PLC-MN-036",
       "name": "City of Orillia",
-      "alternate_names": ["Sunshine City", "Atherley Narrows Margin"],
+      "alternate_names": [
+        "Sunshine City",
+        "Atherley Narrows Margin"
+      ],
       "place_type": "municipality",
       "lat": 44.6082,
       "lon": -79.4197,
       "coord_precision": "exact",
-      "watershed": "Lake Simcoe and Lake Couchiching (Atherley Narrows)",
+      "watershed": "Lake Simcoe Basin",
       "municipality_modern": "City of Orillia",
       "historic_jurisdiction": "Orillia Township / Simcoe County (separated city 1969)",
       "era_active": "1867–present (Separated City January 1, 1969)",
       "description": "Separated city at the northern threshold of the corridor between Lake Simcoe and Lake Couchiching, immediately west of the Mnjikaning Fish Weirs and Chippewas of Rama First Nation (2021 population: 33,411).",
-      "source_ids": ["SRC-MD-031", "SRC-MD-035", "SRC-MD-036"]
-    },
-    {
-      "id": "PLC-MN-037",
-      "name": "Chippewas of Georgina Island First Nation Reserve No. 33",
-      "alternate_names": ["Georgina Island 33", "Waaseyaagmiing", "Snake Island", "Fox Island"],
-      "place_type": "reserve_first_nation",
-      "lat": 44.3712,
-      "lon": -79.2797,
-      "coord_precision": "exact",
-      "watershed": "Lake Simcoe",
-      "municipality_modern": "Chippewas of Georgina Island First Nation (within York Census Division)",
-      "historic_jurisdiction": "Lake Simcoe Anishinaabe Territory / Williams Treaties First Nation",
-      "era_active": "1830s–present (ancestral occupancy continuous)",
-      "description": "Island-based Ojibwe (Anishinaabe) First Nation reserve in southern Lake Simcoe (comprising Georgina, Snake, and Fox Islands plus mainland landing parcels); one of the very few First Nations reserves located within the Toronto CMA (2021 on-reserve census population: 231, down from 261 in 2016; ~930 registered members).",
-      "source_ids": ["SRC-MD-031", "SRC-MD-036"]
-    },
-    {
-      "id": "PLC-MN-038",
-      "name": "Chippewas of Rama First Nation Reserve No. 32",
-      "alternate_names": ["Mnjikaning First Nation 32", "Rama First Nation"],
-      "place_type": "reserve_first_nation",
-      "lat": 44.6147,
-      "lon": -79.3547,
-      "coord_precision": "exact",
-      "watershed": "Lake Couchiching and Lake Simcoe (Atherley Narrows)",
-      "municipality_modern": "Chippewas of Rama First Nation (within Simcoe Census Division)",
-      "historic_jurisdiction": "Mnjikaning / Lake Simcoe–Couchiching Anishinaabe Territory",
-      "era_active": "1838–present (ancestral occupancy millennia)",
-      "description": "Anishinaabe First Nation reserve on the eastern shore of Lake Couchiching beside the ancient Mnjikaning Fish Weirs; established in 1838 after the 1836 Coldwater Narrows surrender and transformed economically by Casino Rama (2021 on-reserve census population: 998, up from 878 in 2016; 2,100+ registered members).",
-      "source_ids": ["SRC-MD-031", "SRC-MD-036"]
+      "source_ids": [
+        "SRC-MD-031",
+        "SRC-MD-035",
+        "SRC-MD-036"
+      ]
     },
     {
       "id": "PLC-MN-039",
       "name": "Don Mills Planned Community",
-      "alternate_names": ["Don Mills New Town"],
+      "alternate_names": [
+        "Don Mills New Town"
+      ],
       "place_type": "landmark",
       "lat": 43.7362,
       "lon": -79.3442,
@@ -585,142 +897,304 @@
       "historic_jurisdiction": "Township of North York (Metropolitan Toronto)",
       "era_active": "1952–present",
       "description": "Canada's first comprehensively master-planned corporate suburb, developed between 1952 and 1965 by E. P. Taylor and designed by planner Macklin Hancock using Garden City neighbourhood units, curvilinear streets, culs-de-sac, modernist housing, and separated light-industrial zones.",
-      "source_ids": ["SRC-MD-021", "SRC-MD-022"]
+      "source_ids": [
+        "SRC-MD-021",
+        "SRC-MD-022"
+      ]
     },
     {
       "id": "PLC-MN-040",
       "name": "Raymore Park and Raymore Drive Floodplain",
-      "alternate_names": ["Raymore Drive (Weston / Etobicoke)"],
+      "alternate_names": [
+        "Raymore Drive (Weston / Etobicoke)"
+      ],
       "place_type": "landmark",
       "lat": 43.6939,
       "lon": -79.5205,
       "coord_precision": "exact",
       "watershed": "Humber River Watershed",
-      "municipality_modern": "City of Toronto (Etobicoke / Weston border)",
+      "municipality_modern": "City of Toronto (Etobicoke / York)",
       "historic_jurisdiction": "Etobicoke Township / Town of Weston (Metropolitan Toronto)",
       "era_active": "1954–present",
       "description": "Humber River bend where 14 homes were swept away and 35 people died during Hurricane Hazel on October 15, 1954; subsequently expropriated by MTRCA (TRCA) and converted into permanent public memorial parkland prohibiting residential floodplain rebuilding.",
-      "source_ids": ["SRC-MD-018", "SRC-MD-019"]
+      "source_ids": [
+        "SRC-MD-018",
+        "SRC-MD-019"
+      ]
     },
     {
       "id": "PLC-MN-041",
       "name": "Rouge National Urban Park and Former Pickering Airport Lands",
-      "alternate_names": ["Rouge Park", "Federal Pickering Lands"],
+      "alternate_names": [
+        "Rouge Park",
+        "Federal Pickering Lands"
+      ],
       "place_type": "landmark",
-      "lat": 43.8220,
-      "lon": -79.1720,
+      "lat": 43.822,
+      "lon": -79.172,
       "coord_precision": "approximate",
-      "watershed": "Rouge River and Duffins Creek Watersheds",
-      "municipality_modern": "Toronto, Markham, Pickering, and Uxbridge",
+      "watershed": "Rouge River Watershed",
+      "municipality_modern": "City of Toronto, City of Markham, City of Pickering, Township of Uxbridge",
       "historic_jurisdiction": "Scarborough, Markham, Pickering, and Uxbridge Townships",
       "era_active": "2015–present (Pickering federal land bank 1972–2025)",
       "description": "Canada's first national urban park (established May 15, 2015), linking Lake Ontario marshes to the Oak Ridges Moraine. On January 27, 2025, the federal government formally cancelled the 1972 Pickering Airport project and initiated transfer of ~9,300 remaining acres to Parks Canada.",
-      "source_ids": ["SRC-MD-010", "SRC-MD-017", "SRC-MD-044"]
+      "source_ids": [
+        "SRC-MD-010",
+        "SRC-MD-017",
+        "SRC-MD-044"
+      ]
     },
     {
       "id": "PLC-MN-042",
       "name": "Vaughan Metropolitan Centre (VMC)",
-      "alternate_names": ["VMC Station", "Downtown Vaughan"],
+      "alternate_names": [
+        "VMC Station",
+        "Downtown Vaughan"
+      ],
       "place_type": "infrastructure",
       "lat": 43.7942,
       "lon": -79.5275,
       "coord_precision": "exact",
-      "watershed": "Black Creek / Humber River Watershed",
+      "watershed": "Humber River Watershed",
       "municipality_modern": "City of Vaughan",
       "historic_jurisdiction": "Vaughan Township (York County)",
       "era_active": "2017–present",
       "description": "Northern terminus of the TTC Line 1 Yonge–University Subway opened December 17, 2017 at Highway 7 and Jane Street—the first Toronto subway extension across Steeles Avenue into York Region—anchoring a dense high-rise suburban urban growth centre.",
-      "source_ids": ["SRC-MD-026", "SRC-MD-043"]
+      "source_ids": [
+        "SRC-MD-026",
+        "SRC-MD-043"
+      ]
     },
     {
       "id": "PLC-MN-043",
       "name": "Union Station Regional Rail and Subway Hub",
-      "alternate_names": ["Toronto Union Station"],
+      "alternate_names": [
+        "Toronto Union Station"
+      ],
       "place_type": "infrastructure",
       "lat": 43.6453,
       "lon": -79.3806,
       "coord_precision": "exact",
-      "watershed": "Lake Ontario Waterfront / Historic Garrison–Don Margin",
+      "watershed": "Lake Ontario Shoreline",
       "municipality_modern": "City of Toronto",
       "historic_jurisdiction": "City of Toronto",
       "era_active": "1927–present (TTC 1954; GO Transit 1967; UP Express 2015)",
       "description": "Canada's busiest multimodal passenger transportation hub, anchoring the 1954 Yonge Subway, all seven GO Transit regional rail lines (since 1967), the 2015 Union Pearson Express airport link, and the ONxpress GO Expansion corridor.",
-      "source_ids": ["SRC-MD-026", "SRC-MD-027"]
+      "source_ids": [
+        "SRC-MD-026",
+        "SRC-MD-027"
+      ]
     },
     {
       "id": "PLC-MN-044",
       "name": "McMichael Canadian Art Collection",
-      "alternate_names": ["McMichael Gallery", "Tapawingo"],
+      "alternate_names": [
+        "McMichael Gallery",
+        "Tapawingo"
+      ],
       "place_type": "landmark",
       "lat": 43.8428,
       "lon": -79.6169,
       "coord_precision": "exact",
       "watershed": "Humber River Watershed",
-      "municipality_modern": "City of Vaughan (Kleinburg)",
+      "municipality_modern": "City of Vaughan",
       "historic_jurisdiction": "Vaughan Township (York County)",
       "era_active": "1952/1965–present",
       "description": "Premier public gallery devoted to Canadian and Indigenous art—especially the Group of Seven, Tom Thomson, and First Nations/Inuit artists—gifted to the Province of Ontario by Robert and Signe McMichael in 1965 on wooded bluffs overlooking the Humber River in Kleinburg.",
-      "source_ids": ["SRC-MD-042"]
+      "source_ids": [
+        "SRC-MD-042"
+      ]
     },
     {
       "id": "PLC-MN-045",
       "name": "York University Keele Campus",
-      "alternate_names": ["York University"],
+      "alternate_names": [
+        "York University"
+      ],
       "place_type": "landmark",
       "lat": 43.7735,
       "lon": -79.5019,
       "coord_precision": "exact",
-      "watershed": "Black Creek / Humber River Watershed",
+      "watershed": "Humber River Watershed",
       "municipality_modern": "City of Toronto (North York)",
       "historic_jurisdiction": "Township of North York (Metropolitan Toronto)",
       "era_active": "1965–present (university chartered 1959)",
       "description": "Main campus of Canada's third-largest university, opened in 1965 on former agricultural lands near Steeles Avenue and Keele Street; now served directly by two TTC Line 1 subway stations (opened 2017) and a major intellectual anchor of the northern Metro/York border.",
-      "source_ids": ["SRC-MD-026", "SRC-MD-042"]
+      "source_ids": [
+        "SRC-MD-026",
+        "SRC-MD-042"
+      ]
     },
     {
       "id": "PLC-MN-046",
       "name": "Canada's Wonderland",
-      "alternate_names": ["Wonderland"],
+      "alternate_names": [
+        "Wonderland"
+      ],
       "place_type": "landmark",
       "lat": 43.8424,
       "lon": -79.5412,
       "coord_precision": "exact",
-      "watershed": "Don River / Humber River Divide",
-      "municipality_modern": "City of Vaughan (Maple)",
+      "watershed": "Don River Watershed",
+      "municipality_modern": "City of Vaughan",
       "historic_jurisdiction": "Town of Vaughan (York Region)",
       "era_active": "May 23, 1981–present",
       "description": "Canada's largest theme park, opened May 23, 1981 along Highway 400 in Maple (Vaughan); its arrival transformed northern Vaughan from rural farmland into a major suburban commercial and residential node.",
-      "source_ids": ["SRC-MD-042"]
+      "source_ids": [
+        "SRC-MD-042"
+      ]
     },
     {
       "id": "PLC-MN-047",
       "name": "Bradford Bypass Corridor (Highway 425)",
-      "alternate_names": ["Highway 400–404 Connecting Link", "Highway 425"],
+      "alternate_names": [
+        "Highway 400–404 Connecting Link",
+        "Highway 425"
+      ],
       "place_type": "infrastructure",
-      "lat": 44.1400,
-      "lon": -79.5200,
+      "lat": 44.14,
+      "lon": -79.52,
       "coord_precision": "approximate",
-      "watershed": "Holland River / Lake Simcoe Watershed",
-      "municipality_modern": "Bradford West Gwillimbury and East Gwillimbury",
+      "watershed": "Holland River Watershed",
+      "municipality_modern": "Town of Bradford West Gwillimbury / Town of East Gwillimbury",
       "historic_jurisdiction": "West Gwillimbury and East Gwillimbury Townships",
       "era_active": "2026–present (West Section construction commenced May 2026)",
       "description": "16.3-kilometre controlled-access freeway linking Highway 400 and Highway 404 north of the Holland Marsh; major West Section construction broke ground in May 2026 amid sustained environmental debate over Lake Simcoe phosphorus and wetland impacts.",
-      "source_ids": ["SRC-MD-014", "SRC-MD-020"]
+      "source_ids": [
+        "SRC-MD-014",
+        "SRC-MD-020"
+      ]
     },
     {
       "id": "PLC-MN-048",
       "name": "Richmond Hill Centre and Bridge Station TOC Hub",
-      "alternate_names": ["Langstaff Gateway", "Bridge Station", "High Tech Station"],
+      "alternate_names": [
+        "Langstaff Gateway",
+        "Bridge Station",
+        "High Tech Station"
+      ],
       "place_type": "infrastructure",
       "lat": 43.8416,
       "lon": -79.4241,
       "coord_precision": "exact",
-      "watershed": "East Don River Watershed",
-      "municipality_modern": "City of Markham and City of Richmond Hill",
+      "watershed": "Don River Watershed",
+      "municipality_modern": "City of Markham / City of Richmond Hill",
       "historic_jurisdiction": "Markham and Vaughan Townships (York County)",
       "era_active": "2020s–present (YNSE tunnelling prep 2026)",
       "description": "Intermodal mobility hub at Yonge Street, Highway 7, and Highway 407 linking Viva BRT, Langstaff GO Station, and the planned Bridge and High Tech stations of the Yonge North Subway Extension—designated as flagship provincial Transit-Oriented Communities.",
-      "source_ids": ["SRC-MD-026", "SRC-MD-043"]
+      "source_ids": [
+        "SRC-MD-026",
+        "SRC-MD-043"
+      ]
+    },
+    {
+      "id": "PLC-MN-049",
+      "name": "Municipality of Clarington",
+      "alternate_names": [
+        "Town of Newcastle (1974–1993)",
+        "Bowmanville Municipal Office"
+      ],
+      "place_type": "municipality",
+      "lat": 43.9135,
+      "lon": -78.6865,
+      "coord_precision": "exact",
+      "watershed": "Bowmanville & Soper Creek Watershed",
+      "municipality_modern": "Municipality of Clarington",
+      "historic_jurisdiction": "Town of Bowmanville, Village of Newcastle, Darlington Township, and Clarke Township (Durham County)",
+      "era_active": "January 1, 1974–present (renamed Clarington July 1, 1993)",
+      "description": "Durham Region's easternmost and fourth-largest municipality (2021 population: 101,427, behind Oshawa, Whitby, and Ajax), formed January 1, 1974 as the Town of Newcastle by uniting Bowmanville, Newcastle Village, Orono, Darlington, and Clarke townships and renamed Clarington effective July 1, 1993 (S.O. 1993, c. 3); home to Darlington Nuclear Generating Station and BWRX-300 SMR site, Camp 30 NHS, and Bowmanville harbour.",
+      "source_ids": [
+        "SRC-MD-005",
+        "SRC-MD-031",
+        "SRC-MD-035"
+      ]
+    },
+    {
+      "id": "PLC-MN-050",
+      "name": "Township of Ramara",
+      "alternate_names": [
+        "Brechin Municipal Office",
+        "Lagoon City"
+      ],
+      "place_type": "municipality",
+      "lat": 44.545,
+      "lon": -79.176,
+      "coord_precision": "approximate",
+      "watershed": "Lake Simcoe Basin",
+      "municipality_modern": "Township of Ramara",
+      "historic_jurisdiction": "Mara Township and Rama Township (Ontario County to 1974; Simcoe County 1974–1993)",
+      "era_active": "January 1, 1994–present",
+      "description": "Simcoe County lower-tier township formed January 1, 1994 by uniting historic Mara and Rama townships along the eastern shore of Lake Simcoe and Lake Couchiching (2021 population: 10,377), enclosing Chippewas of Rama First Nation Reserve No. 32 and the eastern flank of Atherley Narrows.",
+      "source_ids": [
+        "SRC-MD-031",
+        "SRC-MD-035"
+      ]
+    },
+    {
+      "id": "PLC-MN-051",
+      "name": "Township of Severn",
+      "alternate_names": [
+        "Coldwater",
+        "Severn Bridge",
+        "Washago"
+      ],
+      "place_type": "municipality",
+      "lat": 44.6465,
+      "lon": -79.4326,
+      "coord_precision": "approximate",
+      "watershed": "Severn River Watershed",
+      "municipality_modern": "Township of Severn",
+      "historic_jurisdiction": "Orillia Township (North and South), Matchedash Township, and Village of Coldwater (Simcoe County)",
+      "era_active": "January 1, 1994–present",
+      "description": "Northern Simcoe County lower-tier township formed January 1, 1994 surrounding the City of Orillia and governing the Severn River outflow from Lake Couchiching toward Georgian Bay along the Trent-Severn Waterway (2021 population: 14,576).",
+      "source_ids": [
+        "SRC-MD-031",
+        "SRC-MD-035"
+      ]
+    },
+    {
+      "id": "PLC-MN-052",
+      "name": "Township of Springwater",
+      "alternate_names": [
+        "Midhurst",
+        "Minesing",
+        "Elmvale"
+      ],
+      "place_type": "municipality",
+      "lat": 44.4449,
+      "lon": -79.7915,
+      "coord_precision": "approximate",
+      "watershed": "Nottawasaga River Watershed",
+      "municipality_modern": "Township of Springwater",
+      "historic_jurisdiction": "Vespra Township, Flos Township, Village of Elmvale, and portion of Medonte Township (Simcoe County)",
+      "era_active": "January 1, 1994–present",
+      "description": "Simcoe County lower-tier township formed January 1, 1994 immediately north and west of Barrie (2021 population: 21,701), encompassing the Minesing Wetlands, the historic Nine Mile Portage, and Fort Willow (Willow Creek Depot).",
+      "source_ids": [
+        "SRC-MD-031",
+        "SRC-MD-035"
+      ]
+    },
+    {
+      "id": "PLC-MN-053",
+      "name": "Township of Adjala-Tosorontio",
+      "alternate_names": [
+        "Loretto",
+        "Everett",
+        "Colgan"
+      ],
+      "place_type": "municipality",
+      "lat": 44.1333,
+      "lon": -79.9333,
+      "coord_precision": "approximate",
+      "watershed": "Nottawasaga River Watershed",
+      "municipality_modern": "Township of Adjala-Tosorontio",
+      "historic_jurisdiction": "Adjala Township and Tosorontio Township (Simcoe County)",
+      "era_active": "January 1, 1994–present",
+      "description": "Southwestern Simcoe County rural township formed January 1, 1994 by amalgamating Adjala and Tosorontio townships west of New Tecumseth and north of Caledon (2021 population: 10,989), straddling the Niagara Escarpment fringe and Upper Humber / Nottawasaga headwaters.",
+      "source_ids": [
+        "SRC-MD-031",
+        "SRC-MD-035"
+      ]
     }
   ]
 }

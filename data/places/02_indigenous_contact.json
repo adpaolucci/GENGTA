@@ -5,422 +5,529 @@
     {
       "id": "PLC-IC-001",
       "name": "Teiaiagon (Baby Point Area)",
-      "alternate_names": ["Teyaiagon", "Taiaiagon", "Teiayagon", "Baby Point Seneca Village"],
+      "alternate_names": [
+        "Teyaiagon",
+        "Taiaiagon",
+        "Teiayagon",
+        "Baby Point Seneca Village"
+      ],
       "place_type": "indigenous_settlement",
       "lat": 43.655,
       "lon": -79.495,
       "coord_precision": "watershed_generalized",
-      "watershed": "Humber River",
-      "municipality_modern": "Toronto",
+      "watershed": "Humber River Watershed",
+      "municipality_modern": "City of Toronto",
       "historic_jurisdiction": "Iroquois du Nord / York Township, Home District",
       "era_active": "c. 1665-1687 (Seneca); later Mississauga encampment",
       "description": "Major fortified Seneca village on a high promontory overlooking the east bank of the Humber River, controlling the southern terminus of the Toronto Carrying-Place Trail. Translating from Haudenosaunee languages as 'it crosses the stream,' Teiaiagon hosted French visitors including La Salle (1680-1681) before its abandonment around 1687 following Denonville's expedition.",
-      "source_ids": ["SRC-CT-006", "SRC-CT-009", "SRC-CT-010"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-009",
+        "SRC-CT-010"
+      ]
     },
     {
       "id": "PLC-IC-002",
       "name": "Ganatsekwyagon (Bead Hill Area)",
-      "alternate_names": ["Ganasteguiagon", "Ganestiquiagon", "Bead Hill National Historic Site"],
+      "alternate_names": [
+        "Ganasteguiagon",
+        "Ganestiquiagon",
+        "Bead Hill National Historic Site"
+      ],
       "place_type": "indigenous_settlement",
-      "lat": 43.798,
-      "lon": -79.138,
+      "lat": 43.8,
+      "lon": -79.12,
       "coord_precision": "watershed_generalized",
-      "watershed": "Rouge River",
-      "municipality_modern": "Toronto (Scarborough)",
+      "watershed": "Rouge River Watershed",
+      "municipality_modern": "City of Toronto (Scarborough)",
       "historic_jurisdiction": "Iroquois du Nord / Scarborough Township, Home District",
       "era_active": "c. 1665-1687",
       "description": "Intact seventeenth-century Seneca village site located on a bluff above the lower Rouge River guarding the eastern Rouge-Holland portage route to Lake Simcoe. Sulpician missionary Abbe Francois de Salignac de la Mothe-Fenelon wintered here in 1669-1670; designated Bead Hill National Historic Site of Canada in 1991.",
-      "source_ids": ["SRC-CT-006", "SRC-CT-009", "SRC-CT-010", "SRC-CT-036"]
-    },
-    {
-      "id": "PLC-IC-003",
-      "name": "Toronto Carrying-Place Trail (Humber-Holland Route)",
-      "alternate_names": ["Passage de Toronto", "Portage de Toronto", "Humber Portage"],
-      "place_type": "portage_trail",
-      "lat": 43.94,
-      "lon": -79.56,
-      "coord_precision": "approximate",
-      "watershed": "Humber River / Holland River (Lake Simcoe)",
-      "municipality_modern": "Toronto / Vaughan / King / East Gwillimbury",
-      "historic_jurisdiction": "Wendat, Haudenosaunee, and Anishinaabe corridor / Home District",
-      "era_active": "Pre-contact to 1796",
-      "description": "Principal Indigenous canoe-and-overland portage linking Lake Ontario at the Humber River mouth across the Oak Ridges Moraine (45 km overland portage from Weston/Woodbridge to the West Branch of the Holland River) to Lake Simcoe and Georgian Bay. Traversed by Etienne Brule (1615) and La Salle (1680-1681).",
-      "source_ids": ["SRC-CT-001", "SRC-CT-006", "SRC-CT-042"]
-    },
-    {
-      "id": "PLC-IC-004",
-      "name": "Rouge-Holland Carrying-Place (Eastern Portage)",
-      "alternate_names": ["Rouge River Trail", "Ganatsekwyagon Portage"],
-      "place_type": "portage_trail",
-      "lat": 44.01,
-      "lon": -79.35,
-      "coord_precision": "approximate",
-      "watershed": "Rouge River / East Holland River (Lake Simcoe)",
-      "municipality_modern": "Toronto / Markham / Whitchurch-Stouffville / East Gwillimbury",
-      "historic_jurisdiction": "Iroquois du Nord and Anishinaabe corridor / York County",
-      "era_active": "Pre-contact to late 18th century",
-      "description": "Eastern branch of the Lake Ontario-Lake Simcoe portage network ascending the Rouge River from Ganatsekwyagon across the Oak Ridges Moraine to the East Branch of the Holland River, offering an alternative sheltered overland passage into the Lake Simcoe basin.",
-      "source_ids": ["SRC-CT-006", "SRC-CT-009", "SRC-CT-042"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-009",
+        "SRC-CT-010",
+        "SRC-CT-036"
+      ]
     },
     {
       "id": "PLC-IC-005",
       "name": "Magasin Royal (Fort Douville)",
-      "alternate_names": ["Fort Douville", "Royal Store at Toronto", "Poste de Toronto (1720)"],
+      "alternate_names": [
+        "Fort Douville",
+        "Royal Store at Toronto",
+        "Poste de Toronto (1720)"
+      ],
       "place_type": "fort_post",
       "lat": 43.653,
       "lon": -79.494,
       "coord_precision": "approximate",
-      "watershed": "Humber River",
-      "municipality_modern": "Toronto",
+      "watershed": "Humber River Watershed",
+      "municipality_modern": "City of Toronto",
       "historic_jurisdiction": "Pays d'en Haut, New France",
       "era_active": "1720-c. 1730",
       "description": "First European-built structure in the Toronto area, erected in 1720 under orders from Governor Vaudreuil by Philippe Dagneau Douville de La Saussaye near the former site of Teiaiagon on the Humber River to intercept Mississauga furs bound for English traders at Albany and later Fort Oswego.",
-      "source_ids": ["SRC-CT-006", "SRC-CT-032", "SRC-CT-042"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-032",
+        "SRC-PC-028"
+      ]
     },
     {
       "id": "PLC-IC-006",
       "name": "Fort Toronto (Fort Portneuf)",
-      "alternate_names": ["Fort Portneuf", "Poste de la riviere Toronto"],
+      "alternate_names": [
+        "Fort Portneuf",
+        "Poste de la riviere Toronto"
+      ],
       "place_type": "fort_post",
       "lat": 43.635,
       "lon": -79.472,
       "coord_precision": "approximate",
-      "watershed": "Humber River",
-      "municipality_modern": "Toronto",
+      "watershed": "Humber River Watershed",
+      "municipality_modern": "City of Toronto",
       "historic_jurisdiction": "Pays d'en Haut, New France",
       "era_active": "1750",
       "description": "Small palisaded French royal trading post constructed in April-May 1750 by Chevalier Pierre Robineau de Portneuf near the mouth of the Humber River; its rapid trade success with Mississauga hunters prompted construction of the larger Fort Rouille three kilometres to the east later that year.",
-      "source_ids": ["SRC-CT-006", "SRC-CT-032"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-032"
+      ]
     },
     {
       "id": "PLC-IC-007",
       "name": "Fort Rouille",
-      "alternate_names": ["Fort Toronto (1750-1759)", "Fort Rouille Monument"],
+      "alternate_names": [
+        "Fort Toronto (1750-1759)",
+        "Fort Rouille Monument"
+      ],
       "place_type": "fort_post",
       "lat": 43.6311,
       "lon": -79.4239,
       "coord_precision": "exact",
-      "watershed": "Lake Ontario Shoreline (Garrison Creek / Humber vicinity)",
-      "municipality_modern": "Toronto (Exhibition Place)",
+      "watershed": "Humber River Watershed",
+      "municipality_modern": "City of Toronto",
       "historic_jurisdiction": "Pays d'en Haut, New France",
       "era_active": "1750-1759",
       "description": "Larger four-bastioned palisaded French trading fort built between August 1750 and April 1751 by Chevalier Pierre Robineau de Portneuf and named for French Minister of Marine Antoine-Louis Rouille. Burned and evacuated in July 1759 by Captain Alexandre Dagneau Douville after the fall of Fort Niagara; partially excavated archaeologically in 1979-1982.",
-      "source_ids": ["SRC-CT-006", "SRC-CT-010", "SRC-CT-032"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-010",
+        "SRC-CT-032"
+      ]
     },
     {
       "id": "PLC-IC-008",
       "name": "Rousseau Trading Post (St. John's Post)",
-      "alternate_names": ["Jean-Baptiste Rousseau Post", "St. John's at the Humber"],
+      "alternate_names": [
+        "Jean-Baptiste Rousseau Post",
+        "St. John's at the Humber"
+      ],
       "place_type": "fort_post",
       "lat": 43.634,
       "lon": -79.475,
       "coord_precision": "approximate",
-      "watershed": "Humber River",
-      "municipality_modern": "Toronto",
+      "watershed": "Humber River Watershed",
+      "municipality_modern": "City of Toronto",
       "historic_jurisdiction": "Province of Quebec / Upper Canada",
       "era_active": "c. 1770s-1795",
       "description": "Fur-trading post and homestead operated at the mouth of the Humber River by Jean-Bonaventure Rousseau and his son Jean-Baptiste Rousseau (St. John), who served as British Indian Department interpreter, traded with the Mississaugas, and piloted Lieutenant-Governor John Graves Simcoe into Toronto Bay in 1793.",
-      "source_ids": ["SRC-CT-006", "SRC-CT-032"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-032"
+      ]
     },
     {
       "id": "PLC-IC-009",
       "name": "Cahiague (Warminster Area)",
-      "alternate_names": ["Cahiague", "Arendarhonon Capital", "Saint-Jean-Baptiste"],
+      "alternate_names": [
+        "Cahiague",
+        "Arendarhonon Capital",
+        "Saint-Jean-Baptiste"
+      ],
       "place_type": "indigenous_settlement",
       "lat": 44.637,
       "lon": -79.527,
       "coord_precision": "watershed_generalized",
-      "watershed": "Lake Simcoe / Coldwater River",
-      "municipality_modern": "Oro-Medonte",
+      "watershed": "Severn River Watershed",
+      "municipality_modern": "Township of Oro-Medonte",
       "historic_jurisdiction": "Wendake (Huronia) / Simcoe County",
       "era_active": "c. 1600-1620s",
       "description": "Principal palisaded town of the Arendarhonon (Rock Nation) of the Huron-Wendat Confederacy, containing roughly 200 longhouses when Samuel de Champlain arrived on August 17, 1615 to muster warriors and dispatch Etienne Brule southward toward the Susquehannock.",
-      "source_ids": ["SRC-CT-001", "SRC-CT-004", "SRC-CT-005"]
+      "source_ids": [
+        "SRC-CT-001",
+        "SRC-CT-004",
+        "SRC-CT-005"
+      ]
     },
     {
       "id": "PLC-IC-010",
       "name": "Sainte-Marie among the Hurons",
-      "alternate_names": ["Sainte-Marie-au-pays-des-Hurons", "Fort Sainte-Marie"],
+      "alternate_names": [
+        "Sainte-Marie-au-pays-des-Hurons",
+        "Fort Sainte-Marie"
+      ],
       "place_type": "fort_post",
       "lat": 44.7336,
       "lon": -79.8447,
       "coord_precision": "exact",
-      "watershed": "Wye River (Georgian Bay)",
-      "municipality_modern": "Midland / Tay Township",
+      "watershed": "Wye River Watershed",
+      "municipality_modern": "Town of Midland / Township of Tay",
       "historic_jurisdiction": "Wendake (Huronia) / Simcoe County",
       "era_active": "1639-1649",
       "description": "Fortified headquarters of the French Jesuit mission in Wendake and first permanent European settlement in Ontario, constructed in 1639 on the Wye River with a chapel, hospital, forge, and fortified palisade. Deliberately burned by the Jesuits on June 14, 1649 during the Haudenosaunee offensive before retreating to Gahoendoe.",
-      "source_ids": ["SRC-CT-002", "SRC-CT-004", "SRC-CT-005", "SRC-CT-037"]
+      "source_ids": [
+        "SRC-CT-002",
+        "SRC-CT-004",
+        "SRC-CT-005",
+        "SRC-CT-037"
+      ]
     },
     {
       "id": "PLC-IC-011",
       "name": "Mnjikaning Fish Weirs (Atherley Narrows)",
-      "alternate_names": ["Tkaronto", "The Narrows", "Mnjikaning Fish Weirs National Historic Site"],
+      "alternate_names": [
+        "Tkaronto",
+        "The Narrows",
+        "Mnjikaning Fish Weirs National Historic Site"
+      ],
       "place_type": "indigenous_settlement",
       "lat": 44.6022,
       "lon": -79.3683,
       "coord_precision": "exact",
-      "watershed": "Lake Simcoe / Lake Couchiching",
-      "municipality_modern": "Orillia / Ramara",
+      "watershed": "Lake Simcoe Basin",
+      "municipality_modern": "City of Orillia / Township of Ramara",
       "historic_jurisdiction": "Wendake / Anishinaabe Territory / Simcoe County",
       "era_active": "c. 3300 BCE to present",
       "description": "Ancient submerged wooden fish-weir complex spanning the channel between Lakes Simcoe and Couchiching, stewarded by ancestral Wendat and Anishinaabe peoples for over 5,000 years. The Mohawk phrase Tkaronto ('where there are trees standing in the water') originally named these weirs before migrating southward to Toronto; designated a National Historic Site in 1982.",
-      "source_ids": ["SRC-CT-001", "SRC-CT-035", "SRC-CT-037"]
-    },
-    {
-      "id": "PLC-IC-012",
-      "name": "Lake Simcoe (Lac Ouentaronk / Lac Taronto)",
-      "alternate_names": ["Ouentaronk", "Ouentironk", "Lac Taronto", "Lac aux Claies", "Shining Waters"],
-      "place_type": "waterbody",
-      "lat": 44.43,
-      "lon": -79.35,
-      "coord_precision": "watershed_generalized",
-      "watershed": "Lake Simcoe",
-      "municipality_modern": "Simcoe County / York Region / Durham Region",
-      "historic_jurisdiction": "Wendake / Anishinaabe Territory / Home District",
-      "era_active": "Holocene to present",
-      "description": "Fourth-largest lake wholly within Ontario and northern anchor of the GENGTA corridor. Known to the Wendat as Ouentaronk and on seventeenth- and eighteenth-century French maps as Lac Taronto and Lac aux Claies ('Lake of the Fish Weirs') before being renamed by Lieutenant-Governor Simcoe in 1793.",
-      "source_ids": ["SRC-CT-001", "SRC-CT-005", "SRC-CT-006", "SRC-CT-042"]
+      "source_ids": [
+        "SRC-CT-001",
+        "SRC-CT-035",
+        "SRC-CT-037"
+      ]
     },
     {
       "id": "PLC-IC-013",
       "name": "Credit River Mouth & Mississauga Credit Village",
-      "alternate_names": ["Mississauga River", "Misinaiibi", "Credit Mission Village", "Port Credit"],
+      "alternate_names": [
+        "Mississauga River",
+        "Misinaiibi",
+        "Credit Mission Village",
+        "Port Credit"
+      ],
       "place_type": "indigenous_settlement",
       "lat": 43.55,
       "lon": -79.585,
       "coord_precision": "approximate",
-      "watershed": "Credit River",
-      "municipality_modern": "Mississauga",
+      "watershed": "Credit River Watershed",
+      "municipality_modern": "City of Mississauga",
       "historic_jurisdiction": "Mississauga Homeland / Toronto Township, Peel County",
       "era_active": "c. 1700-1847",
       "description": "Core salmon-fishing, ceremonial, and trading headquarters of the Mississaugas of the Credit (named for the credit extended by fur traders at the river mouth). Reserved in Treaties 13A and 14 (1805-1806), largely surrendered under Treaties 22 and 23 (1820), and site of the 1826 Credit Mission agricultural village led by Peter Jones until the 1847 relocation to New Credit.",
-      "source_ids": ["SRC-CT-015", "SRC-CT-020", "SRC-CT-023", "SRC-CT-029"]
+      "source_ids": [
+        "SRC-CT-015",
+        "SRC-CT-020",
+        "SRC-CT-023",
+        "SRC-CT-029"
+      ]
     },
     {
       "id": "PLC-IC-014",
       "name": "Chippewas of Georgina Island First Nation",
-      "alternate_names": ["Georgina Island Reserve No. 33", "Snake Island", "Fox Island"],
+      "alternate_names": [
+        "Georgina Island Reserve No. 33",
+        "Snake Island",
+        "Fox Island",
+        "Georgina Island 33",
+        "Waaseyaagmiing"
+      ],
       "place_type": "reserve_first_nation",
-      "lat": 44.367,
-      "lon": -79.283,
+      "lat": 44.3712,
+      "lon": -79.2797,
       "coord_precision": "exact",
-      "watershed": "Lake Simcoe",
-      "municipality_modern": "Georgina Island First Nation (York Region)",
+      "watershed": "Lake Simcoe Basin",
+      "municipality_modern": "Chippewas of Georgina Island First Nation",
       "historic_jurisdiction": "Chippewas of Lakes Huron and Simcoe / York County",
-      "era_active": "1836 to present",
-      "description": "Anishinaabe First Nation reserve comprising Georgina, Snake, and Fox Islands in southern Lake Simcoe. Following the coercive 1836 Coldwater-Narrows surrender, Chief Joseph Snake's band re-established on Snake Island before centering its permanent community on Georgina Island by 1860; signatory to the 1923 Williams Treaties and 2012/2018 settlements.",
-      "source_ids": ["SRC-CT-026", "SRC-CT-027", "SRC-CT-034", "SRC-CT-040"]
+      "era_active": "1836–present (ancestral Lake Simcoe occupancy continuous)",
+      "description": "Anishinaabe First Nation reserve comprising Georgina, Snake, and Fox Islands in southern Lake Simcoe. Following the coercive 1836 Coldwater-Narrows surrender, Chief Joseph Snake's band re-established on Snake Island before centering its permanent community on Georgina Island by 1860; signatory to the 1923 Williams Treaties and 2012/2018 settlements. One of the very few First Nations reserves located within the Toronto CMA (comprising Georgina, Snake, and Fox Islands plus mainland landing parcels; 2021 on-reserve census population: 231, down from 261 in 2016; ~930 registered members).",
+      "source_ids": [
+        "SRC-CT-026",
+        "SRC-CT-027",
+        "SRC-CT-034",
+        "SRC-CT-040",
+        "SRC-MD-031",
+        "SRC-MD-036"
+      ]
     },
     {
       "id": "PLC-IC-015",
       "name": "Chippewas of Rama First Nation (Mnjikaning)",
-      "alternate_names": ["Mnjikaning First Nation", "Rama Reserve No. 32"],
+      "alternate_names": [
+        "Mnjikaning First Nation",
+        "Rama Reserve No. 32",
+        "Mnjikaning First Nation 32",
+        "Rama First Nation"
+      ],
       "place_type": "reserve_first_nation",
-      "lat": 44.633,
-      "lon": -79.317,
+      "lat": 44.6147,
+      "lon": -79.3547,
       "coord_precision": "exact",
-      "watershed": "Lake Couchiching / Lake Simcoe",
-      "municipality_modern": "Chippewas of Rama First Nation (Simcoe County)",
+      "watershed": "Lake Simcoe Basin",
+      "municipality_modern": "Chippewas of Rama First Nation",
       "historic_jurisdiction": "Chippewas of Lakes Huron and Simcoe / Ontario County",
-      "era_active": "1838 to present",
-      "description": "Anishinaabe First Nation on the eastern shore of Lake Couchiching established in 1838 when Chief William Yellowhead (Musquakie) and his band purchased roughly 1,600 acres in Rama Township using annuity funds after the 1836 Coldwater-Narrows surrender. Hosted the November 17, 2018 federal and provincial Williams Treaties apologies.",
-      "source_ids": ["SRC-CT-016", "SRC-CT-026", "SRC-CT-027", "SRC-CT-035"]
+      "era_active": "1838–present (ancestral Mnjikaning occupancy millennia)",
+      "description": "Anishinaabe First Nation on the eastern shore of Lake Couchiching established in 1838 when Chief William Yellowhead (Musquakie) and his band purchased roughly 1,600 acres in Rama Township using annuity funds after the 1836 Coldwater-Narrows surrender. Hosted the November 17, 2018 federal and provincial Williams Treaties apologies Positioned beside the ancient Mnjikaning Fish Weirs and transformed economically by Casino Rama (2021 on-reserve census population: 998, up from 878 in 2016; 2,100+ registered members).",
+      "source_ids": [
+        "SRC-CT-016",
+        "SRC-CT-026",
+        "SRC-CT-027",
+        "SRC-CT-035",
+        "SRC-MD-031",
+        "SRC-MD-036"
+      ]
     },
     {
       "id": "PLC-IC-016",
       "name": "Coldwater-Narrows Historic Reserve Corridor",
-      "alternate_names": ["Coldwater Reserve", "Coldwater Experiment Tract", "Treaty 48 Area"],
+      "alternate_names": [
+        "Coldwater Reserve",
+        "Coldwater Experiment Tract",
+        "Treaty 48 Area"
+      ],
       "place_type": "reserve_first_nation",
       "lat": 44.68,
       "lon": -79.58,
       "coord_precision": "approximate",
-      "watershed": "Coldwater River / Lake Simcoe",
-      "municipality_modern": "Severn / Oro-Medonte / Orillia",
+      "watershed": "Severn River Watershed",
+      "municipality_modern": "Township of Severn / Township of Oro-Medonte / City of Orillia",
       "historic_jurisdiction": "Chippewas of Lakes Huron and Simcoe / Simcoe County",
       "era_active": "1830-1836",
       "description": "Fourteen-mile strip encompassing approximately 9,800 acres between Atherley Narrows (Orillia) and Coldwater/Matchedash Bay established in 1830 for the Chippewa bands of Chiefs Yellowhead, Snake, and Aisance. Controversially surrendered under Lieutenant-Governor Sir Francis Bond Head on November 26, 1836, resulting in the $307 million 2012 specific claim settlement.",
-      "source_ids": ["SRC-CT-020", "SRC-CT-021", "SRC-CT-027", "SRC-CT-034"]
+      "source_ids": [
+        "SRC-CT-020",
+        "SRC-CT-021",
+        "SRC-CT-027",
+        "SRC-CT-034"
+      ]
     },
     {
       "id": "PLC-IC-017",
       "name": "Mississaugas of Scugog Island First Nation",
-      "alternate_names": ["Scugog Reserve No. 34", "MSIFN"],
+      "alternate_names": [
+        "Scugog Reserve No. 34",
+        "MSIFN"
+      ],
       "place_type": "reserve_first_nation",
       "lat": 44.142,
       "lon": -78.902,
       "coord_precision": "exact",
-      "watershed": "Lake Scugog / Trent-Severn",
-      "municipality_modern": "Scugog (Durham Region)",
+      "watershed": "Scugog River & Lake Scugog Watershed",
+      "municipality_modern": "Township of Scugog",
       "historic_jurisdiction": "Michi Saagiig Territory / Ontario County",
       "era_active": "1843 to present",
       "description": "Michi Saagiig (Mississauga) First Nation located on Scugog Island in Lake Scugog, established in 1843-1844 when a community relocated from Balsam Lake onto 800 acres purchased from annuity proceeds. Signatory to the 1923 Williams Treaties and the 2018 $1.11 billion settlement.",
-      "source_ids": ["SRC-CT-026", "SRC-CT-031", "SRC-CT-041"]
-    },
-    {
-      "id": "PLC-IC-018",
-      "name": "Toronto Islands (Menecing / Toronto Peninsula)",
-      "alternate_names": ["Menecing", "Toronto Peninsula", "Gibraltar Point"],
-      "place_type": "landform",
-      "lat": 43.621,
-      "lon": -79.378,
-      "coord_precision": "exact",
-      "watershed": "Lake Ontario Shoreline",
-      "municipality_modern": "Toronto",
-      "historic_jurisdiction": "Mississauga Homeland / York, Upper Canada",
-      "era_active": "Holocene to present",
-      "description": "Sandspit peninsula (breached into islands in 1858) sheltering Toronto Harbour, revered by the Mississaugas as a place of healing, seasonal fishing, and waterfowling. Mississauga oral testimony held the Peninsula was never ceded in 1787 or 1805, forming a central grievance resolved in the 2010 Toronto Purchase settlement.",
-      "source_ids": ["SRC-CT-015", "SRC-CT-022", "SRC-CT-023"]
+      "source_ids": [
+        "SRC-CT-026",
+        "SRC-CT-031",
+        "SRC-CT-041"
+      ]
     },
     {
       "id": "PLC-IC-019",
       "name": "Humber River Mouth (Cobechenonk / Toronto Bay)",
-      "alternate_names": ["Cobechenonk", "Riviere Toronto", "St. John's Creek"],
+      "alternate_names": [
+        "Cobechenonk",
+        "Riviere Toronto",
+        "St. John's Creek"
+      ],
       "place_type": "watershed",
       "lat": 43.633,
       "lon": -79.471,
       "coord_precision": "exact",
-      "watershed": "Humber River",
-      "municipality_modern": "Toronto",
+      "watershed": "Humber River Watershed",
+      "municipality_modern": "City of Toronto",
       "historic_jurisdiction": "Mississauga Homeland / Home District",
       "era_active": "Holocene to present",
       "description": "Southern maritime gateway of the Toronto Carrying-Place, known to the Mississaugas as Cobechenonk ('leave the canoes and go back'). Site of sequential Indigenous encampments, Fort Toronto (1750), and the Rousseau trading post (1770s-1790s).",
-      "source_ids": ["SRC-CT-006", "SRC-CT-010", "SRC-CT-042"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-CT-010",
+        "SRC-PC-028"
+      ]
     },
     {
       "id": "PLC-IC-020",
       "name": "Don River Mouth & Ashbridges Bay Marsh",
-      "alternate_names": ["Wonscotonach", "Necheng Quonkonk", "Ashbridges Bay"],
+      "alternate_names": [
+        "Wonscotonach",
+        "Necheng Quonkonk",
+        "Ashbridges Bay"
+      ],
       "place_type": "watershed",
       "lat": 43.649,
       "lon": -79.354,
       "coord_precision": "exact",
-      "watershed": "Don River",
-      "municipality_modern": "Toronto",
+      "watershed": "Don River Watershed",
+      "municipality_modern": "City of Toronto",
       "historic_jurisdiction": "Mississauga Homeland / York, Upper Canada",
       "era_active": "Holocene to present",
       "description": "Rich marshland estuary of the Don River (Wonscotonach) providing abundant fisheries, waterfowl, and wild rice for Mississauga bands, and marking the eastern lakeshore boundary area between the 1787/1805 Toronto Purchase and the 1787-1788 Gunshot Treaty.",
-      "source_ids": ["SRC-CT-015", "SRC-CT-022", "SRC-CT-023"]
+      "source_ids": [
+        "SRC-CT-015",
+        "SRC-CT-022",
+        "SRC-CT-023"
+      ]
     },
     {
       "id": "PLC-IC-021",
       "name": "Rouge River Estuary & Rouge National Urban Park",
-      "alternate_names": ["Riviere Rouge", "Rouge Valley", "Rouge River Valley Tract"],
+      "alternate_names": [
+        "Riviere Rouge",
+        "Rouge Valley",
+        "Rouge River Valley Tract"
+      ],
       "place_type": "watershed",
       "lat": 43.795,
       "lon": -79.119,
       "coord_precision": "exact",
-      "watershed": "Rouge River",
-      "municipality_modern": "Toronto / Pickering / Markham",
+      "watershed": "Rouge River Watershed",
+      "municipality_modern": "City of Toronto / City of Pickering / City of Markham",
       "historic_jurisdiction": "Wendat, Seneca, and Mississauga Homeland / Home District",
       "era_active": "Holocene to present",
       "description": "Eastern ecological and archaeological corridor of the GTA, encompassing Bead Hill (Ganatsekwyagon), Canada's first national urban park (established 2015 with a 10-nation First Nations Advisory Circle), and the ~128,697-acre Rouge River Valley Tract settled with the Mississaugas of the Credit for $183.4 million in 2025-2026.",
-      "source_ids": ["SRC-CT-010", "SRC-CT-029", "SRC-CT-036"]
+      "source_ids": [
+        "SRC-CT-010",
+        "SRC-CT-029",
+        "SRC-CT-036"
+      ]
     },
     {
       "id": "PLC-IC-022",
       "name": "Twelve Mile & Sixteen Mile Creek Historic Reserves",
-      "alternate_names": ["Bronte Creek", "Sixteen Mile Creek", "Treaty 22 Reserves"],
+      "alternate_names": [
+        "Bronte Creek",
+        "Sixteen Mile Creek",
+        "Treaty 22 Reserves"
+      ],
       "place_type": "watershed",
       "lat": 43.445,
       "lon": -79.675,
       "coord_precision": "approximate",
-      "watershed": "Bronte Creek / Sixteen Mile Creek",
-      "municipality_modern": "Oakville",
+      "watershed": "Lake Ontario Shoreline",
+      "municipality_modern": "Town of Oakville",
       "historic_jurisdiction": "Mississauga Reserves / Trafalgar Township, Halton County",
       "era_active": "1805-1820",
       "description": "Prime salmon-spawning creeks explicitly retained by the Mississaugas of the Credit in Treaties 13A (1805) and 14 (1806), subsequently surrendered on February 28, 1820 under Treaty 22 alongside Credit River lands; subject to the ongoing Treaties 22 and 23 specific claim ($30 million federal advance payment announced March 2, 2025).",
-      "source_ids": ["SRC-CT-015", "SRC-CT-020", "SRC-CT-029"]
+      "source_ids": [
+        "SRC-CT-015",
+        "SRC-CT-020",
+        "SRC-CT-029"
+      ]
     },
     {
       "id": "PLC-IC-023",
       "name": "Brant Tract (Head of the Lake)",
-      "alternate_names": ["Treaty 8 Tract", "Burlington Bay / Joseph Brant Block"],
+      "alternate_names": [
+        "Treaty 8 Tract",
+        "Burlington Bay / Joseph Brant Block"
+      ],
       "place_type": "indigenous_settlement",
       "lat": 43.405,
       "lon": -79.795,
       "coord_precision": "approximate",
-      "watershed": "Burlington Bay / Lake Ontario",
-      "municipality_modern": "Burlington",
+      "watershed": "Lake Ontario Shoreline",
+      "municipality_modern": "City of Burlington",
       "historic_jurisdiction": "Mississauga Homeland / Nelson Township, Halton County",
       "era_active": "1797-1807",
       "description": "Tract of approximately 3,450 acres at the western head of Lake Ontario purchased by the Crown from the Mississaugas on October 24, 1797 (Treaty 8) for Mohawk leader Joseph Brant (Thayendanegea). Disputed valuation and administration were resolved alongside the Toronto Purchase in the 2010 $145 million settlement.",
-      "source_ids": ["SRC-CT-015", "SRC-CT-020", "SRC-CT-023"]
+      "source_ids": [
+        "SRC-CT-015",
+        "SRC-CT-020",
+        "SRC-CT-023"
+      ]
     },
     {
       "id": "PLC-IC-024",
       "name": "Holland Landing & Holland River Forks",
-      "alternate_names": ["Upper Landing", "St. Albans", "Holland River Carrying-Place Terminus"],
+      "alternate_names": [
+        "Upper Landing",
+        "St. Albans",
+        "Holland River Carrying-Place Terminus"
+      ],
       "place_type": "portage_trail",
       "lat": 44.101,
       "lon": -79.49,
       "coord_precision": "exact",
-      "watershed": "Holland River (Lake Simcoe)",
-      "municipality_modern": "East Gwillimbury",
+      "watershed": "Holland River Watershed",
+      "municipality_modern": "Town of East Gwillimbury",
       "historic_jurisdiction": "Anishinaabe Corridor / East Gwillimbury Township, York County",
       "era_active": "Pre-contact to 19th century",
       "description": "Navigable northern canoe terminus where both the Humber-Holland and Rouge-Holland carrying-places met the marshy Holland River leading into Cook's Bay on Lake Simcoe; later adopted as the northern terminus of Yonge Street.",
-      "source_ids": ["SRC-CT-006", "SRC-CT-042"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-PC-028"
+      ]
     },
     {
       "id": "PLC-IC-025",
       "name": "Thonnakona (Huron-Wendat Ancestral Ossuary, Kleinburg Area)",
-      "alternate_names": ["Kleinburg Ossuary Reburial Site", "Thonnakona"],
+      "alternate_names": [
+        "Kleinburg Ossuary Reburial Site",
+        "Thonnakona"
+      ],
       "place_type": "indigenous_settlement",
       "lat": 43.845,
       "lon": -79.625,
       "coord_precision": "watershed_generalized",
-      "watershed": "Humber River",
-      "municipality_modern": "Vaughan",
+      "watershed": "Humber River Watershed",
+      "municipality_modern": "City of Vaughan",
       "historic_jurisdiction": "Ancestral Wendat Territory / Vaughan Township, York County",
       "era_active": "Late 16th-early 17th century; 2013 repatriation",
       "description": "Sacred Huron-Wendat Feast of the Dead ossuary site in the Humber River watershed where, on September 14, 2013, the Huron-Wendat Nation conducted the largest repatriation and reburial of Indigenous ancestral remains in North America, returning 1,760 ancestors to the earth.",
-      "source_ids": ["SRC-CT-010", "SRC-CT-038"]
+      "source_ids": [
+        "SRC-CT-010",
+        "SRC-CT-038"
+      ]
     },
     {
       "id": "PLC-IC-026",
       "name": "Native Canadian Centre of Toronto",
-      "alternate_names": ["NCCT", "North American Indian Club"],
+      "alternate_names": [
+        "NCCT",
+        "North American Indian Club"
+      ],
       "place_type": "landmark",
       "lat": 43.668,
       "lon": -79.404,
       "coord_precision": "exact",
-      "watershed": "Taddle Creek / Lake Ontario",
-      "municipality_modern": "Toronto",
+      "watershed": "Lake Ontario Shoreline",
+      "municipality_modern": "City of Toronto",
       "historic_jurisdiction": "City of Toronto (Treaty 13 Territory)",
       "era_active": "1962 to present",
       "description": "Toronto's oldest urban Indigenous community hub and one of Canada's earliest Friendship Centres, founded in 1962 (evolving from the North American Indian Club) at 16 Spadina Road to provide cultural, social, language, and ceremonial programming across the GTA.",
-      "source_ids": ["SRC-CT-039"]
+      "source_ids": [
+        "SRC-CT-039"
+      ]
     },
     {
       "id": "PLC-IC-027",
       "name": "Indigenous Hub & Anishnawbe Health Toronto (Canary District)",
-      "alternate_names": ["Anishnawbe Health Toronto", "425 Cherry Street Indigenous Hub"],
+      "alternate_names": [
+        "Anishnawbe Health Toronto",
+        "425 Cherry Street Indigenous Hub"
+      ],
       "place_type": "landmark",
       "lat": 43.653,
       "lon": -79.354,
       "coord_precision": "exact",
-      "watershed": "Don River / Lake Ontario Shoreline",
-      "municipality_modern": "Toronto",
+      "watershed": "Don River Watershed",
+      "municipality_modern": "City of Toronto",
       "historic_jurisdiction": "City of Toronto (Treaty 13 Territory)",
       "era_active": "2021 to present (AHT founded 1984)",
       "description": "Purpose-built urban Indigenous multi-use city block in Toronto's Canary District (ground broken June 2021) uniting Anishnawbe Health Toronto's traditional and Western healthcare centre with Miziwe Biik employment training, housing, and ceremonial spaces.",
-      "source_ids": ["SRC-CT-039"]
-    },
-    {
-      "id": "PLC-IC-028",
-      "name": "Kempenfelt Bay (Treaty 16 & Nine Mile Portage Shore)",
-      "alternate_names": ["Kempenfelt Bay", "Shanty Bay / Barrie Shore"],
-      "place_type": "waterbody",
-      "lat": 44.389,
-      "lon": -79.68,
-      "coord_precision": "approximate",
-      "watershed": "Lake Simcoe",
-      "municipality_modern": "Barrie / Oro-Medonte / Innisfil",
-      "historic_jurisdiction": "Chippewas of Lakes Huron and Simcoe / Simcoe County",
-      "era_active": "Pre-contact to present",
-      "description": "Deep western arm of Lake Simcoe linking the Lake Simcoe canoe network to the historic Nine Mile Portage toward the Nottawasaga River and Georgian Bay; served as the strategic anchor of the 1815 Treaty 16 surrender (250,000 acres) and the 1818 Treaty 18 cession.",
-      "source_ids": ["SRC-CT-020", "SRC-CT-021", "SRC-CT-031"]
+      "source_ids": [
+        "SRC-CT-039"
+      ]
     }
   ]
 }

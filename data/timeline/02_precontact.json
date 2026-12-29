@@ -58,9 +58,9 @@
         "Simcoe Lowlands"
       ],
       "place_ids": [
-        "PLC-IC-012",
         "PLC-PH-002",
         "PLC-PH-010",
+        "PLC-PH-029",
         "PLC-PH-033",
         "PLC-PH-041"
       ],
@@ -163,7 +163,6 @@
         "Lake Simcoe"
       ],
       "place_ids": [
-        "PLC-IC-012",
         "PLC-PH-014",
         "PLC-PH-017",
         "PLC-PH-018",
@@ -200,7 +199,6 @@
       ],
       "place_ids": [
         "PLC-IC-011",
-        "PLC-IC-012",
         "PLC-IC-015",
         "PLC-PH-029",
         "PLC-PH-032"
@@ -241,11 +239,10 @@
         "Credit River Watershed"
       ],
       "place_ids": [
-        "PLC-IC-003",
-        "PLC-IC-012",
         "PLC-PH-014",
         "PLC-PH-017",
-        "PLC-PH-029"
+        "PLC-PH-029",
+        "PLC-PH-039"
       ],
       "entity_ids": [],
       "confidence": "verified",
@@ -314,7 +311,6 @@
       ],
       "place_ids": [
         "PLC-IC-011",
-        "PLC-IC-012",
         "PLC-IC-013",
         "PLC-IC-019",
         "PLC-PH-014",
@@ -437,6 +433,41 @@
       ]
     },
     {
+      "id": "EVT-PC-014",
+      "title": "Tabor Hill Ossuaries Integrate Highland Creek Ancestral Wendat Villages",
+      "era": "pre_contact",
+      "date_start": "1300",
+      "date_end": "1350",
+      "date_display": "ca. 1300-1350 CE",
+      "date_precision": "decade",
+      "sort_year": 1325,
+      "summary": "Middleport communities living along Highland Creek in Scarborough gathered to inter the commingled secondary remains of over 500 ancestors in two large ossuary pits atop a sandy hill overlooking Lake Ontario (Tabor Hill, AkGt-5).",
+      "significance": "Demonstrates the growing demographic scale of 14th-century north-shore communities and the maturation of multi-village Feast of the Dead ceremonial diplomacy; preserved since 1956 as one of Toronto's earliest protected Indigenous burial sanctuaries.",
+      "themes": [
+        "indigenous",
+        "archaeology",
+        "culture",
+        "demographics"
+      ],
+      "place_names": [
+        "Highland Creek Watershed",
+        "Iroquois Plain"
+      ],
+      "place_ids": [
+        "PLC-PH-005",
+        "PLC-PH-019"
+      ],
+      "entity_ids": [
+        "ENT-IC-001"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-PC-017",
+        "SRC-PC-019",
+        "SRC-PC-021"
+      ]
+    },
+    {
       "id": "EVT-PC-013",
       "title": "Middleport Population Surge, Bean-Squash Triad, and Sweat Lodge Ceremonialism",
       "era": "pre_contact",
@@ -476,41 +507,6 @@
         "SRC-PC-017",
         "SRC-PC-021",
         "SRC-PC-024"
-      ]
-    },
-    {
-      "id": "EVT-PC-014",
-      "title": "Tabor Hill Ossuaries Integrate Highland Creek Ancestral Wendat Villages",
-      "era": "pre_contact",
-      "date_start": "1300",
-      "date_end": "1350",
-      "date_display": "ca. 1300-1350 CE",
-      "date_precision": "decade",
-      "sort_year": 1325,
-      "summary": "Middleport communities living along Highland Creek in Scarborough gathered to inter the commingled secondary remains of over 500 ancestors in two large ossuary pits atop a sandy hill overlooking Lake Ontario (Tabor Hill, AkGt-5).",
-      "significance": "Demonstrates the growing demographic scale of 14th-century north-shore communities and the maturation of multi-village Feast of the Dead ceremonial diplomacy; preserved since 1956 as one of Toronto's earliest protected Indigenous burial sanctuaries.",
-      "themes": [
-        "indigenous",
-        "archaeology",
-        "culture",
-        "demographics"
-      ],
-      "place_names": [
-        "Highland Creek Watershed",
-        "Iroquois Plain"
-      ],
-      "place_ids": [
-        "PLC-PH-005",
-        "PLC-PH-019"
-      ],
-      "entity_ids": [
-        "ENT-IC-001"
-      ],
-      "confidence": "verified",
-      "source_ids": [
-        "SRC-PC-017",
-        "SRC-PC-019",
-        "SRC-PC-021"
       ]
     },
     {
@@ -575,7 +571,6 @@
         "Holland River Watershed (East & West Holland / Schomberg River)"
       ],
       "place_ids": [
-        "PLC-IC-012",
         "PLC-PH-001",
         "PLC-PH-024",
         "PLC-PH-026",
@@ -590,6 +585,55 @@
         "SRC-PC-021",
         "SRC-PC-025",
         "SRC-PC-030"
+      ]
+    },
+    {
+      "id": "EVT-PC-026",
+      "title": "Pre-Contact Network of the Toronto Carrying-Place Trail System",
+      "era": "pre_contact",
+      "date_start": "-3000",
+      "date_end": "1615",
+      "date_display": "Pre-contact millennia through 1615 CE",
+      "date_precision": "millennium",
+      "sort_year": 1500,
+      "summary": "Indigenous travelers maintained a dual-branch overland portage network bypassing the long Niagara-Erie-Huron canoe detour: a western branch ascending the Humber River over the Oak Ridges Moraine to the West Holland River, and an eastern branch ascending the Rouge River across Whitchurch/Aurora to the East Holland River and Cook's Bay.",
+      "significance": "Functioned for millennia as the vital north-south artery of the Lower Great Lakes, linking Lake Ontario fisheries and southern chert/shell exchange with Lake Simcoe, Mnjikaning, Georgian Bay, and northern Algonquian fur and copper networks.",
+      "themes": [
+        "indigenous",
+        "transportation",
+        "trade",
+        "watersheds"
+      ],
+      "place_names": [
+        "Toronto Carrying-Place Trail (Western Humber-Holland Branch)",
+        "Toronto Carrying-Place Trail (Eastern Rouge-Holland Branch)",
+        "Humber River Watershed",
+        "Rouge River Watershed",
+        "Holland River Watershed (East & West Holland / Schomberg River)"
+      ],
+      "place_ids": [
+        "PLC-IC-011",
+        "PLC-IC-024",
+        "PLC-PH-001",
+        "PLC-PH-017",
+        "PLC-PH-020",
+        "PLC-PH-024",
+        "PLC-PH-028",
+        "PLC-PH-029",
+        "PLC-PH-031",
+        "PLC-PH-039",
+        "PLC-PH-040"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-005"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-PC-017",
+        "SRC-PC-026",
+        "SRC-PC-028"
       ]
     },
     {
@@ -689,7 +733,6 @@
         "Toronto Carrying-Place Trail (Western Humber-Holland Branch)"
       ],
       "place_ids": [
-        "PLC-IC-003",
         "PLC-PH-017",
         "PLC-PH-039"
       ],
@@ -701,6 +744,45 @@
         "SRC-PC-017",
         "SRC-PC-028",
         "SRC-PC-030"
+      ]
+    },
+    {
+      "id": "EVT-PC-028",
+      "title": "Long-Distance Wendat-Algonquian Agricultural-Fur Exchange Economy",
+      "era": "pre_contact",
+      "date_start": "1400",
+      "date_end": "1615",
+      "date_display": "ca. 1400-1615 CE",
+      "date_precision": "century",
+      "sort_year": 1550,
+      "summary": "Before French arrival, Ancestral Wendat towns between Lake Ontario and Lake Simcoe produced huge agricultural surpluses of dried shelled maize, beans, tobacco, and hemp fishing nets, trading them northward via Lake Simcoe and Georgian Bay to Algonquian nations (Nipissing, Odawa, Algonquin) for dried fish, moose/beaver pelts, birchbark canoes, and Lake Superior copper.",
+      "significance": "Established the pre-existing continental commercial infrastructure that immediately channeled European ironware and beaver pelts across the Great Lakes after 1600 without requiring European presence in the interior.",
+      "themes": [
+        "indigenous",
+        "trade",
+        "agriculture",
+        "transportation"
+      ],
+      "place_names": [
+        "Lake Simcoe",
+        "Simcoe Uplands",
+        "Toronto Carrying-Place Trail (Western Humber-Holland Branch)"
+      ],
+      "place_ids": [
+        "PLC-PH-011",
+        "PLC-PH-029",
+        "PLC-PH-039"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-005"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CT-004",
+        "SRC-PC-015",
+        "SRC-PC-017",
+        "SRC-PC-021"
       ]
     },
     {
@@ -771,11 +853,11 @@
       ],
       "confidence": "scholarly_consensus",
       "source_ids": [
+        "SRC-CT-004",
         "SRC-PC-001",
         "SRC-PC-003",
         "SRC-PC-015",
-        "SRC-PC-017",
-        "SRC-PC-020"
+        "SRC-PC-017"
       ]
     },
     {
@@ -801,7 +883,6 @@
       ],
       "place_ids": [
         "PLC-IC-009",
-        "PLC-IC-012",
         "PLC-PH-011",
         "PLC-PH-029"
       ],
@@ -810,9 +891,9 @@
       ],
       "confidence": "scholarly_consensus",
       "source_ids": [
+        "SRC-CT-004",
         "SRC-PC-003",
         "SRC-PC-017",
-        "SRC-PC-020",
         "SRC-PC-021"
       ]
     },
@@ -839,7 +920,6 @@
         "Toronto Carrying-Place Trail (Western Humber-Holland Branch)"
       ],
       "place_ids": [
-        "PLC-IC-003",
         "PLC-IC-025",
         "PLC-PH-001",
         "PLC-PH-017",
@@ -854,6 +934,48 @@
         "SRC-PC-017",
         "SRC-PC-025",
         "SRC-PC-030"
+      ]
+    },
+    {
+      "id": "EVT-PC-027",
+      "title": "Origins and Meaning of Tkaronto at Mnjikaning (Atherley Narrows)",
+      "era": "pre_contact",
+      "date_start": "1500",
+      "date_end": "1680",
+      "date_display": "Pre-contact usage; documented in 17th-century French/Mohawk sources",
+      "date_precision": "century",
+      "sort_year": 1600,
+      "summary": "Mohawk (Kanien'keha) speakers designated the Lake Simcoe-Couchiching narrows as Tkaronto ('where there are trees standing in the water'), directly describing the submerged sapling fish-weir stakes of Mnjikaning—the same feature known in Anishinaabemowin as Mnjikaning ('place of the fish fence') and in French as Lac aux Claies / Lac Taronto.",
+      "significance": "Linguistic research (John Steckley 2007; Percy Robinson 1933) conclusively refutes the popular 19th-century myth that 'Toronto' meant 'meeting place', documenting instead how the name of the Lake Simcoe fish weirs migrated south down the Carrying-Place trail to the Humber mouth.",
+      "themes": [
+        "indigenous",
+        "culture",
+        "watersheds"
+      ],
+      "place_names": [
+        "Atherley Narrows (Mnjikaning)",
+        "Lake Simcoe",
+        "Toronto Carrying-Place Trail (Western Humber-Holland Branch)"
+      ],
+      "place_ids": [
+        "PLC-IC-011",
+        "PLC-IC-019",
+        "PLC-PH-029",
+        "PLC-PH-032",
+        "PLC-PH-039"
+      ],
+      "entity_ids": [
+        "ENT-IC-001",
+        "ENT-IC-002",
+        "ENT-IC-005",
+        "ENT-IC-008"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-PC-012",
+        "SRC-PC-013",
+        "SRC-PC-026"
       ]
     },
     {
@@ -922,7 +1044,6 @@
       "place_ids": [
         "PLC-IC-009",
         "PLC-IC-011",
-        "PLC-IC-012",
         "PLC-PH-011",
         "PLC-PH-029",
         "PLC-PH-032"
@@ -933,79 +1054,28 @@
       ],
       "confidence": "verified",
       "source_ids": [
+        "SRC-CT-004",
         "SRC-PC-001",
         "SRC-PC-003",
-        "SRC-PC-017",
-        "SRC-PC-020"
+        "SRC-PC-017"
       ]
     },
     {
-      "id": "EVT-PC-026",
-      "title": "Pre-Contact Network of the Toronto Carrying-Place Trail System",
+      "id": "EVT-PC-030",
+      "title": "Samuel de Champlain and Etienne Brule Reach Lake Simcoe and Lake Ontario (1615)",
       "era": "pre_contact",
-      "date_start": "-3000",
-      "date_end": "1615",
-      "date_display": "Pre-contact millennia through 1615 CE",
-      "date_precision": "millennium",
-      "sort_year": 1500,
-      "summary": "Indigenous travelers maintained a dual-branch overland portage network bypassing the long Niagara-Erie-Huron canoe detour: a western branch ascending the Humber River over the Oak Ridges Moraine to the West Holland River, and an eastern branch ascending the Rouge River across Whitchurch/Aurora to the East Holland River and Cook's Bay.",
-      "significance": "Functioned for millennia as the vital north-south artery of the Lower Great Lakes, linking Lake Ontario fisheries and southern chert/shell exchange with Lake Simcoe, Mnjikaning, Georgian Bay, and northern Algonquian fur and copper networks.",
+      "date_start": "1615",
+      "date_end": "1616",
+      "date_display": "1615-1616 CE",
+      "date_precision": "year",
+      "sort_year": 1615,
+      "summary": "Samuel de Champlain arrived at Cahiague (Warminster, BdGv-1) in August 1615, observed the active fish weirs at Atherley Narrows (Mnjikaning), and traveled with a Wendat war party via the Trent system to Lake Ontario, while his interpreter Etienne Brule was dispatched southward with Wendat guides, likely traversing the Toronto Carrying-Place to Lake Ontario.",
+      "significance": "Marks the historic threshold transitioning the Lake Ontario-Lake Simcoe corridor from archaeological pre-contact history into the era of European written accounts, while confirming active Indigenous use of both the Simcoe fish weirs and cross-corridor portages.",
       "themes": [
         "indigenous",
         "transportation",
-        "trade",
-        "watersheds"
-      ],
-      "place_names": [
-        "Toronto Carrying-Place Trail (Western Humber-Holland Branch)",
-        "Toronto Carrying-Place Trail (Eastern Rouge-Holland Branch)",
-        "Humber River Watershed",
-        "Rouge River Watershed",
-        "Holland River Watershed (East & West Holland / Schomberg River)"
-      ],
-      "place_ids": [
-        "PLC-IC-003",
-        "PLC-IC-004",
-        "PLC-IC-011",
-        "PLC-IC-012",
-        "PLC-IC-024",
-        "PLC-PH-001",
-        "PLC-PH-017",
-        "PLC-PH-020",
-        "PLC-PH-024",
-        "PLC-PH-028",
-        "PLC-PH-029",
-        "PLC-PH-031",
-        "PLC-PH-039",
-        "PLC-PH-040"
-      ],
-      "entity_ids": [
-        "ENT-IC-001",
-        "ENT-IC-005"
-      ],
-      "confidence": "verified",
-      "source_ids": [
-        "SRC-PC-017",
-        "SRC-PC-026",
-        "SRC-PC-027",
-        "SRC-PC-028"
-      ]
-    },
-    {
-      "id": "EVT-PC-027",
-      "title": "Origins and Meaning of Tkaronto at Mnjikaning (Atherley Narrows)",
-      "era": "pre_contact",
-      "date_start": "1500",
-      "date_end": "1680",
-      "date_display": "Pre-contact usage; documented in 17th-century French/Mohawk sources",
-      "date_precision": "century",
-      "sort_year": 1600,
-      "summary": "Mohawk (Kanien'keha) speakers designated the Lake Simcoe-Couchiching narrows as Tkaronto ('where there are trees standing in the water'), directly describing the submerged sapling fish-weir stakes of Mnjikaning—the same feature known in Anishinaabemowin as Mnjikaning ('place of the fish fence') and in French as Lac aux Claies / Lac Taronto.",
-      "significance": "Linguistic research (John Steckley 2007; Percy Robinson 1933) conclusively refutes the popular 19th-century myth that 'Toronto' meant 'meeting place', documenting instead how the name of the Lake Simcoe fish weirs migrated south down the Carrying-Place trail to the Humber mouth.",
-      "themes": [
-        "indigenous",
-        "culture",
-        "watersheds"
+        "war_conflict",
+        "trade"
       ],
       "place_names": [
         "Atherley Narrows (Mnjikaning)",
@@ -1013,67 +1083,23 @@
         "Toronto Carrying-Place Trail (Western Humber-Holland Branch)"
       ],
       "place_ids": [
-        "PLC-IC-003",
+        "PLC-IC-009",
         "PLC-IC-011",
-        "PLC-IC-012",
-        "PLC-IC-019",
         "PLC-PH-029",
         "PLC-PH-032",
         "PLC-PH-039"
       ],
       "entity_ids": [
         "ENT-IC-001",
-        "ENT-IC-002",
-        "ENT-IC-005",
-        "ENT-IC-008"
+        "ENT-IC-015",
+        "ENT-IC-016"
       ],
       "confidence": "verified",
       "source_ids": [
-        "SRC-PC-012",
-        "SRC-PC-013",
-        "SRC-PC-026",
-        "SRC-PC-027"
-      ]
-    },
-    {
-      "id": "EVT-PC-028",
-      "title": "Long-Distance Wendat-Algonquian Agricultural-Fur Exchange Economy",
-      "era": "pre_contact",
-      "date_start": "1400",
-      "date_end": "1615",
-      "date_display": "ca. 1400-1615 CE",
-      "date_precision": "century",
-      "sort_year": 1550,
-      "summary": "Before French arrival, Ancestral Wendat towns between Lake Ontario and Lake Simcoe produced huge agricultural surpluses of dried shelled maize, beans, tobacco, and hemp fishing nets, trading them northward via Lake Simcoe and Georgian Bay to Algonquian nations (Nipissing, Odawa, Algonquin) for dried fish, moose/beaver pelts, birchbark canoes, and Lake Superior copper.",
-      "significance": "Established the pre-existing continental commercial infrastructure that immediately channeled European ironware and beaver pelts across the Great Lakes after 1600 without requiring European presence in the interior.",
-      "themes": [
-        "indigenous",
-        "trade",
-        "agriculture",
-        "transportation"
-      ],
-      "place_names": [
-        "Lake Simcoe",
-        "Simcoe Uplands",
-        "Toronto Carrying-Place Trail (Western Humber-Holland Branch)"
-      ],
-      "place_ids": [
-        "PLC-IC-003",
-        "PLC-IC-012",
-        "PLC-PH-011",
-        "PLC-PH-029",
-        "PLC-PH-039"
-      ],
-      "entity_ids": [
-        "ENT-IC-001",
-        "ENT-IC-005"
-      ],
-      "confidence": "verified",
-      "source_ids": [
-        "SRC-PC-015",
-        "SRC-PC-017",
-        "SRC-PC-020",
-        "SRC-PC-021"
+        "SRC-CT-004",
+        "SRC-CT-006",
+        "SRC-PC-001",
+        "SRC-PC-012"
       ]
     },
     {
@@ -1122,50 +1148,6 @@
       ]
     },
     {
-      "id": "EVT-PC-030",
-      "title": "Samuel de Champlain and Etienne Brule Reach Lake Simcoe and Lake Ontario (1615)",
-      "era": "pre_contact",
-      "date_start": "1615",
-      "date_end": "1616",
-      "date_display": "1615-1616 CE",
-      "date_precision": "year",
-      "sort_year": 1615,
-      "summary": "Samuel de Champlain arrived at Cahiague (Warminster, BdGv-1) in August 1615, observed the active fish weirs at Atherley Narrows (Mnjikaning), and traveled with a Wendat war party via the Trent system to Lake Ontario, while his interpreter Etienne Brule was dispatched southward with Wendat guides, likely traversing the Toronto Carrying-Place to Lake Ontario.",
-      "significance": "Marks the historic threshold transitioning the Lake Ontario-Lake Simcoe corridor from archaeological pre-contact history into the era of European written accounts, while confirming active Indigenous use of both the Simcoe fish weirs and cross-corridor portages.",
-      "themes": [
-        "indigenous",
-        "transportation",
-        "war_conflict",
-        "trade"
-      ],
-      "place_names": [
-        "Atherley Narrows (Mnjikaning)",
-        "Lake Simcoe",
-        "Toronto Carrying-Place Trail (Western Humber-Holland Branch)"
-      ],
-      "place_ids": [
-        "PLC-IC-003",
-        "PLC-IC-009",
-        "PLC-IC-011",
-        "PLC-IC-012",
-        "PLC-PH-029",
-        "PLC-PH-032",
-        "PLC-PH-039"
-      ],
-      "entity_ids": [
-        "ENT-IC-001",
-        "ENT-IC-015",
-        "ENT-IC-016"
-      ],
-      "confidence": "verified",
-      "source_ids": [
-        "SRC-PC-001",
-        "SRC-PC-012",
-        "SRC-PC-020",
-        "SRC-PC-027"
-      ]
-    },
-    {
       "id": "EVT-PC-031",
       "title": "Haudenosaunee North-Shore Settlements at Ganatsekwyagon (Bead Hill) and Teiaiagon",
       "era": "pre_contact",
@@ -1192,8 +1174,6 @@
       "place_ids": [
         "PLC-IC-001",
         "PLC-IC-002",
-        "PLC-IC-003",
-        "PLC-IC-004",
         "PLC-IC-019",
         "PLC-IC-021",
         "PLC-PH-017",
@@ -1209,7 +1189,7 @@
       ],
       "confidence": "verified",
       "source_ids": [
-        "SRC-PC-027",
+        "SRC-CT-006",
         "SRC-PC-028",
         "SRC-PC-029"
       ]

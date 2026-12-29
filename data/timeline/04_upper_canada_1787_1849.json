@@ -24,7 +24,6 @@
         "York Township"
       ],
       "place_ids": [
-        "PLC-IC-018",
         "PLC-IC-019",
         "PLC-IC-020",
         "PLC-MN-001",
@@ -69,10 +68,10 @@
         "Town of York (City of Toronto)"
       ],
       "place_ids": [
-        "PLC-IC-018",
         "PLC-IC-019",
         "PLC-MN-001",
         "PLC-PH-028",
+        "PLC-PH-038",
         "PLC-ST-001",
         "PLC-ST-016"
       ],
@@ -267,7 +266,6 @@
         "Fort York"
       ],
       "place_ids": [
-        "PLC-IC-018",
         "PLC-IC-019",
         "PLC-IC-020",
         "PLC-MN-001",
@@ -348,7 +346,6 @@
         "York Township"
       ],
       "place_ids": [
-        "PLC-IC-018",
         "PLC-IC-020",
         "PLC-MN-001",
         "PLC-PH-018",
@@ -436,10 +433,7 @@
         "Kempenfelt Bay and Town of Barrie"
       ],
       "place_ids": [
-        "PLC-IC-003",
-        "PLC-IC-012",
         "PLC-IC-024",
-        "PLC-IC-028",
         "PLC-MN-001",
         "PLC-MN-018",
         "PLC-MN-032",
@@ -450,8 +444,7 @@
         "PLC-PH-030",
         "PLC-PH-039",
         "PLC-ST-001",
-        "PLC-ST-007",
-        "PLC-ST-008"
+        "PLC-ST-007"
       ],
       "entity_ids": [
         "ENT-IC-006",
@@ -925,7 +918,6 @@
       ],
       "place_ids": [
         "PLC-IC-013",
-        "PLC-IC-018",
         "PLC-MN-001",
         "PLC-MN-008",
         "PLC-MN-027",
@@ -1016,15 +1008,13 @@
         "Kempenfelt Bay and Town of Barrie"
       ],
       "place_ids": [
-        "PLC-IC-028",
         "PLC-MN-005",
         "PLC-MN-032",
         "PLC-MN-035",
         "PLC-PH-011",
         "PLC-PH-029",
         "PLC-PH-030",
-        "PLC-ST-006",
-        "PLC-ST-008"
+        "PLC-ST-006"
       ],
       "entity_ids": [
         "ENT-UC-006"
@@ -1141,7 +1131,6 @@
         "Town of York (City of Toronto)"
       ],
       "place_ids": [
-        "PLC-IC-018",
         "PLC-IC-019",
         "PLC-MN-001",
         "PLC-PH-017",
@@ -1186,7 +1175,6 @@
         "Town of York (City of Toronto)"
       ],
       "place_ids": [
-        "PLC-IC-018",
         "PLC-MN-001",
         "PLC-PH-028",
         "PLC-PH-038",
@@ -1226,9 +1214,7 @@
         "Fort Willow (Willow Creek Depot)"
       ],
       "place_ids": [
-        "PLC-IC-012",
         "PLC-IC-024",
-        "PLC-IC-028",
         "PLC-MN-005",
         "PLC-MN-018",
         "PLC-MN-032",
@@ -1237,7 +1223,6 @@
         "PLC-PH-030",
         "PLC-ST-003",
         "PLC-ST-007",
-        "PLC-ST-008",
         "PLC-ST-009",
         "PLC-ST-010"
       ],
@@ -1311,7 +1296,6 @@
       ],
       "place_ids": [
         "PLC-IC-024",
-        "PLC-IC-028",
         "PLC-MN-005",
         "PLC-MN-018",
         "PLC-MN-032",
@@ -1321,8 +1305,7 @@
         "PLC-PH-030",
         "PLC-ST-003",
         "PLC-ST-006",
-        "PLC-ST-007",
-        "PLC-ST-008"
+        "PLC-ST-007"
       ],
       "entity_ids": [
         "ENT-UC-028"
@@ -1403,7 +1386,6 @@
         "Vespra Township"
       ],
       "place_ids": [
-        "PLC-IC-028",
         "PLC-MN-003",
         "PLC-MN-005",
         "PLC-MN-021",
@@ -1421,6 +1403,7 @@
         "PLC-PH-017",
         "PLC-PH-024",
         "PLC-PH-029",
+        "PLC-PH-030",
         "PLC-ST-026",
         "PLC-ST-032",
         "PLC-ST-033",
@@ -1788,12 +1771,10 @@
         "Nine Mile Portage"
       ],
       "place_ids": [
-        "PLC-IC-028",
         "PLC-MN-005",
         "PLC-MN-032",
         "PLC-PH-029",
         "PLC-PH-030",
-        "PLC-ST-008",
         "PLC-ST-009",
         "PLC-ST-039"
       ],
@@ -2131,7 +2112,6 @@
         "PLC-MN-032",
         "PLC-PH-029",
         "PLC-PH-030",
-        "PLC-ST-008",
         "PLC-ST-016",
         "PLC-ST-026",
         "PLC-ST-035"
@@ -2187,6 +2167,39 @@
       ]
     },
     {
+      "id": "EVT-UC-053",
+      "title": "Great Fire of Toronto (\"Cathedral Fire\") Destroys Downtown Market Block and Catalyzes Brick Rebuilding",
+      "era": "upper_canada",
+      "date_start": "1849-04-07",
+      "date_end": null,
+      "date_display": "April 7, 1849",
+      "date_precision": "exact_day",
+      "sort_year": 1849.27,
+      "summary": "Breaking out around 1:00 a.m. in stable outbuildings near Graham's and Post's taverns on King Street East near Nelson (Jarvis) Street, the Great Fire of 1849 swept across ten to fifteen acres of downtown Toronto's Market Block, destroying St. James' Cathedral (rebuilt in 1839 on its 1833 stone walls after an earlier fire), the old market buildings, two newspaper offices, and scores of timber businesses while claiming one life—printer and former Upper Canada Gazette publisher Richard Watson (killed attempting to salvage printing type inside the burning Patriot office).",
+      "significance": "Prompted strict municipal brick-construction fire bylaws and catalyzed a transformative masonry rebuilding wave highlighted by William Thomas's St. Lawrence Hall (1851) and Frederic Cumberland's Gothic Revival Cathedral Church of St. James (1849-1853).",
+      "themes": [
+        "urbanization",
+        "governance",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Town of York (City of Toronto)"
+      ],
+      "place_ids": [
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-028",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-BH-001",
+        "SRC-RF-018",
+        "SRC-UC-026"
+      ]
+    },
+    {
       "id": "EVT-UC-051",
       "title": "Passage of the Baldwin Act (Municipal Corporations Act of 1849) Abolishing the Home District",
       "era": "upper_canada",
@@ -2214,7 +2227,6 @@
         "PLC-MN-005",
         "PLC-MN-032",
         "PLC-ST-001",
-        "PLC-ST-008",
         "PLC-ST-016"
       ],
       "entity_ids": [

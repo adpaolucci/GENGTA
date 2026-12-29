@@ -5,7 +5,10 @@
     {
       "id": "SRC-BH-001",
       "title": "Toronto, No Mean City (3rd ed., revised by Stephen A. Otto)",
-      "authors": ["Eric Arthur", "Stephen A. Otto"],
+      "authors": [
+        "Eric Arthur",
+        "Stephen A. Otto"
+      ],
       "year": 1986,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
@@ -17,7 +20,10 @@
     {
       "id": "SRC-BH-002",
       "title": "Toronto Observed: Its Architecture, Patrons, and History",
-      "authors": ["William Dendy", "William Kilbourn"],
+      "authors": [
+        "William Dendy",
+        "William Kilbourn"
+      ],
       "year": 1986,
       "publisher": "Oxford University Press",
       "source_type": "academic_monograph",
@@ -29,7 +35,10 @@
     {
       "id": "SRC-BH-003",
       "title": "Toronto Architecture: A City Guide (3rd ed.)",
-      "authors": ["Patricia McHugh", "Alex Bozikovic"],
+      "authors": [
+        "Patricia McHugh",
+        "Alex Bozikovic"
+      ],
       "year": 2017,
       "publisher": "McClelland & Stewart",
       "source_type": "academic_monograph",
@@ -41,7 +50,9 @@
     {
       "id": "SRC-BH-004",
       "title": "A History of Canadian Architecture (2 vols.)",
-      "authors": ["Harold Kalman"],
+      "authors": [
+        "Harold Kalman"
+      ],
       "year": 1994,
       "publisher": "Oxford University Press",
       "source_type": "academic_monograph",
@@ -53,7 +64,10 @@
     {
       "id": "SRC-BH-005",
       "title": "The Ancestral Roof: Domestic Architecture of Upper Canada",
-      "authors": ["Marion MacRae", "Anthony Adamson"],
+      "authors": [
+        "Marion MacRae",
+        "Anthony Adamson"
+      ],
       "year": 1963,
       "publisher": "Clarke, Irwin & Company",
       "source_type": "academic_monograph",
@@ -65,7 +79,9 @@
     {
       "id": "SRC-BH-006",
       "title": "Ontario Architecture: A Guide to Styles and Building Terms, 1784 to the Present",
-      "authors": ["John J. G. Blumenson"],
+      "authors": [
+        "John J. G. Blumenson"
+      ],
       "year": 1990,
       "publisher": "Fitzhenry & Whiteside",
       "source_type": "academic_monograph",
@@ -77,7 +93,11 @@
     {
       "id": "SRC-BH-007",
       "title": "The Best Gift: A Record of the Carnegie Libraries in Ontario",
-      "authors": ["Margaret Beckman", "Stephen Langmead", "John Black"],
+      "authors": [
+        "Margaret Beckman",
+        "Stephen Langmead",
+        "John Black"
+      ],
       "year": 1984,
       "publisher": "Dundurn Press",
       "source_type": "academic_monograph",
@@ -87,21 +107,12 @@
       "notes": "Definitive archival record of all Ontario Carnegie library grants, architects (including Wickson & Gregg in Brampton, Chapman & McGiffin in Barrie, Eden Smith in Toronto), opening dates, and grant amounts."
     },
     {
-      "id": "SRC-BH-008",
-      "title": "Historic Fort York, 1793-1993",
-      "authors": ["Carl Benn"],
-      "year": 1993,
-      "publisher": "Natural Heritage / Natural History",
-      "source_type": "academic_monograph",
-      "tier": "tier2_scholarly",
-      "url": null,
-      "identifier": "ISBN 978-0-920474-79-2",
-      "notes": "Definitive architectural and military history of Fort York, documenting the 1813-1815 reconstruction and its surviving collection of War of 1812 blockhouses, barracks, and masonry magazines."
-    },
-    {
       "id": "SRC-BH-009",
       "title": "Concrete Toronto: A Guidebook to Concrete Architecture from the Fifties to the Seventies",
-      "authors": ["Michael McClelland", "Graeme Stewart (eds.)"],
+      "authors": [
+        "Michael McClelland",
+        "Graeme Stewart (eds.)"
+      ],
       "year": 2007,
       "publisher": "Coach House Books",
       "source_type": "academic_monograph",
@@ -113,7 +124,9 @@
     {
       "id": "SRC-BH-010",
       "title": "The Shape of the City: Toronto Struggles with Modern Planning",
-      "authors": ["John Sewell"],
+      "authors": [
+        "John Sewell"
+      ],
       "year": 1993,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
@@ -123,45 +136,12 @@
       "notes": "Critical planning history analyzing Don Mills (Macklin Hancock and E.P. Taylor), postwar suburban subdivision geometry, tower-in-the-park modernism, and downtown heritage preservation struggles."
     },
     {
-      "id": "SRC-BH-011",
-      "title": "Planning Toronto: The Planners, The Plans, Their Legacies, 1940-80",
-      "authors": ["Richard White"],
-      "year": 2016,
-      "publisher": "UBC Press",
-      "source_type": "academic_monograph",
-      "tier": "tier2_scholarly",
-      "url": null,
-      "identifier": "ISBN 978-0-7748-2935-9",
-      "notes": "Archival study of postwar Toronto and suburban metropolitan planning frameworks, suburban development models, and the transition from urban renewal to neighbourhood conservation."
-    },
-    {
-      "id": "SRC-BH-012",
-      "title": "Toronto: A Short Illustrated History of Its First 12,000 Years",
-      "authors": ["Ronald F. Williamson (ed.)"],
-      "year": 2008,
-      "publisher": "James Lorimer & Company",
-      "source_type": "academic_monograph",
-      "tier": "tier2_scholarly",
-      "url": null,
-      "identifier": "ISBN 978-1-55277-007-8",
-      "notes": "Synthesizes ancestral Wendat longhouse architecture (Draper, Parsons, Mantle), Fort Rouille archaeology, and early colonial building strata across the Toronto corridor."
-    },
-    {
-      "id": "SRC-BH-013",
-      "title": "The Mantle Site: An Archaeological History of an Ancestral Wendat Community",
-      "authors": ["Jennifer Birch", "Ronald F. Williamson"],
-      "year": 2013,
-      "publisher": "AltaMira Press",
-      "source_type": "archaeological_report",
-      "tier": "tier2_scholarly",
-      "url": null,
-      "identifier": "AltaMira Press (2013)",
-      "notes": "Detailed archaeological reconstruction of the coalescent ancestral Wendat community on Stouffville Creek (AlGt-334), documenting ~98 elm-bark longhouses, multi-row defensive palisades, earthwork ramparts, and spatial planning."
-    },
-    {
       "id": "SRC-BH-014",
       "title": "Directory of Federal Heritage Designations: Mnjikaning Fish Weirs, Fort York, Sharon Temple, Oro AME Church, Old City Hall, Gooderham & Worts Distillery, Union Station, and Allandale Heritage Railway Station",
-      "authors": ["Parks Canada", "Historic Sites and Monuments Board of Canada"],
+      "authors": [
+        "Parks Canada",
+        "Historic Sites and Monuments Board of Canada"
+      ],
       "year": "1923-2025",
       "publisher": "Parks Canada Agency, Government of Canada",
       "source_type": "government_official",
@@ -173,7 +153,11 @@
     {
       "id": "SRC-BH-015",
       "title": "Indigenous House at University of Toronto Scarborough: Architectural Design and May 25, 2026 Opening Record",
-      "authors": ["Formline Architecture + Urbanism", "LGA Architectural Partners", "University of Toronto Scarborough"],
+      "authors": [
+        "Formline Architecture + Urbanism",
+        "LGA Architectural Partners",
+        "University of Toronto Scarborough"
+      ],
       "year": "2024-2026",
       "publisher": "University of Toronto",
       "source_type": "museum_heritage",
@@ -185,7 +169,11 @@
     {
       "id": "SRC-BH-016",
       "title": "Anishnawbe Health Toronto Indigenous Hub (425 Cherry Street, Canary District)",
-      "authors": ["Anishnawbe Health Toronto", "Two Row Architect", "Stantec"],
+      "authors": [
+        "Anishnawbe Health Toronto",
+        "Two Row Architect",
+        "Stantec"
+      ],
       "year": "2024-2025",
       "publisher": "Anishnawbe Health Toronto / Stantec",
       "source_type": "museum_heritage",
@@ -197,7 +185,9 @@
     {
       "id": "SRC-BH-017",
       "title": "Native Canadian Centre of Toronto: 16 Spadina Road Cultural Hub",
-      "authors": ["Native Canadian Centre of Toronto"],
+      "authors": [
+        "Native Canadian Centre of Toronto"
+      ],
       "year": 2024,
       "publisher": "Native Canadian Centre of Toronto",
       "source_type": "museum_heritage",
@@ -209,7 +199,9 @@
     {
       "id": "SRC-BH-018",
       "title": "Ontario Heritage Trust Plaques, Properties, and Cultural Heritage Registry",
-      "authors": ["Ontario Heritage Trust"],
+      "authors": [
+        "Ontario Heritage Trust"
+      ],
       "year": "1975-2025",
       "publisher": "Ontario Heritage Trust, Government of Ontario",
       "source_type": "government_official",
@@ -221,7 +213,9 @@
     {
       "id": "SRC-BH-019",
       "title": "City of Toronto Heritage Register, Museums, and Part V Heritage Conservation Districts",
-      "authors": ["City of Toronto, Heritage Planning & Toronto History Museums"],
+      "authors": [
+        "City of Toronto, Heritage Planning & Toronto History Museums"
+      ],
       "year": "2002-2025",
       "publisher": "City of Toronto",
       "source_type": "government_official",
@@ -233,7 +227,9 @@
     {
       "id": "SRC-BH-020",
       "title": "Ontario Legislative Building at Queen's Park: Architectural History",
-      "authors": ["Legislative Assembly of Ontario"],
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
       "year": 2024,
       "publisher": "Legislative Assembly of Ontario",
       "source_type": "government_official",
@@ -245,7 +241,9 @@
     {
       "id": "SRC-BH-021",
       "title": "Carnegie Libraries of Toronto Public Library (1903-1916)",
-      "authors": ["Toronto Public Library"],
+      "authors": [
+        "Toronto Public Library"
+      ],
       "year": 2024,
       "publisher": "Toronto Public Library",
       "source_type": "museum_heritage",
@@ -257,7 +255,9 @@
     {
       "id": "SRC-BH-022",
       "title": "Ontario's Carnegie Libraries: Provincial Grant and Building Inventory",
-      "authors": ["Government of Ontario, Ministry of Tourism, Culture and Gaming"],
+      "authors": [
+        "Government of Ontario, Ministry of Tourism, Culture and Gaming"
+      ],
       "year": 2023,
       "publisher": "Government of Ontario",
       "source_type": "government_official",
@@ -269,7 +269,9 @@
     {
       "id": "SRC-BH-023",
       "title": "MacLaren Art Centre: 1917 Barrie Carnegie Library and Contemporary Adaptive Reuse",
-      "authors": ["MacLaren Art Centre"],
+      "authors": [
+        "MacLaren Art Centre"
+      ],
       "year": 2024,
       "publisher": "MacLaren Art Centre (Barrie)",
       "source_type": "museum_heritage",
@@ -281,7 +283,9 @@
     {
       "id": "SRC-BH-024",
       "title": "Historic Railway Stations of the Greater Toronto and Simcoe Corridor",
-      "authors": ["Toronto Railway Historical Association"],
+      "authors": [
+        "Toronto Railway Historical Association"
+      ],
       "year": 2024,
       "publisher": "Toronto Railway Historical Association",
       "source_type": "museum_heritage",
@@ -293,7 +297,10 @@
     {
       "id": "SRC-BH-025",
       "title": "Don Valley Brick Works Industrial and Geological Masonry Heritage",
-      "authors": ["Evergreen Brick Works", "Toronto and Region Conservation Authority"],
+      "authors": [
+        "Evergreen Brick Works",
+        "Toronto and Region Conservation Authority"
+      ],
       "year": 2024,
       "publisher": "Evergreen / TRCA",
       "source_type": "museum_heritage",
@@ -305,7 +312,9 @@
     {
       "id": "SRC-BH-026",
       "title": "David Dunlap Observatory Architectural and Heritage Record (1935)",
-      "authors": ["City of Richmond Hill Heritage Services"],
+      "authors": [
+        "City of Richmond Hill Heritage Services"
+      ],
       "year": 2024,
       "publisher": "City of Richmond Hill",
       "source_type": "government_official",
@@ -317,7 +326,10 @@
     {
       "id": "SRC-BH-027",
       "title": "Wartime Housing Limited (1941-1948) and the Planned Munitions Community of Ajax",
-      "authors": ["Veterans Affairs Canada", "Town of Ajax Heritage Advisory Committee"],
+      "authors": [
+        "Veterans Affairs Canada",
+        "Town of Ajax Heritage Advisory Committee"
+      ],
       "year": 2023,
       "publisher": "Government of Canada / Town of Ajax",
       "source_type": "government_official",
@@ -329,7 +341,9 @@
     {
       "id": "SRC-BH-028",
       "title": "Don Mills Planned Community Cultural Landscape Profile (1952-1965)",
-      "authors": ["The Cultural Landscape Foundation"],
+      "authors": [
+        "The Cultural Landscape Foundation"
+      ],
       "year": 2023,
       "publisher": "The Cultural Landscape Foundation",
       "source_type": "museum_heritage",
@@ -341,7 +355,9 @@
     {
       "id": "SRC-BH-029",
       "title": "McMichael Canadian Art Collection: Architecture and Kleinburg Heritage",
-      "authors": ["McMichael Canadian Art Collection"],
+      "authors": [
+        "McMichael Canadian Art Collection"
+      ],
       "year": 2024,
       "publisher": "McMichael Canadian Art Collection",
       "source_type": "museum_heritage",
@@ -353,7 +369,9 @@
     {
       "id": "SRC-BH-030",
       "title": "Scarborough College Brutalist Architecture: The Andrews Building (1964-1966)",
-      "authors": ["University of Toronto Scarborough"],
+      "authors": [
+        "University of Toronto Scarborough"
+      ],
       "year": 2024,
       "publisher": "University of Toronto",
       "source_type": "primary_archive",
@@ -365,7 +383,11 @@
     {
       "id": "SRC-BH-031",
       "title": "Part V Heritage Conservation District Plans: Mississauga (Meadowvale Village 1980, Streetsville 2024), Markham (Thornhill 1986, Markham Village 1990, Unionville 1997/1998), and Vaughan (Thornhill 1988, Kleinburg-Nashville 2003)",
-      "authors": ["City of Mississauga", "City of Markham", "City of Vaughan"],
+      "authors": [
+        "City of Mississauga",
+        "City of Markham",
+        "City of Vaughan"
+      ],
       "year": "1980-2024",
       "publisher": "Municipal Councils of Mississauga, Markham, and Vaughan",
       "source_type": "treaty_legal",
@@ -377,7 +399,11 @@
     {
       "id": "SRC-BH-032",
       "title": "Part V Heritage Conservation District Plans: Newmarket (Lower Main Street South, 2013), Aurora (Northeast Old Aurora, 2006), and Pickering (Whitevale, 1993)",
-      "authors": ["Town of Newmarket", "Town of Aurora", "City of Pickering"],
+      "authors": [
+        "Town of Newmarket",
+        "Town of Aurora",
+        "City of Pickering"
+      ],
       "year": "1993-2013",
       "publisher": "Municipal Councils of Newmarket, Aurora, and Pickering",
       "source_type": "treaty_legal",
@@ -389,19 +415,23 @@
     {
       "id": "SRC-BH-033",
       "title": "Ontario Heritage Act (S.O. 1974, c. 122; R.S.O. 1990, c. O.18)",
-      "authors": ["Legislative Assembly of Ontario"],
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
       "year": 1975,
       "publisher": "Queen's Printer for Ontario",
       "source_type": "treaty_legal",
       "tier": "tier1_primary",
       "url": "https://www.ontario.ca/",
       "identifier": "S.O. 1974, c. 122 (in force March 5, 1975); R.S.O. 1990, c. O.18",
-      "notes": "Foundational provincial heritage conservation statute creating the Ontario Heritage Foundation (now Ontario Heritage Trust), Part IV individual property designation, Part V Heritage Conservation Districts, and Part VI archaeological licensing."
+      "notes": "Foundational provincial heritage conservation statute creating the Ontario Heritage Foundation (now Ontario Heritage Trust), Part IV individual property designation, Part V Heritage Conservation Districts, and Part VI archaeological licensing. Passed Feb. 3, 1975 and proclaimed March 5, 1975 after decades of unregulated post-war suburbanization during which Canadian Archaeological Association assessments estimate over 5,000 GTA archaeological sites were destroyed between 1951 and 1971 alone."
     },
     {
       "id": "SRC-BH-034",
       "title": "More Homes Built Faster Act, 2022 (Bill 23, S.O. 2022, c. 21, Schedule 6)",
-      "authors": ["Legislative Assembly of Ontario"],
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
       "year": 2022,
       "publisher": "King's Printer for Ontario",
       "source_type": "treaty_legal",
@@ -413,7 +443,9 @@
     {
       "id": "SRC-BH-035",
       "title": "Homeowner Protection Act, 2024 (Bill 200, S.O. 2024, c. 18, Schedule 2)",
-      "authors": ["Legislative Assembly of Ontario"],
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
       "year": 2024,
       "publisher": "King's Printer for Ontario",
       "source_type": "treaty_legal",
@@ -425,7 +457,11 @@
     {
       "id": "SRC-BH-036",
       "title": "Contemporary Corridor Urbanism: Markham Cornell (DPZ New Urbanism), Markham Centre, and Vaughan Metropolitan Centre",
-      "authors": ["City of Vaughan", "City of Markham", "Grimshaw Architects"],
+      "authors": [
+        "City of Vaughan",
+        "City of Markham",
+        "Grimshaw Architects"
+      ],
       "year": "1995-2025",
       "publisher": "City of Vaughan / City of Markham",
       "source_type": "government_official",
@@ -437,7 +473,9 @@
     {
       "id": "SRC-BH-037",
       "title": "Eaton Hall Architectural and Estate History at King Campus (1938-1939)",
-      "authors": ["Seneca Polytechnic"],
+      "authors": [
+        "Seneca Polytechnic"
+      ],
       "year": 2024,
       "publisher": "Seneca Polytechnic",
       "source_type": "museum_heritage",
@@ -449,7 +487,9 @@
     {
       "id": "SRC-BH-038",
       "title": "York University Keele Campus Master Plan and Ross Building Architectural Archives (1965-1969)",
-      "authors": ["York University Archives"],
+      "authors": [
+        "York University Archives"
+      ],
       "year": 2024,
       "publisher": "York University",
       "source_type": "primary_archive",

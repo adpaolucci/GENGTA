@@ -605,6 +605,20 @@
       "url": "https://www.elections.ca/",
       "identifier": null,
       "notes": "Official federal electoral returns documenting the decisive seat-rich 905 GTA suburban battleground contest between Mark Carney's Liberals and Pierre Poilievre's Conservatives on April 28, 2025."
+    },
+    {
+      "id": "SRC-LP-048",
+      "title": "Minutes of Proceedings of the Council of the Corporation of the City of Toronto and Board of Control Records (Terms of William Peyton Hubbard, 1894-1914)",
+      "authors": [
+        "City of Toronto"
+      ],
+      "year": 1914,
+      "publisher": "City of Toronto Archives (Fonds 200)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "CTA Fonds 200",
+      "notes": "Primary municipal council and executive Board of Control minutes documenting the landmark career of William Peyton Hubbard (1842-1935)—Toronto's first Black elected official (Ward 4 alderman 1894-1903, Board of Control 1898-1907 [elected citywide 1904-1907, Vice-Chairman 1906, Acting Mayor 1906-1907], Ward 1 alderman 1913) and public-hydro advocate."
     }
   ]
 }

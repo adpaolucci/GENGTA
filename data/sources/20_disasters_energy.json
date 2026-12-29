@@ -425,6 +425,48 @@
       "url": "https://www.canada.ca/en/environment-climate-change.html",
       "identifier": null,
       "notes": "Federal meteorological records summarizing extreme corridor weather events including the July 1936 southern Ontario heat wave, May 31, 1985 Barrie tornado outbreak, January 1999 Toronto snowstorms (118 cm), July 8, 2013 flash flood, and December 2013 ice storm."
+    },
+    {
+      "id": "SRC-DE-038",
+      "title": "Report of the Board of Inquiry into the Accident at Toronto International Airport, Malton, Ontario, to Air Canada DC8-CF-TIW Aircraft on July 5, 1970",
+      "authors": [
+        "Hugh F. Gibson"
+      ],
+      "year": 1971,
+      "publisher": "Information Canada",
+      "source_type": "government_official",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": null,
+      "notes": "Federal Board of Inquiry report released January 29, 1971 by Exchequer Court of Canada Justice Hugh F. Gibson (later of the Federal Court of Canada) examining the July 5, 1970 crash of Air Canada Flight 621 (McDonnell Douglas DC-8-63 CF-TIW) in Toronto Gore Township near Castlemore/Woodbridge (109 fatalities: 100 passengers, 9 crew) and issuing eight recommendations on DC-8 ground-spoiler systems and flight-manual clarity."
+    },
+    {
+      "id": "SRC-DE-039",
+      "title": "Runway Overrun and Fire, Air France Airbus A340-313 F-GLZQ, Toronto/Lester B. Pearson International Airport, Ontario, 02 August 2005",
+      "authors": [
+        "Transportation Safety Board of Canada"
+      ],
+      "year": 2007,
+      "publisher": "Transportation Safety Board of Canada",
+      "source_type": "government_official",
+      "tier": "tier1_primary",
+      "url": "https://www.tsb.gc.ca",
+      "identifier": "Aviation Investigation Report A05H0002",
+      "notes": "Final TSB investigation report released December 2007 on the August 2, 2005 thunderstorm runway overrun of Air France Flight 358 off Runway 24L into the Etobicoke Creek ravine (all 309 occupants—297 passengers, 12 crew—survived; 12 serious injuries), issuing Recommendations A07-01 through A07-07 on convective weather limits, landing distance margins, and 300-metre Runway End Safety Areas (RESAs)."
+    },
+    {
+      "id": "SRC-DE-040",
+      "title": "Give Me Shelter: The Failure of Canada's Cold War Civil Defence",
+      "authors": [
+        "Andrew Burtch"
+      ],
+      "year": 2012,
+      "publisher": "UBC Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-7748-2240-4",
+      "notes": "Scholarly history by Canadian War Museum historian Andrew Burtch examining Canada's Cold War civil defence program, the Carp Diefenbunker (CEGHQ), and the Project BRIDGE network of Regional Emergency Government Headquarters (REGHQs)—including Ontario's hardened underground regional bunker at Camp Borden (operational 1962-1994, linked to a remote transmitter at Edenvale)."
     }
   ]
 }

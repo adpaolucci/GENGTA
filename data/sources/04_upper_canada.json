@@ -13,7 +13,7 @@
       "source_type": "treaty_legal",
       "tier": "tier1_primary",
       "url": null,
-      "identifier": "31 Geo. III, c. 31",
+      "identifier": "31 Geo. III, c. 31 (incl. Clergy Reserves ss. 36-42)",
       "notes": "Divided the Province of Quebec into Upper Canada and Lower Canada, established elected legislative assemblies and appointed legislative/executive councils, and created the one-seventh Clergy Reserves provision."
     },
     {
@@ -48,7 +48,8 @@
       "id": "SRC-UC-004",
       "title": "The Correspondence of Lieut. Governor John Graves Simcoe, with Allied Documents Relating to His Administration of the Government of Upper Canada (5 vols.)",
       "authors": [
-        "Ernest Alexander Cruikshank"
+        "John Graves Simcoe",
+        "Ernest Alexander Cruikshank (ed.)"
       ],
       "year": "1923-1931",
       "publisher": "Ontario Historical Society",
@@ -56,7 +57,7 @@
       "tier": "tier1_primary",
       "url": null,
       "identifier": null,
-      "notes": "Foundational five-volume primary documentary collection detailing Simcoe's 1793 reconnaissance of Toronto Harbour, founding of York, September-October 1793 expedition to Lake Simcoe and Kempenfelt Bay, Queen's Rangers road-building, and early township grants."
+      "notes": "Foundational five-volume primary documentary collection detailing Simcoe's 1793 reconnaissance of Toronto Harbour, founding of York, September-October 1793 expedition to Lake Simcoe and Kempenfelt Bay, Queen's Rangers road-building, and early township grants. Includes Simcoe's 1793 dispatches renaming Lac aux Claies / Lake Taronto to Lake Simcoe in honour of his father, Captain John Simcoe, RN."
     },
     {
       "id": "SRC-UC-005",
@@ -113,7 +114,7 @@
       "source_type": "primary_archive",
       "tier": "tier1_primary",
       "url": null,
-      "identifier": "Champlain Society Ontario Series XII",
+      "identifier": "Champlain Society Ontario Series XII; ISBN 978-0-88629-032-0",
       "notes": "Comprehensive primary documentation of the 1836 election crisis, north Yonge Street / Home District Reform mobilization, Montgomery's Tavern clashes (December 4-7, 1837), treason trials, clemency petitions, executions of Lount and Matthews, and penal transportations."
     },
     {
@@ -197,7 +198,7 @@
       "publisher": "Library and Archives Canada",
       "source_type": "primary_archive",
       "tier": "tier1_primary",
-      "url": "https://library-archives.canada.ca",
+      "url": "https://www.canada.ca/en/library-archives.html",
       "identifier": "LAC RG 1 L3",
       "notes": "Primary land petitions documenting Crown grants, settlement duties, Berczy Markham claims, French Royalist lots at Windham, Quaker grants along Yonge Street, Oro Township Coloured Corps petitions, and West Gwillimbury Red River settler petitions."
     },
@@ -268,7 +269,7 @@
       "source_type": "academic_monograph",
       "tier": "tier2_scholarly",
       "url": null,
-      "identifier": null,
+      "identifier": "ISBN 978-0-920474-79-2",
       "notes": "Definitive military and architectural study of Fort York, including rigorous casualty totals for the April 27, 1813 Battle of York (157 British and 320 American killed/wounded), the grand magazine explosion, the July 31, 1813 raid, and postwar reconstruction."
     },
     {
@@ -362,14 +363,14 @@
       "id": "SRC-UC-026",
       "title": "Toronto to 1918: An Illustrated History",
       "authors": [
-        "J.M.S. Careless"
+        "J. M. S. Careless"
       ],
       "year": 1984,
       "publisher": "James Lorimer & Company / National Museum of Man",
       "source_type": "academic_monograph",
       "tier": "tier2_scholarly",
       "url": null,
-      "identifier": null,
+      "identifier": "ISBN 0-88862-665-7",
       "notes": "Standard urban history tracing Toronto's transformation from Simcoe's 1793 garrison town of York through its 1834 municipal incorporation, pre-rail commercial hinterland, 1837 Rebellion aftermath, and 1847 Irish Famine crisis."
     },
     {
@@ -397,7 +398,7 @@
       "source_type": "academic_monograph",
       "tier": "tier2_scholarly",
       "url": null,
-      "identifier": null,
+      "identifier": "ISBN 978-0-9690838-0-1",
       "notes": "Pioneering local history documenting Crown land grants in Oro Township along Wilberforce Street beginning in 1819 for War of 1812 Coloured Corps veterans and free Black settlers, and the 1849 Oro African Methodist Episcopal Church."
     },
     {

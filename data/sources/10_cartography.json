@@ -357,20 +357,6 @@
       "notes": "First systematic contoured military topographic survey of the corridor (Toronto 030M11 published 1909, alongside regional Markham, Newmarket, Bolton, Oshawa, and Barrie coverage), capturing pre-suburban watercourses, radial railways, road grids, and woodlots."
     },
     {
-      "id": "SRC-CM-026",
-      "title": "The Pleistocene of the Toronto Region (Including the Toronto Interglacial Formation)",
-      "authors": [
-        "Arthur Philemon Coleman"
-      ],
-      "year": 1933,
-      "publisher": "Ontario Department of Mines (41st Annual Report, Vol. XLI, Part VII, 1932, published 1933)",
-      "source_type": "peer_reviewed",
-      "tier": "tier2_scholarly",
-      "url": null,
-      "identifier": "ODM Vol. XLI, Pt. VII (1933)",
-      "notes": "Foundational Pleistocene geological report and surficial map charting the Don Valley and Scarborough Bluffs interglacial deposits and glacial stratigraphy across the Toronto basin (followed by Coleman's companion 1937 Lake Iroquois monograph, SRC-CM-040)."
-    },
-    {
       "id": "SRC-CM-027",
       "title": "The Physiography of Southern Ontario",
       "authors": [
@@ -475,7 +461,7 @@
       "publisher": "City of Toronto / University of Toronto / oldtorontomaps.blogspot.com",
       "source_type": "museum_heritage",
       "tier": "tier3_official",
-      "url": "https://www.toronto.ca/city-government/accountability-operations/access-city-information/city-of-toronto-archives/whats-in-the-archives/maps/",
+      "url": "https://www.toronto.ca/city-government/accountability-operations-customer-service/access-city-information-or-records/city-of-toronto-archives/whats-online/maps/",
       "identifier": "CTA Maps Portal; oldtorontomaps.blogspot.com & goadstoronto.blogspot.com; School of Cities 1947+ Aerial Viewer",
       "notes": "Public web-GIS and digital cartographic platforms enabling side-by-side comparison of 19th-century Toronto plans, Goad atlases (via CTA and Nathan Ng's oldtorontomaps.blogspot.com / goadstoronto.blogspot.com), and 1947-to-present aerial mosaics."
     },

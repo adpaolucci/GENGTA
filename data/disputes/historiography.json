@@ -23,11 +23,11 @@
       "current_scholarly_consensus": "The Bayesian AMS radiocarbon framework has overturned the legacy seriation timeline for the north shore of Lake Ontario. Ancestral Wendat coalescence at Draper, Spang, and Mantle unfolded roughly half a century to a century later than older encyclopedias and plaques state, overlapping the peak Little Ice Age and early colonial contact rather than predating it by decades. Scarcity of European metal at a village can no longer be treated as a reliable proxy for a pre-1550 date.",
       "open_questions": "How precisely did the final abandonment of north-shore Lake Ontario villages synchronize with the consolidation of the Wendat Confederacy in Simcoe County (Wendake) around 1600-1620 CE? Additional high-precision AMS sequences across Humber, Don, and Rouge drainage sites are needed to resolve sub-generational migration overlaps across the AD 1480-1630 calibration plateau.",
       "source_ids": [
-        "SRC-HG-001",
-        "SRC-HG-002",
-        "SRC-HG-003",
-        "SRC-HG-004",
-        "SRC-HG-017"
+        "SRC-CT-001",
+        "SRC-PC-001",
+        "SRC-PC-002",
+        "SRC-PC-003",
+        "SRC-PC-015"
       ]
     },
     {
@@ -56,10 +56,10 @@
       "current_scholarly_consensus": "Converging archaeological and ethnohistorical evidence places the combined pre-epidemic Huron-Petun population near ~30,000 (with Wendake proper around 20,000-25,000+) and rejects unverified 16th-century pandemic collapse in southern Ontario. The decisive demographic catastrophe occurred in 1634-1640 (~60% mortality), fatally weakening the confederacy ahead of the 1649-1650 Haudenosaunee dispersal.",
       "open_questions": "How does the Manning/Birch (2018-2021) compression of north-shore Lake Ontario village chronologies into the late 1500s and early 1600s alter instantaneous regional population density calculations when north-shore and Simcoe County sites are modelled as partially contemporaneous?",
       "source_ids": [
-        "SRC-HG-001",
-        "SRC-HG-005",
-        "SRC-HG-006",
-        "SRC-HG-007"
+        "SRC-CT-004",
+        "SRC-CT-005",
+        "SRC-PC-001",
+        "SRC-PC-021"
       ]
     },
     {
@@ -83,11 +83,11 @@
       "current_scholarly_consensus": "Teiaiagon and Ganatsekwyagon were substantial, planned agricultural and commercial communities (c. 1665-1687) of the Iroquois du Nord rather than temporary camps. While Seneca political leadership predominated at both villages, ethnohistorical records confirm multi-nation Haudenosaunee and adopted-captive diversity. Archaeologically, their fates diverged sharply: Baby Point (Teiaiagon) suffered extensive unrecorded disturbance during early 20th-century suburbanization (with burials still encountered during home construction), whereas Bead Hill (Ganatsekwyagon) survives inside Rouge National Urban Park as the only known intact 17th-century Seneca village site in Canada.",
       "open_questions": "Exact founding year (1665 vs. 1668-1670) and precise residential layout of Teiaiagon remain partially unrecoverable due to pre-1975 residential development at Baby Point; non-invasive geophysical survey and Haudenosaunee-guided stewardship govern ongoing research at closed Bead Hill.",
       "source_ids": [
-        "SRC-HG-008",
-        "SRC-HG-009",
-        "SRC-HG-010",
-        "SRC-HG-023",
-        "SRC-HG-040"
+        "SRC-BH-033",
+        "SRC-CT-006",
+        "SRC-CT-009",
+        "SRC-CT-016",
+        "SRC-PC-029"
       ]
     },
     {
@@ -111,12 +111,12 @@
       "current_scholarly_consensus": "'Meeting place' is a debunked 19th-century folk etymology, even though the Lake Ontario shoreline did historically serve as a gathering area. Linguists, historians, and Indigenous knowledge holders concur that 'Toronto' derives from Mohawk Tkaronto ('where there are trees standing in the water'), originally naming the staked fish weirs at Lake Simcoe's Atherley Narrows (Anishinaabemowin Mnjikaning, 'place of the fish fence') before migrating 100+ km south along the portage route to the Humber mouth and modern Toronto.",
       "open_questions": "How early in the 17th century did Haudenosaunee speakers apply Tkaronto to the narrows relative to Wendat Ouentaronk and Anishinaabe Mnjikaning, and which specific French intermediaries first transferred the label from the lake to the southern portage terminus?",
       "source_ids": [
-        "SRC-HG-009",
-        "SRC-HG-011",
+        "SRC-CM-006",
+        "SRC-CT-006",
         "SRC-HG-012",
-        "SRC-HG-013",
-        "SRC-HG-014",
-        "SRC-HG-046"
+        "SRC-HG-046",
+        "SRC-PC-013",
+        "SRC-PC-026"
       ]
     },
     {
@@ -142,7 +142,7 @@
       "source_ids": [
         "SRC-HG-015",
         "SRC-HG-016",
-        "SRC-HG-018"
+        "SRC-UC-004"
       ]
     },
     {
@@ -166,12 +166,12 @@
       "current_scholarly_consensus": "Lake Simcoe's toponymy is a classic cartographic palimpsest: Wendat (Ouentaronk), Mohawk (Tkaronto / Lac Taronto), Anishinaabe (Mnjikaning at the Narrows), French (Lac aux Claies), and British (Lake Simcoe, 1793) names coexisted, translated one another, and migrated across the corridor. Recognizing this sequence explains both why Lake Simcoe once bore the name 'Toronto' and how British colonial naming deliberately severed visual continuity with Indigenous and French geography.",
       "open_questions": "How consistently did 18th-century Anishinaabe speakers distinguish lake-wide toponyms from localized names like Mnjikaning (the Narrows) prior to British treaty surveys?",
       "source_ids": [
-        "SRC-HG-009",
-        "SRC-HG-011",
-        "SRC-HG-013",
-        "SRC-HG-014",
-        "SRC-HG-017",
-        "SRC-HG-018"
+        "SRC-CM-006",
+        "SRC-CT-001",
+        "SRC-CT-006",
+        "SRC-PC-013",
+        "SRC-PC-026",
+        "SRC-UC-004"
       ]
     },
     {
@@ -195,11 +195,11 @@
       "current_scholarly_consensus": "Historians and federal legal institutions now agree that the 1787 Toronto Purchase was legally defective from inception—lacking valid boundaries, proper execution, and informed consensus—and that the 1805 Treaty No. 13 confirmation failed to cure the Crown's breach of fiduciary duty regarding acreage, compensation, and the Toronto Islands. The 2010 $145 million settlement formally compensated these historic wrongs without erasing the distinct Indigenous understanding of shared stewardship.",
       "open_questions": "How do ongoing Mississauga water-title claims across the Lake Ontario bed and harbourfront interact legally with the 2010 land-claim settlement, which addressed terrestrial Treaty 13 and Brant Tract grievances?",
       "source_ids": [
-        "SRC-HG-019",
-        "SRC-HG-020",
-        "SRC-HG-021",
-        "SRC-HG-022",
-        "SRC-HG-023"
+        "SRC-CT-016",
+        "SRC-CT-021",
+        "SRC-CT-022",
+        "SRC-CT-023",
+        "SRC-HG-019"
       ]
     },
     {
@@ -223,9 +223,9 @@
       "current_scholarly_consensus": "The 'Gunshot Treaty' was never a properly documented treaty under the Royal Proclamation of 1763. Its missing deed, unmeasurable acoustic inland limit, and conflicting diplomatic understandings left massive portions of the north-shore hinterland legally unceded well into the 20th century, directly catalyzing the 1923 Williams Treaties crisis and its 2018 $1.11 billion resolution.",
       "open_questions": "What exact geographic alignment did Johnson, Butler, and Mississauga spokespeople discuss in 1787-1788 versus the 1792 confirmation discussions at the Bay of Quinte, given the loss of original council minutes?",
       "source_ids": [
-        "SRC-HG-022",
-        "SRC-HG-023",
-        "SRC-HG-025",
+        "SRC-CT-016",
+        "SRC-CT-021",
+        "SRC-CT-024",
         "SRC-HG-026"
       ]
     },
@@ -250,8 +250,8 @@
       "current_scholarly_consensus": "Historical and legal scholarship overwhelmingly views the 1923 Williams Treaties—and the restrictive R. v. Howard precedent—as a grave miscarriage of Crown fiduciary duty. While R. v. Howard was never formally overturned by a subsequent Supreme Court appeal, its practical effect was superseded by the 2018 $1.11 billion settlement, formal apologies by Canada and Ontario, reserve land additions, and explicit recognition of treaty harvesting rights.",
       "open_questions": "How will co-management, wildlife conservation, and municipal/provincial regulatory alignment operate in practice across densely urbanized and agricultural southern Ontario watersheds under the recognized post-2018 treaty harvesting framework?",
       "source_ids": [
-        "SRC-HG-024",
-        "SRC-HG-025",
+        "SRC-CT-024",
+        "SRC-CT-025",
         "SRC-HG-026"
       ]
     },
@@ -276,9 +276,9 @@
       "current_scholarly_consensus": "The November 26, 1836 Coldwater-Narrows surrender (Treaty No. 48) is universally recognized by modern historians and the Government of Canada as an egregious breach of Crown fiduciary duty driven by Bond Head's ideological opposition to Indigenous agricultural autonomy and settler hunger for strategic Lake Simcoe–Georgian Bay transit lands, culminating in the $307 million 2012 settlement.",
       "open_questions": "How did the abrupt dismantling of the 1830-1836 Coldwater-Narrows agricultural community reshape long-term socioeconomic trajectories across Simcoe County and Georgian Bay Anishinaabe communities over the ensuing century?",
       "source_ids": [
-        "SRC-HG-022",
-        "SRC-HG-023",
-        "SRC-HG-027"
+        "SRC-CT-016",
+        "SRC-CT-021",
+        "SRC-CT-027"
       ]
     },
     {
@@ -327,9 +327,9 @@
       "current_scholarly_consensus": "Étienne Brûlé almost certainly crossed the Lake Simcoe–Lake Ontario corridor with twelve Wendat guides in September 1615—likely using the Humber Carrying-Place—making him the earliest documented European to pass near present-day Toronto. However, detailed route claims and 'first discoverer' rhetoric are 19th-century extrapolations that obscure both the extreme sparsity of Champlain's secondhand text and the total reliance of early French interpreters on Wendat geopolitical leadership and existing Indigenous transit networks.",
       "open_questions": "Did Brûlé's 1615 party descend the Humber branch or the eastern Rouge branch of the Carrying-Place, or skirt western Lake Ontario overland from Burlington Bay? Because Champlain omitted exact river names on that leg, the precise micro-route remains probabilistic rather than proven.",
       "source_ids": [
-        "SRC-HG-006",
-        "SRC-HG-009",
-        "SRC-HG-017",
+        "SRC-CT-001",
+        "SRC-CT-004",
+        "SRC-CT-006",
         "SRC-HG-030"
       ]
     },
@@ -354,8 +354,8 @@
       "current_scholarly_consensus": "The explosion was neither an accidental stray spark nor a maliciously engineered assassination mine: Sheaffe deliberately ordered the Grand Magazine demolished to prevent capture of vital gunpowder, and unexpected timing caught Pike's advancing column. Similarly, while the burning of York's Parliament Buildings was not the sole cause of the August 1814 Burning of Washington (which also retaliated for Newark/Niagara-on-the-Lake and Port Dover), it served as a central, explicitly cited British justification in the war's escalating cycle of retaliation.",
       "open_questions": "Who specifically set the fire that destroyed Upper Canada's Parliament Buildings during the chaotic four-day U.S. occupation of York—officially authorized demolition, retaliatory arson by enraged soldiers after Pike's death, or discipline breakdown—remains unattributable to a single named individual.",
       "source_ids": [
-        "SRC-HG-031",
-        "SRC-HG-032"
+        "SRC-HG-032",
+        "SRC-UC-019"
       ]
     },
     {
@@ -379,7 +379,7 @@
       "current_scholarly_consensus": "Modern historiography rejects both partisan caricatures. The 1837 rebellion along Yonge Street was militarily inept and numerically limited—with very low direct combat casualties at Montgomery's Tavern—yet socially rooted in widespread, legitimate rural and artisanal reform grievances across the Yonge Street corridor. The executions of Lount and Matthews despite mass clemency appeals reflected hardline executive deterrence rather than popular consensus, deepening political polarization until Responsible Government took hold in the 1840s.",
       "open_questions": "Exact total battlefield wounded and unrecorded backcountry rebel deaths following the dispersal from Montgomery's Tavern remain imprecise because many fleeing participants concealed injuries to avoid treason arrests.",
       "source_ids": [
-        "SRC-HG-033"
+        "SRC-UC-008"
       ]
     },
     {
@@ -403,7 +403,7 @@
       "current_scholarly_consensus": "The Newmarket 'Ghost Canal' represents a classic convergence of federal riding patronage and disregarded hydrological reality. While local frustration with railway freight rates was genuine, federal political incentives overrode glaring East Holland River water-supply constraints until a change of government in 1911-1912 ended construction, leaving intact concrete locks along today's Nokiidaa Trail.",
       "open_questions": "Even if completed with auxiliary summit-storage dams as originally proposed by project engineers, could recreational boat traffic in the mid-20th century have justified the canal's maintenance costs once commercial freight proved unviable?",
       "source_ids": [
-        "SRC-HG-034"
+        "SRC-IN-016"
       ]
     },
     {
@@ -476,9 +476,9 @@
       "current_scholarly_consensus": "Two independent officers of the Ontario Legislature established on the public record that the 2022 Greenbelt removals lacked an evidentiary housing-supply necessity and resulted from a biased, non-transparent selection process heavily skewed toward specific developers. The resulting statutory reversal (S.O. 2023, c. 22) permanently altered Greenbelt governance by replacing cabinet-regulation boundary edits with mandatory legislative enactment.",
       "open_questions": "What long-term legal outcomes will emerge from ongoing RCMP criminal investigations into the land-swap process and potential landowner compensation/litigation claims following Bill 136's statutory reversal?",
       "source_ids": [
-        "SRC-HG-038",
-        "SRC-HG-039",
-        "SRC-HG-047"
+        "SRC-MD-011",
+        "SRC-MD-015",
+        "SRC-MD-016"
       ]
     },
     {
@@ -502,9 +502,9 @@
       "current_scholarly_consensus": "The Lake Ontario–Lake Simcoe record suffers from a severe double silence: asymmetric colonial record-keeping that omitted Indigenous voices and millennia of pre-contact governance, compounded by the physical destruction of thousands of unexcavated sites across Toronto and York Region prior to March 1975. Modern scholarly and heritage standards require treating Indigenous oral traditions alongside radiocarbon archaeology and archival texts as complementary primary evidence.",
       "open_questions": "How can unexcavated sub-surface corridors beneath pre-1975 Toronto neighbourhoods (such as Baby Point, the lower Don, and historic portage crossings) be systematically protected and co-stewarded with descendant First Nations when infill redevelopment occurs?",
       "source_ids": [
-        "SRC-HG-010",
-        "SRC-HG-023",
-        "SRC-HG-040"
+        "SRC-BH-033",
+        "SRC-CT-016",
+        "SRC-PC-029"
       ]
     },
     {
@@ -528,8 +528,8 @@
       "current_scholarly_consensus": "The Oro Wilberforce Street settlement was the only government-planned Black settlement in Upper Canada, predating the Fugitive Slave Act Underground Railroad era by decades. Reconstructing its true demographics and land-loss trajectory requires cross-referencing scattered Upper Canada Land Petitions, Patent Books, probate files, and surviving material heritage (the Oro AME Church) to overcome systemic omissions in 19th-century municipal records and atlases.",
       "open_questions": "How many original Black grantees forfeited or sold unpatented Wilberforce Street location tickets due to unfulfilled settlement-duty fees or credit barriers compared with neighbouring white Simcoe County settlers, and what descendant family archives remain uncatalogued?",
       "source_ids": [
-        "SRC-HG-041",
-        "SRC-HG-045"
+        "SRC-HG-045",
+        "SRC-UC-028"
       ]
     },
     {
@@ -554,7 +554,7 @@
       "open_questions": "What were the long-term epidemiological and reproductive health impacts on female DIL and GECO workers exposed to tetryl, TNT, RDX, and amatol, given the absence of comprehensive post-1945 longitudinal occupational medical tracking?",
       "source_ids": [
         "SRC-HG-043",
-        "SRC-HG-044"
+        "SRC-IN-035"
       ]
     },
     {
@@ -578,8 +578,8 @@
       "current_scholarly_consensus": "Reliable every-name demographic baselines in the Lake Ontario–Lake Simcoe corridor begin only with the 1851/1852 Census, and even that benchmark contains missing sub-districts and relies strictly on microfilmed surrogates. All pre-1851 population statistics for York and Simcoe townships must be flagged as partial or reconstructed from fragmentary assessment rolls, parish registers, and colonial aggregates—never treated as complete nominal counts, especially for women, Indigenous communities, and working-class transients.",
       "open_questions": "How many unindexed local township assessment rolls, Quarter Sessions returns, and church registers from 1800-1850 survive in municipal vaults or private collections that could partially backfill the missing 1842 and 1848 York and Simcoe County schedules?",
       "source_ids": [
-        "SRC-HG-041",
-        "SRC-HG-042"
+        "SRC-HG-042",
+        "SRC-UC-028"
       ]
     }
   ]

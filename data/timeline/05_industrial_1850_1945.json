@@ -27,10 +27,10 @@
       ],
       "place_ids": [
         "PLC-HV-054",
+        "PLC-MN-032",
         "PLC-PH-029",
         "PLC-PH-031",
         "PLC-ST-007",
-        "PLC-ST-008",
         "PLC-ST-046"
       ],
       "entity_ids": [
@@ -181,9 +181,9 @@
         "Lake Simcoe"
       ],
       "place_ids": [
+        "PLC-MN-032",
         "PLC-PH-029",
-        "PLC-PH-030",
-        "PLC-ST-008"
+        "PLC-PH-030"
       ],
       "entity_ids": [
         "ENT-IN-001"
@@ -256,10 +256,10 @@
         "Toronto"
       ],
       "place_ids": [
+        "PLC-MN-032",
         "PLC-PH-028",
         "PLC-PH-029",
-        "PLC-ST-001",
-        "PLC-ST-008"
+        "PLC-ST-001"
       ],
       "entity_ids": [
         "ENT-IN-001"
@@ -338,9 +338,9 @@
       ],
       "place_ids": [
         "PLC-HV-049",
+        "PLC-MN-032",
         "PLC-PH-029",
-        "PLC-PH-030",
-        "PLC-ST-008"
+        "PLC-PH-030"
       ],
       "entity_ids": [
         "ENT-IN-001"
@@ -416,8 +416,8 @@
       "confidence": "verified",
       "source_ids": [
         "SRC-IN-008",
-        "SRC-IN-025",
-        "SRC-IN-026"
+        "SRC-IN-026",
+        "SRC-UC-026"
       ]
     },
     {
@@ -446,9 +446,9 @@
       "place_ids": [
         "PLC-HV-049",
         "PLC-HV-055",
+        "PLC-MN-032",
         "PLC-MN-036",
         "PLC-PH-029",
-        "PLC-ST-008",
         "PLC-ST-027"
       ],
       "entity_ids": [
@@ -494,7 +494,7 @@
       "source_ids": [
         "SRC-IN-008",
         "SRC-IN-009",
-        "SRC-IN-025"
+        "SRC-UC-026"
       ]
     },
     {
@@ -652,7 +652,7 @@
       "source_ids": [
         "SRC-IN-003",
         "SRC-IN-005",
-        "SRC-IN-025"
+        "SRC-UC-026"
       ]
     },
     {
@@ -680,9 +680,9 @@
         "Collingwood"
       ],
       "place_ids": [
+        "PLC-MN-032",
         "PLC-PH-029",
         "PLC-ST-001",
-        "PLC-ST-008",
         "PLC-ST-044",
         "PLC-ST-045",
         "PLC-ST-046"
@@ -727,9 +727,9 @@
       ],
       "confidence": "verified",
       "source_ids": [
-        "SRC-IN-025",
         "SRC-IN-026",
-        "SRC-IN-028"
+        "SRC-IN-028",
+        "SRC-UC-026"
       ]
     },
     {
@@ -879,9 +879,9 @@
       "place_ids": [
         "PLC-HV-054",
         "PLC-HV-055",
+        "PLC-MN-032",
         "PLC-MN-036",
-        "PLC-PH-029",
-        "PLC-ST-008"
+        "PLC-PH-029"
       ],
       "entity_ids": [],
       "confidence": "verified",
@@ -913,8 +913,8 @@
         "Collingwood"
       ],
       "place_ids": [
-        "PLC-ST-001",
-        "PLC-ST-008"
+        "PLC-MN-032",
+        "PLC-ST-001"
       ],
       "entity_ids": [
         "ENT-IN-001",
@@ -925,8 +925,8 @@
       "source_ids": [
         "SRC-IN-003",
         "SRC-IN-008",
-        "SRC-IN-025",
-        "SRC-IN-028"
+        "SRC-IN-028",
+        "SRC-UC-026"
       ]
     },
     {
@@ -961,8 +961,8 @@
       "confidence": "verified",
       "source_ids": [
         "SRC-IN-009",
-        "SRC-IN-025",
-        "SRC-IN-026"
+        "SRC-IN-026",
+        "SRC-UC-026"
       ]
     },
     {
@@ -1005,6 +1005,40 @@
       "source_ids": [
         "SRC-IN-011",
         "SRC-IN-013"
+      ]
+    },
+    {
+      "id": "EVT-IN-053",
+      "title": "Election of William Peyton Hubbard as Toronto Ward 4 Alderman (First Black Elected Official in Toronto)",
+      "era": "industrial_rail",
+      "date_start": "1894-01-01",
+      "date_end": "1913",
+      "date_display": "January 1, 1894 (served 1894–1907, 1913)",
+      "date_precision": "exact_day",
+      "sort_year": 1894.01,
+      "summary": "On January 1, 1894, Toronto-born baker, inventor, and civic reformer William Peyton Hubbard (1842–1935)—son of formerly enslaved freedom seekers from Virginia—won election as Alderman for Ward 4, becoming the first Black person elected to Toronto City Council (and one of the earliest Black elected municipal officials in Canada, following Victoria councillor Mifflin Wistar Gibbs in 1866). Elected fifteen times in total across Ward 4 (1894–1903), the Board of Control (appointed 1898–1903; elected 1904–1907, serving as Vice-Chair and Acting Mayor), and Ward 1 (1913), Hubbard partnered closely with Sir Adam Beck to champion public hydroelectric power, municipal water filtration, and fair civic administration.",
+      "significance": "Shattered the racial colour bar in Canadian municipal politics and anchored Toronto's early twentieth-century movement for publicly owned utilities and progressive civic governance.",
+      "themes": [
+        "governance",
+        "demographics",
+        "urbanization",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Ward 4 (University Ave. to Bathurst St. / Spadina; adjacent to St. John's Ward)",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-ST-001",
+        "PLC-ST-014"
+      ],
+      "entity_ids": [
+        "ENT-IE-035",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-044"
       ]
     },
     {
@@ -1125,8 +1159,8 @@
       "confidence": "verified",
       "source_ids": [
         "SRC-IN-008",
-        "SRC-IN-025",
-        "SRC-IN-028"
+        "SRC-IN-028",
+        "SRC-UC-026"
       ]
     },
     {
@@ -1336,44 +1370,6 @@
       ]
     },
     {
-      "id": "EVT-IN-035",
-      "title": "Toronto Annexes East Toronto (1908), West Toronto (1909), and North Toronto (1912)",
-      "era": "industrial_rail",
-      "date_start": "1908",
-      "date_end": "1912-12-15",
-      "date_display": "1908–1912",
-      "date_precision": "year",
-      "sort_year": 1912,
-      "summary": "Completing its early 20th-century boundary expansion, Toronto absorbed the railway towns of East Toronto (1908) and West Toronto Junction (1909), Earlscourt (1910), and the Town of North Toronto around Yonge and Eglinton (December 15, 1912).",
-      "significance": "Established the municipal footprint of the pre-amalgamation City of Toronto for the next eight decades, absorbing crucial railway junctions and the southern Yonge radial corridor.",
-      "themes": [
-        "urbanization",
-        "governance",
-        "demographics",
-        "infrastructure"
-      ],
-      "place_names": [
-        "Toronto",
-        "East Toronto",
-        "West Toronto",
-        "North Toronto",
-        "Yonge and Eglinton"
-      ],
-      "place_ids": [
-        "PLC-ST-001",
-        "PLC-ST-017"
-      ],
-      "entity_ids": [
-        "ENT-UC-041"
-      ],
-      "confidence": "verified",
-      "source_ids": [
-        "SRC-IN-025",
-        "SRC-IN-026",
-        "SRC-IN-028"
-      ]
-    },
-    {
       "id": "EVT-IN-036",
       "title": "Arrival of Public Niagara Hydroelectric Power in Toronto and Creation of the Toronto Harbour Commissioners",
       "era": "industrial_rail",
@@ -1409,6 +1405,44 @@
         "SRC-IN-021",
         "SRC-IN-028",
         "SRC-IN-029"
+      ]
+    },
+    {
+      "id": "EVT-IN-035",
+      "title": "Toronto Annexes East Toronto (1908), West Toronto (1909), and North Toronto (1912)",
+      "era": "industrial_rail",
+      "date_start": "1908",
+      "date_end": "1912-12-15",
+      "date_display": "1908–1912",
+      "date_precision": "year",
+      "sort_year": 1912,
+      "summary": "Completing its early 20th-century boundary expansion, Toronto absorbed the railway towns of East Toronto (1908) and West Toronto Junction (1909), Earlscourt (1910), and the Town of North Toronto around Yonge and Eglinton (December 15, 1912).",
+      "significance": "Established the municipal footprint of the pre-amalgamation City of Toronto for the next eight decades, absorbing crucial railway junctions and the southern Yonge radial corridor.",
+      "themes": [
+        "urbanization",
+        "governance",
+        "demographics",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Toronto",
+        "East Toronto",
+        "West Toronto",
+        "North Toronto",
+        "Yonge and Eglinton"
+      ],
+      "place_ids": [
+        "PLC-ST-001",
+        "PLC-ST-017"
+      ],
+      "entity_ids": [
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-026",
+        "SRC-IN-028",
+        "SRC-UC-026"
       ]
     },
     {
@@ -1485,8 +1519,8 @@
       ],
       "confidence": "verified",
       "source_ids": [
-        "SRC-IN-025",
-        "SRC-IN-037"
+        "SRC-IN-037",
+        "SRC-UC-026"
       ]
     },
     {
@@ -1527,6 +1561,39 @@
         "SRC-IN-003",
         "SRC-IN-020",
         "SRC-IN-032"
+      ]
+    },
+    {
+      "id": "EVT-IN-054",
+      "title": "Canada's First Official Airmail Flight Lands at Leaside Aerodrome (Montreal–Toronto)",
+      "era": "industrial_rail",
+      "date_start": "1918-06-24",
+      "date_end": null,
+      "date_display": "June 24, 1918",
+      "date_precision": "exact_day",
+      "sort_year": 1918.48,
+      "summary": "On June 24, 1918, Royal Air Force Captain Brian Peck and mechanic Corporal C. W. Mathers flew a Curtiss JN-4 'Canuck' biplane from Montreal's Bois Franc Polo Grounds—making refuelling stops at Kingston and Deseronto—to touch down at Leaside Aerodrome in Toronto with approximately 120 post-office-authorized, specially cacheted letters (plus an unauthorized case of Prohibition-era whiskey).",
+      "significance": "Inaugurated official airmail aviation in Canada and established Toronto's wartime Leaside Aerodrome as a pioneering node in Canadian civil and military flight.",
+      "themes": [
+        "transportation",
+        "war_conflict",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Leaside Aerodrome",
+        "York Township",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-ST-001",
+        "PLC-ST-017"
+      ],
+      "entity_ids": [
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-045"
       ]
     },
     {
@@ -1877,6 +1944,7 @@
         "PLC-ST-031"
       ],
       "entity_ids": [
+        "ENT-IE-041",
         "ENT-IN-028",
         "ENT-IN-035"
       ],
@@ -1920,6 +1988,41 @@
       "source_ids": [
         "SRC-IN-036",
         "SRC-IN-037"
+      ]
+    },
+    {
+      "id": "EVT-IN-055",
+      "title": "Establishment of Research Enterprises Limited (REL) in Leaside for Allied Radar and Precision Optics",
+      "era": "industrial_rail",
+      "date_start": "1940-07",
+      "date_end": "1946",
+      "date_display": "July 1940–1946",
+      "date_precision": "month",
+      "sort_year": 1940.55,
+      "summary": "Incorporated as a federal Crown corporation in July 1940 under National Research Council direction and industrialist W. E. Phillips on a 55-acre site covering the former WWI Leaside Aerodrome (near Eglinton Avenue, Laird Drive, and Research Road), Research Enterprises Limited grew to employ more than 7,500 workers—roughly half of them women—producing approximately $220 million worth of Allied airborne and coastal radar sets, cathode-ray tubes, gun sights, rangefinders, and precision optical glass before winding down in 1946.",
+      "significance": "Anchored Canada's World War II high-technology electronics and optical-manufacturing breakthrough in Leaside, seeding postwar Toronto electrical and instrumentation engineering.",
+      "themes": [
+        "industry",
+        "war_conflict",
+        "infrastructure",
+        "urbanization"
+      ],
+      "place_names": [
+        "Town of Leaside (later East York / City of Toronto)",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-010",
+        "PLC-ST-001"
+      ],
+      "entity_ids": [
+        "ENT-IE-037",
+        "ENT-UC-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-036",
+        "SRC-IN-043"
       ]
     },
     {

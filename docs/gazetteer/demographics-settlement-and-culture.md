@@ -1,4 +1,4 @@
-# Gazetteer: Demographics, Settlement Waves, and Cultural Geography (Pre-Contact–2026)
+# Gazetteer: Demographics, Settlement, and Cultural Geography
 
 Few regions in the modern world have undergone a demographic transformation as sweeping as the lands between Lake Ontario and Lake Simcoe [SRC-MD-030, SRC-MD-031, SRC-MD-032]. Over four centuries, this corridor shifted from thriving Indigenous Wendat, Haudenosaunee, and Anishinaabe homelands into a tightly guarded British-colonial Loyalist province, then an industrializing Victorian Anglo-Celtic stronghold, then a postwar European immigrant metropolis, and finally—following the 1967 abolition of racially discriminatory Canadian immigration quotas—one of the most ethnoculturally diverse, polycentric urban regions on Earth [SRC-MD-032, SRC-MD-038, SRC-MD-040, SRC-MD-048, SRC-MD-049].
 
@@ -33,27 +33,55 @@ Verified Statistics Canada census records (paired with early colonial municipal 
 | **2016** | *Amalgamated* | 2,731,571 | 5,928,040 | Toronto CMA nears 6 million [SRC-MD-031] |
 | **2021** | *Amalgamated* | **2,794,356** | **6,202,225** | 55.7% visible minority in City; 57.0% in CMA [SRC-MD-031, SRC-MD-032] |
 
+### 1.1b Former Metropolitan Toronto Suburban Municipalities (1951–1996)
+
+| Former Municipality | 1951 | 1961 | 1971 *(post-1967 6-tier)* | 1981 | 1991 | 1996 *(pre-amalgamation)* |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| **North York** | 85,897 | 269,959 | 504,150 | 559,521 | 562,564 | **589,653** [SRC-MD-030] |
+| **Scarborough** | 56,292 | 217,286 | 334,310 *(adj. 338,022)* | 443,353 | 524,598 | **558,960** [SRC-MD-030] |
+| **Etobicoke** | 53,779 | 156,035 | 282,686 | 298,713 | 309,993 | **328,718** [SRC-MD-030] |
+| **York** | 101,582 | 129,645 | 147,301 | 134,617 | 140,525 | **146,534** [SRC-MD-030] |
+| **East York** | 64,616 | 72,409 | 104,784 | 101,974 | 102,696 | **107,822** [SRC-MD-030] |
+
 ### 1.2 Regional Expansion Northward to Lake Simcoe (1971–2021)
 
-| Jurisdiction | 1971 | 1981 | 1991 | 2001 | 2011 | 2021 | 50-Year Multiplier (1971–2021) |
+| Jurisdiction | 1971 | 1981 | 1991 | 2001 | 2011 | 2021 | 50-Year / Modern Trajectory |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| **York Region (Total)** | 169,248 | 252,053 | 504,981 | 729,254 | 1,032,524 | **1,173,334** | **6.9x** [SRC-MD-030, SRC-MD-031] |
+| **York Region (Total CD 3519)** | 169,248 | 252,053 | 504,981 | 729,254 | 1,032,524 | **1,173,334** | **6.9x** *(incl. Georgina Island 231)* [SRC-MD-030, SRC-MD-031] |
 | — Markham | 36,700 | 77,040 | 153,811 | 208,615 | 301,709 | **338,503** | **9.2x** [SRC-MD-030, SRC-MD-031] |
 | — Vaughan | 16,189 | 30,386 | 115,477 | 182,022 | 288,301 | **323,103** | **20.0x** [SRC-MD-030, SRC-MD-031] |
 | — Richmond Hill | 33,030 | 38,685 | 80,142 | 132,030 | 185,541 | **202,022** | **6.1x** [SRC-MD-030, SRC-MD-031] |
 | — Newmarket | 18,941 | 29,753 | 45,474 | 65,788 | 79,978 | **87,942** | **4.6x** [SRC-MD-030, SRC-MD-031] |
 | — Aurora | 13,614 | 16,267 | 29,454 | 40,167 | 53,203 | **62,057** | **4.6x** [SRC-MD-030, SRC-MD-031] |
-| **Peel Region (Total)** | *Pre-1974* | 490,731 | 732,798 | 988,948 | 1,296,809 | **1,451,022** | *3.0x since 1981* [SRC-MD-030, SRC-MD-031] |
+| — Whitchurch-Stouffville | 11,487 | — | 19,036 | 22,859 | 37,628 | **49,864** | **4.3x** [SRC-MD-030, SRC-MD-031] |
+| — Georgina | 14,905 | — | 29,746 | 39,263 | 43,517 | **47,642** | **3.2x** [SRC-MD-030, SRC-MD-031] |
+| — East Gwillimbury | 9,359 | — | 18,367 | 20,555 | 22,473 | **34,637** | **3.7x** *(+44.4% 2016–2021)* [SRC-MD-030, SRC-MD-031] |
+| — King Township | 13,120 | — | 18,791 | 18,533 | 19,899 | **27,333** | **2.1x** [SRC-MD-030, SRC-MD-031] |
+| **Peel Region (Total CD 3521)** | *Pre-1974* | 490,731 | 732,798 | 988,948 | 1,296,809 | **1,451,022** | *3.0x since 1981 (3-muni exact sum)* [SRC-MD-030, SRC-MD-031] |
 | — Mississauga | 172,352 | 315,055 | 463,388 | 612,925 | 713,443 | **717,961** | **4.2x** [SRC-MD-030, SRC-MD-031] |
 | — Brampton | 41,211 | 149,030 | 234,445 | 325,428 | 523,906 | **656,480** | **15.9x** *(incl. 1974 merger)* [SRC-MD-030, SRC-MD-031] |
-| **Durham Region (Total)** | *Pre-1974* | — | 405,273 | 506,901 | 608,124 | **696,992** | *1.7x since 1991* [SRC-MD-030, SRC-MD-031] |
+| — Caledon | *Pre-1974* | 26,645 | 34,965 | 50,595 | 59,460 | **76,581** | *2.9x since 1981* [SRC-MD-030, SRC-MD-031] |
+| **Durham Region (Total CD 3518)** | *Pre-1974* | — | 405,273 | 506,901 | 608,124 | **696,992** | *1.7x since 1991 (8 munis + Scugog 34 = 696,992)* [SRC-MD-030, SRC-MD-031] |
 | — Oshawa | 91,587 | — | 129,344 | 139,051 | 149,607 | **175,383** | **1.9x** [SRC-MD-030, SRC-MD-031] |
 | — Whitby | 25,324 | — | 61,281 | 87,413 | 122,022 | **138,501** | **5.5x** [SRC-MD-030, SRC-MD-031] |
 | — Ajax | 12,515 | — | 57,350 | 73,753 | 109,600 | **126,666** | **10.1x** *(incl. 1974 merger)* [SRC-MD-030, SRC-MD-031] |
+| — Clarington *(Town of Newcastle 1974–93)* | *Pre-1974* | 32,229 | 49,479 | 69,834 | 84,548 | **101,427** | *3.1x since 1981* [SRC-MD-030, SRC-MD-031] |
 | — Pickering | *Pre-1974* | — | 68,831 | 87,139 | 88,721 | **99,186** | *1.4x since 1991* [SRC-MD-030, SRC-MD-031] |
-| **Barrie (Separated City)** | 27,676 | — | 62,728 | 103,710 | 136,063 | **147,829** | **5.3x** [SRC-MD-030, SRC-MD-031] |
-| **Bradford West Gwillimbury** | 5,926 *(comb.)* | — | 17,702 | 22,228 | 28,077 | **42,880** | **7.2x** [SRC-MD-030, SRC-MD-031] |
-| **Innisfil** | 10,485 | — | 21,348 | 29,547 | 35,662 | **43,326** | **4.1x** [SRC-MD-030, SRC-MD-031] |
+| — Scugog | *Pre-1974* | — | 17,810 | 20,224 | 21,569 | **21,581** | *1.2x since 1991* [SRC-MD-030, SRC-MD-031] |
+| — Uxbridge | *Pre-1974* | — | 14,092 | 17,377 | 20,623 | **21,556** | *1.5x since 1991* [SRC-MD-030, SRC-MD-031] |
+| — Brock | *Pre-1974* | — | 11,705 | 12,110 | 11,341 | **12,567** | *1.1x since 1991* [SRC-MD-030, SRC-MD-031] |
+| **County of Simcoe (CD 3543 Total)** | 171,433 | 225,071 | 288,684 | 377,050 | 446,063 | **533,169** | **3.1x** *(upper-tier excl. Barrie/Orillia: 351,929)* [SRC-MD-030, SRC-MD-031] |
+| — Barrie *(Separated City 1959)* | 27,676 | — | 62,728 | 103,710 | 136,063 | **147,829** | **5.3x** [SRC-MD-030, SRC-MD-031] |
+| — Orillia *(Separated City 1969)* | 24,040 | — | 25,925 | 29,121 | 30,586 | **33,411** | **1.4x** [SRC-MD-030, SRC-MD-031] |
+| — New Tecumseth *(est. 1991)* | *Pre-1991* | — | 20,239 | 26,141 | 30,234 | **43,948** | *2.2x since 1991* [SRC-MD-030, SRC-MD-031] |
+| — Innisfil | 10,485 | — | 21,348 | 29,547 | 35,662 | **43,326** | **4.1x** [SRC-MD-030, SRC-MD-031] |
+| — Bradford West Gwillimbury | 5,926 *(comb.)* | — | 17,702 | 22,228 | 28,077 | **42,880** | **7.2x** [SRC-MD-030, SRC-MD-031] |
+| — Oro-Medonte *(est. 1994)* | *Pre-1994* | — | 15,713 *(comb.)* | 18,315 | 20,078 | **23,017** | *1.5x since 1991* [SRC-MD-030, SRC-MD-031] |
+| — Essa | 12,190 | — | 14,177 | 16,808 | 18,505 | **22,970** | **1.9x** [SRC-MD-030, SRC-MD-031] |
+| — Springwater *(est. 1994)* | *Pre-1994* | — | *14,793 (1996)* | 16,104 | 18,223 | **21,701** | *1.5x since 1996* [SRC-MD-030, SRC-MD-031] |
+| — Severn *(est. 1994)* | *Pre-1994* | — | — | 11,135 | 12,377 | **14,576** | *1.3x since 2001* [SRC-MD-031] |
+| — Adjala-Tosorontio *(est. 1994)* | *Pre-1994* | — | *9,359 (1996)* | 10,082 | 10,603 | **10,989** | *1.2x since 1996* [SRC-MD-030, SRC-MD-031] |
+| — Ramara *(est. 1994)* | *Pre-1994* | — | *7,812 (1996)* | 8,615 | 9,275 | **10,377** | *1.3x since 1996* [SRC-MD-030, SRC-MD-031] |
 
 ---
 
@@ -124,6 +152,14 @@ Urban geographers studying Toronto—such as Lucia Lo, Shuguang Wang, and Carlos
 - **Iranian, Korean, Caribbean, and African Corridors:** **Iranian-Canadians** established a thriving cultural and commercial spine up Yonge Street from **Willowdale (North York)** through **Thornhill** into **Richmond Hill**; **Korean-Canadians** expanded from Bloor Street West to Yonge–Finch and **Thornhill/Vaughan**; **Caribbean and African** communities shaped **Scarborough**, **North York (Jane–Finch)**, **Etobicoke (Rexdale)**, **Brampton**, and **Ajax**, anchoring Toronto's Caribana / Toronto Caribbean Carnival and Afro-Caribbean civic institutions [SRC-MD-032, SRC-MD-040].
 - **Northward Diffusion Across the Moraine:** High Toronto and southern-905 housing costs since 2015 have pushed diverse young families and new immigrants progressively northward into **Newmarket**, **Aurora**, **East Gwillimbury**, **Bradford West Gwillimbury**, **Innisfil**, and **Barrie**, steadily reshaping the demographic profile of the entire Lake Simcoe basin [SRC-MD-031, SRC-MD-032].
 
+### 4.3 Iconic Multicultural Neighbourhoods and Living Heritage Landmarks
+
+Alongside suburban ethnoburbs, four downtown and inner-suburban cultural landmarks crystallize Toronto's postwar pluralistic transformation:
+- **Old Chinatown Displacement and Spadina–Dundas Relocation (1958–1965):** Beginning in 1958, the City of Toronto under Mayor Nathan Phillips expropriated and cleared roughly two-thirds of historic Old Chinatown along Elizabeth Street in the former St. John's Ward to construct Viljo Revell's modernist New City Hall and Nathan Phillips Square (opened September 13, 1965) [SRC-CH-044]. While "Save Chinatown" activism protected the surviving Dundas–Elizabeth block, displaced merchants, clan associations, and families shifted westward to anchor the vibrant **Spadina Avenue and Dundas Street West** Chinatown—later complemented by East Chinatown (Broadview–Gerrard) and suburban Chinese commercial nodes in Agincourt, Markham, and Richmond Hill [SRC-CH-044, SRC-MD-047].
+- **Caribana / Toronto Caribbean Carnival (August 5, 1967):** Organized by Toronto's Caribbean Cultural Committee as a multicultural Centennial gift to Canada, the inaugural **Caribana** parade launched from Varsity Stadium on **August 5, 1967** with celebrations extending to Olympic Island [SRC-CH-042]. Growing into North America's largest annual Caribbean street carnival, Caribana visibly reshaped Toronto's public civic calendar at the exact moment the 1967 points system opened global Caribbean immigration [SRC-CH-042, SRC-MD-048].
+- **Kensington Market National Historic Site (November 27, 2006):** Carved from the 1815 Denison family estate west of Spadina Avenue, **Kensington Market** evolved sequentially from British and Irish working-class cottages into Toronto's premier Eastern European Jewish marketplace (1900s–1940s), then postwar Italian, Portuguese, Caribbean, East Asian, and Latin American storefronts—earning formal designation as a **National Historic Site of Canada on November 27, 2006** as a living emblem of Canada's immigrant mosaic [SRC-CH-043, SRC-MD-046].
+- **Little Jamaica (Eglinton Avenue West):** Growing out of the 1955 West Indian Domestic Scheme and post-1967 Caribbean migration along Eglinton Avenue West between Keele and Marlee/Oakwood, **Little Jamaica** became a premier North American hub of Jamaican-Canadian business, barbershops, foodways, and reggae/ska recording studios commemorated along **Reggae Lane** [SRC-CH-045]. After a decade of severe commercial dislocation during Line 5 Eglinton Crosstown LRT construction, community organizing spurred Toronto City Council's **2021 Cultural Districts Program** and the **2022 Little Jamaica/Oakwood Vaughan Cultural Heritage Resource Assessment** to protect living Black cultural heritage [SRC-CH-045].
+
 ---
 
 ## 5. Contemporary Urban Indigenous Resurgence and Enumeration Realities
@@ -132,7 +168,7 @@ Even as the corridor became a global immigrant crossroads, its original Indigeno
 
 ### 5.1 Census Counts vs. Community-Led Enumeration (*Our Health Counts Toronto*)
 
-In Statistics Canada's **2021 Census**, **22,925** residents of the City of Toronto proper (CSD 3520005) reported an Indigenous identity (~0.8% of the city's population; 60% First Nations, 33% Métis, 1% Inuit), while the wider **Toronto CMA (CMA 535)** recorded **44,635** Indigenous-identity residents (25,770 First Nations, 15,325 Métis, and 590 Inuit), alongside on-reserve populations of **231** at Georgina Island 33 and **998** at Chippewas of Rama First Nation (formerly Mnjikaning 32) [SRC-MD-031, SRC-MD-032].
+In Statistics Canada's **2021 Census**, **22,925** residents of the City of Toronto proper (CSD 3520005) reported an Indigenous identity (~0.8% of the city's population; 60% First Nations, 33% Métis, 1% Inuit), while the wider **Toronto CMA (CMA 535)** recorded **44,635** Indigenous-identity residents (25,770 First Nations, 15,325 Métis, and 590 Inuit) [SRC-MD-031, SRC-MD-032]. Across corridor and Williams Treaties partner First Nations reserves, 2021 Statistics Canada on-reserve census counts—which enumerate only residents living on-reserve and are substantially smaller than total registered First Nation memberships—recorded **231** at Georgina Island 33 (~930 registered members), **998** at Chippewas of Rama First Nation (~2,100+ registered), **775** at New Credit 40A (~2,400–2,800 registered), **125** at Scugog 34 / Mississaugas of Scugog Island (~250–265 registered; reconciling Durham Region's 696,992 total exact), **679** at Christian Island 30 / Beausoleil FN (>2,500 registered), **540** at Alderville FN (~1,350–1,380 registered), **1,245** at Curve Lake First Nation 35 (~2,400–2,800+ registered), and **340** at Hiawatha FN (~870–1,070+ registered) [SRC-MD-031, SRC-MD-036].
 
 Crucially, however, peer-reviewed Indigenous public-health research led by Michael A. Rotondi, Janet K. Smylie, Michelle Firestone, Well Living House (St. Michael's Hospital), and Seventh Generation Midwives Toronto—***Our Health Counts Toronto* (Rotondi et al., December 2017, *BMJ Open*)**—demonstrated using respondent-driven sampling that official census methods severely undercount urban Indigenous people due to household mobility, non-standard housing, distrust of federal enumeration, and Census participation barriers [SRC-MD-037]. That peer-reviewed analysis derived a conservative urban Indigenous population estimate of approximately **55,000** (95% CI: 45,000–73,000), with extended community estimates reaching up to **~88,000 residents**—more than double to nearly four times the official City of Toronto census count, making Toronto home to Ontario's largest urban Indigenous community [SRC-MD-032, SRC-MD-037].
 

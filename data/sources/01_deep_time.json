@@ -5,7 +5,10 @@
     {
       "id": "SRC-DT-001",
       "title": "The Physiography of Southern Ontario (3rd Edition)",
-      "authors": ["L. J. Chapman", "D. F. Putnam"],
+      "authors": [
+        "L. J. Chapman",
+        "D. F. Putnam"
+      ],
       "year": 1984,
       "publisher": "Ontario Geological Survey, Ontario Ministry of Natural Resources (Special Volume 2)",
       "source_type": "government_official",
@@ -17,7 +20,9 @@
     {
       "id": "SRC-DT-002",
       "title": "Ontario Rocks: Three Billion Years of Environmental Change",
-      "authors": ["Nick Eyles"],
+      "authors": [
+        "Nick Eyles"
+      ],
       "year": 2002,
       "publisher": "Fitzhenry & Whiteside",
       "source_type": "academic_monograph",
@@ -29,7 +34,15 @@
     {
       "id": "SRC-DT-003",
       "title": "On the origin of the Oak Ridges Moraine",
-      "authors": ["P. J. Barnett", "D. R. Sharpe", "H. A. J. Russell", "T. A. Brennand", "G. Gorrell", "F. Kenny", "A. Pugin"],
+      "authors": [
+        "P. J. Barnett",
+        "D. R. Sharpe",
+        "H. A. J. Russell",
+        "T. A. Brennand",
+        "G. Gorrell",
+        "F. Kenny",
+        "A. Pugin"
+      ],
       "year": 1998,
       "publisher": "Canadian Journal of Earth Sciences, Vol. 35, No. 10, pp. 1152-1167",
       "source_type": "peer_reviewed",
@@ -41,7 +54,9 @@
     {
       "id": "SRC-DT-004",
       "title": "Pleistocene Geology of the Scarborough Area",
-      "authors": ["P. F. Karrow"],
+      "authors": [
+        "P. F. Karrow"
+      ],
       "year": 1967,
       "publisher": "Ontario Department of Mines (Geological Report 46)",
       "source_type": "government_official",
@@ -53,7 +68,9 @@
     {
       "id": "SRC-DT-005",
       "title": "Stratigraphic studies in the Toronto Pleistocene",
-      "authors": ["P. F. Karrow"],
+      "authors": [
+        "P. F. Karrow"
+      ],
       "year": 1969,
       "publisher": "Proceedings of the Geological Association of Canada, Vol. 20, pp. 4-16",
       "source_type": "peer_reviewed",
@@ -65,7 +82,10 @@
     {
       "id": "SRC-DT-006",
       "title": "Last interglacial sediments of the Don Valley Brickyard, Toronto, Canada, and their paleoenvironmental significance",
-      "authors": ["N. Eyles", "B. M. Clark"],
+      "authors": [
+        "N. Eyles",
+        "B. M. Clark"
+      ],
       "year": 1988,
       "publisher": "Canadian Journal of Earth Sciences, Vol. 25, No. 7, pp. 1108-1122",
       "source_type": "peer_reviewed",
@@ -77,7 +97,9 @@
     {
       "id": "SRC-DT-007",
       "title": "Quaternary Geology of Ontario",
-      "authors": ["P. J. Barnett"],
+      "authors": [
+        "P. J. Barnett"
+      ],
       "year": 1992,
       "publisher": "Ontario Geological Survey (in Geology of Ontario, Special Volume 4, Part 2, pp. 1011-1088)",
       "source_type": "government_official",
@@ -89,7 +111,10 @@
     {
       "id": "SRC-DT-008",
       "title": "The Subsurface Paleozoic Stratigraphy of Southern Ontario",
-      "authors": ["D. K. Armstrong", "T. R. Carter"],
+      "authors": [
+        "D. K. Armstrong",
+        "T. R. Carter"
+      ],
       "year": 2010,
       "publisher": "Ontario Geological Survey (Special Volume 7)",
       "source_type": "government_official",
@@ -101,7 +126,13 @@
     {
       "id": "SRC-DT-009",
       "title": "Paleozoic and Mesozoic Geology of Ontario",
-      "authors": ["M. D. Johnson", "D. K. Armstrong", "B. V. Sanford", "P. G. Telford", "M. A. Rutka"],
+      "authors": [
+        "M. D. Johnson",
+        "D. K. Armstrong",
+        "B. V. Sanford",
+        "P. G. Telford",
+        "M. A. Rutka"
+      ],
       "year": 1992,
       "publisher": "Ontario Geological Survey (in Geology of Ontario, Special Volume 4, Part 2, pp. 907-1008)",
       "source_type": "government_official",
@@ -113,7 +144,9 @@
     {
       "id": "SRC-DT-010",
       "title": "The Grenville Province and the Proterozoic History of Central and Southern Ontario",
-      "authors": ["R. M. Easton"],
+      "authors": [
+        "R. M. Easton"
+      ],
       "year": 1992,
       "publisher": "Ontario Geological Survey (in Geology of Ontario, Special Volume 4, Part 2, pp. 714-904)",
       "source_type": "government_official",
@@ -125,7 +158,9 @@
     {
       "id": "SRC-DT-011",
       "title": "Buried bedrock valleys and glacial and subglacial meltwater erosion in southern Ontario, Canada",
-      "authors": ["C. Gao"],
+      "authors": [
+        "C. Gao"
+      ],
       "year": 2011,
       "publisher": "Canadian Journal of Earth Sciences, Vol. 48, No. 5, pp. 801-818",
       "source_type": "peer_reviewed",
@@ -137,7 +172,12 @@
     {
       "id": "SRC-DT-012",
       "title": "The need for basin analysis in regional hydrogeological studies: Oak Ridges Moraine, Southern Ontario",
-      "authors": ["D. R. Sharpe", "M. J. Hinton", "H. A. J. Russell", "A. J. Desbarats"],
+      "authors": [
+        "D. R. Sharpe",
+        "M. J. Hinton",
+        "H. A. J. Russell",
+        "A. J. Desbarats"
+      ],
       "year": 2002,
       "publisher": "Geoscience Canada, Vol. 29, No. 1, pp. 3-20",
       "source_type": "peer_reviewed",
@@ -149,7 +189,12 @@
     {
       "id": "SRC-DT-013",
       "title": "Regional unconformities and the sedimentary architecture of the Oak Ridges Moraine area, southern Ontario",
-      "authors": ["D. R. Sharpe", "A. Pugin", "S. E. Pullan", "J. Shaw"],
+      "authors": [
+        "D. R. Sharpe",
+        "A. Pugin",
+        "S. E. Pullan",
+        "J. Shaw"
+      ],
       "year": 2004,
       "publisher": "Canadian Journal of Earth Sciences, Vol. 41, No. 2, pp. 183-198",
       "source_type": "peer_reviewed",
@@ -161,7 +206,10 @@
     {
       "id": "SRC-DT-014",
       "title": "A new water-level history for Lake Ontario basin: Evidence for a climate-driven early Holocene lowstand",
-      "authors": ["T. W. Anderson", "C. F. M. Lewis"],
+      "authors": [
+        "T. W. Anderson",
+        "C. F. M. Lewis"
+      ],
       "year": 2012,
       "publisher": "Journal of Paleolimnology, Vol. 47, No. 3, pp. 513-530",
       "source_type": "peer_reviewed",
@@ -173,7 +221,13 @@
     {
       "id": "SRC-DT-015",
       "title": "Stratigraphy, paleontology, and age of Lake Algonquin sediments in southwestern Ontario, Canada",
-      "authors": ["P. F. Karrow", "T. W. Anderson", "A. H. Clarke", "L. D. Delorme", "M. R. Sreenivasa"],
+      "authors": [
+        "P. F. Karrow",
+        "T. W. Anderson",
+        "A. H. Clarke",
+        "L. D. Delorme",
+        "M. R. Sreenivasa"
+      ],
       "year": 1975,
       "publisher": "Quaternary Research, Vol. 5, No. 1, pp. 49-87",
       "source_type": "peer_reviewed",
@@ -185,7 +239,10 @@
     {
       "id": "SRC-DT-016",
       "title": "Oscillations of levels and cool phases of the Laurentian Great Lakes caused by inflows from glacial Lakes Agassiz and Barlow-Ojibway",
-      "authors": ["C. F. M. Lewis", "T. W. Anderson"],
+      "authors": [
+        "C. F. M. Lewis",
+        "T. W. Anderson"
+      ],
       "year": 1989,
       "publisher": "Journal of Paleolimnology, Vol. 2, pp. 99-146",
       "source_type": "peer_reviewed",
@@ -197,7 +254,9 @@
     {
       "id": "SRC-DT-017",
       "title": "The Pleistocene of the Toronto Region (Including the Toronto Interglacial Formation)",
-      "authors": ["A. P. Coleman"],
+      "authors": [
+        "A. P. Coleman"
+      ],
       "year": 1933,
       "publisher": "Ontario Department of Mines (41st Annual Report, Part 7, 1932)",
       "source_type": "government_official",
@@ -209,7 +268,10 @@
     {
       "id": "SRC-DT-018",
       "title": "A survey of the prairies and savannas of southern Ontario",
-      "authors": ["Wasyl D. Bakowsky", "John L. Riley"],
+      "authors": [
+        "Wasyl D. Bakowsky",
+        "John L. Riley"
+      ],
       "year": 1994,
       "publisher": "Ontario Ministry of Natural Resources (in Proceedings of the Thirteenth North American Prairie Conference, pp. 7-16)",
       "source_type": "peer_reviewed",
@@ -221,7 +283,9 @@
     {
       "id": "SRC-DT-019",
       "title": "The Atlantic Salmon in the History of North America",
-      "authors": ["R. W. Dunfield"],
+      "authors": [
+        "R. W. Dunfield"
+      ],
       "year": 1985,
       "publisher": "Department of Fisheries and Oceans Canada (Canadian Special Publication of Fisheries and Aquatic Sciences 80)",
       "source_type": "government_official",
@@ -233,7 +297,9 @@
     {
       "id": "SRC-DT-020",
       "title": "History of salmon in the Great Lakes, 1850-1970",
-      "authors": ["John W. Parsons"],
+      "authors": [
+        "John W. Parsons"
+      ],
       "year": 1973,
       "publisher": "U.S. Fish and Wildlife Service, Bureau of Sport Fisheries and Wildlife (Technical Paper No. 68)",
       "source_type": "government_official",
@@ -245,7 +311,9 @@
     {
       "id": "SRC-DT-021",
       "title": "Watershed Plans and Watershed Reporting Cards: Humber, Don, Rouge, Duffins, Etobicoke, Mimico, and Highland Creek Watersheds",
-      "authors": ["Toronto and Region Conservation Authority (TRCA)"],
+      "authors": [
+        "Toronto and Region Conservation Authority (TRCA)"
+      ],
       "year": 2023,
       "publisher": "Toronto and Region Conservation Authority",
       "source_type": "government_official",
@@ -257,7 +325,9 @@
     {
       "id": "SRC-DT-022",
       "title": "Lake Simcoe Watershed Characterization and Subwatershed Plans (Holland, Black, Pefferlaw, and Lovers Creek)",
-      "authors": ["Lake Simcoe Region Conservation Authority (LSRCA)"],
+      "authors": [
+        "Lake Simcoe Region Conservation Authority (LSRCA)"
+      ],
       "year": 2022,
       "publisher": "Lake Simcoe Region Conservation Authority",
       "source_type": "government_official",
@@ -269,7 +339,9 @@
     {
       "id": "SRC-DT-023",
       "title": "Credit River Watershed Health, Physiography, and Water Management Reports",
-      "authors": ["Credit Valley Conservation (CVC)"],
+      "authors": [
+        "Credit Valley Conservation (CVC)"
+      ],
       "year": 2022,
       "publisher": "Credit Valley Conservation",
       "source_type": "government_official",
@@ -281,7 +353,9 @@
     {
       "id": "SRC-DT-024",
       "title": "Lynde Creek and Oshawa Creek Watershed Plans",
-      "authors": ["Central Lake Ontario Conservation Authority (CLOCA)"],
+      "authors": [
+        "Central Lake Ontario Conservation Authority (CLOCA)"
+      ],
       "year": 2022,
       "publisher": "Central Lake Ontario Conservation Authority",
       "source_type": "government_official",
@@ -293,7 +367,9 @@
     {
       "id": "SRC-DT-025",
       "title": "Oak Ridges Moraine Conservation Plan (2017)",
-      "authors": ["Ontario Ministry of Municipal Affairs and Housing"],
+      "authors": [
+        "Ontario Ministry of Municipal Affairs and Housing"
+      ],
       "year": 2017,
       "publisher": "Queen's Printer for Ontario",
       "source_type": "government_official",
@@ -301,6 +377,146 @@
       "url": null,
       "identifier": "O. Reg. 140/02 (revised 2017)",
       "notes": "Provincial statutory land-use and ecological planning framework enacted pursuant to the Oak Ridges Moraine Conservation Act, 2001, documenting the moraine's 160 km extent, kettle lakes, recharge functions, and headwaters of over 65 rivers and streams."
+    },
+    {
+      "id": "SRC-DT-026",
+      "title": "Nottawasaga River Watershed Characterization and Minesing Wetlands Conservation Profile (est. 1960)",
+      "authors": [
+        "Nottawasaga Valley Conservation Authority"
+      ],
+      "year": 2024,
+      "publisher": "Nottawasaga Valley Conservation Authority",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Official NVCA watershed documentation covering its May 5, 1960 founding (Order-in-Council OC-1837-60), ~3,700 km² western Simcoe jurisdiction, the ~3,361 km² Nottawasaga River basin, and the internationally significant Minesing Wetlands Ramsar complex."
+    },
+    {
+      "id": "SRC-DT-027",
+      "title": "Lake Scugog Environmental Management Plan and Watershed Profile (est. 1979)",
+      "authors": [
+        "Kawartha Conservation"
+      ],
+      "year": 2024,
+      "publisher": "Kawartha Region Conservation Authority",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Official Kawartha Conservation (KRCA, established 1979; 2,563 km² jurisdiction) hydrological management documentation for ~68 km² Lake Scugog, created by William Purdy's 1830-1837 Lindsay mill dam on the Scugog River."
+    },
+    {
+      "id": "SRC-DT-028",
+      "title": "Wilmot Creek and Western GRCA Watershed Characterization Profile",
+      "authors": [
+        "Ganaraska Region Conservation Authority"
+      ],
+      "year": 2024,
+      "publisher": "Ganaraska Region Conservation Authority",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Official GRCA watershed documentation (~935 km² total jurisdiction) covering cold-water Wilmot Creek in eastern Clarington (Newcastle), historic home of Samuel Wilmot's 1866 fish hatchery and Lake Ontario salmonid restoration."
+    },
+    {
+      "id": "SRC-DT-029",
+      "title": "Tommy Thompson Park (Leslie Street Spit) Master Plan, Important Bird Area, and Ecological Profile (1959–2024)",
+      "authors": [
+        "Toronto and Region Conservation Authority"
+      ],
+      "year": 2024,
+      "publisher": "Toronto and Region Conservation Authority",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "TRCA ecological and land-use documentation of the ~5 km constructed peninsula (begun 1959 following the St. Lawrence Seaway opening; >500 ha total footprint / ~250 ha urban wilderness park) recognized as a globally significant Important Bird Area (IBA)."
+    },
+    {
+      "id": "SRC-DT-030",
+      "title": "Bowmanville/Soper Creek and Black/Harmony/Farewell Creek Watershed Management Plans",
+      "authors": [
+        "Central Lake Ontario Conservation Authority"
+      ],
+      "year": 2024,
+      "publisher": "Central Lake Ontario Conservation Authority",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "CLOCA watershed management plans documenting the ~170 km² Bowmanville/Soper Creek system (largest CLOCA watershed) and the ~108 km² Black/Harmony/Farewell (BHF) creek system discharging through Oshawa Second Marsh."
+    },
+    {
+      "id": "SRC-DT-031",
+      "title": "Beaver River and Talbot River Subwatershed Plans (Lake Simcoe Basin)",
+      "authors": [
+        "Lake Simcoe Region Conservation Authority"
+      ],
+      "year": 2024,
+      "publisher": "Lake Simcoe Region Conservation Authority",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "LSRCA subwatershed plans detailing the ~327.3 km² Beaver River basin (Scugog–Brock–Beaverton) and the Talbot River system (~70.1 km² lower / ~364.6 km² combined upper-and-lower Trent-Severn subwatershed) entering eastern Lake Simcoe."
+    },
+    {
+      "id": "SRC-DT-032",
+      "title": "Trent-Severn Waterway National Historic Site: Lake Couchiching and Severn River Corridor Hydrology Profile",
+      "authors": [
+        "Parks Canada"
+      ],
+      "year": 2024,
+      "publisher": "Parks Canada",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Federal waterway management documentation for ~33.75 km² Lake Couchiching (immediately north of Lake Simcoe via Atherley Narrows) and the Severn River outlet draining the ~5,832 km² Lake Simcoe–Black–Severn system northwestward to Georgian Bay."
+    },
+    {
+      "id": "SRC-DT-033",
+      "title": "Port of Toronto and Toronto Harbour Historical and Marine Operations Profile",
+      "authors": [
+        "PortsToronto"
+      ],
+      "year": 2024,
+      "publisher": "Toronto Port Authority (PortsToronto)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Official federal port authority profile of Toronto Harbour, tracing its natural shelter behind the Toronto Islands sandspit, the 1911 Toronto Harbour Commissioners reclamation, Western and Eastern Gaps, and modern Seaway marine commerce."
+    },
+    {
+      "id": "SRC-DT-034",
+      "title": "Port of Oshawa (Oshawa Harbour) Commercial Marine Profile",
+      "authors": [
+        "Hamilton-Oshawa Port Authority (HOPA)"
+      ],
+      "year": 2024,
+      "publisher": "Hamilton-Oshawa Port Authority",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Official federal port authority profile of Oshawa Harbour (amalgamated into HOPA Ports in 2019), Durham Region's deep-water Lake Ontario commercial port at the mouth of Oshawa Creek."
+    },
+    {
+      "id": "SRC-DT-035",
+      "title": "Port Whitby Harbour History and Waterfront Master Plan",
+      "authors": [
+        "Town of Whitby"
+      ],
+      "year": 2024,
+      "publisher": "Town of Whitby",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": null,
+      "identifier": null,
+      "notes": "Municipal waterfront documentation for Whitby Harbour (historic Port Whitby, chartered 1830s–1840s as Ontario County's primary grain and lumber shipping harbour beside Lynde Shores, now a municipal marina and coastal wetland complex)."
     }
   ]
 }

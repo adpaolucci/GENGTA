@@ -678,6 +678,43 @@
       ]
     },
     {
+      "id": "EVT-MD-019",
+      "title": "Establishment of Seneca College and Georgian College under Ontario's CAAT System",
+      "era": "modern_corridor",
+      "date_start": "1967",
+      "date_end": null,
+      "date_display": "1967",
+      "date_precision": "year",
+      "sort_year": 1967.5,
+      "summary": "As part of Education Minister Bill Davis's creation of Ontario's Colleges of Applied Arts and Technology (CAAT) network, Seneca College opened in North York (expanding into Markham and King Township) and Georgian College opened in Barrie.",
+      "significance": "Broadened applied technical and workforce education across both the metropolitan fringe and Simcoe County's Lake Simcoe urban gateway.",
+      "themes": [
+        "culture",
+        "industry",
+        "demographics"
+      ],
+      "place_names": [
+        "North York",
+        "Township of King",
+        "City of Barrie"
+      ],
+      "place_ids": [
+        "PLC-MN-006",
+        "PLC-MN-032",
+        "PLC-PH-029",
+        "PLC-ST-022"
+      ],
+      "entity_ids": [
+        "ENT-MD-010",
+        "ENT-MD-028",
+        "ENT-MD-029"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-MD-042"
+      ]
+    },
+    {
       "id": "EVT-MD-018",
       "title": "Introduction of Canada's Immigration Points System (1967) and Multiculturalism Policy (1971)",
       "era": "modern_corridor",
@@ -717,43 +754,6 @@
         "SRC-MD-041",
         "SRC-MD-048",
         "SRC-MD-049"
-      ]
-    },
-    {
-      "id": "EVT-MD-019",
-      "title": "Establishment of Seneca College and Georgian College under Ontario's CAAT System",
-      "era": "modern_corridor",
-      "date_start": "1967",
-      "date_end": null,
-      "date_display": "1967",
-      "date_precision": "year",
-      "sort_year": 1967.5,
-      "summary": "As part of Education Minister Bill Davis's creation of Ontario's Colleges of Applied Arts and Technology (CAAT) network, Seneca College opened in North York (expanding into Markham and King Township) and Georgian College opened in Barrie.",
-      "significance": "Broadened applied technical and workforce education across both the metropolitan fringe and Simcoe County's Lake Simcoe urban gateway.",
-      "themes": [
-        "culture",
-        "industry",
-        "demographics"
-      ],
-      "place_names": [
-        "North York",
-        "Township of King",
-        "City of Barrie"
-      ],
-      "place_ids": [
-        "PLC-MN-006",
-        "PLC-MN-032",
-        "PLC-PH-029",
-        "PLC-ST-022"
-      ],
-      "entity_ids": [
-        "ENT-MD-010",
-        "ENT-MD-028",
-        "ENT-MD-029"
-      ],
-      "confidence": "verified",
-      "source_ids": [
-        "SRC-MD-042"
       ]
     },
     {
@@ -1438,6 +1438,7 @@
         "PLC-ST-003"
       ],
       "entity_ids": [
+        "ENT-IE-033",
         "ENT-MD-017",
         "ENT-MD-021"
       ],
@@ -1590,11 +1591,11 @@
         "Chippewas of Georgina Island"
       ],
       "place_ids": [
+        "PLC-IC-014",
         "PLC-MN-019",
         "PLC-MN-030",
         "PLC-MN-031",
         "PLC-MN-032",
-        "PLC-MN-037",
         "PLC-PH-024",
         "PLC-PH-025",
         "PLC-PH-026",
@@ -1604,9 +1605,9 @@
         "PLC-PH-031"
       ],
       "entity_ids": [
+        "ENT-IC-007",
         "ENT-IC-036",
-        "ENT-MD-006",
-        "ENT-MD-024"
+        "ENT-MD-006"
       ],
       "confidence": "verified",
       "source_ids": [
@@ -1724,9 +1725,9 @@
         "PLC-PH-042"
       ],
       "entity_ids": [
+        "ENT-IC-006",
         "ENT-IC-038",
-        "ENT-MD-020",
-        "ENT-MD-026"
+        "ENT-MD-020"
       ],
       "confidence": "verified",
       "source_ids": [
@@ -1762,6 +1763,7 @@
         "PLC-MN-043"
       ],
       "entity_ids": [
+        "ENT-IE-041",
         "ENT-MD-009"
       ],
       "confidence": "verified",
@@ -1937,6 +1939,44 @@
       ]
     },
     {
+      "id": "EVT-MD-053",
+      "title": "Permanent Closure of Buttonville Municipal Airport and Downsview Airport (YZD Redevelopment)",
+      "era": "modern_corridor",
+      "date_start": "2023-11-30",
+      "date_end": "2024-05-16",
+      "date_display": "November 30, 2023 (Buttonville); March–May 2024 (Downsview / YZD)",
+      "date_precision": "exact_day",
+      "sort_year": 2023.91,
+      "summary": "Within six months, two historic suburban Toronto-area airfields ceased flight operations to make way for urban redevelopment: Markham's Buttonville Municipal Airport (CYKZ, begun as a 1953 grass airstrip, official airport 1962, acquired by the Sifton family in 1963) closed permanently on November 30, 2023 upon lease expiry, followed by Downsview Airport (CYZD, founded 1929 by de Havilland Canada) after Bombardier's final March 23, 2024 Global 7500 departure, April 2024 closure, and NAV CANADA's May 16, 2024 airspace decommissioning—launching Northcrest Developments' 370-acre YZD master-planned community.",
+      "significance": "Marked the end of nearly a century of suburban general-aviation and aircraft-testing airfields inside the central GTA urban envelope, releasing hundreds of acres of infill land for mixed-use housing and employment intensification.",
+      "themes": [
+        "transportation",
+        "urbanization",
+        "industry",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Buttonville",
+        "City of Markham",
+        "North York",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-HV-033",
+        "PLC-MN-001",
+        "PLC-MN-006",
+        "PLC-MN-012"
+      ],
+      "entity_ids": [
+        "ENT-MD-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-IN-041",
+        "SRC-MD-050"
+      ]
+    },
+    {
       "id": "EVT-MD-048",
       "title": "Provincial Planning Statement (2024) Replaces Growth Plan and Highway 413 Act Passed",
       "era": "modern_corridor",
@@ -1979,6 +2019,46 @@
       ]
     },
     {
+      "id": "EVT-MD-054",
+      "title": "Port Lands Flood Protection, Naturalized Don River Mouth Reconnection, and Biidaasige Park Phase 1 Opening",
+      "era": "modern_corridor",
+      "date_start": "2024-11-08",
+      "date_end": "2025-07-18",
+      "date_display": "November 8, 2024 (Don reconnection); July 18, 2025 (Biidaasige Park Phase 1)",
+      "date_precision": "exact_day",
+      "sort_year": 2024.85,
+      "summary": "Culminating the $1.4-billion tri-government Port Lands Flood Protection Project led by Waterfront Toronto, engineers removed the north earth plug on November 8, 2024 to reconnect the Don River into a newly excavated, naturalized valley and coastal wetland across the historic Ashbridges Bay industrial fill. Following City Council's November 13, 2024 approval of the Anishinaabemowin names Ookwemin Minising ('place of the black cherry trees') for the new 39.6-hectare island and Biidaasige Park ('sunlight shining towards us'), Phase 1 of Biidaasige Park (~20 ha of the 24.2-hectare / 60-acre park system) opened to the public on July 18, 2025.",
+      "significance": "Reversed more than a century of industrial canalization and infilling at the Don River mouth, protecting ~240–290 hectares of eastern downtown Toronto from regional storm flooding while unlocking a major new mixed-use waterfront district.",
+      "themes": [
+        "watersheds",
+        "environment",
+        "infrastructure",
+        "urbanization",
+        "indigenous"
+      ],
+      "place_names": [
+        "City of Toronto",
+        "Don River Watershed",
+        "Lake Ontario North Shore Corridor"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-PH-018",
+        "PLC-PH-028"
+      ],
+      "entity_ids": [
+        "ENT-CL-045",
+        "ENT-MD-005",
+        "ENT-MD-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-BI-007",
+        "SRC-EA-016",
+        "SRC-EA-017"
+      ]
+    },
+    {
       "id": "EVT-MD-049",
       "title": "Federal Government Officially Cancels Pickering Airport and Initiates Transfer to Parks Canada",
       "era": "modern_corridor",
@@ -2015,10 +2095,10 @@
         "PLC-ST-051"
       ],
       "entity_ids": [
+        "ENT-IC-006",
         "ENT-IC-038",
         "ENT-MD-019",
-        "ENT-MD-020",
-        "ENT-MD-026"
+        "ENT-MD-020"
       ],
       "confidence": "verified",
       "source_ids": [

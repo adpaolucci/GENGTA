@@ -1,4 +1,4 @@
-# Thematic Monograph: Economic, Industrial, Aerospace, and Labour History of the Lake Ontario–Lake Simcoe Corridor (1793–2026)
+# Monograph 4: Economic, Industrial, Aerospace, and Labour History of the Lake Ontario–Lake Simcoe Corridor (1793–2026)
 
 > **Analytical Scope**: A longitudinal economic, industrial, corporate, and working-class history of the inter-lake corridor stretching from Toronto, Peel, and Durham on Lake Ontario north across York Region to Barrie and Simcoe County on Lake Simcoe—tracing two and a third centuries of structural evolution from water-powered gristmills and white-pine logging camps to Bay Street finance, Canadian labour law, Cold War supersonic aerospace, continental automotive assembly, Markham semiconductor engineering, and 21st-century platform labour and housing dynamics.
 
@@ -84,7 +84,7 @@ Ontario Liberal Premier **Mitchell Hepburn**, fearing CIO unionization would spr
 
 ## 4. Aerospace Powerhouse: Downsview, Malton, and the Avro Arrow Era (1929–2026)
 
-Few metropolitan regions in the mid-20th century matched the sheer aeronautical creativity concentrated along two suburban Toronto runways—**Downsview** in North York and **Malton** in Mississauga. Born out of de Havilland Canada's 1929 airfield and Victory Aircraft's wartime Lancaster bomber works (see Era 5), the postwar GTA aerospace corridor became an emblem of both Canadian technological genius and industrial vulnerability [SRC-EL-016] [SRC-EL-017].
+Few metropolitan regions in the mid-20th century matched the sheer aeronautical and high-technology creativity concentrated across Toronto's northern and western industrial edge—spanning **Leaside**, **Downsview** in North York, and **Malton** in Mississauga. Early Canadian aviation first touched down in Toronto at **Leaside Aerodrome** on **June 24, 1918**, when Royal Air Force Captain Brian Peck completed **Canada's first official airmail flight** from Montreal [SRC-IN-045]. During World War II, that same 55-acre Leaside site hosted **Research Enterprises Limited (REL, July 1940–1946)**, a federal Crown corporation led by W. E. Phillips under the National Research Council that employed **more than 7,500 workers (roughly half women)** manufacturing approximately **\$220 million** in Allied radar systems, cathode-ray tubes, and precision optical glass—seeding Toronto's postwar electronics sector alongside de Havilland Canada's 1929 Downsview airfield and Victory Aircraft's Malton bomber works (see Era 5) [SRC-EL-016] [SRC-EL-017] [SRC-IN-043]. Out of those wartime foundations emerged a postwar GTA aerospace corridor that became an emblem of both Canadian technological genius and industrial vulnerability [SRC-EL-016] [SRC-EL-017].
 
 ### 4.1 de Havilland Canada at Downsview: Mastering STOL Aviation (1947–2024)
 
@@ -110,6 +110,7 @@ The immediate **aerospace brain drain** reverberated across the continent: rough
 
 | Aerospace Program / Facility | Site | Key Dates | Technical & Economic Significance |
 | :--- | :--- | :--- | :--- |
+| **Research Enterprises Limited (REL)** | Leaside (Eglinton & Laird) | **July 1940 – 1946** (on 1918 airmail airfield) | >7,500 workers (~50% women); produced ~**\$220M** in Allied radar systems and precision optical glass [SRC-IN-043] [SRC-IN-045]. |
 | **de Havilland DHC-2 / DHC-3 / DHC-6** | Downsview (North York) | **Aug. 16, 1947**; **Dec. 12, 1951**; **May 20, 1965** | Global STOL bush and utility aircraft standard; built Downsview's postwar export workforce [SRC-EL-016] [SRC-EL-029]. |
 | **Avro C-102 Jetliner & CF-100 Canuck** | Malton (Mississauga) | **Aug. 10, 1949**; **Jan. 19, 1950** | North America's first commercial jetliner; Canada's first operational all-weather jet fighter with Orenda turbojets [SRC-EL-017]. |
 | **CF-105 Avro Arrow & Orenda Iroquois** | Malton (Mississauga) | Rollout **Oct. 4, 1957**; flight **Mar. 25, 1958**; cancelled **Feb. 20, 1959** | Mach 2 interceptor; Black Friday laid off **~14,000–14,500** direct workers (+ ~15,000 suppliers) and sent ~25–32 senior engineers to NASA [SRC-EL-017] [SRC-EL-018]. |

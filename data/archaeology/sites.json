@@ -5,7 +5,9 @@
     {
       "id": "ARC-001",
       "name": "Fisher Site",
-      "alternate_names": ["Fisher Early Paleo-Indian Site"],
+      "alternate_names": [
+        "Fisher Early Paleo-Indian Site"
+      ],
       "borden_number": "BcHa-45",
       "period": "Paleo-Indian",
       "cultural_affiliation": "Early Paleo-Indian (Parkhill Complex / Barnes fluted points)",
@@ -17,12 +19,18 @@
       "excavation_history": "Discovered during Royal Ontario Museum surveys in 1975 and extensively excavated by Peter L. Storck between 1975 and 1980, culminating in the 1997 University of Michigan multidisciplinary monograph integrating geology, lithic technology, and paleobotany.",
       "chronology_notes": "Dated primarily via Parkhill Complex (Barnes fluted-point) typology and direct geological association with the Main Lake Algonquin strandline (~13.1-12.5 cal ka BP). No direct charred organic radiocarbon dates were recovered from undisturbed Paleo-Indian features.",
       "heritage_status": "Documented under Ontario Archaeological Sites Database (OASD); collections curated at the Royal Ontario Museum.",
-      "source_ids": ["SRC-PC-004", "SRC-PC-005", "SRC-PC-009"]
+      "source_ids": [
+        "SRC-PC-004",
+        "SRC-PC-005",
+        "SRC-PC-009"
+      ]
     },
     {
       "id": "ARC-002",
       "name": "Udora Site",
-      "alternate_names": ["Udora Early Paleo-Indian Site"],
+      "alternate_names": [
+        "Udora Early Paleo-Indian Site"
+      ],
       "borden_number": "BbGt-4",
       "period": "Paleo-Indian",
       "cultural_affiliation": "Early Paleo-Indian (Gainey Complex)",
@@ -34,12 +42,17 @@
       "excavation_history": "Excavated by Peter L. Storck of the Royal Ontario Museum in the 1980s, with specialized faunal analysis by Arthur E. Spiess and micro-wear studies by John Tomenchuk.",
       "chronology_notes": "Typologically assigned to the earliest Early Paleo-Indian horizon (Gainey complex) in southern Ontario and geologically anchored to the active Main Glacial Lake Algonquin shoreline (~13.0-12.7 cal ka BP). Distinguished from the much later Uxbridge Ossuary (BbGt-1) in the same Borden block.",
       "heritage_status": "Registered in OASD; curated collections held at the Royal Ontario Museum.",
-      "source_ids": ["SRC-PC-005", "SRC-PC-010"]
+      "source_ids": [
+        "SRC-PC-005",
+        "SRC-PC-010"
+      ]
     },
     {
       "id": "ARC-003",
       "name": "Banting Site",
-      "alternate_names": ["Banting Paleo-Indian Campsite"],
+      "alternate_names": [
+        "Banting Paleo-Indian Campsite"
+      ],
       "borden_number": "BaGx-1",
       "period": "Paleo-Indian",
       "cultural_affiliation": "Early Paleo-Indian (Gainey / Barnes Complex)",
@@ -51,12 +64,17 @@
       "excavation_history": "Investigated and excavated by Peter L. Storck (Royal Ontario Museum) during the 1970s and published in the 1979 National Museum of Man Mercury Series monograph alongside the Hussey site.",
       "chronology_notes": "Dated via fluted-point typology and elevation correlation with Main Lake Algonquin water planes (~13.1-12.5 cal ka BP).",
       "heritage_status": "Registered in OASD; museum collections curated at the Royal Ontario Museum.",
-      "source_ids": ["SRC-PC-005", "SRC-PC-008"]
+      "source_ids": [
+        "SRC-PC-005",
+        "SRC-PC-008"
+      ]
     },
     {
       "id": "ARC-004",
       "name": "Hussey Site",
-      "alternate_names": ["Hussey Paleo-Indian Site"],
+      "alternate_names": [
+        "Hussey Paleo-Indian Site"
+      ],
       "borden_number": "BbGw-1",
       "period": "Paleo-Indian",
       "cultural_affiliation": "Early and Late Paleo-Indian (Barnes, Crowfield, and Holcombe-related)",
@@ -68,12 +86,17 @@
       "excavation_history": "Excavated by Peter L. Storck (Royal Ontario Museum) in the 1970s and reported in detail in Mercury Series Paper No. 93 (1979).",
       "chronology_notes": "Multi-component occupation spanning Main Algonquin through post-Algonquin drawdown based on diagnostic Early and Late Paleo-Indian projectile point styles.",
       "heritage_status": "Registered in OASD; museum collections curated at the Royal Ontario Museum.",
-      "source_ids": ["SRC-PC-005", "SRC-PC-008"]
+      "source_ids": [
+        "SRC-PC-005",
+        "SRC-PC-008"
+      ]
     },
     {
       "id": "ARC-005",
       "name": "Zander Site",
-      "alternate_names": ["Zander Paleo-Indian Site"],
+      "alternate_names": [
+        "Zander Paleo-Indian Site"
+      ],
       "borden_number": "BaGv-7",
       "period": "Paleo-Indian",
       "cultural_affiliation": "Early Paleo-Indian (Barnes-related)",
@@ -85,12 +108,18 @@
       "excavation_history": "Excavated and analyzed by Andrew Stewart (published in Ontario Archaeology No. 41 in 1984), demonstrating Early Paleo-Indian travel corridors directly linking the Lake Simcoe / Holland trough toward the Oak Ridges Moraine.",
       "chronology_notes": "Dated by fluted-point typology and association with the Glacial Lake Algonquin southern embayment (~13.0-12.5 cal ka BP).",
       "heritage_status": "Registered in OASD.",
-      "source_ids": ["SRC-PC-005", "SRC-PC-011"]
+      "source_ids": [
+        "SRC-PC-005",
+        "SRC-PC-011"
+      ]
     },
     {
       "id": "ARC-006",
       "name": "Mnjikaning Fish Weirs",
-      "alternate_names": ["Atherley Narrows Fish Weirs", "Tkaronto Fish Fence"],
+      "alternate_names": [
+        "Atherley Narrows Fish Weirs",
+        "Tkaronto Fish Fence"
+      ],
       "borden_number": "BdGu-6",
       "period": "Archaic",
       "cultural_affiliation": "Late Archaic through Woodland, Ancestral Wendat, Historic Huron-Wendat, and Anishinaabeg",
@@ -102,12 +131,19 @@
       "excavation_history": "Pioneering underwater archaeological mapping and radiocarbon sampling conducted by Richard B. Johnston and Kenneth A. Cassavoy (Trent University) in the 1970s (published in American Antiquity, 1978), followed by Parks Canada underwater conservation surveys and collaborative stewardship with the Chippewas of Rama First Nation.",
       "chronology_notes": "Radiocarbon dates on preserved wood stakes span ~4,500-5,300 cal BP (Late Archaic) continuously across Woodland and Contact periods into the early 1700s; Champlain directly observed the weirs in active use in 1615. Noted as BdGu-6 (and in some older references as adjacent block BdGv-6).",
       "heritage_status": "Designated National Historic Site of Canada (1982); protected submerged Indigenous cultural site stewarded in partnership with Chippewas of Rama First Nation.",
-      "source_ids": ["SRC-PC-006", "SRC-PC-012", "SRC-PC-013", "SRC-PC-026"]
+      "source_ids": [
+        "SRC-PC-006",
+        "SRC-PC-012",
+        "SRC-PC-013",
+        "SRC-PC-026"
+      ]
     },
     {
       "id": "ARC-007",
       "name": "Hogsback Site",
-      "alternate_names": ["Hogsback Credit River Site"],
+      "alternate_names": [
+        "Hogsback Credit River Site"
+      ],
       "borden_number": "AjGv-3",
       "period": "Middle Woodland",
       "cultural_affiliation": "Middle Woodland (Point Peninsula / Saugeen interaction sphere)",
@@ -119,12 +155,17 @@
       "excavation_history": "Recorded and investigated through cultural resource management assessments (including Archaeological Services Inc. regional studies) within the lower Credit River valley.",
       "chronology_notes": "Assigned to the Middle Woodland period (~200 BCE-600 CE) based on ceramic decorative attributes and stratigraphic context within the lower Credit alluvial valley.",
       "heritage_status": "Registered in OASD; located within protected municipal/conservation valley corridors.",
-      "source_ids": ["SRC-PC-004", "SRC-PC-007"]
+      "source_ids": [
+        "SRC-PC-004",
+        "SRC-PC-007"
+      ]
     },
     {
       "id": "ARC-008",
       "name": "Antrex Site",
-      "alternate_names": ["Antrex Village Site"],
+      "alternate_names": [
+        "Antrex Village Site"
+      ],
       "borden_number": "AjGv-38",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Middle Ontario Iroquoian (Uren-Middleport Ancestral Wendat / Neutral transitional corridor)",
@@ -136,12 +177,17 @@
       "excavation_history": "Salvage excavated under provincial heritage compliance legislation by Archaeological Services Inc. (ASI) prior to urban development, providing critical western-corridor comparative data for Early-to-Middle Iroquoian settlement evolution.",
       "chronology_notes": "Ceramic seriation and radiocarbon context place occupation in the late 13th century CE (Uren to early Middleport transition), contemporaneous with the early phases of the Moatfield community.",
       "heritage_status": "Salvage excavated and fully documented in OASD; assemblages curated for research.",
-      "source_ids": ["SRC-PC-017", "SRC-PC-021"]
+      "source_ids": [
+        "SRC-PC-017",
+        "SRC-PC-021"
+      ]
     },
     {
       "id": "ARC-009",
       "name": "Moatfield Village and Ossuary",
-      "alternate_names": ["Moatfield Ossuary"],
+      "alternate_names": [
+        "Moatfield Ossuary"
+      ],
       "borden_number": "AkGv-65",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Early-to-Middle Ontario Iroquoian (Ancestral Wendat)",
@@ -153,12 +199,19 @@
       "excavation_history": "Discovered during athletic field renovation in 1997 and carefully excavated by Archaeological Services Inc. (Ronald F. Williamson) in collaboration with osteologist Susan Pfeiffer and Six Nations / Huron-Wendat representatives, followed by ceremonial reburial on-site and publication of Mercury Series Paper 163 (2003).",
       "chronology_notes": "Radiocarbon dates and Uren/early Middleport ceramic types firmly anchor the village and ossuary to ca. 1280-1320 CE, marking one of the earliest well-dated communal ossuaries in the Toronto region.",
       "heritage_status": "Reinterred and protected in perpetuity as an unmarked Indigenous burial ground in North York; registered in OASD.",
-      "source_ids": ["SRC-PC-017", "SRC-PC-018", "SRC-PC-021"]
+      "source_ids": [
+        "SRC-PC-017",
+        "SRC-PC-018",
+        "SRC-PC-021"
+      ]
     },
     {
       "id": "ARC-010",
       "name": "Tabor Hill Ossuaries",
-      "alternate_names": ["Taber Hill Ossuary", "Tabor Hill Burial Mounds"],
+      "alternate_names": [
+        "Taber Hill Ossuary",
+        "Tabor Hill Burial Mounds"
+      ],
       "borden_number": "AkGt-5",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Middle Ontario Iroquoian (Middleport-era Ancestral Wendat)",
@@ -170,12 +223,18 @@
       "excavation_history": "Uncovered during housing-subdivision earthmoving in August 1956 and investigated by Walter A. Kenyon (Royal Ontario Museum) and C. S. Churcher (University of Toronto), published in Human Biology (1960). Following public advocacy and Indigenous ceremony, the Township of Scarborough preserved the hill as a dedicated cemetery park.",
       "chronology_notes": "Associated by ceramic affinities and regional settlement pairing with early-to-mid 14th-century Middleport villages in the Highland Creek basin.",
       "heritage_status": "Preserved as a designated municipal historic cemetery and protected park (Tabor Hill Memorial Park); registered in OASD.",
-      "source_ids": ["SRC-PC-017", "SRC-PC-019", "SRC-PC-021"]
+      "source_ids": [
+        "SRC-PC-017",
+        "SRC-PC-019",
+        "SRC-PC-021"
+      ]
     },
     {
       "id": "ARC-011",
       "name": "Alexandra Site",
-      "alternate_names": ["Alexandra Village Site"],
+      "alternate_names": [
+        "Alexandra Village Site"
+      ],
       "borden_number": "AkGt-53",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Middle Ontario Iroquoian (Middleport-era Ancestral Wendat)",
@@ -187,12 +246,18 @@
       "excavation_history": "Completely salvage excavated in 2000-2001 by Archaeological Services Inc. (ASI) prior to residential development, yielding one of Ontario's most complete datasets on Middleport village spatial organization.",
       "chronology_notes": "Diagnostic Middleport Oblique, Pound Necked, and Ontario Horizontal ceramics place occupation squarely in the mid-to-late 14th century CE.",
       "heritage_status": "Fully salvage excavated and documented in OASD; collections archived.",
-      "source_ids": ["SRC-PC-017", "SRC-PC-021", "SRC-PC-024"]
+      "source_ids": [
+        "SRC-PC-017",
+        "SRC-PC-021",
+        "SRC-PC-024"
+      ]
     },
     {
       "id": "ARC-012",
       "name": "Robb Site",
-      "alternate_names": ["Robb Village Site"],
+      "alternate_names": [
+        "Robb Village Site"
+      ],
       "borden_number": "AlGt-4",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Middle Ontario Iroquoian (Middleport-era Ancestral Wendat)",
@@ -204,12 +269,18 @@
       "excavation_history": "Investigated by Ontario Archaeological Society field crews in the 1950s (including William Donaldson and J. V. Wright's Middleport comparative studies) and later assessed by ASI in heritage management investigations.",
       "chronology_notes": "Typologically placed in the classic Middleport horizon (~1350-1400 CE), closely related to the nearby Milroy and Alexandra settlements.",
       "heritage_status": "Registered in OASD; partially preserved/monitored under municipal heritage planning.",
-      "source_ids": ["SRC-PC-004", "SRC-PC-017", "SRC-PC-021"]
+      "source_ids": [
+        "SRC-PC-004",
+        "SRC-PC-017",
+        "SRC-PC-021"
+      ]
     },
     {
       "id": "ARC-013",
       "name": "Milroy Site",
-      "alternate_names": ["Milroy Village Site"],
+      "alternate_names": [
+        "Milroy Village Site"
+      ],
       "borden_number": "AlGt-1",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Middle Ontario Iroquoian (Middleport-era Ancestral Wendat)",
@@ -221,12 +292,18 @@
       "excavation_history": "Excavated and analyzed in the mid-20th century by Ontario Archaeological Society researchers and incorporated into J. V. Wright's Ontario Iroquois Tradition synthesis and modern ASI regional settlement models.",
       "chronology_notes": "Ceramic seriation places Milroy in the classic late 14th-century Middleport phase (~1350-1400 CE).",
       "heritage_status": "Registered in OASD.",
-      "source_ids": ["SRC-PC-004", "SRC-PC-017", "SRC-PC-021"]
+      "source_ids": [
+        "SRC-PC-004",
+        "SRC-PC-017",
+        "SRC-PC-021"
+      ]
     },
     {
       "id": "ARC-014",
       "name": "Black Creek Site",
-      "alternate_names": ["Black Creek Village Site"],
+      "alternate_names": [
+        "Black Creek Village Site"
+      ],
       "borden_number": "AkGv-11",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Middle-to-Late Ontario Iroquoian (Ancestral Wendat)",
@@ -238,12 +315,17 @@
       "excavation_history": "Excavated by University of Toronto archaeologist J. Norman Emerson in 1948 as part of his foundational doctoral research on Ontario Iroquoian archaeology.",
       "chronology_notes": "Ceramic typology places Black Creek in the early 15th century (~1400-1450 CE), serving as a predecessor community in the Black Creek sequence culminating in the coalescent Parsons village.",
       "heritage_status": "Registered in OASD; largely impacted by mid-20th-century urban development following salvage documentation.",
-      "source_ids": ["SRC-PC-017", "SRC-PC-022"]
+      "source_ids": [
+        "SRC-PC-017",
+        "SRC-PC-022"
+      ]
     },
     {
       "id": "ARC-015",
       "name": "Downsview Site",
-      "alternate_names": ["Downsview Village Site"],
+      "alternate_names": [
+        "Downsview Village Site"
+      ],
       "borden_number": "AkGu-13",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Late Ontario Iroquoian (Ancestral Wendat)",
@@ -255,12 +337,18 @@
       "excavation_history": "Investigated by J. Norman Emerson in the late 1940s and 1950s and re-analyzed by Ronald F. Williamson and David A. Robertson (1998) within the Black Creek/Humber community synthesis.",
       "chronology_notes": "Ceramic seriation places occupation in the early-to-mid 15th century, chronologically bridging Black Creek (AkGv-11) and Parsons (AkGv-8).",
       "heritage_status": "Registered in OASD; heavily urbanized.",
-      "source_ids": ["SRC-PC-017", "SRC-PC-022"]
+      "source_ids": [
+        "SRC-PC-017",
+        "SRC-PC-022"
+      ]
     },
     {
       "id": "ARC-016",
       "name": "Jackes Site",
-      "alternate_names": ["Jackes Village Site", "Eglinton-Avenue Road Site"],
+      "alternate_names": [
+        "Jackes Village Site",
+        "Eglinton-Avenue Road Site"
+      ],
       "borden_number": "AkGu-3",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Late Ontario Iroquoian (Ancestral Wendat)",
@@ -272,12 +360,17 @@
       "excavation_history": "First documented by Ontario Provincial Archaeologist David Boyle in the late 19th century on the Baldwin Jackes property, with later collections analyzed by W. C. Noble and modern Toronto regional syntheses.",
       "chronology_notes": "Dated via ceramic seriation to the mid-15th century (~1450-1480 CE), preceding later Upper Don sites like Risebrough and Keffer.",
       "heritage_status": "Registered in OASD; destroyed by early 20th-century residential urbanization; museum collections curated at the ROM and Canadian Museum of History.",
-      "source_ids": ["SRC-PC-017", "SRC-PC-021"]
+      "source_ids": [
+        "SRC-PC-017",
+        "SRC-PC-021"
+      ]
     },
     {
       "id": "ARC-017",
       "name": "Parsons Site",
-      "alternate_names": ["Parsons Village Site"],
+      "alternate_names": [
+        "Parsons Village Site"
+      ],
       "borden_number": "AkGv-8",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Late Ontario Iroquoian (Ancestral Wendat Coalescent Community)",
@@ -289,12 +382,19 @@
       "excavation_history": "Extensively excavated by J. Norman Emerson (University of Toronto) in 1952 and by Archaeological Services Inc. (ASI) during 1989-1990 salvage investigations, synthesized in the landmark 1998 Ontario Archaeology double issue (Nos. 65/66).",
       "chronology_notes": "Traditionally dated ca. 1450-1480 CE via ceramic seriation; recent regional AMS radiocarbon revisions (Birch et al. 2021) indicate coalescent north-shore sites like Parsons likely span the late 15th into early 16th century.",
       "heritage_status": "Registered in OASD; remaining portions protected within parkland/institutional corridors.",
-      "source_ids": ["SRC-PC-003", "SRC-PC-017", "SRC-PC-022", "SRC-PC-030"]
+      "source_ids": [
+        "SRC-PC-003",
+        "SRC-PC-017",
+        "SRC-PC-022",
+        "SRC-PC-030"
+      ]
     },
     {
       "id": "ARC-018",
       "name": "Risebrough Site",
-      "alternate_names": ["Risebrough Village Site"],
+      "alternate_names": [
+        "Risebrough Village Site"
+      ],
       "borden_number": "AkGu-10",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Late Ontario Iroquoian (Ancestral Wendat)",
@@ -306,12 +406,17 @@
       "excavation_history": "Investigated by avocational and University of Toronto archaeologists in the mid-20th century, with assemblages cataloged in regional Wendat settlement studies (Williamson 2014; Birch 2012).",
       "chronology_notes": "Assigned via ceramic seriation to the late 15th century CE within the Don River ancestral Wendat relocation sequence.",
       "heritage_status": "Registered in OASD.",
-      "source_ids": ["SRC-PC-017", "SRC-PC-030"]
+      "source_ids": [
+        "SRC-PC-017",
+        "SRC-PC-030"
+      ]
     },
     {
       "id": "ARC-019",
       "name": "Uxbridge Ossuary",
-      "alternate_names": ["Uxbridge Communal Burial Pit"],
+      "alternate_names": [
+        "Uxbridge Communal Burial Pit"
+      ],
       "borden_number": "BbGt-1",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Late Ontario Iroquoian (Ancestral Wendat)",
@@ -323,12 +428,18 @@
       "excavation_history": "Excavated in 1975-1977 by Patsy Cook and the Ontario Archaeological Society under permit, with comprehensive osteological analysis led by Susan Pfeiffer (University of Guelph / University of Toronto).",
       "chronology_notes": "Radiocarbon dated to ca. A.D. 1490 +/- 80 (calibrated late 15th to early 16th century). Distinct from the Early Paleo-Indian Udora site (BbGt-4) located in the same Borden block.",
       "heritage_status": "Registered in OASD; reburial and stewardship conducted with Indigenous consultation.",
-      "source_ids": ["SRC-PC-017", "SRC-PC-021", "SRC-PC-025"]
+      "source_ids": [
+        "SRC-PC-017",
+        "SRC-PC-021",
+        "SRC-PC-025"
+      ]
     },
     {
       "id": "ARC-020",
       "name": "White Site",
-      "alternate_names": ["White Village Site"],
+      "alternate_names": [
+        "White Village Site"
+      ],
       "borden_number": "AlGt-32",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Late Ontario Iroquoian (Ancestral Wendat)",
@@ -340,12 +451,18 @@
       "excavation_history": "Excavated in the mid-1970s (Tripp 1978; William Finlayson) as part of the New Toronto International Airport (Pickering) archaeological survey and rescue program.",
       "chronology_notes": "Traditionally dated ca. 1450-1500 CE alongside Draper; under the Manning/Birch (2018, 2021) West Duffins radiocarbon revision, the associated Duffins cluster shifts into the early-to-mid 16th century.",
       "heritage_status": "Registered in OASD; situated within federally owned Pickering lands / Rouge Park buffer.",
-      "source_ids": ["SRC-PC-001", "SRC-PC-016", "SRC-PC-030"]
+      "source_ids": [
+        "SRC-PC-001",
+        "SRC-PC-016",
+        "SRC-PC-030"
+      ]
     },
     {
       "id": "ARC-021",
       "name": "Keffer Site",
-      "alternate_names": ["Keffer Village Site"],
+      "alternate_names": [
+        "Keffer Village Site"
+      ],
       "borden_number": "AkGv-14",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Late Ontario Iroquoian (Ancestral Wendat Coalescent Village)",
@@ -357,12 +474,19 @@
       "excavation_history": "Excavated in 1985 and 1988 by William D. Finlayson and the Museum of Indian Archaeology (London) ahead of suburban residential construction in Vaughan.",
       "chronology_notes": "Traditionally assigned to ca. 1480-1520 CE by ceramic seriation; regional Bayesian AMS modeling (Birch et al. 2021) demonstrates that north-shore coalescent sites of this class occupied slightly later 16th-century windows than once assumed.",
       "heritage_status": "Salvage excavated and registered in OASD; collections curated at the Museum of Ontario Archaeology.",
-      "source_ids": ["SRC-PC-003", "SRC-PC-017", "SRC-PC-023", "SRC-PC-030"]
+      "source_ids": [
+        "SRC-PC-003",
+        "SRC-PC-017",
+        "SRC-PC-023",
+        "SRC-PC-030"
+      ]
     },
     {
       "id": "ARC-022",
       "name": "Draper Site",
-      "alternate_names": ["Draper Coalescent Village"],
+      "alternate_names": [
+        "Draper Coalescent Village"
+      ],
       "borden_number": "AlGt-2",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Late Ontario Iroquoian (Ancestral Wendat Coalescent Town)",
@@ -374,12 +498,20 @@
       "excavation_history": "Extensively excavated in 1975 and 1978 by William D. Finlayson (Museum of Indian Archaeology / National Museum of Man) during rescue archaeology for the proposed Pickering Airport, published in Mercury Series Paper No. 130 (1985).",
       "chronology_notes": "LANDMARK CHRONOLOGICAL REVISION: Traditionally dated ca. 1450-1500 CE via ceramic seriation; Manning, Birch et al. (2018, Science Advances) re-dated Draper via high-precision Bayesian AMS radiocarbon modeling to 1528-1544 CE (68.2% HPD; 1523-1555 CE at 95.4%), pushing village coalescence ~50-80 years later into the 16th century.",
       "heritage_status": "Salvage excavated and registered in OASD; federally held Pickering lands; curated at Museum of Ontario Archaeology.",
-      "source_ids": ["SRC-PC-001", "SRC-PC-002", "SRC-PC-003", "SRC-PC-016", "SRC-PC-030"]
+      "source_ids": [
+        "SRC-PC-001",
+        "SRC-PC-002",
+        "SRC-PC-003",
+        "SRC-PC-016",
+        "SRC-PC-030"
+      ]
     },
     {
       "id": "ARC-023",
       "name": "Boyd Site",
-      "alternate_names": ["Boyd Village Site"],
+      "alternate_names": [
+        "Boyd Village Site"
+      ],
       "borden_number": "AkGv-3",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Late Ontario Iroquoian (Ancestral Wendat)",
@@ -391,12 +523,18 @@
       "excavation_history": "Investigated by avocational, Ontario Archaeological Society, and TRCA archaeologists from the mid-20th century onward.",
       "chronology_notes": "Ceramic seriation places Boyd in the early-to-mid 16th century within the East Humber village sequence alongside Seed-Barker and McKenzie-Woodbridge.",
       "heritage_status": "Protected within Toronto and Region Conservation Authority (TRCA) lands; registered in OASD.",
-      "source_ids": ["SRC-PC-017", "SRC-PC-030"]
+      "source_ids": [
+        "SRC-PC-017",
+        "SRC-PC-030"
+      ]
     },
     {
       "id": "ARC-024",
       "name": "Seed-Barker Site",
-      "alternate_names": ["Seed Site", "Barker Site"],
+      "alternate_names": [
+        "Seed Site",
+        "Barker Site"
+      ],
       "borden_number": "AkGv-1",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Late Ontario Iroquoian (Ancestral Wendat Coalescent Village)",
@@ -408,12 +546,19 @@
       "excavation_history": "First documented by Rowland Orr in 1895 and tested by J. Norman Emerson in the 1950s; from 1975 to 2005 it operated as Ontario's premier hand-excavated educational archaeological field school (TRCA, ROM, York University, Trent University, and OAS).",
       "chronology_notes": "Traditionally dated ca. 1500-1550 CE; forms the central node in the East Humber Ancestral Wendat sequence (Boyd -> Seed-Barker -> Skandatut -> Kleinburg Ossuary), which recent regional radiocarbon work places firmly through the mid-to-late 16th century.",
       "heritage_status": "Protected in perpetuity on Toronto and Region Conservation Authority (TRCA) property; registered in OASD.",
-      "source_ids": ["SRC-PC-017", "SRC-PC-028", "SRC-PC-030"]
+      "source_ids": [
+        "SRC-PC-017",
+        "SRC-PC-028",
+        "SRC-PC-030"
+      ]
     },
     {
       "id": "ARC-025",
       "name": "Aurora (Old Fort) Site",
-      "alternate_names": ["Old Fort Site", "Old Indian Fort"],
+      "alternate_names": [
+        "Old Fort Site",
+        "Old Indian Fort"
+      ],
       "borden_number": "BaGu-2",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Late Ontario Iroquoian (Ancestral Wendat)",
@@ -425,12 +570,18 @@
       "excavation_history": "Long known to 19th-century settlers as the 'Old Indian Fort'; scientifically tested by J. Norman Emerson (University of Toronto) in 1947 and 1957, with subsequent faunal (Chiles / Stewart) and regional ceramic re-analyses (Birch & Williamson).",
       "chronology_notes": "Registered officially in Ontario archaeological literature as BaGu-2 (some secondary compilations also cite BaGu-27 / legacy code 7Yk27). Ceramic seriation and regional synthesis place occupation in the late 15th to mid-16th century CE.",
       "heritage_status": "Registered in OASD; partially protected/monitored under municipal heritage oversight.",
-      "source_ids": ["SRC-PC-017", "SRC-PC-030"]
+      "source_ids": [
+        "SRC-PC-017",
+        "SRC-PC-030"
+      ]
     },
     {
       "id": "ARC-026",
       "name": "McKenzie-Woodbridge Site",
-      "alternate_names": ["Woodbridge Site", "McKenzie Site"],
+      "alternate_names": [
+        "Woodbridge Site",
+        "McKenzie Site"
+      ],
       "borden_number": "AkGv-2",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Late Ontario Iroquoian (Ancestral Wendat)",
@@ -442,12 +593,17 @@
       "excavation_history": "Excavated by J. Norman Emerson (University of Toronto) in the late 1940s and 1950s and subsequently assessed by David G. Smith and ASI in regional heritage investigations.",
       "chronology_notes": "Ceramic seriation and regional Humber valley sequencing place occupation in the mid-to-late 16th century CE.",
       "heritage_status": "Registered in OASD; partially impacted by historic urbanization.",
-      "source_ids": ["SRC-PC-017", "SRC-PC-030"]
+      "source_ids": [
+        "SRC-PC-017",
+        "SRC-PC-030"
+      ]
     },
     {
       "id": "ARC-027",
       "name": "Spang Site",
-      "alternate_names": ["Spang Coalescent Village"],
+      "alternate_names": [
+        "Spang Coalescent Village"
+      ],
       "borden_number": "AlGt-66",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Late Ontario Iroquoian (Ancestral Wendat Coalescent Town)",
@@ -459,12 +615,20 @@
       "excavation_history": "Tested in 1978-1979 by Brian Hayden and Michael Carter (University of Toronto / Museum of Indian Archaeology) and sampled for short-lived botanical AMS radiocarbon dating by the Dating Iroquoia team (Manning, Birch et al. 2018).",
       "chronology_notes": "LANDMARK CHRONOLOGICAL REVISION: Traditionally estimated at ca. 1475-1525 CE; Manning, Birch et al. (2018) Bayesian AMS modeling re-dated Spang to 1551-1577 CE (68.2% HPD; 1543-1591 CE at 95.4%), bridging Draper and Mantle across the mid-to-late 16th century.",
       "heritage_status": "Protected in situ within federally managed Pickering/Rouge corridor lands; registered in OASD.",
-      "source_ids": ["SRC-PC-001", "SRC-PC-002", "SRC-PC-003", "SRC-PC-015", "SRC-PC-030"]
+      "source_ids": [
+        "SRC-PC-001",
+        "SRC-PC-002",
+        "SRC-PC-003",
+        "SRC-PC-015",
+        "SRC-PC-030"
+      ]
     },
     {
       "id": "ARC-028",
       "name": "Skandatut Site",
-      "alternate_names": ["Skandatut Village Site"],
+      "alternate_names": [
+        "Skandatut Village Site"
+      ],
       "borden_number": "AlGv-193",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Late Ontario Iroquoian (Ancestral Wendat)",
@@ -476,12 +640,20 @@
       "excavation_history": "Documented through Stage 1-3 archaeological assessments by ASI and preserved unexcavated through landmark land-transfer and heritage conservation agreements involving the Huron-Wendat Nation, Archaeological Conservancy of Canada, and municipal/provincial partners.",
       "chronology_notes": "Ceramic seriation, proximity to Kleinburg Ossuary (AlGv-1), and regional AMS comparisons place Skandatut in the late 16th century CE (ca. 1550-1600 CE).",
       "heritage_status": "Permanently preserved in situ through a landmark Indigenous-conservation land stewardship agreement; registered in OASD.",
-      "source_ids": ["SRC-PC-003", "SRC-PC-017", "SRC-PC-025", "SRC-PC-030"]
+      "source_ids": [
+        "SRC-PC-003",
+        "SRC-PC-017",
+        "SRC-PC-025",
+        "SRC-PC-030"
+      ]
     },
     {
       "id": "ARC-029",
       "name": "Kleinburg Ossuary (Thonnakona)",
-      "alternate_names": ["Thonnakona Ossuary", "Kleinburg Burial Pit"],
+      "alternate_names": [
+        "Thonnakona Ossuary",
+        "Kleinburg Burial Pit"
+      ],
       "borden_number": "AlGv-1",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Late Ontario Iroquoian / Early Contact-Era Ancestral Wendat",
@@ -493,12 +665,20 @@
       "excavation_history": "Excavated in 1970 by F. Jerome Melbye (University of Toronto) following salvage discovery; extensively analyzed by Melbye and Susan Pfeiffer, and ceremonially reinterred in 2013 in collaboration with the Huron-Wendat Nation at the Thonnakona Ossuary sanctuary.",
       "chronology_notes": "Presence of early European copper/brass and early glass beads corroborates a late 16th to earliest 17th century date (ca. 1580-1610 CE), fully consistent with Manning and Birch's (2018, 2021) redating of late north-shore Wendat persistence.",
       "heritage_status": "Ceremonially reinterred (2013) and permanently protected in partnership with the Huron-Wendat Nation; registered in OASD.",
-      "source_ids": ["SRC-PC-003", "SRC-PC-017", "SRC-PC-021", "SRC-PC-025"]
+      "source_ids": [
+        "SRC-PC-003",
+        "SRC-PC-017",
+        "SRC-PC-021",
+        "SRC-PC-025"
+      ]
     },
     {
       "id": "ARC-030",
       "name": "Mantle (Jean-Baptiste Laine) Site",
-      "alternate_names": ["Jean-Baptiste Laine Site", "Mantle Site"],
+      "alternate_names": [
+        "Jean-Baptiste Laine Site",
+        "Mantle Site"
+      ],
       "borden_number": "AlGt-334",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Late Ontario Iroquoian / Contact-Era Ancestral Wendat Coalescent Town",
@@ -510,12 +690,22 @@
       "excavation_history": "Completely salvage excavated between 2003 and 2005 by Archaeological Services Inc. (Ronald F. Williamson and Jennifer Birch) ahead of residential development; renamed the Jean-Baptiste Laine Site in honour of a decorated Huron-Wendat WWII veteran; published in the 2013 AltaMira monograph.",
       "chronology_notes": "LANDMARK CHRONOLOGICAL REVOLUTION: Traditionally dated ca. 1500-1530 CE from ceramic seriation and scarcity of European goods. Manning, Birch et al. (2018, Science Advances, IntCal13) re-dated Mantle via Bayesian AMS modeling to 1596-1618 CE (68.2% HPD; 1587-1623 CE at 95.4%), refined under IntCal20 by Birch et al. (2021, American Antiquity) to 1599-1614 CE (68.2% HPD)—proving Mantle was near-contemporary with Champlain's 1615 visit to Wendake and that European goods diffused unevenly across regional alliances.",
       "heritage_status": "Fully salvage excavated and documented in OASD; ceremonial commemoration with Huron-Wendat Nation; artifacts curated for study.",
-      "source_ids": ["SRC-PC-001", "SRC-PC-002", "SRC-PC-003", "SRC-PC-015", "SRC-PC-017", "SRC-PC-030"]
+      "source_ids": [
+        "SRC-PC-001",
+        "SRC-PC-002",
+        "SRC-PC-003",
+        "SRC-PC-015",
+        "SRC-PC-017",
+        "SRC-PC-030"
+      ]
     },
     {
       "id": "ARC-031",
       "name": "Warminster Site (Cahiague)",
-      "alternate_names": ["Cahiague", "Warminster Village"],
+      "alternate_names": [
+        "Cahiague",
+        "Warminster Village"
+      ],
       "borden_number": "BdGv-1",
       "period": "Late Woodland / Ancestral Wendat",
       "cultural_affiliation": "Historic Huron-Wendat (Arendarhonon / Rock Nation Principal Town)",
@@ -527,12 +717,21 @@
       "excavation_history": "Excavated extensively by T. F. McIlwraith and J. Norman Emerson (University of Toronto) from 1946 through 1970, and re-sampled with short-lived botanicals and a wiggle-matched wood post by Manning, Birch et al. (2018).",
       "chronology_notes": "Manning, Birch et al. (2018) Bayesian AMS modeling (68.2% HPD: 1585-1624 CE) independently confirmed Warminster's compatibility with Champlain's 1615-1616 visit, while simultaneously demonstrating that Mantle (AlGt-334) to the south was near-contemporary despite possessing far fewer European trade goods.",
       "heritage_status": "Designated National Historic Site of Canada (Cahiague); registered in OASD; partially protected.",
-      "source_ids": ["SRC-PC-001", "SRC-PC-002", "SRC-PC-003", "SRC-PC-017", "SRC-PC-020"]
+      "source_ids": [
+        "SRC-CT-004",
+        "SRC-PC-001",
+        "SRC-PC-002",
+        "SRC-PC-003",
+        "SRC-PC-017"
+      ]
     },
     {
       "id": "ARC-032",
       "name": "Bead Hill Site (Ganatsekwyagon)",
-      "alternate_names": ["Ganatsekwyagon", "Rouge Seneca Village"],
+      "alternate_names": [
+        "Ganatsekwyagon",
+        "Rouge Seneca Village"
+      ],
       "borden_number": "AkGs-5",
       "period": "Contact / Haudenosaunee",
       "cultural_affiliation": "Haudenosaunee (Seneca North-Shore Settlement)",
@@ -544,12 +743,19 @@
       "excavation_history": "Documented since the 19th century and professionally surveyed by Parks Canada and provincial archaeologists (Poulton; Kapches / ASI), intentionally preserved largely unexcavated as a protected federal heritage resource.",
       "chronology_notes": "Registered officially in OASD and Parks Canada documentation as AkGs-5 (with associated component AkGs-8). Historical French maps (e.g., Jolliet, Franquelin), Jesuit/Sulpician accounts, and glass bead chronologies firmly date occupation to ca. 1665-1687 CE, ending with Denonville's 1687 campaign and subsequent Anishinaabeg (Mississauga) expansion onto the north shore.",
       "heritage_status": "Designated National Historic Site of Canada (1991) within Rouge National Urban Park; strictly protected in situ.",
-      "source_ids": ["SRC-PC-027", "SRC-PC-028", "SRC-PC-029"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-PC-028",
+        "SRC-PC-029"
+      ]
     },
     {
       "id": "ARC-033",
       "name": "Teiaiagon (Baby Point)",
-      "alternate_names": ["Taiaiagon", "Baby Point Seneca Village"],
+      "alternate_names": [
+        "Taiaiagon",
+        "Baby Point Seneca Village"
+      ],
       "borden_number": null,
       "period": "Contact / Haudenosaunee",
       "cultural_affiliation": "Haudenosaunee (Seneca), subsequently Mississauga Anishinaabeg",
@@ -561,7 +767,79 @@
       "excavation_history": "Early artifact collections and burial recoveries occurred haphazardly during 19th-century farming and 1912-1920s residential development of Baby Point; modern urban heritage assessments (ASI / City of Toronto) continue to monitor subsurface intact pockets.",
       "chronology_notes": "Borden number intentionally set to null at the top level because the historic village footprint spans multiple disturbed urban residential parcels at Baby Point; City of Toronto / OASD component registrations include AjGu-7 (alongside adjacent parcels AjGu-6 and AjGu-40). Historical French journals and trade-bead horizons date the Seneca town cleanly to ca. 1665-1687 CE before Mississauga settlement.",
       "heritage_status": "Commemorated by Ontario Heritage Trust and Toronto heritage plaques; urban archaeological monitoring area.",
-      "source_ids": ["SRC-PC-027", "SRC-PC-028"]
+      "source_ids": [
+        "SRC-CT-006",
+        "SRC-PC-028"
+      ]
+    },
+    {
+      "id": "ARC-034",
+      "name": "Hillerman Site",
+      "alternate_names": [
+        "Hillerman Camp"
+      ],
+      "borden_number": "AjGv-51",
+      "period": "Early Woodland",
+      "cultural_affiliation": "Late Archaic (Small Point / Crawford Knoll) to Early Woodland (Meadowood)",
+      "date_range_display": "ca. 1200–400 BCE",
+      "sort_year": -800,
+      "watershed": "Cooksville Creek (Lake Ontario Western Bench)",
+      "general_location": "City of Mississauga (Cooksville Creek plateau, generalized)",
+      "key_findings": "A compact (~66 m²), intact warm-season interior camp preserved on Fox Sand soils beneath a pre-1938 Lorne Park parish log cabin that shielded original soil horizons from modern grading. Yielded 945 Indigenous artifacts—predominantly Onondaga chert debitage, formal tools, a core, and calcined bone—highlighted by a diagnostic Early Woodland Meadowood side-notched projectile point alongside Late Archaic Crawford Knoll Small Point tools.",
+      "excavation_history": "Identified during a Fall 2000 Stage 2 assessment and completely excavated (Stages 3–4) by Fisher Archaeological Consulting prior to residential development; published by Jacqueline Fisher (2004) in KEWA (04-2/3: 1–22).",
+      "chronology_notes": "Typologically spans the Late Archaic Small Point (Crawford Knoll) to Early Woodland Meadowood transition (ca. 1200–400 BCE), providing rare undisturbed stratigraphic documentation of Early Woodland lithic exchange and seasonal camps along Mississauga's Iroquois Plain.",
+      "heritage_status": "Salvage-excavated under Ontario Heritage Act licensing; assemblage curated per provincial standards.",
+      "source_ids": [
+        "SRC-PC-007",
+        "SRC-PC-034"
+      ]
+    },
+    {
+      "id": "ARC-035",
+      "name": "Miller Site",
+      "alternate_names": [
+        "Miller Village (Pickering Phase Type Site)"
+      ],
+      "borden_number": "AlGs-1",
+      "period": "Late Woodland / Ancestral Wendat",
+      "cultural_affiliation": "Early Ontario Iroquoian (Pickering Phase — Type Site)",
+      "date_range_display": "ca. 1100–1215 CE",
+      "sort_year": 1150,
+      "watershed": "Duffins Creek",
+      "general_location": "City of Pickering (Duffins Creek drainage, Durham Region, generalized)",
+      "key_findings": "The foundational type site defining the Early Ontario Iroquoian Pickering Phase. Encompassed roughly 0.5 hectares surrounded by a single-row timber palisade enclosing six short, oval-to-oblong early longhouses, storage/refuse pits, multiple burial pits, early maize horticulture remains, and diagnostic dentate- and push-pull-decorated Pickering ceramics.",
+      "excavation_history": "Discovered during sand-and-gravel operations in late 1958 and excavated intensively between 1958 and 1961 by Dr. Walter A. Kenyon of the Royal Ontario Museum (ROM), who published the classic monograph The Miller Site (ROM Art and Archaeology Occasional Paper 14, 1968).",
+      "chronology_notes": "Classic radiocarbon assays and ceramic seriation place primary occupation in the 12th to early 13th century CE (commonly cited ca. 1100–1215 CE), bridging Princess Point horticultural beginnings and the 14th-century Middleport demographic surge.",
+      "heritage_status": "Excavated prior to historical gravel extraction; foundational type collection curated at the Royal Ontario Museum.",
+      "source_ids": [
+        "SRC-PC-017",
+        "SRC-PC-021",
+        "SRC-PC-031"
+      ]
+    },
+    {
+      "id": "ARC-036",
+      "name": "Withrow Site",
+      "alternate_names": [
+        "Withrow Avenue Ossuary",
+        "Riverdale Burial Site"
+      ],
+      "borden_number": "AkGu-1",
+      "period": "Late Woodland / Ancestral Wendat",
+      "cultural_affiliation": "Pre-Contact Indigenous / Ancestral Iroquoian",
+      "date_range_display": "Pre-Contact Late Woodland (ca. 1300–1500 CE, multi-component corridor context)",
+      "sort_year": 1350,
+      "watershed": "Lower Don River",
+      "general_location": "City of Toronto (Riverdale east bluff overlooking Lower Don Valley, generalized)",
+      "key_findings": "Multi-pit pre-contact ancestral Indigenous ossuary burial site situated on a well-drained sandy terrace commanding the eastern rim of the lower Don River valley. Nineteenth-century accounts recorded multiple burial pits (upwards of ~30 individuals in separate pits) accompanied by a ground-stone axe, slate chisel, knife, and chipped projectile points; additional ancestral human remains were uncovered nearby during municipal waterline upgrades in January 2024.",
+      "excavation_history": "First exposed during urban construction in June 1886 and investigated by Canadian Institute curator David Boyle (published 1887); critically re-evaluated in Mima Kapches's 1986 centennial Arch Notes study. Following the January 2024 waterline discovery, Archaeological Services Inc. (ASI), the City of Toronto, and Indigenous Nations initiated formal archaeological investigation and respectful repatriation/stewardship protocols.",
+      "chronology_notes": "Because 19th-century documentation lacked stratigraphic rigor, exact phase boundaries remain subject to ongoing Indigenous-led assessment; ossuary burial practices and associated artifacts align with Late Woodland Ancestral Iroquoian occupation along the lower Don corridor.",
+      "heritage_status": "Active protected burial-site investigation and Indigenous consultation zone under Ontario Heritage Act and Funeral, Burial and Cremation Services Act.",
+      "source_ids": [
+        "SRC-PC-017",
+        "SRC-PC-032",
+        "SRC-PC-033"
+      ]
     }
   ]
 }

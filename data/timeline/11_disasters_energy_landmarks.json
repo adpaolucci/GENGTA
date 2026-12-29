@@ -25,7 +25,6 @@
         "Lake Ontario"
       ],
       "place_ids": [
-        "PLC-IC-018",
         "PLC-PH-028",
         "PLC-PH-038",
         "PLC-ST-001"
@@ -173,7 +172,6 @@
         "Lake Ontario"
       ],
       "place_ids": [
-        "PLC-IC-018",
         "PLC-PH-028",
         "PLC-PH-038",
         "PLC-ST-001"
@@ -283,7 +281,6 @@
         "City of Toronto"
       ],
       "place_ids": [
-        "PLC-IC-018",
         "PLC-PH-028",
         "PLC-PH-038",
         "PLC-ST-001"
@@ -476,9 +473,9 @@
         "Barrie"
       ],
       "place_ids": [
+        "PLC-MN-032",
         "PLC-PH-028",
-        "PLC-ST-001",
-        "PLC-ST-008"
+        "PLC-ST-001"
       ],
       "entity_ids": [
         "ENT-UC-041"
@@ -620,7 +617,6 @@
         "Lake Ontario"
       ],
       "place_ids": [
-        "PLC-IC-018",
         "PLC-MN-001",
         "PLC-PH-028",
         "PLC-PH-038"
@@ -672,6 +668,39 @@
       ]
     },
     {
+      "id": "EVT-DE-037",
+      "title": "Commissioning of Camp Borden's Regional Emergency Government Headquarters ('Ontario Diefenbunker')",
+      "era": "modern_corridor",
+      "date_start": "1962",
+      "date_end": "1994",
+      "date_display": "1962–1994",
+      "date_precision": "year",
+      "sort_year": 1962.5,
+      "summary": "Constructed under Prime Minister John Diefenbaker's Cold War continuity-of-government program (Project BRIDGE) alongside the central Carp Diefenbunker and linked to a remote communications transmitter at Edenvale, the hardened underground Regional Emergency Government Headquarters (REGHQ) at Camp Borden became operational around 1962–1963 to shelter Ontario provincial and military leaders in the event of a Soviet nuclear attack, remaining in readiness until Cold War decommissioning in 1994.",
+      "significance": "Placed Simcoe County's premier military base at the hub of Ontario's Cold War nuclear civil-defence architecture, illustrating how geopolitical brinkmanship reshaped corridor defence infrastructure north of Toronto.",
+      "themes": [
+        "war_conflict",
+        "governance",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Camp Borden (CFB Borden)",
+        "Township of Essa",
+        "County of Simcoe"
+      ],
+      "place_ids": [
+        "PLC-MN-005",
+        "PLC-MN-034"
+      ],
+      "entity_ids": [
+        "ENT-IN-042"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-040"
+      ]
+    },
+    {
       "id": "EVT-DE-019",
       "title": "Opening of Raymond Moriyama's Ontario Science Centre in Don Mills",
       "era": "modern_corridor",
@@ -707,6 +736,41 @@
       "source_ids": [
         "SRC-BH-003",
         "SRC-DE-011"
+      ]
+    },
+    {
+      "id": "EVT-DE-038",
+      "title": "Crash of Air Canada Flight 621 Near Toronto International Airport (Toronto Gore / Woodbridge) and the Gibson Inquiry",
+      "era": "modern_corridor",
+      "date_start": "1970-07-05",
+      "date_end": "1971-01-29",
+      "date_display": "July 5, 1970 (Gibson Report January 29, 1971)",
+      "date_precision": "exact_day",
+      "sort_year": 1970.51,
+      "summary": "On July 5, 1970, Air Canada Flight 621—a McDonnell Douglas DC-8-63 (CF-TIW) arriving at Toronto International Airport (Malton) from Montreal en route to Los Angeles—suffered inadvertent airborne ground-spoiler deployment while roughly 60 feet above the runway, striking heavily, losing its No. 4 engine, and rupturing the right wing fuel tank; during the attempted go-around, in-flight right-wing explosions tore off the outer wing before the jet crashed into farmland in Toronto Gore Township (modern Castlemore in Brampton, widely identified in 1970 reports with nearby Woodbridge). All 109 people aboard (100 passengers and 9 crew) perished—then Canada's deadliest aviation disaster—prompting Exchequer Court of Canada Justice Hugh F. Gibson's (later of the Federal Court of Canada) January 29, 1971 Board of Inquiry report issuing eight safety recommendations.",
+      "significance": "Drove international engineering modifications to McDonnell Douglas DC-8 ground-spoiler arming controls, clearer flight-crew operating manuals, and stricter Transport Canada aviation oversight.",
+      "themes": [
+        "transportation",
+        "governance",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Toronto Gore Township (Castlemore / Brampton)",
+        "Woodbridge",
+        "Toronto International Airport (Malton)",
+        "Town (now City) of Mississauga"
+      ],
+      "place_ids": [
+        "PLC-MN-020",
+        "PLC-MN-021",
+        "PLC-ST-049"
+      ],
+      "entity_ids": [
+        "ENT-IE-041"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-038"
       ]
     },
     {
@@ -818,6 +882,42 @@
       "source_ids": [
         "SRC-BH-003",
         "SRC-DE-034"
+      ]
+    },
+    {
+      "id": "EVT-DE-039",
+      "title": "Official Public Opening of the CN Tower in Downtown Toronto (553.3 Metres)",
+      "era": "modern_corridor",
+      "date_start": "1976-06-26",
+      "date_end": null,
+      "date_display": "June 26, 1976",
+      "date_precision": "exact_day",
+      "sort_year": 1976.49,
+      "summary": "Built by Canadian National Railways over the downtown railway lands to solve urban television and radio broadcast interference from Toronto's rising Bay Street skyscrapers and designed by John Andrews in collaboration with WZMH Architects, the 553.3-metre slip-formed concrete CN Tower officially opened to the public on June 26, 1976, reigning for over three decades (1976–2007) as the world's tallest free-standing structure.",
+      "significance": "Became Toronto's globally recognized engineering and skyline emblem while anchoring regional microwave, television, and FM telecommunications across the entire Lake Ontario–Lake Simcoe corridor.",
+      "themes": [
+        "infrastructure",
+        "urbanization",
+        "culture"
+      ],
+      "place_names": [
+        "CN Tower",
+        "Union Station Railway Lands",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-043"
+      ],
+      "entity_ids": [
+        "ENT-CL-030",
+        "ENT-IN-008",
+        "ENT-MD-001"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-BH-003",
+        "SRC-DE-032"
       ]
     },
     {
@@ -955,7 +1055,6 @@
         "Metropolitan Toronto"
       ],
       "place_ids": [
-        "PLC-IC-018",
         "PLC-MN-001",
         "PLC-PH-038"
       ],
@@ -1091,6 +1190,45 @@
       "source_ids": [
         "SRC-DE-003",
         "SRC-OD-058"
+      ]
+    },
+    {
+      "id": "EVT-DE-040",
+      "title": "Air France Flight 358 Runway Overrun at Toronto Pearson International Airport and TSB Report A05H0002",
+      "era": "modern_corridor",
+      "date_start": "2005-08-02",
+      "date_end": "2007-12",
+      "date_display": "August 2, 2005 (TSB Report December 2007)",
+      "date_precision": "exact_day",
+      "sort_year": 2005.59,
+      "summary": "Landing during an intense afternoon thunderstorm on August 2, 2005, Air France Flight 358—an Airbus A340-313 (F-GLZQ) arriving from Paris—touched down long on wet Runway 24L at Toronto Pearson International Airport, overran the runway end into the Etobicoke Creek ravine beside Highway 401, and erupted in flames. All 309 occupants (297 passengers and 12 crew) evacuated before fire destroyed the fuselage, with zero fatalities and 12 serious injuries; the Transportation Safety Board of Canada's December 2007 Final Report (A05H0002) issued Recommendations A07-01 through A07-07.",
+      "significance": "Transformed Canadian airport runway-safety and airline weather standards—driving federal mandates for 300-metre Runway End Safety Areas (RESAs), convective-weather landing limits, and carry-on-free emergency evacuation procedures.",
+      "themes": [
+        "transportation",
+        "environment",
+        "governance",
+        "infrastructure"
+      ],
+      "place_names": [
+        "Toronto Pearson International Airport",
+        "Etobicoke Creek Ravine",
+        "City of Mississauga",
+        "City of Toronto"
+      ],
+      "place_ids": [
+        "PLC-MN-001",
+        "PLC-MN-003",
+        "PLC-MN-020",
+        "PLC-PH-015"
+      ],
+      "entity_ids": [
+        "ENT-IE-041",
+        "ENT-MD-014",
+        "ENT-MD-016"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-DE-039"
       ]
     },
     {

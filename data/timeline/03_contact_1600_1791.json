@@ -24,7 +24,6 @@
       ],
       "place_ids": [
         "PLC-IC-009",
-        "PLC-IC-012",
         "PLC-PH-029"
       ],
       "entity_ids": [
@@ -133,7 +132,6 @@
       "place_ids": [
         "PLC-IC-009",
         "PLC-IC-011",
-        "PLC-IC-012",
         "PLC-MN-035",
         "PLC-MN-036",
         "PLC-PH-029",
@@ -173,8 +171,6 @@
         "Humber River Mouth"
       ],
       "place_ids": [
-        "PLC-IC-003",
-        "PLC-IC-012",
         "PLC-IC-019",
         "PLC-IC-024",
         "PLC-MN-001",
@@ -196,7 +192,7 @@
         "SRC-CT-001",
         "SRC-CT-006",
         "SRC-CT-032",
-        "SRC-CT-042"
+        "SRC-PC-028"
       ]
     },
     {
@@ -222,7 +218,6 @@
       ],
       "place_ids": [
         "PLC-IC-009",
-        "PLC-IC-012",
         "PLC-MN-035",
         "PLC-PH-029"
       ],
@@ -395,7 +390,6 @@
       "place_ids": [
         "PLC-IC-009",
         "PLC-IC-010",
-        "PLC-IC-012",
         "PLC-PH-029"
       ],
       "entity_ids": [
@@ -469,7 +463,6 @@
       ],
       "place_ids": [
         "PLC-IC-009",
-        "PLC-IC-012",
         "PLC-PH-029"
       ],
       "entity_ids": [
@@ -645,7 +638,6 @@
         "Lake Simcoe"
       ],
       "place_ids": [
-        "PLC-IC-012",
         "PLC-PH-029"
       ],
       "entity_ids": [
@@ -685,8 +677,6 @@
       "place_ids": [
         "PLC-IC-001",
         "PLC-IC-002",
-        "PLC-IC-003",
-        "PLC-IC-004",
         "PLC-MN-001",
         "PLC-MN-007",
         "PLC-PH-017",
@@ -779,7 +769,7 @@
         "SRC-CT-006",
         "SRC-CT-007",
         "SRC-CT-032",
-        "SRC-CT-042"
+        "SRC-PC-028"
       ]
     },
     {
@@ -924,8 +914,6 @@
       ],
       "place_ids": [
         "PLC-IC-001",
-        "PLC-IC-003",
-        "PLC-IC-012",
         "PLC-IC-024",
         "PLC-MN-001",
         "PLC-MN-018",
@@ -944,7 +932,7 @@
       "source_ids": [
         "SRC-CT-006",
         "SRC-CT-032",
-        "SRC-CT-042"
+        "SRC-PC-028"
       ]
     },
     {
@@ -970,8 +958,6 @@
       ],
       "place_ids": [
         "PLC-IC-001",
-        "PLC-IC-003",
-        "PLC-IC-012",
         "PLC-IC-024",
         "PLC-MN-001",
         "PLC-MN-018",
@@ -990,7 +976,7 @@
       "source_ids": [
         "SRC-CT-006",
         "SRC-CT-032",
-        "SRC-CT-042"
+        "SRC-PC-028"
       ]
     },
     {
@@ -1063,8 +1049,6 @@
         "Toronto Carrying-Place Trail"
       ],
       "place_ids": [
-        "PLC-IC-003",
-        "PLC-IC-012",
         "PLC-IC-013",
         "PLC-IC-019",
         "PLC-MN-020",
@@ -1187,7 +1171,6 @@
         "Lake Simcoe"
       ],
       "place_ids": [
-        "PLC-IC-012",
         "PLC-IC-019",
         "PLC-PH-028",
         "PLC-PH-029"
@@ -1232,7 +1215,6 @@
       ],
       "place_ids": [
         "PLC-IC-011",
-        "PLC-IC-012",
         "PLC-IC-013",
         "PLC-IC-014",
         "PLC-IC-015",
@@ -1302,7 +1284,7 @@
       "source_ids": [
         "SRC-CT-006",
         "SRC-CT-032",
-        "SRC-CT-042"
+        "SRC-PC-028"
       ]
     },
     {
@@ -1499,7 +1481,6 @@
         "Lake Ontario-Lake Simcoe Corridor"
       ],
       "place_ids": [
-        "PLC-IC-012",
         "PLC-IC-019",
         "PLC-PH-028",
         "PLC-PH-029"
@@ -1579,7 +1560,6 @@
         "Lake Ontario-Lake Simcoe Corridor"
       ],
       "place_ids": [
-        "PLC-IC-012",
         "PLC-IC-019",
         "PLC-PH-028",
         "PLC-PH-029"
@@ -1616,7 +1596,6 @@
         "Toronto Carrying-Place Trail"
       ],
       "place_ids": [
-        "PLC-IC-003",
         "PLC-IC-008",
         "PLC-IC-019",
         "PLC-MN-001",
@@ -1658,8 +1637,6 @@
         "Lake Simcoe"
       ],
       "place_ids": [
-        "PLC-IC-003",
-        "PLC-IC-012",
         "PLC-IC-019",
         "PLC-PH-001",
         "PLC-PH-028",
@@ -1676,7 +1653,7 @@
       "source_ids": [
         "SRC-CT-021",
         "SRC-CT-022",
-        "SRC-CT-042"
+        "SRC-PC-028"
       ]
     },
     {
@@ -1702,8 +1679,6 @@
         "Toronto Carrying-Place Trail"
       ],
       "place_ids": [
-        "PLC-IC-003",
-        "PLC-IC-018",
         "PLC-IC-019",
         "PLC-IC-020",
         "PLC-MN-001",
@@ -1795,8 +1770,6 @@
         "Toronto Carrying-Place Trail"
       ],
       "place_ids": [
-        "PLC-IC-003",
-        "PLC-IC-012",
         "PLC-IC-019",
         "PLC-MN-001",
         "PLC-PH-028",

@@ -10,7 +10,12 @@
       "role": "Upper-tier federated metropolitan government",
       "biography_or_summary": "North America's pioneering federated two-tier metropolitan government, linking the City of Toronto with 12 (consolidated in 1967 to 5) suburban municipalities to finance regional waterworks, trunk sewers, arterial expressways, rapid transit, policing, and regional parkland while retaining local councils.",
       "corridor_connection": "Carved southern York County south of Steeles Avenue into an integrated metropolitan fiscal engine that enabled rapid postwar urbanization across North York, Scarborough, and Etobicoke.",
-      "source_ids": ["SRC-MD-001", "SRC-MD-002", "SRC-MD-023", "SRC-MD-024"]
+      "source_ids": [
+        "SRC-MD-001",
+        "SRC-MD-002",
+        "SRC-MD-023",
+        "SRC-MD-024"
+      ]
     },
     {
       "id": "ENT-MD-002",
@@ -20,7 +25,10 @@
       "role": "First Chairman of Metropolitan Toronto Council",
       "biography_or_summary": "Conservative lawyer, former Reeve of Forest Hill, and commanding first chair of Metropolitan Toronto nicknamed 'Big Daddy.' Forged consensus among 13 competing municipalities to build water/sewer trunk networks, regional parks, the Gardiner Expressway, the Don Valley Parkway, and subway expansion.",
       "corridor_connection": "Shaped the mid-century infrastructure spine of southern York County and established the administrative blueprint later adapted for York, Peel, and Durham Regions.",
-      "source_ids": ["SRC-MD-001", "SRC-MD-023"]
+      "source_ids": [
+        "SRC-MD-001",
+        "SRC-MD-023"
+      ]
     },
     {
       "id": "ENT-MD-003",
@@ -30,7 +38,10 @@
       "role": "Urban planner and landscape architect",
       "biography_or_summary": "Harvard-trained Canadian planner who, at age 27, was appointed director of planning for E. P. Taylor's Don Mills Developments, translating British New Town and Garden City ideals into Canada's prototype postwar planned suburb.",
       "corridor_connection": "Designed Don Mills (1952–1965) and later Flemingdon Park and Toronto Island parkland, establishing street hierarchy, greenbelt, and neighbourhood-unit patterns replicated across York, Peel, and Durham suburbs.",
-      "source_ids": ["SRC-MD-021", "SRC-MD-022"]
+      "source_ids": [
+        "SRC-MD-021",
+        "SRC-MD-022"
+      ]
     },
     {
       "id": "ENT-MD-004",
@@ -40,7 +51,10 @@
       "role": "Industrialist and corporate real estate developer",
       "biography_or_summary": "Financier behind Argus Corporation and Don Mills Developments Ltd., who quietly assembled roughly 2,000 acres of farmland in central North York to build Don Mills as a private-enterprise satellite town.",
       "corridor_connection": "Pioneered large-scale corporate land assembly and integrated residential-industrial suburban development in the Don River watershed.",
-      "source_ids": ["SRC-MD-021", "SRC-MD-022"]
+      "source_ids": [
+        "SRC-MD-021",
+        "SRC-MD-022"
+      ]
     },
     {
       "id": "ENT-MD-005",
@@ -50,7 +64,10 @@
       "role": "Regional watershed conservation and flood-management agency",
       "biography_or_summary": "Formed in 1957 by amalgamating four smaller watershed authorities (Humber, Don, Etobicoke-Mimico, and Rouge-Duffins-Highland-Petticoat) in direct response to Hurricane Hazel. Expropriated flood-prone valley lands and enforced strict floodplain development bans.",
       "corridor_connection": "Governs nine Lake Ontario–bound watersheds from Etobicoke Creek to Carruthers Creek, protecting hundreds of kilometres of urbanized river valleys and headwaters descending from the Oak Ridges Moraine.",
-      "source_ids": ["SRC-MD-018", "SRC-MD-019"]
+      "source_ids": [
+        "SRC-MD-018",
+        "SRC-MD-019"
+      ]
     },
     {
       "id": "ENT-MD-006",
@@ -60,7 +77,10 @@
       "role": "Lake Simcoe basin watershed management agency",
       "biography_or_summary": "Originated in 1951 as the Upper Holland Valley Conservation Authority and expanded across the broader Lake Simcoe basin to lead flood forecasting, agricultural stewardship, phosphorus monitoring, and implementation science under the Lake Simcoe Protection Plan.",
       "corridor_connection": "Monitors and manages the northern slope of the Oak Ridges Moraine, the Holland River/Marsh basin, and Lake Simcoe tributaries spanning northern York Region, northern Durham, and Simcoe County.",
-      "source_ids": ["SRC-MD-009", "SRC-MD-020"]
+      "source_ids": [
+        "SRC-MD-009",
+        "SRC-MD-020"
+      ]
     },
     {
       "id": "ENT-MD-007",
@@ -70,7 +90,10 @@
       "role": "Municipal rapid transit, streetcar, and bus operator",
       "biography_or_summary": "Reconstituted in 1954 as the Metropolitan Toronto transit operator; opened Canada's first subway on Yonge Street (March 30, 1954), followed by Bloor–Danforth (official opening February 25, 1966; public service February 26, 1966), the Line 1 extension into Vaughan (2017), Line 6 Finch West LRT (December 7, 2025), and Line 5 Eglinton Crosstown LRT (February 8, 2026).",
       "corridor_connection": "Forms the high-capacity urban transit core of the corridor and directly links Toronto into York Region via VMC and the advancing Yonge North Subway Extension.",
-      "source_ids": ["SRC-MD-001", "SRC-MD-026"]
+      "source_ids": [
+        "SRC-MD-001",
+        "SRC-MD-026"
+      ]
     },
     {
       "id": "ENT-MD-008",
@@ -80,7 +103,9 @@
       "role": "Regional commuter rail and inter-regional bus network",
       "biography_or_summary": "Established by the Government of Ontario in 1967 as Canada's first provincially operated regional commuter rail system, starting with the Lakeshore line and expanding across seven rail corridors including Georgetown/Kitchener (1974), Richmond Hill (1978), Milton (1981), Barrie (1982), and Stouffville (1982).",
       "corridor_connection": "Re-knit the Lake Ontario–Lake Simcoe corridor by rail, notably reviving the historic 1853 Northern Railway alignment from Union Station through Aurora, Newmarket, and Bradford to Barrie.",
-      "source_ids": ["SRC-MD-027"]
+      "source_ids": [
+        "SRC-MD-027"
+      ]
     },
     {
       "id": "ENT-MD-009",
@@ -90,7 +115,10 @@
       "role": "Provincial Crown transit planning and delivery agency",
       "biography_or_summary": "Created in 2006 to coordinate transportation across the Greater Toronto and Hamilton Area, absorbing GO Transit in 2009, launching UP Express in 2015, delivering Lines 5 and 6 LRTs (2025–2026), and overseeing the Ontario Line, Yonge North Subway Extension, and GO Expansion.",
       "corridor_connection": "Directs multi-billion-dollar rapid transit integration linking downtown Toronto, Pearson Airport, York Region, Peel, Durham, and Simcoe County.",
-      "source_ids": ["SRC-MD-026", "SRC-MD-027"]
+      "source_ids": [
+        "SRC-MD-026",
+        "SRC-MD-027"
+      ]
     },
     {
       "id": "ENT-MD-010",
@@ -100,7 +128,12 @@
       "role": "18th Premier of Ontario",
       "biography_or_summary": "Brampton-born Progressive Conservative premier whose June 3, 1971 cancellation of the Spadina Expressway halted inner-city freeway demolition in Toronto, and whose government oversaw the creation of Peel and Durham Regions, community colleges, and GO Transit expansion.",
       "corridor_connection": "Pivoted corridor transportation policy away from downtown expressways toward regional transit, suburban regional municipalities, and expanded higher education.",
-      "source_ids": ["SRC-MD-004", "SRC-MD-005", "SRC-MD-024", "SRC-MD-025"]
+      "source_ids": [
+        "SRC-MD-004",
+        "SRC-MD-005",
+        "SRC-MD-024",
+        "SRC-MD-025"
+      ]
     },
     {
       "id": "ENT-MD-011",
@@ -110,7 +143,10 @@
       "role": "Urban theorist, author, and civic activist",
       "biography_or_summary": "Author of 'The Death and Life of Great American Cities' who relocated to Toronto's Annex neighbourhood in 1968 and became an influential strategist and voice in the citizen coalition that stopped the Spadina Expressway.",
       "corridor_connection": "Helped redefine Toronto's urban planning culture in favour of walkable mixed-use neighbourhoods, streetcar retention, and adaptive reuse over highway-driven urban renewal.",
-      "source_ids": ["SRC-MD-021", "SRC-MD-025"]
+      "source_ids": [
+        "SRC-MD-021",
+        "SRC-MD-025"
+      ]
     },
     {
       "id": "ENT-MD-012",
@@ -120,7 +156,10 @@
       "role": "Citizen anti-expressway coalition",
       "biography_or_summary": "Broad-based alliance of neighbourhood associations, planners, academics, and residents opposing the southward extension of the Spadina Expressway through Cedarvale Ravine, the Annex, and Chinatown.",
       "corridor_connection": "Mobilized public hearings and political pressure that culminated in Premier Bill Davis's June 3, 1971 cancellation, terminating Metro's proposed inner-city expressway grid.",
-      "source_ids": ["SRC-MD-022", "SRC-MD-025"]
+      "source_ids": [
+        "SRC-MD-022",
+        "SRC-MD-025"
+      ]
     },
     {
       "id": "ENT-MD-013",
@@ -130,7 +169,11 @@
       "role": "Upper-tier regional council and service authority",
       "biography_or_summary": "Headquartered in Newmarket, York Region governs regional arterial roads, York Region Transit/Viva BRT, policing, public health, and the Lake Ontario-sourced York–Durham Sewage System and water trunk network across nine local municipalities.",
       "corridor_connection": "Engineered the water and wastewater piping north from Lake Ontario across the Oak Ridges Moraine that enabled York Region to grow from 169,248 residents (1971) to 1,173,334 (2021).",
-      "source_ids": ["SRC-MD-003", "SRC-MD-031", "SRC-MD-034"]
+      "source_ids": [
+        "SRC-MD-003",
+        "SRC-MD-031",
+        "SRC-MD-034"
+      ]
     },
     {
       "id": "ENT-MD-014",
@@ -140,7 +183,11 @@
       "role": "Upper-tier regional municipality",
       "biography_or_summary": "Governs regional water/wastewater, waste management, paramedic services, policing (Mississauga/Brampton), and regional planning across Mississauga, Brampton, and Caledon.",
       "corridor_connection": "Manages one of North America's largest logistics, aviation, and suburban immigration engines bordering the western edge of the Humber and Credit watersheds.",
-      "source_ids": ["SRC-MD-004", "SRC-MD-031", "SRC-MD-035"]
+      "source_ids": [
+        "SRC-MD-004",
+        "SRC-MD-031",
+        "SRC-MD-035"
+      ]
     },
     {
       "id": "ENT-MD-015",
@@ -150,7 +197,11 @@
       "role": "Upper-tier regional municipality",
       "biography_or_summary": "Headquartered in Whitby, Durham Region oversees regional transit (DRT), policing, water/sewer infrastructure (including shared York–Durham trunk facilities), and planning across eight municipalities from Pickering to Brock.",
       "corridor_connection": "Bridges the eastern corridor from Lake Ontario's nuclear-industrial and suburban shoreline north across the moraine to Lake Simcoe's eastern shore.",
-      "source_ids": ["SRC-MD-005", "SRC-MD-031", "SRC-MD-035"]
+      "source_ids": [
+        "SRC-MD-005",
+        "SRC-MD-031",
+        "SRC-MD-035"
+      ]
     },
     {
       "id": "ENT-MD-016",
@@ -160,7 +211,11 @@
       "role": "Single-tier municipal government",
       "biography_or_summary": "Created by Bill 103 despite non-binding local referenda opposing amalgamation across all six former Metro municipalities; consolidated municipal administration, policing, transit governance, and land-use planning under one Mayor and City Council.",
       "corridor_connection": "Governs the entire urban core south of Steeles Avenue, balancing inner-city densification, suburban transit equity, and housing affordability across 630 square kilometres.",
-      "source_ids": ["SRC-MD-006", "SRC-MD-024", "SRC-MD-033"]
+      "source_ids": [
+        "SRC-MD-006",
+        "SRC-MD-024",
+        "SRC-MD-033"
+      ]
     },
     {
       "id": "ENT-MD-017",
@@ -170,7 +225,12 @@
       "role": "22nd Premier of Ontario",
       "biography_or_summary": "Progressive Conservative premier whose 'Common Sense Revolution' enacted the 1998 City of Toronto amalgamation (Bill 103), leased Highway 407 ETR for 99 years (1999), downloaded provincial services to municipalities, and later enacted the Oak Ridges Moraine Conservation Act (2001).",
       "corridor_connection": "Reshaped the corridor's fiscal, municipal, highway-privatization, and environmental-statutory architecture at the turn of the 21st century.",
-      "source_ids": ["SRC-MD-006", "SRC-MD-007", "SRC-MD-024", "SRC-MD-028"]
+      "source_ids": [
+        "SRC-MD-006",
+        "SRC-MD-007",
+        "SRC-MD-024",
+        "SRC-MD-028"
+      ]
     },
     {
       "id": "ENT-MD-018",
@@ -180,7 +240,9 @@
       "role": "Private toll highway concessionaire",
       "biography_or_summary": "Consortium (historically led by Ferrovial, SNC-Lavalin/AtkinsRéalis, and Canada Pension Plan Investment Board) awarded a 99-year lease in 1999 for $3.1 billion to operate and collect tolls on the 108-km central Highway 407 electronic toll route.",
       "corridor_connection": "Operates the primary east–west northern bypass across Peel, Vaughan, Markham, and Pickering, shaping suburban freight and commuter patterns north of Highway 401.",
-      "source_ids": ["SRC-MD-028"]
+      "source_ids": [
+        "SRC-MD-028"
+      ]
     },
     {
       "id": "ENT-MD-019",
@@ -190,7 +252,10 @@
       "role": "Citizens' farmland and anti-airport coalitions",
       "biography_or_summary": "Successive grassroots organizations of farmers, rural residents, and conservationists who fought the March 2, 1972 federal–provincial airport announcement and January 30, 1973 formal expropriation of 18,600 acres in Pickering, Markham, and Uxbridge for over five decades until the official airport cancellation in January 2025.",
       "corridor_connection": "Preserved Class 1 farmland and Duffins/Rouge headwaters on the eastern flank of the corridor, laying the civic foundation for Rouge National Urban Park's expansion.",
-      "source_ids": ["SRC-MD-017", "SRC-MD-044"]
+      "source_ids": [
+        "SRC-MD-017",
+        "SRC-MD-044"
+      ]
     },
     {
       "id": "ENT-MD-020",
@@ -200,7 +265,10 @@
       "role": "Federal protected-areas stewardship agency",
       "biography_or_summary": "Administers Rouge National Urban Park under the 2015 Act, balancing ecological integrity, working heritage farmland, and First Nations advisory partnerships, and leading consultations (2025–2026) to integrate ~9,300 acres of former Pickering Airport lands.",
       "corridor_connection": "Stewards the largest contiguous protected green corridor linking Lake Ontario directly to the Oak Ridges Moraine.",
-      "source_ids": ["SRC-MD-010", "SRC-MD-017"]
+      "source_ids": [
+        "SRC-MD-010",
+        "SRC-MD-017"
+      ]
     },
     {
       "id": "ENT-MD-021",
@@ -210,7 +278,10 @@
       "role": "Grassroots watershed and moraine conservation coalition",
       "biography_or_summary": "Regional environmental alliance founded in 1989 that mobilized hydrological science, public rallies, and legal interventions during the 1999–2001 Richmond Hill urban-expansion hearings to win statutory protection for the Oak Ridges Moraine.",
       "corridor_connection": "Directly catalyzed the Oak Ridges Moraine Conservation Act (2001) and influenced the subsequent Greenbelt Act (2005).",
-      "source_ids": ["SRC-MD-007", "SRC-MD-045"]
+      "source_ids": [
+        "SRC-MD-007",
+        "SRC-MD-045"
+      ]
     },
     {
       "id": "ENT-MD-022",
@@ -220,7 +291,9 @@
       "role": "Non-profit ecological and agricultural stewardship body",
       "biography_or_summary": "Independent charitable organization established alongside the 2005 Greenbelt Act to fund ecological research, near-urban agriculture, trail linkages, and public education across Ontario's protected countryside.",
       "corridor_connection": "Supports working farms, moraine aquifers, and biodiversity corridors spanning Peel, York, Durham, and southern Simcoe.",
-      "source_ids": ["SRC-MD-008"]
+      "source_ids": [
+        "SRC-MD-008"
+      ]
     },
     {
       "id": "ENT-MD-023",
@@ -230,37 +303,11 @@
       "role": "Independent legislative oversight officer",
       "biography_or_summary": "Under Auditor General Bonnie Lysyk (2013–2023), issued the landmark August 9, 2023 Special Report on Changes to the Greenbelt, documenting irregular developer influence in the late-2022 removal of 7,400 acres across 15 sites.",
       "corridor_connection": "Directly precipitated the September 2023 policy reversal and enactment of Bill 136 restoring protected Greenbelt lands across York, Durham, and Peel.",
-      "source_ids": ["SRC-MD-011", "SRC-MD-015", "SRC-MD-016"]
-    },
-    {
-      "id": "ENT-MD-024",
-      "name": "Chippewas of Georgina Island First Nation",
-      "entity_type": "indigenous_nation",
-      "lifespan_or_active": "Ancestral–present (Williams Treaties First Nation)",
-      "role": "Anishinaabe (Ojibwe) First Nation government",
-      "biography_or_summary": "Self-governing Ojibwe First Nation residing on Georgina, Snake, and Fox Islands in southern Lake Simcoe (~930 registered members; 231 on-reserve in 2021, down from 261 in 2016), signatory to the 1923 Williams Treaties and 2018 settlement, and active partner in Lake Simcoe ecological protection.",
-      "corridor_connection": "Holds enduring Indigenous jurisdiction and stewardship directly within Lake Simcoe and the York Region Census Division.",
-      "source_ids": ["SRC-MD-031", "SRC-MD-036"]
-    },
-    {
-      "id": "ENT-MD-025",
-      "name": "Chippewas of Rama First Nation (Mnjikaning)",
-      "entity_type": "indigenous_nation",
-      "lifespan_or_active": "Ancestral–present (Williams Treaties First Nation)",
-      "role": "Anishinaabe (Ojibwe) First Nation government",
-      "biography_or_summary": "Ojibwe First Nation located at the northern outlet of Lake Simcoe beside the ancient Mnjikaning Fish Weirs (2,100+ registered members; 998 on-reserve in 2021, up from 878 in 2016); achieved major economic self-determination through Casino Rama and cultural revitalization.",
-      "corridor_connection": "Stewards the northern Lake Simcoe–Couchiching narrows that gave the entire corridor the Mohawk-derived name Tkaronto/Toronto.",
-      "source_ids": ["SRC-MD-031", "SRC-MD-036"]
-    },
-    {
-      "id": "ENT-MD-026",
-      "name": "Mississaugas of the Credit First Nation",
-      "entity_type": "indigenous_nation",
-      "lifespan_or_active": "Ancestral–present (New Credit Reserve since 1847)",
-      "role": "Anishinaabe (Mississauga Ojibwe) First Nation government",
-      "biography_or_summary": "Treaty signatory nation for the Toronto Purchase (Treaty 13) and Credit River/Peel treaties (2,400–2,800+ registered members; 775 on-reserve at New Credit 40A near Hagersville in 2021). Actively exercises consultation rights and treaty stewardship across the GTA.",
-      "corridor_connection": "Holds recognized treaty-partner authority across Toronto, Mississauga, Brampton, and southern York Region, partnering in Rouge National Urban Park, waterfront revitalization, and regional infrastructure consultations.",
-      "source_ids": ["SRC-MD-017", "SRC-MD-031", "SRC-MD-036"]
+      "source_ids": [
+        "SRC-MD-011",
+        "SRC-MD-015",
+        "SRC-MD-016"
+      ]
     },
     {
       "id": "ENT-MD-027",
@@ -270,7 +317,10 @@
       "role": "Public research university",
       "biography_or_summary": "Chartered in 1959 to serve metropolitan Toronto's baby-boom expansion, relocating its primary campus to Keele Street in North York in 1965 and opening a dedicated Markham Centre campus in 2024; now Canada's third-largest university.",
       "corridor_connection": "Anchors higher education, urban/environmental research, and subway-connected employment right along the Toronto–York Region boundary and in Markham Centre.",
-      "source_ids": ["SRC-MD-042", "SRC-MD-043"]
+      "source_ids": [
+        "SRC-MD-042",
+        "SRC-MD-043"
+      ]
     },
     {
       "id": "ENT-MD-028",
@@ -280,7 +330,9 @@
       "role": "Public college of applied arts and technology",
       "biography_or_summary": "Established in 1967 under Education Minister Bill Davis's provincial college network; operates major campuses at Newnham (North York), York University, Markham, and King Township (Eaton Hall estate).",
       "corridor_connection": "Trains technical, aviation, business, and health-sciences workforces across Toronto and York Region's suburban growth nodes.",
-      "source_ids": ["SRC-MD-042"]
+      "source_ids": [
+        "SRC-MD-042"
+      ]
     },
     {
       "id": "ENT-MD-029",
@@ -290,7 +342,9 @@
       "role": "Public college of applied arts and technology",
       "biography_or_summary": "Founded in 1967 with its flagship campus in Barrie (plus Orillia and regional campuses), anchoring skilled trades, automotive business, health, and hospitality training across Simcoe County.",
       "corridor_connection": "Acts as the primary post-secondary economic and demographic magnet at the northern Lake Simcoe end of the corridor.",
-      "source_ids": ["SRC-MD-042"]
+      "source_ids": [
+        "SRC-MD-042"
+      ]
     },
     {
       "id": "ENT-MD-030",
@@ -300,7 +354,9 @@
       "role": "Public STEM-focused research university",
       "biography_or_summary": "Founded in 2002 in Oshawa as the University of Ontario Institute of Technology, spearheading Durham Region's economic diversification from automotive assembly into clean energy, nuclear science, engineering, and computing.",
       "corridor_connection": "Anchors eastern corridor knowledge-economy transition alongside Durham College and Pickering/Darlington energy clusters.",
-      "source_ids": ["SRC-MD-042"]
+      "source_ids": [
+        "SRC-MD-042"
+      ]
     },
     {
       "id": "ENT-MD-031",
@@ -310,7 +366,9 @@
       "role": "Provincial public art museum",
       "biography_or_summary": "Created when collectors Robert and Signe McMichael donated their Kleinburg log gallery, 14 acres, and nearly 200 Canadian artworks to the Province of Ontario in 1965; today stewarding over 7,000 works including Group of Seven and Indigenous art.",
       "corridor_connection": "Preserves a major cultural landmark on the Humber River valley rim in Vaughan, connecting metropolitan arts institutions to rural York Region heritage.",
-      "source_ids": ["SRC-MD-042"]
+      "source_ids": [
+        "SRC-MD-042"
+      ]
     },
     {
       "id": "ENT-MD-032",
@@ -320,7 +378,9 @@
       "role": "Major regional amusement park and tourism employer",
       "biography_or_summary": "Developed by Taft Broadcasting and Great-West Life and opened May 23, 1981 on 330 acres along Highway 400 in Vaughan; Canada's largest theme park.",
       "corridor_connection": "Accelerated Highway 400 commercial-residential urbanization in Maple and central Vaughan during the 1980s and 1990s.",
-      "source_ids": ["SRC-MD-042"]
+      "source_ids": [
+        "SRC-MD-042"
+      ]
     },
     {
       "id": "ENT-MD-033",
@@ -330,7 +390,9 @@
       "role": "Provincial Crown infrastructure procurement and land-development agency",
       "biography_or_summary": "Delivers public-private transit procurement and oversees the Transit-Oriented Communities (TOC) program pairing high-density mixed-use housing directly with Ontario Line, Yonge North Subway Extension (Bridge & High Tech), and GO stations.",
       "corridor_connection": "Reshapes suburban arterial nodes like Langstaff/Richmond Hill Centre into high-rise transit districts intended to help offset rapid-transit capital costs.",
-      "source_ids": ["SRC-MD-043"]
+      "source_ids": [
+        "SRC-MD-043"
+      ]
     },
     {
       "id": "ENT-MD-034",
@@ -340,7 +402,9 @@
       "role": "GO Expansion On-Corridor Works delivery consortium",
       "biography_or_summary": "International rail-infrastructure consortium originally selected for Metrolinx's GO Expansion On-Corridor Works. In May 2025, Metrolinx terminated its 23-year operations and maintenance agreement with ONxpress Operations Inc. (Deutsche Bahn / Aecon), retaining Alstom for day-to-day GO rail operations; in August 2026, Metrolinx executed separate civil alliance contracts with ONxpress Civils Contractor General Partnership (Aecon / FCC Canada) to deliver track, signalling, and heavy civil upgrades.",
       "corridor_connection": "Executes major track widening, grade separations, and electrification enabling works along the Barrie and Stouffville lines across Toronto and York Region.",
-      "source_ids": ["SRC-MD-027"]
+      "source_ids": [
+        "SRC-MD-027"
+      ]
     }
   ]
 }

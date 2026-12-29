@@ -585,6 +585,62 @@
       "url": null,
       "identifier": null,
       "notes": "Civic heritage profile documenting Brig.-Gen. Harold Child Bickford's 1914 Scarborough Bluffs estate ('Ranelagh Park'), Rosa Breithaupt Hewetson and Herbert Spencer Clark's 1932 Guild of All Arts, and the architectural salvage sculpture garden acquired in 1978."
+    },
+    {
+      "id": "SRC-FE-048",
+      "title": "Town of Markham By-law 115-91: Renaming of 18th Avenue to Elgin Mills Road East",
+      "authors": [
+        "Town of Markham Council"
+      ],
+      "year": 1991,
+      "publisher": "Town of Markham (City of Markham)",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Markham By-law 115-91 (November 21, 1991)",
+      "notes": "Municipal street-naming by-law passed November 21, 1991 formally renaming historic 18th Avenue ('Peach's Sideroad') eastward across Markham to Elgin Mills Road East."
+    },
+    {
+      "id": "SRC-FE-049",
+      "title": "City of Markham Heritage Designation By-law 2014-87: Archibald Fenwick House (c. 1845)",
+      "authors": [
+        "City of Markham Council"
+      ],
+      "year": 2014,
+      "publisher": "City of Markham",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Markham By-law 2014-87 (June 24, 2014)",
+      "notes": "Part IV Ontario Heritage Act designation passed June 24, 2014 protecting Archibald Hugh Fenwick's c. 1845 Ontario Regency brick farmhouse originally erected at Cashel (relocated to 7 Heritage Corners Lane in Markham Heritage Estates)."
+    },
+    {
+      "id": "SRC-FE-050",
+      "title": "City of Markham Heritage Designation By-law 2024-34: McKinnon Homestead (c. 1858, 4044 Elgin Mills Road East)",
+      "authors": [
+        "City of Markham Council"
+      ],
+      "year": 2024,
+      "publisher": "City of Markham",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Markham By-law 2024-34 (February 28, 2024)",
+      "notes": "Part IV Ontario Heritage Act designation passed February 28, 2024 protecting the c. 1858 brick farmhouse associated with Red River Scottish settler Neil McKinnon (who settled the northwest Cashel quadrant c. 1815)."
+    },
+    {
+      "id": "SRC-FE-051",
+      "title": "City of Markham Heritage Designation By-law 2024-120 (as amended by By-law 2024-207): Summerfeldt-Toole House (c. 1855, 4075 Elgin Mills Road East)",
+      "authors": [
+        "City of Markham Council"
+      ],
+      "year": 2024,
+      "publisher": "City of Markham",
+      "source_type": "treaty_legal",
+      "tier": "tier1_primary",
+      "url": null,
+      "identifier": "Markham By-law 2024-120 (June 26, 2024) / By-law 2024-207 (November 20, 2024)",
+      "notes": "Part IV Ontario Heritage Act designation passed June 26, 2024 (legal description updated November 20, 2024 via By-law 2024-207) protecting William H. Summerfeldt's c. 1855 brick farmhouse in the southwest Cashel quadrant."
     }
   ]
 }

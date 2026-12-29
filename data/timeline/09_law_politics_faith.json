@@ -158,10 +158,10 @@
         "Home District"
       ],
       "place_ids": [
+        "PLC-MN-032",
         "PLC-PH-001",
         "PLC-PH-029",
         "PLC-PH-030",
-        "PLC-ST-008",
         "PLC-ST-016"
       ],
       "entity_ids": [
@@ -256,9 +256,9 @@
         "Kempenfelt Bay and Town of Barrie"
       ],
       "place_ids": [
+        "PLC-MN-032",
         "PLC-PH-029",
-        "PLC-PH-030",
-        "PLC-ST-008"
+        "PLC-PH-030"
       ],
       "entity_ids": [],
       "confidence": "verified",
@@ -425,8 +425,8 @@
         "Kempenfelt Bay and Town of Barrie"
       ],
       "place_ids": [
+        "PLC-MN-032",
         "PLC-ST-001",
-        "PLC-ST-008",
         "PLC-ST-029",
         "PLC-ST-045"
       ],

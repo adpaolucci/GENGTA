@@ -10,7 +10,10 @@
       "role": "Medical scientist, orthopedic surgeon, co-discoverer of insulin, and 1923 Nobel Laureate in Physiology or Medicine",
       "biography_or_summary": "Born on a farm near Alliston in Simcoe County (New Tecumseth), Frederick Banting graduated in medicine from the University of Toronto, served with distinction as a Canadian Army medical officer in the First World War (Military Cross), and conceived the crucial pancreatic-extract hypothesis in 1920. Working at the University of Toronto in 1921-1922 with Charles Best, James Collip, and J. J. R. Macleod, he co-discovered insulin—transforming Type 1 diabetes from a fatal diagnosis into a treatable condition—and shared the 1923 Nobel Prize before assigning the insulin patent (with Best and Collip) to the University of Toronto for $1 each to ensure public accessibility.",
       "corridor_connection": "Born and raised in Alliston (Simcoe County corridor), educated and conducted the 1921-1922 insulin discovery at the University of Toronto and Toronto General Hospital, and partnered with Connaught Laboratories in North York for global insulin production.",
-      "source_ids": ["SRC-CH-004", "SRC-CH-005"]
+      "source_ids": [
+        "SRC-CH-004",
+        "SRC-CH-005"
+      ]
     },
     {
       "id": "ENT-CL-002",
@@ -20,7 +23,10 @@
       "role": "Physiologist, biochemist, co-discoverer of insulin, and long-serving University of Toronto professor",
       "biography_or_summary": "A graduate student in physiology and biochemistry at the University of Toronto in the summer of 1921, Charles Best won a coin toss to assist Frederick Banting in J. J. R. Macleod's laboratory, conducting vital blood-sugar assays and pancreatic extraction experiments that led to the discovery of insulin. Though controversially omitted from the 1923 Nobel citation, Banting shared half of his prize money with Best, who later directed insulin production at Connaught Laboratories, succeeded Macleod as Chair of Physiology at U of T (1929), and co-pioneered purified heparin and dried blood serum during the Second World War.",
       "corridor_connection": "Spent his entire scientific career in Toronto at the University of Toronto (Banting and Best Department of Medical Research) and Connaught Laboratories in North York.",
-      "source_ids": ["SRC-CH-004", "SRC-CH-005"]
+      "source_ids": [
+        "SRC-CH-004",
+        "SRC-CH-005"
+      ]
     },
     {
       "id": "ENT-CL-003",
@@ -30,7 +36,10 @@
       "role": "Biochemist who purified clinical-grade insulin and pioneering Canadian endocrinologist",
       "biography_or_summary": "Born in Belleville, Ontario, and earning his PhD in biochemistry at the University of Toronto, James Collip joined the University of Toronto insulin team on sabbatical from the University of Alberta in late 1921. His critical biochemical breakthrough in January 1922 produced the first safe, purified, clinically effective pancreatic extract administered to 14-year-old Leonard Thompson at Toronto General Hospital, earning him a share of Macleod's 1923 Nobel Prize award before he went on to isolate parathyroid hormone and lead medical faculties at McGill and Western.",
       "corridor_connection": "Trained at Trinity College and the University of Toronto and accomplished the January 1922 biochemical purification of insulin at the University of Toronto and Toronto General Hospital.",
-      "source_ids": ["SRC-CH-004", "SRC-CH-005"]
+      "source_ids": [
+        "SRC-CH-004",
+        "SRC-CH-005"
+      ]
     },
     {
       "id": "ENT-CL-004",
@@ -40,7 +49,10 @@
       "role": "Scottish-born physiologist, University of Toronto professor, and 1923 Nobel Laureate in Physiology or Medicine",
       "biography_or_summary": "An internationally respected carbohydrate-metabolism physiologist appointed Chair of Physiology at the University of Toronto in 1918, J. J. R. Macleod provided laboratory space, experimental animals, scientific guidance, and institutional leadership to Banting, Best, and Collip during the 1921-1922 insulin discovery. He shared the 1923 Nobel Prize in Physiology or Medicine with Banting (sharing his financial award with Collip) and directed the crucial physiological verification and clinical scaling of insulin before returning to the University of Aberdeen in 1928.",
       "corridor_connection": "Chaired Physiology at the University of Toronto (1918-1928), housing and directing the laboratory program that produced the 1921-1922 Toronto discovery of insulin.",
-      "source_ids": ["SRC-CH-005", "SRC-CH-019"]
+      "source_ids": [
+        "SRC-CH-005",
+        "SRC-CH-019"
+      ]
     },
     {
       "id": "ENT-CL-005",
@@ -50,7 +62,10 @@
       "role": "Microbiologist, biochemist, and inventor of the 'Toronto Method' for mass polio vaccine production",
       "biography_or_summary": "Born in Monkland, Ontario, and earning her PhD in chemistry at the University of Toronto (1933), Dr. Leone Farrell joined Connaught Medical Research Laboratories in 1934, where she pioneered deep-culture bacterial and viral cultivation techniques—including pertussis vaccine scaling and wartime penicillin production. In 1953-1954, combining Connaught's synthetic Medium 199 with her innovative rocking-bottle 'Toronto Method', Farrell enabled the industrial-scale cultivation of poliovirus essential for Jonas Salk's landmark 1954 polio field trials and subsequent global immunization campaigns.",
       "corridor_connection": "Earned her doctorate at the University of Toronto and led groundbreaking vaccine biomanufacturing research at Connaught Laboratories' Steeles Avenue campus in North York (Toronto).",
-      "source_ids": ["SRC-CH-003", "SRC-CH-007"]
+      "source_ids": [
+        "SRC-CH-003",
+        "SRC-CH-007"
+      ]
     },
     {
       "id": "ENT-CL-006",
@@ -60,7 +75,10 @@
       "role": "Toronto Medical Officer of Health (1910-1929) and pioneering Canadian public health reformer",
       "biography_or_summary": "Raised on a farm in Markham Township (York County), Dr. Charles Hastings turned personal tragedy—losing a daughter to typhoid from contaminated milk—into a transformative crusade for modern sanitary medicine. Serving as Toronto's Medical Officer of Health from 1910 to 1929, he championed mandatory milk pasteurization, drinking-water filtration and chlorination, slum housing inspection (exposing St. John's Ward conditions in his landmark 1911 report), and municipal public health nursing, slashing Toronto's typhoid and infant mortality rates and earning election as President of the American Public Health Association.",
       "corridor_connection": "Raised in Markham Township (York Region), earned his MD in Toronto at Victoria University (1885), and modernized municipal public health across Toronto as Medical Officer of Health (1910-1929).",
-      "source_ids": ["SRC-CH-002", "SRC-CH-003"]
+      "source_ids": [
+        "SRC-CH-002",
+        "SRC-CH-003"
+      ]
     },
     {
       "id": "ENT-CL-007",
@@ -70,7 +88,10 @@
       "role": "Physician, medical educator, author of The Principles and Practice of Medicine, and 'Father of Modern Medicine'",
       "biography_or_summary": "Born in the Simcoe County hamlet of Bond Head (West Gwillimbury), William Osler received foundational natural-history and medical inspiration at Trinity College School in Weston and the Toronto School of Medicine before completing his MD at McGill. As a founding professor at Johns Hopkins Hospital (where he institutionalized clinical bedside clerkships and residency training) and later Regius Professor of Medicine at Oxford, Osler reshaped modern medical education across the English-speaking world.",
       "corridor_connection": "Born in Bond Head (Bradford West Gwillimbury, Simcoe County) along the northern corridor and educated in Weston and Toronto before achieving international medical renown.",
-      "source_ids": ["SRC-BI-001", "SRC-CH-019"]
+      "source_ids": [
+        "SRC-BI-001",
+        "SRC-CH-019"
+      ]
     },
     {
       "id": "ENT-CL-008",
@@ -80,7 +101,10 @@
       "role": "First female physician to practise medicine in Canada, women's medical education pioneer, and suffragist",
       "biography_or_summary": "Born in Norwich Township, Ontario, Emily Stowe became Ontario's first female public-school principal before seeking medical training; barred from admission at the University of Toronto, she graduated from the New York Medical College for Women (1867) and immediately opened a Toronto medical practice. After years practising despite licensing resistance, she won formal admission to the College of Physicians and Surgeons of Ontario in 1880, co-founded the Toronto Women's Literary Club (later the Dominion Women's Enfranchisement Association), and helped establish Toronto's Woman's Medical College (1883).",
       "corridor_connection": "Practised medicine in downtown Toronto from 1867 onward, challenged institutional gender barriers at the University of Toronto, and anchored Canada's early women's suffrage movement in Toronto.",
-      "source_ids": ["SRC-BI-002", "SRC-CH-002"]
+      "source_ids": [
+        "SRC-BI-002",
+        "SRC-CH-002"
+      ]
     },
     {
       "id": "ENT-CL-009",
@@ -90,7 +114,12 @@
       "role": "Pioneering Canadian public-health vaccine, antitoxin, and biomanufacturing institution",
       "biography_or_summary": "Founded on May 1, 1914, by Dr. John G. FitzGerald within the University of Toronto's Department of Hygiene to supply affordable diphtheria antitoxin and tetanus serum, Connaught Laboratories expanded onto a dedicated farm campus along Steeles Avenue West in North York in 1917. Operating for decades as a self-sustaining public-interest research and production powerhouse, Connaught scaled insulin globally (1922), pioneered Medium 199 (1950) and the 'Toronto Method' for Salk polio vaccine mass production (1954), and supported global smallpox eradication before privatization (1972-1989) and continuation today as Sanofi's major Toronto biomanufacturing campus.",
       "corridor_connection": "Headquartered since 1917 on Steeles Avenue West along the North York-Vaughan border, anchoring more than a century of Toronto-York Corridor life sciences and vaccine manufacturing.",
-      "source_ids": ["SRC-CH-003", "SRC-CH-006", "SRC-CH-007", "SRC-CH-008"]
+      "source_ids": [
+        "SRC-CH-003",
+        "SRC-CH-006",
+        "SRC-CH-007",
+        "SRC-CH-008"
+      ]
     },
     {
       "id": "ENT-CL-010",
@@ -100,7 +129,11 @@
       "role": "Canada's flagship public research university and tri-campus higher-education anchor of the corridor",
       "biography_or_summary": "Chartered by Royal Charter in 1827 as Anglican-controlled King's College through Bishop John Strachan's advocacy, the institution was secularized by Robert Baldwin's University Act of 1849 (effective January 1, 1850) as the non-sectarian University of Toronto, subsequently federating with Victoria, Trinity, and St. Michael's colleges. Across its historic St. George campus and suburban campuses in Mississauga (UTM) and Scarborough (UTSC, including the Scarborough Academy of Medicine and Integrated Health), U of T catalyzed insulin discovery, Connaught vaccine breakthroughs, astrophysics at the David Dunlap Observatory, and modern artificial intelligence research.",
       "corridor_connection": "Anchors higher education, medical research, and civic heritage across three corridor municipalities—downtown Toronto (St. George), Mississauga (Credit Valley), and Scarborough (Highland Creek)—with historic astronomical ties to Richmond Hill.",
-      "source_ids": ["SRC-CH-018", "SRC-CH-019", "SRC-CH-038"]
+      "source_ids": [
+        "SRC-CH-018",
+        "SRC-CH-019",
+        "SRC-CH-038"
+      ]
     },
     {
       "id": "ENT-CL-011",
@@ -110,7 +143,10 @@
       "role": "Urban public polytechnic and comprehensive research university in downtown Toronto and Brampton",
       "biography_or_summary": "Founded in 1948 as the Ryerson Institute of Technology on the historic Toronto Normal School grounds (St. James Square) to train postwar veterans and skilled technicians, the institution evolved into Ryerson Polytechnical Institute (1963), earned full university status in 1993, and was officially renamed Toronto Metropolitan University (TMU) in 2022 under Ontario's Bill 26 following community reconciliation consultations regarding Egerton Ryerson's role in residential-school policy. TMU expanded westward into Peel Region by launching its new School of Medicine in Brampton.",
       "corridor_connection": "Occupies the historic Normal School civic block in downtown Toronto while extending regional medical and university education westward into Brampton (Peel Region).",
-      "source_ids": ["SRC-CH-023", "SRC-CH-024"]
+      "source_ids": [
+        "SRC-CH-023",
+        "SRC-CH-024"
+      ]
     },
     {
       "id": "ENT-CL-012",
@@ -120,7 +156,11 @@
       "role": "First Anglican Bishop of Toronto (1839), Family Compact leader, and founder of King's and Trinity colleges",
       "biography_or_summary": "Born in Aberdeen, Scotland, John Strachan became Rector of York in 1812, helped negotiate the town's surrender terms after the Battle of York (1813), and emerged as the ideological architect of Upper Canada's conservative Family Compact. Appointed the first Anglican Bishop of Toronto in 1839, he fiercely defended the Clergy Reserves and Church of England privilege in education—securing the 1827 Royal Charter for King's College and, after its 1849 secularization into the University of Toronto, founding the Anglican University of Trinity College (1851).",
       "corridor_connection": "Dominated early York/Toronto religious, political, and educational institutions for over five decades from St. James' Cathedral, Executive Council chambers, and King's/Trinity colleges.",
-      "source_ids": ["SRC-BI-003", "SRC-CH-019", "SRC-UC-016"]
+      "source_ids": [
+        "SRC-BI-003",
+        "SRC-CH-019",
+        "SRC-UC-016"
+      ]
     },
     {
       "id": "ENT-CL-013",
@@ -130,7 +170,11 @@
       "role": "Attorney General of Upper Canada, 7th Chief Justice of Upper Canada (1829-1862), and Family Compact jurist",
       "biography_or_summary": "Educated under John Strachan and veteran of the War of 1812 (Queenston Heights), John Beverley Robinson became Acting Attorney General at age 21, prosecuted traitors at the 1814 Ancaster Bloody Assize, issued an important 1819 Attorney General legal opinion affirming that enslaved freedom seekers entering Upper Canada were legally free, and served for 33 years as Chief Justice of Upper Canada (1829-1862). Presiding from Osgoode Hall, Robinson built an enduring corpus of conservative common-law jurisprudence—though his strict textualism also led him to rule 2-1 for extradition in the controversial 1860 John Anderson fugitive-slave case before the Court of Common Pleas freed Anderson in 1861.",
       "corridor_connection": "Shaped Upper Canadian law, Tory politics, and York/Toronto civic life from his Beverley House estate and the benches of Osgoode Hall in downtown Toronto.",
-      "source_ids": ["SRC-LP-020", "SRC-LP-021", "SRC-UC-016"]
+      "source_ids": [
+        "SRC-LP-020",
+        "SRC-LP-021",
+        "SRC-UC-016"
+      ]
     },
     {
       "id": "ENT-CL-014",
@@ -140,7 +184,13 @@
       "role": "Methodist minister, Chief Superintendent of Education for Upper Canada (1844-1876), and public-school architect",
       "biography_or_summary": "A prominent Methodist preacher, founder of The Christian Guardian, and opponent of Bishop Strachan's Anglican monopoly, Egerton Ryerson served as Chief Superintendent of Education for Upper Canada / Ontario from 1844 to 1876. Through the Common School Acts of 1846 and 1850 and the Toronto Normal School, he built Ontario's universal tax-supported public elementary school system; simultaneously, his May 1847 advisory report to Indian Affairs recommending separate agricultural industrial schools for Indigenous youth became an early blueprint cited in the evolution of Canada's residential school system.",
       "corridor_connection": "Directed Ontario's centralized Department of Education and Toronto Normal School from St. James Square in Toronto while shaping rural common-school districts across York, Peel, Durham, and Simcoe counties.",
-      "source_ids": ["SRC-CH-011", "SRC-CH-012", "SRC-CH-013", "SRC-CH-014", "SRC-CH-037"]
+      "source_ids": [
+        "SRC-CH-011",
+        "SRC-CH-012",
+        "SRC-CH-013",
+        "SRC-CH-014",
+        "SRC-CH-037"
+      ]
     },
     {
       "id": "ENT-CL-015",
@@ -150,7 +200,11 @@
       "role": "Founder of The Globe (1844), Reform/Clear Grit leader, Father of Confederation, and Canadian Senator",
       "biography_or_summary": "Emigrating from Scotland, George Brown founded Toronto's Reform newspaper The Globe in 1844, turning it into British North America's most influential political voice advocating representation by population, westward expansion, and the end of Clergy Reserves. Entering the Great Coalition of 1864 with rival John A. Macdonald, Brown catalyzed Canadian Confederation (1867); in 1872 his fierce opposition to striking Toronto typographers triggered the Nine-Hour Movement Printers' Strike, prompting Macdonald's federal Trade Unions Act (1872). Brown died in May 1880 after being shot by a dismissed employee at The Globe office.",
       "corridor_connection": "Built The Globe publishing powerhouse on King Street in Toronto, represented rural corridor Reform constituencies, and shaped both Confederation politics and Toronto's 1872 labour-law watershed.",
-      "source_ids": ["SRC-AR-029", "SRC-BI-004", "SRC-EL-012"]
+      "source_ids": [
+        "SRC-AR-029",
+        "SRC-BI-004",
+        "SRC-EL-012"
+      ]
     },
     {
       "id": "ENT-CL-016",
@@ -160,7 +214,10 @@
       "role": "Father of Confederation, 3rd and longest-serving Premier of Ontario (1872-1896), and Lieutenant Governor",
       "biography_or_summary": "A distinguished Toronto equity lawyer, Vice-Chancellor of Upper Canada, and participant at the 1864 Quebec Conference, Oliver Mowat led Ontario's Liberal government for nearly 24 years (1872-1896)—winning six consecutive provincial elections. Mowat championed provincial constitutional jurisdiction before the Judicial Committee of the Privy Council against federal centralization, expanded the Ontario franchise, modernized municipal and industrial legislation, and oversaw construction of the 1893 Ontario Legislative Building at Queen's Park before serving as federal Justice Minister and Lieutenant Governor of Ontario (1897-1903).",
       "corridor_connection": "Practised law at Osgoode Hall, governed Ontario from Queen's Park for nearly a quarter-century, and secured municipal, legal, and parliamentary institutions across Toronto and the corridor.",
-      "source_ids": ["SRC-BI-005", "SRC-LP-021"]
+      "source_ids": [
+        "SRC-BI-005",
+        "SRC-LP-021"
+      ]
     },
     {
       "id": "ENT-CL-017",
@@ -170,7 +227,10 @@
       "role": "25th Mayor of Toronto (1886-1887), evangelical social reformer, and architect of 'Toronto the Good'",
       "biography_or_summary": "Born in Lambton Mills on the Humber River (son of Father of Confederation Sir William Pearce Howland), William Holmes Howland won Toronto's mayoralty in 1886 and 1887 on a populist moral-reform and working-class welfare platform. Establishing a dedicated Police Morality Department, curtailing tavern licences, and tackling municipal corruption and urban sanitation, his administration forged the enduring Victorian moniker 'Toronto the Good' while advocating public ownership and social relief for working families.",
       "corridor_connection": "Born at Lambton Mills along the lower Humber River and transformed municipal governance, moral policing, and civic reform as Mayor of Toronto (1886-1887).",
-      "source_ids": ["SRC-UC-026", "SRC-MD-033"]
+      "source_ids": [
+        "SRC-MD-033",
+        "SRC-UC-026"
+      ]
     },
     {
       "id": "ENT-CL-018",
@@ -180,7 +240,11 @@
       "role": "52nd Mayor of Toronto (1955-1962), Toronto's first Jewish mayor, and champion of New City Hall",
       "biography_or_summary": "A lawyer and long-serving Ward 4 alderman (1924-1951), Nathan Phillips broke a century of Orange Order Protestant dominance in Toronto municipal politics when elected the city's first Jewish mayor in 1955, serving four terms until 1962 as 'Mayor of All the People.' Phillips championed an open international architectural competition that selected Finnish modernist Viljo Revell's iconic curved-tower design for New City Hall (opened 1965), whose civic forecourt was named Nathan Phillips Square in his honour.",
       "corridor_connection": "Guided Toronto's civic transition from sectarian Victorianism to cosmopolitan postwar modernism during the formative Metro Toronto decade (1955-1962).",
-      "source_ids": ["SRC-BH-002", "SRC-LP-013", "SRC-MD-039"]
+      "source_ids": [
+        "SRC-BH-002",
+        "SRC-LP-013",
+        "SRC-MD-039"
+      ]
     },
     {
       "id": "ENT-CL-019",
@@ -190,7 +254,11 @@
       "role": "56th Mayor of Toronto (1972-1978), federal Cabinet Minister, and Royal Commission waterfront planner",
       "biography_or_summary": "Elected Mayor of Toronto in 1972 at the crest of the urban reform movement following the Stop Spadina victory, David Crombie—affectionately dubbed Toronto's 'tiny perfect mayor'—shifted civic planning away from expressways and wholesale demolition toward neighbourhood preservation, heritage protection, the 45-foot downtown height-freeze review, and the landmark mixed-income St. Lawrence Neighbourhood. Later serving as federal Minister of Health and Indian Affairs, Crombie chaired the Royal Commission on the Future of the Toronto Waterfront (1988-1992), championing an ecosystem-based watershed framework connecting the Oak Ridges Moraine to Lake Ontario.",
       "corridor_connection": "Reshaped downtown Toronto urbanism as Mayor (1972-1978) and pioneered bioregional watershed planning across the GTA waterfront, ravines, and Oak Ridges Moraine.",
-      "source_ids": ["SRC-BH-010", "SRC-MD-022", "SRC-MD-024"]
+      "source_ids": [
+        "SRC-BH-010",
+        "SRC-MD-022",
+        "SRC-MD-024"
+      ]
     },
     {
       "id": "ENT-CL-020",
@@ -200,7 +268,10 @@
       "role": "21st Premier of Ontario (1990-1995), federal MP, and Ambassador of Canada to the United Nations (2020-2025)",
       "biography_or_summary": "A labour lawyer, Rhodes Scholar, and York South MPP, Bob Rae led the Ontario New Democratic Party to a historic upset victory in September 1990, serving as Ontario's first and only NDP Premier until 1995. Governing through Canada's deepest postwar recession, his administration introduced labour-law reforms, employment equity, the controversial 1993 Social Contract ('Rae Days'), and initial GTA rapid-transit expansion proposals (including the Eglinton West subway start later cancelled in 1995), before subsequently representing Toronto Centre in Parliament (2008-2013), advising First Nations, and serving as Canada's Permanent Representative to the United Nations (2020-2025).",
       "corridor_connection": "Represented York South (York/Toronto) at Queen's Park and Toronto Centre in Parliament, shaping Ontario fiscal, labour, Indigenous, and GTA transit policy during 1990-1995.",
-      "source_ids": ["SRC-BI-006", "SRC-MD-024"]
+      "source_ids": [
+        "SRC-BI-006",
+        "SRC-MD-024"
+      ]
     },
     {
       "id": "ENT-CL-021",
@@ -210,7 +281,10 @@
       "role": "Self-governing regulatory body of Ontario's legal profession and steward of Osgoode Hall",
       "biography_or_summary": "Established in 1797 at Newark (Niagara-on-the-Lake) by ten Upper Canadian lawyers and permanently relocated to York (Toronto), the Law Society of Upper Canada began constructing its neoclassical headquarters at Osgoode Hall on Queen Street West in 1829 (completed 1832; later expanded with the Great Library and provincial superior courts). For more than two centuries—officially renamed the Law Society of Ontario in May 2018—it has regulated Ontario's bar (and paralegals since 2007) and founded Osgoode Hall Law School (relocated to York University in 1969).",
       "corridor_connection": "Anchored Ontario's judiciary and legal education from Osgoode Hall in downtown Toronto since 1829 and through Osgoode Hall Law School at York University's Keele Campus.",
-      "source_ids": ["SRC-BH-001", "SRC-LP-021"]
+      "source_ids": [
+        "SRC-BH-001",
+        "SRC-LP-021"
+      ]
     },
     {
       "id": "ENT-CL-022",
@@ -220,7 +294,11 @@
       "role": "Municipal police force of Toronto (Canada's oldest continuously operating municipal police service)",
       "biography_or_summary": "Created in 1834 upon the City of Toronto's incorporation with a small corps of paid constables, the Toronto Police Department was reorganized under an appointed Board of Police Commissioners in 1859 following sectarian Orange-Catholic riots, pioneering 19th-century moral-reform policing under Mayor Howland and Inspector David Archibald. Amalgamated into the Metropolitan Toronto Police Force on January 1, 1957, and renamed the Toronto Police Service following 1998 amalgamation, it remains Canada's largest municipal police force.",
       "corridor_connection": "Has policed Toronto continuously since 1834, evolving from colonial York constables to Metropolitan Toronto Police (1957) and modern amalgamated city-wide operations.",
-      "source_ids": ["SRC-LP-026", "SRC-UC-009", "SRC-UC-026"]
+      "source_ids": [
+        "SRC-LP-026",
+        "SRC-UC-009",
+        "SRC-UC-026"
+      ]
     },
     {
       "id": "ENT-CL-023",
@@ -230,7 +308,10 @@
       "role": "Provincial law enforcement agency for Ontario's 400-series highways and rural/unincorporated municipalities",
       "biography_or_summary": "Formally established on October 13, 1909, by Order-in-Council to curb lawlessness in booming northern mining and railway camps and provide rural law enforcement across Ontario, the Ontario Provincial Police expanded dramatically with the rise of automobile highways (absorbing provincial highway traffic patrols in 1930). Headquartered in downtown Toronto for decades before relocating its General Headquarters (and OPP Museum) north to Orillia on Lake Simcoe in 1995, the OPP patrols the corridor's 400-series expressways (Highways 400, 401, 404, 407) and numerous Simcoe and rural corridor municipalities.",
       "corridor_connection": "Historically headquartered in Toronto before moving its General Headquarters to Orillia (Lake Simcoe) in 1995, policing rural Simcoe/Caledon communities and every 400-series corridor expressway.",
-      "source_ids": ["SRC-LP-026", "SRC-LP-042"]
+      "source_ids": [
+        "SRC-LP-026",
+        "SRC-LP-042"
+      ]
     },
     {
       "id": "ENT-CL-024",
@@ -240,7 +321,9 @@
       "role": "Canada's largest Protestant Christian denomination, inaugurated in Toronto in 1925",
       "biography_or_summary": "Authorized by the federal United Church of Canada Act (S.C. 1924, c. 100 / 14-15 Geo. V, c. 100) and companion provincial legislation, the United Church of Canada formally came into being on June 10, 1925, at a historic inaugural service in Toronto's Mutual Street Arena, uniting the Methodist Church, Congregational Churches, and a majority of Canadian Presbyterian congregations. Headquartered in Toronto for a century (including Bloor Street and St. Clair headquarters and Victoria University's Emmanuel College), the denomination profoundly shaped Canadian social-gospel reform, rural corridor church life, and later formal Indigenous reconciliation apologies.",
       "corridor_connection": "Inaugurated on June 10, 1925, in downtown Toronto, headquartered across the GTA, and represented by historic union congregations in nearly every town and hamlet from Lake Ontario to Lake Simcoe.",
-      "source_ids": ["SRC-RF-013"]
+      "source_ids": [
+        "SRC-RF-013"
+      ]
     },
     {
       "id": "ENT-CL-025",
@@ -250,7 +333,10 @@
       "role": "Toronto's oldest Jewish congregation and flagship Reform synagogue in Canada",
       "biography_or_summary": "Founded in September 1856 as the Toronto Hebrew Congregation ('Sons of Israel') by early German and English Jewish merchants, Holy Blossom Temple erected landmark sanctuaries on Richmond Street (1876), Bond Street (1897), and its landmark Late Romanesque Revival board-formed concrete temple at 1950 Bathurst Street in Forest Hill (1938, designed by Chapman & Oxley—one of Canada's earliest institutional buildings executed in exposed architectural concrete). Embracing Reform Judaism in the 1920s under Rabbi Barnett Brickner and Maurice Eisendrath, Holy Blossom became a central civic voice for interfaith dialogue, human rights, and the northward growth of Toronto's Bathurst Street Jewish corridor.",
       "corridor_connection": "Anchored Toronto's Jewish community continuously since 1856, tracing the community's geographic arc from Old Toronto (Richmond/Bond streets) northward up the Bathurst Street corridor.",
-      "source_ids": ["SRC-MD-039", "SRC-MD-046"]
+      "source_ids": [
+        "SRC-MD-039",
+        "SRC-MD-046"
+      ]
     },
     {
       "id": "ENT-CL-026",
@@ -260,7 +346,11 @@
       "role": "Master Toronto Victorian-Edwardian architect of Old City Hall and Casa Loma",
       "biography_or_summary": "Born and trained in Toronto, Edward James Lennox became the city's most prolific late-Victorian and Edwardian architect, designing more than 70 major buildings across Toronto and southern Ontario. Celebrated for his expressive Richardsonian Romanesque mastery, Lennox designed Toronto's monumental sandstone Old City Hall (1889-1899), Sir Henry Pellatt's hilltop Gothic-revival castle Casa Loma (1911-1914) atop the Davenport Escarpment, the King Edward Hotel (with Henry Ives Cobb), and the Beaux-Arts Toronto Power Generating Station at Niagara Falls.",
       "corridor_connection": "Defined Toronto's late-19th and early-20th-century architectural skyline through Old City Hall, Casa Loma atop the Lake Iroquois bluff, and scores of red-brick commercial and civic landmarks.",
-      "source_ids": ["SRC-BH-001", "SRC-BH-002", "SRC-BH-014"]
+      "source_ids": [
+        "SRC-BH-001",
+        "SRC-BH-002",
+        "SRC-BH-014"
+      ]
     },
     {
       "id": "ENT-CL-027",
@@ -270,7 +360,11 @@
       "role": "Leading Canadian Beaux-Arts architect, co-designer of Toronto Union Station, and urban planner",
       "biography_or_summary": "Trained at Yale and the École des Beaux-Arts in Paris, John MacIntosh Lyle established his Toronto architectural practice in 1906 and championed a distinctly Canadian ornamental vocabulary integrating native flora and fauna into Beaux-Arts classicism. Lyle designed Toronto's Royal Alexandra Theatre (1907), co-designed the monumental limestone Toronto Union Station (1914-1927, with Ross & Macdonald and Hugh Jones), designed several Carnegie branch libraries and Dominion Bank branches, and pioneered early Civic Improvement urban plans for Toronto.",
       "corridor_connection": "Shaped downtown Toronto's grand Beaux-Arts civic and transportation architecture—most enduringly through Toronto Union Station, the Royal Alexandra Theatre, and Runnymede Library.",
-      "source_ids": ["SRC-BH-001", "SRC-BH-003", "SRC-BH-014"]
+      "source_ids": [
+        "SRC-BH-001",
+        "SRC-BH-003",
+        "SRC-BH-014"
+      ]
     },
     {
       "id": "ENT-CL-028",
@@ -280,7 +374,11 @@
       "role": "Anglo-Canadian Victorian architect of St. Lawrence Hall, St. Michael's Cathedral, and the Don Jail",
       "biography_or_summary": "Born in Suffolk, England, and emigrating to Toronto in 1843 after an established Regency practice in Leamington Spa, William Thomas elevated Toronto's mid-19th-century architecture from modest Georgian brick to monumental Gothic Revival and Italianate stone and brick. His masterpieces include St. Michael's Cathedral Basilica (1845-1848), St. Lawrence Hall (1850-1851, rebuilt after the Great Fire of 1849), the Oakham House residence (1848, now part of TMU), and the Italianate Don Jail (1859-1864, completed by his sons after his death on December 26, 1860).",
       "corridor_connection": "Transformed mid-19th-century Toronto's civic, ecclesiastical, and institutional fabric—leaving enduring landmarks from King Street (St. Lawrence Hall) to the Don River bluff (Don Jail).",
-      "source_ids": ["SRC-BH-001", "SRC-BH-002", "SRC-BH-004"]
+      "source_ids": [
+        "SRC-BH-001",
+        "SRC-BH-002",
+        "SRC-BH-004"
+      ]
     },
     {
       "id": "ENT-CL-029",
@@ -290,7 +388,11 @@
       "role": "Finnish modernist architect and designer of New Toronto City Hall",
       "biography_or_summary": "A leading figure of postwar Finnish functionalist modernism, Viljo Revell (collaborating with Heikki Castrén, Bengt Lundsten, and Seppo Valjus, and Toronto associate architects John B. Parkin Associates) won the landmark 1958 international competition out of more than 500 entries to design New Toronto City Hall. His sculptural ensemble—two asymmetrical curved concrete office towers embracing a flying-saucer council chamber overlooking Nathan Phillips Square—redefined Toronto's international architectural identity when it opened on September 13, 1965, ten months after Revell's untimely death in Helsinki.",
       "corridor_connection": "Gave modern Toronto its defining civic icon—New City Hall and Nathan Phillips Square—marking the metropolis's architectural break with Victorian provincialism.",
-      "source_ids": ["SRC-BH-002", "SRC-BH-003", "SRC-BH-009"]
+      "source_ids": [
+        "SRC-BH-002",
+        "SRC-BH-003",
+        "SRC-BH-009"
+      ]
     },
     {
       "id": "ENT-CL-030",
@@ -300,7 +402,11 @@
       "role": "Australian-born Brutalist modernist architect, U of T Architecture Chair, and designer of Scarborough College and CN Tower",
       "biography_or_summary": "Coming to Toronto after studying under Josep Lluís Sert at Harvard, John Andrews worked briefly on Viljo Revell's City Hall team before chairing the University of Toronto's Department of Architecture (1962-1967) and founding an influential Toronto practice. His bold, megastructural concrete design for Scarborough College (now the Andrews Building at UTSC, 1964-1966) drew international architectural acclaim, followed by his leading design role in the CN Tower (1976, with WZMH) before his return to Australia.",
       "corridor_connection": "Left two of the Toronto corridor's most celebrated postwar architectural landmarks: the Brutalist Scarborough College overlooking Highland Creek and the CN Tower on the downtown waterfront.",
-      "source_ids": ["SRC-BH-003", "SRC-BH-009", "SRC-BH-030"]
+      "source_ids": [
+        "SRC-BH-003",
+        "SRC-BH-009",
+        "SRC-BH-030"
+      ]
     },
     {
       "id": "ENT-CL-031",
@@ -310,7 +416,10 @@
       "role": "Iconic Canadian landscape painting collective founded in Toronto",
       "biography_or_summary": "Formally launched with their inaugural exhibition at the Art Gallery of Toronto (now AGO) in May 1920, the Group of Seven—originally Franklin Carmichael, Lawren Harris, A. Y. Jackson, Frank Johnston, Arthur Lismer, J. E. H. MacDonald, and Frederick Varley (later joined by A. J. Casson, Edwin Holgate, and LeMoine FitzGerald)—forged a bold, modernist national painting idiom centered on the Canadian Shield, Georgian Bay, Algonquin Park, and northern Ontario. Working out of Toronto's Arts and Letters Club and the Studio Building in Rosedale, their works and legacy are permanently anchored at the AGO and the McMichael Canadian Art Collection in Kleinburg.",
       "corridor_connection": "Founded in downtown Toronto (Studio Building / Arts and Letters Club / AGO), drew inspiration from northern Simcoe/Georgian Bay excursions, and is commemorated on the Humber heights at Kleinburg's McMichael Canadian Art Collection (where six members are buried).",
-      "source_ids": ["SRC-BH-029", "SRC-CH-031"]
+      "source_ids": [
+        "SRC-BH-029",
+        "SRC-CH-031"
+      ]
     },
     {
       "id": "ENT-CL-032",
@@ -320,7 +429,10 @@
       "role": "Painter, arts patron, and co-founder and driving force of the Group of Seven",
       "biography_or_summary": "Heir to the Massey-Harris agricultural machinery fortune, Lawren Harris evolved from expressive Toronto streetscapes of St. John's Ward into austere, luminous modernist depictions of Lake Superior, the Rocky Mountains, and the Arctic, and later pure geometric abstraction. Alongside patron Dr. James MacCallum, Harris financed and built Toronto's Studio Building at 25 Severn Street (1914)—Canada's first purpose-built artists' workspace—providing studios, financial support, and intellectual leadership that united Tom Thomson and the Group of Seven.",
       "corridor_connection": "Anchored Toronto's modernist arts ecosystem from the 1914 Studio Building in Rosedale, depicted early Toronto neighbourhoods, and helped inspire the cultural collections of the AGO and Kleinburg's McMichael Gallery.",
-      "source_ids": ["SRC-BH-003", "SRC-CH-031"]
+      "source_ids": [
+        "SRC-BH-003",
+        "SRC-CH-031"
+      ]
     },
     {
       "id": "ENT-CL-033",
@@ -330,7 +442,11 @@
       "role": "Canada's largest museum of world cultures and natural history and premier Ontario archaeological repository",
       "biography_or_summary": "Established by the Ontario Legislature under the Royal Ontario Museum Act, 1912 (and opened to the public on March 19, 1914) at Bloor Street and Queen's Park, the ROM united five specialized museums under University of Toronto governance before becoming an independent provincial agency in 1968. Expanded via its 1933 Art Deco-Byzantine Queen's Park wing and Daniel Libeskind's 2007 Michael Lee-Chin Crystal, the ROM's curators (including David Boyle's legacy, Walter Kenyon, and Peter L. Storck) conducted foundational Paleo-Indian and Ancestral Wendat archaeology across the corridor and steward major geological and Indigenous heritage collections.",
       "corridor_connection": "Located at Bloor and Avenue Road in downtown Toronto; directly excavated and curated key corridor archaeological sites (Fisher, Udora, Banting, Hussey, Tabor Hill, Seed-Barker) and Pleistocene fossil collections.",
-      "source_ids": ["SRC-AR-026", "SRC-CH-029", "SRC-CH-030"]
+      "source_ids": [
+        "SRC-AR-026",
+        "SRC-CH-029",
+        "SRC-CH-030"
+      ]
     },
     {
       "id": "ENT-CL-034",
@@ -340,7 +456,10 @@
       "role": "Major Canadian fine arts museum headquartered at The Grange in downtown Toronto",
       "biography_or_summary": "Founded in 1900 by Toronto citizens and artists as the Art Museum of Toronto, the gallery gained a permanent home in 1911 when Goldwin and Harriet Boulton Smith bequeathed the historic 1817 Georgian mansion The Grange and its grounds on Dundas Street West. Renamed the Art Gallery of Toronto (1919)—where it hosted the inaugural 1920 Group of Seven exhibition—and the Art Gallery of Ontario (1966), the museum underwent major expansions including Frank Gehry's 2008 Transformation AGO, housing over 100,000 Canadian, Indigenous, and international artworks.",
       "corridor_connection": "Anchored at historic Grange Park in downtown Toronto since 1911, serving as the primary institutional home for Toronto and Ontario visual-art heritage since 1900.",
-      "source_ids": ["SRC-CH-028", "SRC-CH-031"]
+      "source_ids": [
+        "SRC-CH-028",
+        "SRC-CH-031"
+      ]
     },
     {
       "id": "ENT-CL-035",
@@ -350,7 +469,10 @@
       "role": "Canada's largest annual agricultural, industrial, and cultural fair at Toronto's Exhibition Place",
       "biography_or_summary": "Launched in September 1879 as the Toronto Industrial Exhibition on Toronto's western Garrison Common lakefront—and renamed the Canadian National Exhibition in 1912—the CNE became Victorian and 20th-century Ontario's premier showcase of agricultural fairs, livestock breeding, electric railways (demonstrating an early electric streetcar in 1883-1884), industrial machinery, and popular culture. During both World Wars, Exhibition Place temporarily suspended the fair to serve as Military District No. 2's principal mobilization and training camp.",
       "corridor_connection": "Operates annually at Exhibition Place on Toronto's Lake Ontario waterfront, historically linking rural York, Peel, Durham, and Simcoe farm producers with urban Toronto industry and military mobilization.",
-      "source_ids": ["SRC-CH-026", "SRC-IN-037"]
+      "source_ids": [
+        "SRC-CH-026",
+        "SRC-IN-037"
+      ]
     },
     {
       "id": "ENT-CL-036",
@@ -360,7 +482,10 @@
       "role": "Canada's national public radio and television broadcaster and anchor of English-language broadcasting in Toronto",
       "biography_or_summary": "Established as a federal Crown corporation on November 2, 1936, under the Canadian Broadcasting Act (succeeding the 1932 Canadian Radio Broadcasting Commission), the CBC centralized its English-language radio and television production in Toronto. On September 8, 1952—two days after Montreal's CBFT—CBC launched CBLT Channel 9 in Toronto (initially from Jarvis Street before consolidating into the Canadian Broadcasting Centre on Front Street West in 1993), inaugurating English-language television broadcasting across southern Ontario.",
       "corridor_connection": "Anchored English-language Canadian radio and television production in downtown Toronto (Jarvis Street, later Front Street West), transmitting across the Lake Ontario-Lake Simcoe corridor via CBLT since September 8, 1952.",
-      "source_ids": ["SRC-CH-033", "SRC-CH-034"]
+      "source_ids": [
+        "SRC-CH-033",
+        "SRC-CH-034"
+      ]
     },
     {
       "id": "ENT-CL-037",
@@ -370,7 +495,9 @@
       "role": "One of the world's premier public international film festivals and year-round Toronto cultural institution",
       "biography_or_summary": "Founded in October 1976 by William Marshall, Henk Van der Kolk, and Dusty Cohl as the 'Festival of Festivals' showcasing acclaimed films from international circuits, the event evolved into the Toronto International Film Festival (officially renamed 1994), becoming North America's most influential public cinema showcase and global launchpad for Canadian and world film. In 2010, TIFF opened its permanent year-round headquarters, TIFF Lightbox, on King Street West in downtown Toronto's Entertainment District.",
       "corridor_connection": "Established Toronto as a global film-industry and cultural hub centered on Yorkville (early decades) and King Street West (TIFF Lightbox), reinforcing the GTA's major screen-production economy.",
-      "source_ids": ["SRC-CH-035"]
+      "source_ids": [
+        "SRC-CH-035"
+      ]
     },
     {
       "id": "ENT-CL-038",
@@ -380,7 +507,10 @@
       "role": "Industrialist and founder of the McLaughlin Carriage Company (forerunner of General Motors of Canada)",
       "biography_or_summary": "Born in Tyrone (Darlington Township, Durham County), skilled woodworker Robert McLaughlin began building sleigh cutters in his farm driving shed near Tyrone in 1867 before moving to Enniskillen in 1869 (Enniskillen Carriage Works), relocating his growing enterprise to Oshawa in 1876-1877, and patenting the famed 'McLaughlin Gear' fifth-wheel axle assembly. Expanding the McLaughlin Carriage Company into the largest carriage manufacturer in the British Empire—and supporting his son Colonel R. S. 'Sam' McLaughlin (1871-1972) in launching the McLaughlin Motor Car Company (1907, partnering with Buick) which became General Motors of Canada in 1918—Robert McLaughlin laid the industrial foundation of Oshawa as Canada's 'Motor City.'",
       "corridor_connection": "Built Oshawa's foundational carriage-and-automotive manufacturing dynasty on the eastern flank of the GENGTA corridor, catalyzing a century of Durham Region industrial growth.",
-      "source_ids": ["SRC-EL-009", "SRC-EL-019"]
+      "source_ids": [
+        "SRC-EL-009",
+        "SRC-EL-019"
+      ]
     },
     {
       "id": "ENT-CL-039",
@@ -390,7 +520,11 @@
       "role": "Canadian trade-union pioneer, founding president of UAW Local 222, Steelworkers leader, and CCF MPP",
       "biography_or_summary": "Born in St. Thomas, Ontario, and working as an Oshawa General Motors autoworker during the Great Depression, Charles Hibbert Millard became the first president of United Auto Workers (UAW) Local 222 in 1937 and led 4,000 GM workers through the landmark April 8-23, 1937 Oshawa Strike despite Premier Mitchell Hepburn's fierce opposition. Winning Canada's first major industrial union recognition agreement in auto manufacturing, Millard subsequently served as Canadian UAW Director (1938-1939), first Canadian National Director of the United Steelworkers of America, co-founder of the Canadian Congress of Labour, and CCF MPP for York West.",
       "corridor_connection": "Led the watershed 1937 Oshawa GM strike on the corridor's eastern industrial flank and later represented York West in the Ontario Legislature at Queen's Park.",
-      "source_ids": ["SRC-EL-013", "SRC-EL-015", "SRC-EL-027"]
+      "source_ids": [
+        "SRC-EL-013",
+        "SRC-EL-015",
+        "SRC-EL-027"
+      ]
     },
     {
       "id": "ENT-CL-040",
@@ -400,7 +534,11 @@
       "role": "Historic Oshawa autoworkers union local that launched modern industrial unionism in Canada",
       "biography_or_summary": "Chartered in Oshawa in early 1937 under the Committee for Industrial Organization (CIO; later Congress of Industrial Organizations), UAW Local 222 led the historic April 1937 General Motors strike, overcoming provincial hostility to establish collective bargaining, seniority rights, and the eight-hour day across Canadian auto assembly—a catalyst for modern industrial unionism nationwide. Breaking away with Canadian autoworkers to form the CAW in 1985 and merging into Unifor in 2013, Local 222 has remained the organizational voice of Durham Region's automotive workforce through the 1965 Auto Pact, 2019 plant-closure resistance, and Oshawa Assembly's 2021 reopening.",
       "corridor_connection": "Anchored organized industrial labour in Oshawa (Durham Region) since 1937, shaping wage standards, manufacturing policy, and working-class politics across the eastern GTA.",
-      "source_ids": ["SRC-EL-015", "SRC-EL-027", "SRC-EL-030"]
+      "source_ids": [
+        "SRC-EL-015",
+        "SRC-EL-027",
+        "SRC-EL-030"
+      ]
     },
     {
       "id": "ENT-CL-041",
@@ -410,7 +548,10 @@
       "role": "Postwar Canadian aerospace manufacturer at Malton (Mississauga), builder of the Jetliner, CF-100, and Avro Arrow",
       "biography_or_summary": "Incorporated on September 1, 1945, and formally taking over the wartime Victory Aircraft plant at Malton (modern Mississauga, beside Toronto Pearson Airport) on December 1, 1945, A. V. Roe Canada Limited rapidly became Canada's premier aerospace innovator—employing nearly 15,000 engineers, machinists, and technicians at its peak. Avro Canada built North America's first commercial jetliner (Avro C102 Jetliner, 1949), the RCAF's all-weather CF-100 Canuck interceptor, and the advanced supersonic CF-105 Arrow (first flight March 25, 1958) before Prime Minister John Diefenbaker's sudden February 20, 1959 ('Black Friday') cancellation triggered massive layoffs and the company's restructuring into Hawker Siddeley Canada Limited on May 1, 1962.",
       "corridor_connection": "Operated its monumental Malton aerospace complex in Peel Region (Mississauga), transforming northwestern GTA into a postwar aviation engineering hub whose dispersed talent fueled global aerospace and NASA programs.",
-      "source_ids": ["SRC-EL-017", "SRC-EL-018"]
+      "source_ids": [
+        "SRC-EL-017",
+        "SRC-EL-018"
+      ]
     },
     {
       "id": "ENT-CL-042",
@@ -420,7 +561,11 @@
       "role": "Canada's premier equities exchange and institutional anchor of Toronto's Bay Street Financial District",
       "biography_or_summary": "Originating from an informal Association of Brokers formed in Toronto in 1852, formally organized by resolution on October 25, 1861, and incorporated by Ontario statute in 1878 (41 Vict., c. 65), the Toronto Stock Exchange merged with the Standard Stock and Mining Exchange in 1934 to finance northern Ontario's gold and base-metal boom. Moving into its landmark Art Deco Bay Street hall in 1937, pioneering electronic trading (CATS, 1977) and closing its physical trading floor in 1997, the TSX (operated today by TMX Group) cemented Toronto's rise over Montreal as Canada's financial capital.",
       "corridor_connection": "Headquartered in downtown Toronto's Bay Street Financial District since the 1850s, channeling domestic and global capital into Ontario railways, mining, utilities, and corporate growth.",
-      "source_ids": ["SRC-EL-003", "SRC-EL-010", "SRC-EL-025"]
+      "source_ids": [
+        "SRC-EL-003",
+        "SRC-EL-010",
+        "SRC-EL-025"
+      ]
     },
     {
       "id": "ENT-CL-043",
@@ -430,7 +575,11 @@
       "role": "Ontario's first Provincial Forester and 'Father of Reforestation' in southern Ontario",
       "biography_or_summary": "Born in Ridgeway, Ontario, and trained in forestry at Yale and Michigan, Edmund John Zavitz joined the Ontario Agricultural College in 1905 and submitted his landmark 1908/1909 Report on the Reforestation of Waste Lands in Southern Ontario exposing severe sand-blow erosion on deforested uplands. Named Ontario's first Provincial Forester (1912), Zavitz inspired The Counties Reforestation Act (1911) and The Reforestation Act, 1921 (launching Ontario's cooperative Agreement Forests Program), directly catalyzing municipal reforestation across the Oak Ridges Moraine and Simcoe County—including the 1924 Vivian Tract founding of the York Regional Forest.",
       "corridor_connection": "Reclaimed blowing sand barrens across the Oak Ridges Moraine and Simcoe County through provincial nurseries and Agreement Forests, founding the ecological framework behind today's >2,500-hectare York Regional Forest.",
-      "source_ids": ["SRC-EA-010", "SRC-EA-011", "SRC-EA-012"]
+      "source_ids": [
+        "SRC-EA-010",
+        "SRC-EA-011",
+        "SRC-EA-012"
+      ]
     },
     {
       "id": "ENT-CL-044",
@@ -440,7 +589,10 @@
       "role": "Pioneering Canadian pisciculturist, conservationist, and founder of the 1866 Newcastle Fish Hatchery",
       "biography_or_summary": "Born at Belmont Farm in Clarke Township (Durham County) along the creek that now bears his family name—son of Upper Canadian deputy surveyor Samuel Street Wilmot (1773-1856)—Samuel Wilmot witnessed the catastrophic mid-19th-century collapse of Lake Ontario's native landlocked Atlantic salmon runs caused by mill dams, deforestation, sawdust siltation, and overfishing. In 1866 he built an experimental fish hatchery at Newcastle (expanded by the federal government in 1868 as Ontario's first full-scale fish hatchery)—later serving as Canada's first Superintendent of Fish Culture (1876)—pioneering artificial incubation and stocking millions of salmon and whitefish fry across Canada, even as broader watershed degradation ultimately drove native Lake Ontario Atlantic salmon to extirpation ca. 1898.",
       "corridor_connection": "Operated his historic 1866 Newcastle Fish Hatchery immediately east of Oshawa along Lake Ontario's north shore, inaugurating Canadian freshwater fisheries science and inspiring modern Credit and Duffins salmon restoration.",
-      "source_ids": ["SRC-EA-007", "SRC-EA-008"]
+      "source_ids": [
+        "SRC-DT-019",
+        "SRC-DT-020"
+      ]
     },
     {
       "id": "ENT-CL-045",
@@ -450,7 +602,11 @@
       "role": "Tri-government public agency overseeing Toronto waterfront renewal and Port Lands Flood Protection",
       "biography_or_summary": "Established on November 1, 2001, by the Governments of Canada and Ontario and the City of Toronto and continued as a permanent non-share capital statutory corporation under the Toronto Waterfront Revitalization Corporation Act, 2002 (S.O. 2002, c. 28), Waterfront Toronto leads the multi-decade ecological and urban renewal of 800 hectares along Toronto's central and eastern lakefront. Its flagship $1.4-billion Port Lands Flood Protection Project excavated a naturalized Don River mouth (reconnected November 8, 2024), carved the 39.6-hectare island of Ookwemin Minising, and opened Biidaasige Park Phase 1 on July 18, 2025.",
       "corridor_connection": "Directs the 21st-century ecological renaturalization of the Don River mouth, Port Lands, and Lake Ontario central waterfront—reversing more than a century of industrial infilling.",
-      "source_ids": ["SRC-BI-007", "SRC-EA-016", "SRC-EA-017"]
+      "source_ids": [
+        "SRC-BI-007",
+        "SRC-EA-016",
+        "SRC-EA-017"
+      ]
     }
   ]
 }

@@ -5,7 +5,9 @@
     {
       "id": "SRC-MD-001",
       "title": "The Municipality of Metropolitan Toronto Act, 1953",
-      "authors": ["Legislative Assembly of Ontario"],
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
       "year": 1953,
       "publisher": "Queen's Printer for Ontario",
       "source_type": "treaty_legal",
@@ -17,7 +19,9 @@
     {
       "id": "SRC-MD-002",
       "title": "The Municipality of Metropolitan Toronto Amendment Act, 1966",
-      "authors": ["Legislative Assembly of Ontario"],
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
       "year": 1966,
       "publisher": "Queen's Printer for Ontario",
       "source_type": "treaty_legal",
@@ -29,7 +33,9 @@
     {
       "id": "SRC-MD-003",
       "title": "The Regional Municipality of York Act, 1970",
-      "authors": ["Legislative Assembly of Ontario"],
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
       "year": 1970,
       "publisher": "Queen's Printer for Ontario",
       "source_type": "treaty_legal",
@@ -41,7 +47,9 @@
     {
       "id": "SRC-MD-004",
       "title": "The Regional Municipality of Peel Act, 1973",
-      "authors": ["Legislative Assembly of Ontario"],
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
       "year": 1973,
       "publisher": "Queen's Printer for Ontario",
       "source_type": "treaty_legal",
@@ -53,7 +61,9 @@
     {
       "id": "SRC-MD-005",
       "title": "The Regional Municipality of Durham Act, 1973",
-      "authors": ["Legislative Assembly of Ontario"],
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
       "year": 1973,
       "publisher": "Queen's Printer for Ontario",
       "source_type": "treaty_legal",
@@ -65,7 +75,9 @@
     {
       "id": "SRC-MD-006",
       "title": "City of Toronto Act, 1997 (Bill 103)",
-      "authors": ["Legislative Assembly of Ontario"],
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
       "year": 1997,
       "publisher": "Queen's Printer for Ontario",
       "source_type": "treaty_legal",
@@ -77,7 +89,10 @@
     {
       "id": "SRC-MD-007",
       "title": "Oak Ridges Moraine Conservation Act, 2001 and Oak Ridges Moraine Conservation Plan",
-      "authors": ["Legislative Assembly of Ontario", "Ontario Ministry of Municipal Affairs and Housing"],
+      "authors": [
+        "Legislative Assembly of Ontario",
+        "Ontario Ministry of Municipal Affairs and Housing"
+      ],
       "year": 2001,
       "publisher": "Queen's Printer for Ontario",
       "source_type": "treaty_legal",
@@ -89,7 +104,10 @@
     {
       "id": "SRC-MD-008",
       "title": "Greenbelt Act, 2005 and Greenbelt Plan",
-      "authors": ["Legislative Assembly of Ontario", "Ontario Ministry of Municipal Affairs and Housing"],
+      "authors": [
+        "Legislative Assembly of Ontario",
+        "Ontario Ministry of Municipal Affairs and Housing"
+      ],
       "year": 2005,
       "publisher": "Queen's Printer for Ontario",
       "source_type": "treaty_legal",
@@ -101,7 +119,10 @@
     {
       "id": "SRC-MD-009",
       "title": "Lake Simcoe Protection Act, 2008 and Lake Simcoe Protection Plan (2009)",
-      "authors": ["Legislative Assembly of Ontario", "Ontario Ministry of the Environment"],
+      "authors": [
+        "Legislative Assembly of Ontario",
+        "Ontario Ministry of the Environment"
+      ],
       "year": 2008,
       "publisher": "Queen's Printer for Ontario",
       "source_type": "treaty_legal",
@@ -113,7 +134,9 @@
     {
       "id": "SRC-MD-010",
       "title": "Rouge National Urban Park Act",
-      "authors": ["Parliament of Canada"],
+      "authors": [
+        "Parliament of Canada"
+      ],
       "year": 2015,
       "publisher": "Government of Canada",
       "source_type": "treaty_legal",
@@ -125,7 +148,9 @@
     {
       "id": "SRC-MD-011",
       "title": "Greenbelt Statute Law Amendment Act, 2023 (Bill 136)",
-      "authors": ["Legislative Assembly of Ontario"],
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
       "year": 2023,
       "publisher": "King's Printer for Ontario",
       "source_type": "treaty_legal",
@@ -137,7 +162,9 @@
     {
       "id": "SRC-MD-012",
       "title": "Provincial Planning Statement, 2024",
-      "authors": ["Ontario Ministry of Municipal Affairs and Housing"],
+      "authors": [
+        "Ontario Ministry of Municipal Affairs and Housing"
+      ],
       "year": 2024,
       "publisher": "King's Printer for Ontario",
       "source_type": "government_official",
@@ -149,7 +176,10 @@
     {
       "id": "SRC-MD-013",
       "title": "Highway 413 Act, 2024 and Corridor Construction Releases (2025–2026)",
-      "authors": ["Legislative Assembly of Ontario", "Ontario Ministry of Transportation"],
+      "authors": [
+        "Legislative Assembly of Ontario",
+        "Ontario Ministry of Transportation"
+      ],
       "year": 2026,
       "publisher": "King's Printer for Ontario",
       "source_type": "treaty_legal",
@@ -161,7 +191,9 @@
     {
       "id": "SRC-MD-014",
       "title": "Bradford Bypass (Highway 425) Project Bulletins and West Section Groundbreaking Releases (2024–2026)",
-      "authors": ["Ontario Ministry of Transportation"],
+      "authors": [
+        "Ontario Ministry of Transportation"
+      ],
       "year": 2026,
       "publisher": "Government of Ontario",
       "source_type": "government_official",
@@ -173,7 +205,10 @@
     {
       "id": "SRC-MD-015",
       "title": "Special Report on Changes to the Greenbelt",
-      "authors": ["Bonnie Lysyk", "Office of the Auditor General of Ontario"],
+      "authors": [
+        "Bonnie Lysyk",
+        "Office of the Auditor General of Ontario"
+      ],
       "year": 2023,
       "publisher": "Office of the Auditor General of Ontario",
       "source_type": "government_official",
@@ -185,7 +220,10 @@
     {
       "id": "SRC-MD-016",
       "title": "Report Re: The Honourable Steve Clark, Minister of Municipal Affairs and Housing",
-      "authors": ["J. David Wake", "Office of the Integrity Commissioner of Ontario"],
+      "authors": [
+        "J. David Wake",
+        "Office of the Integrity Commissioner of Ontario"
+      ],
       "year": 2023,
       "publisher": "Office of the Integrity Commissioner of Ontario",
       "source_type": "government_official",
@@ -197,7 +235,10 @@
     {
       "id": "SRC-MD-017",
       "title": "Government of Canada Announces No Airport on Pickering Lands and Transfer Intent to Parks Canada",
-      "authors": ["Transport Canada", "Parks Canada"],
+      "authors": [
+        "Transport Canada",
+        "Parks Canada"
+      ],
       "year": 2025,
       "publisher": "Government of Canada",
       "source_type": "government_official",
@@ -209,7 +250,9 @@
     {
       "id": "SRC-MD-018",
       "title": "Hurricane Hazel: The Storm, Floodplain Regulation, and Watershed Management in the Toronto Region",
-      "authors": ["Toronto and Region Conservation Authority"],
+      "authors": [
+        "Toronto and Region Conservation Authority"
+      ],
       "year": 2024,
       "publisher": "Toronto and Region Conservation Authority (TRCA)",
       "source_type": "government_official",
@@ -221,7 +264,9 @@
     {
       "id": "SRC-MD-019",
       "title": "Hurricane Hazel",
-      "authors": ["Betty Kennedy"],
+      "authors": [
+        "Betty Kennedy"
+      ],
       "year": 1979,
       "publisher": "Macmillan of Canada",
       "source_type": "academic_monograph",
@@ -233,7 +278,9 @@
     {
       "id": "SRC-MD-020",
       "title": "Lake Simcoe Watershed Monitoring, Phosphorus Loading, Invasive Species, and Chloride Trend Reports (1951–2025)",
-      "authors": ["Lake Simcoe Region Conservation Authority"],
+      "authors": [
+        "Lake Simcoe Region Conservation Authority"
+      ],
       "year": 2025,
       "publisher": "Lake Simcoe Region Conservation Authority (LSRCA)",
       "source_type": "government_official",
@@ -245,7 +292,9 @@
     {
       "id": "SRC-MD-021",
       "title": "The Shape of the Suburbs: Understanding Toronto's Sprawl",
-      "authors": ["John Sewell"],
+      "authors": [
+        "John Sewell"
+      ],
       "year": 2009,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
@@ -257,7 +306,9 @@
     {
       "id": "SRC-MD-022",
       "title": "Planning Toronto: The Planners, the Plans, Their Legacies, 1940–80",
-      "authors": ["Richard White"],
+      "authors": [
+        "Richard White"
+      ],
       "year": 2016,
       "publisher": "UBC Press",
       "source_type": "academic_monograph",
@@ -269,7 +320,9 @@
     {
       "id": "SRC-MD-023",
       "title": "Big Daddy: Frederick G. Gardiner and the Building of Metropolitan Toronto",
-      "authors": ["Timothy J. Colton"],
+      "authors": [
+        "Timothy J. Colton"
+      ],
       "year": 1980,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
@@ -281,7 +334,9 @@
     {
       "id": "SRC-MD-024",
       "title": "The Public Metropolis: The Political Dynamics of Urban Expansion in the Toronto Region, 1924–2003",
-      "authors": ["Frances Frisken"],
+      "authors": [
+        "Frances Frisken"
+      ],
       "year": 2007,
       "publisher": "Canadian Scholars' Press",
       "source_type": "academic_monograph",
@@ -293,7 +348,9 @@
     {
       "id": "SRC-MD-025",
       "title": "Modernism at a Crossroad: The Spadina Expressway Controversy in Toronto, Ontario ca. 1960–1971",
-      "authors": ["Danielle Robinson"],
+      "authors": [
+        "Danielle Robinson"
+      ],
       "year": 2011,
       "publisher": "Canadian Historical Review, Vol. 92, No. 2",
       "source_type": "peer_reviewed",
@@ -305,7 +362,10 @@
     {
       "id": "SRC-MD-026",
       "title": "TTC and Metrolinx Rapid Transit Chronology and Project Updates (1954–2026)",
-      "authors": ["Toronto Transit Commission", "Metrolinx"],
+      "authors": [
+        "Toronto Transit Commission",
+        "Metrolinx"
+      ],
       "year": 2026,
       "publisher": "Toronto Transit Commission / Metrolinx",
       "source_type": "government_official",
@@ -317,7 +377,10 @@
     {
       "id": "SRC-MD-027",
       "title": "GO Transit Historical Chronology (1967–2026) and ONxpress GO Expansion Corridor Updates",
-      "authors": ["Metrolinx", "GO Transit"],
+      "authors": [
+        "Metrolinx",
+        "GO Transit"
+      ],
       "year": 2026,
       "publisher": "Metrolinx",
       "source_type": "government_official",
@@ -329,7 +392,9 @@
     {
       "id": "SRC-MD-028",
       "title": "Highway 407 Act, 1998 and 1999 99-Year Concession and Ground Lease Framework",
-      "authors": ["Legislative Assembly of Ontario"],
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
       "year": 1998,
       "publisher": "Queen's Printer for Ontario",
       "source_type": "treaty_legal",
@@ -341,7 +406,10 @@
     {
       "id": "SRC-MD-029",
       "title": "Ontario 400-Series Highways and Metro Expressways Chronology (1952–2014)",
-      "authors": ["Ontario Ministry of Transportation", "Cameron Bevers"],
+      "authors": [
+        "Ontario Ministry of Transportation",
+        "Cameron Bevers"
+      ],
       "year": 2024,
       "publisher": "The King's Highway / MTO Historical Record",
       "source_type": "reference_encyclopedia",
@@ -353,7 +421,10 @@
     {
       "id": "SRC-MD-030",
       "title": "Census of Canada Historical Population Tables (1851–1996): Ontario Counties, Townships, and Municipalities",
-      "authors": ["Dominion Bureau of Statistics", "Statistics Canada"],
+      "authors": [
+        "Dominion Bureau of Statistics",
+        "Statistics Canada"
+      ],
       "year": 1997,
       "publisher": "Statistics Canada",
       "source_type": "government_official",
@@ -365,7 +436,9 @@
     {
       "id": "SRC-MD-031",
       "title": "Census of Population Profiles (2001, 2006, 2011, 2016, and 2021): Ontario Census Divisions and Subdivisions",
-      "authors": ["Statistics Canada"],
+      "authors": [
+        "Statistics Canada"
+      ],
       "year": 2022,
       "publisher": "Statistics Canada",
       "source_type": "government_official",
@@ -377,7 +450,9 @@
     {
       "id": "SRC-MD-032",
       "title": "2021 Census of Population: Immigration, Ethnocultural Diversity, Visible Minority, and Indigenous Identity Profiles",
-      "authors": ["Statistics Canada"],
+      "authors": [
+        "Statistics Canada"
+      ],
       "year": 2022,
       "publisher": "Statistics Canada",
       "source_type": "government_official",
@@ -389,7 +464,9 @@
     {
       "id": "SRC-MD-033",
       "title": "Municipal Lineage and Annexation Records of the City of Toronto and Former Metro Municipalities (1793–1998)",
-      "authors": ["City of Toronto Archives"],
+      "authors": [
+        "City of Toronto Archives"
+      ],
       "year": 2023,
       "publisher": "City of Toronto",
       "source_type": "primary_archive",
@@ -401,7 +478,10 @@
     {
       "id": "SRC-MD-034",
       "title": "York Region Municipal Restructuring, City Charters, and Historic Communities Compendium (1971–2025)",
-      "authors": ["Regional Municipality of York Archives", "Local Municipal Heritage Committees"],
+      "authors": [
+        "Regional Municipality of York Archives",
+        "Local Municipal Heritage Committees"
+      ],
       "year": 2025,
       "publisher": "Regional Municipality of York",
       "source_type": "government_official",
@@ -413,7 +493,11 @@
     {
       "id": "SRC-MD-035",
       "title": "Peel, Durham, and Simcoe County Municipal Restructuring and Separated City Records (1955–2025)",
-      "authors": ["Region of Peel Archives", "Durham Region", "County of Simcoe Archives"],
+      "authors": [
+        "Region of Peel Archives",
+        "Durham Region",
+        "County of Simcoe Archives"
+      ],
       "year": 2025,
       "publisher": "Regional and County Municipal Archives of Ontario",
       "source_type": "government_official",
@@ -425,7 +509,10 @@
     {
       "id": "SRC-MD-036",
       "title": "First Nations Profiles: Chippewas of Georgina Island, Chippewas of Rama (Mnjikaning), and Mississaugas of the Credit",
-      "authors": ["Crown-Indigenous Relations and Northern Affairs Canada", "First Nations Community Governance Offices"],
+      "authors": [
+        "Crown-Indigenous Relations and Northern Affairs Canada",
+        "First Nations Community Governance Offices"
+      ],
       "year": 2024,
       "publisher": "Government of Canada",
       "source_type": "government_official",
@@ -437,7 +524,15 @@
     {
       "id": "SRC-MD-037",
       "title": "Our Health Counts Toronto: using respondent-driven sampling to unmask census undercounts of an urban indigenous population in Toronto, Canada",
-      "authors": ["Michael A. Rotondi", "Patricia O'Campo", "Kristen O'Brien", "Michelle Firestone", "Sara H. Wolfe", "Cheryl Bourgeois", "Janet K. Smylie"],
+      "authors": [
+        "Michael A. Rotondi",
+        "Patricia O'Campo",
+        "Kristen O'Brien",
+        "Michelle Firestone",
+        "Sara H. Wolfe",
+        "Cheryl Bourgeois",
+        "Janet K. Smylie"
+      ],
       "year": 2017,
       "publisher": "BMJ Open, Vol. 7, No. 12",
       "source_type": "peer_reviewed",
@@ -449,7 +544,9 @@
     {
       "id": "SRC-MD-038",
       "title": "Such Hardworking People: Italian Immigrants in Postwar Toronto",
-      "authors": ["Franca Iacovetta"],
+      "authors": [
+        "Franca Iacovetta"
+      ],
       "year": 1992,
       "publisher": "McGill-Queen's University Press",
       "source_type": "academic_monograph",
@@ -461,7 +558,9 @@
     {
       "id": "SRC-MD-039",
       "title": "Canada's Jews: A People's Journey",
-      "authors": ["Gerald Tulchinsky"],
+      "authors": [
+        "Gerald Tulchinsky"
+      ],
       "year": 2008,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
@@ -473,7 +572,11 @@
     {
       "id": "SRC-MD-040",
       "title": "Immigrant Geographies of North American Cities",
-      "authors": ["Carlos Teixeira", "Wei Li", "Audrey Kobayashi"],
+      "authors": [
+        "Carlos Teixeira",
+        "Wei Li",
+        "Audrey Kobayashi"
+      ],
       "year": 2012,
       "publisher": "Oxford University Press",
       "source_type": "academic_monograph",
@@ -485,7 +588,9 @@
     {
       "id": "SRC-MD-041",
       "title": "Canadian Multiculturalism Act",
-      "authors": ["Parliament of Canada"],
+      "authors": [
+        "Parliament of Canada"
+      ],
       "year": 1988,
       "publisher": "Government of Canada",
       "source_type": "treaty_legal",
@@ -497,7 +602,10 @@
     {
       "id": "SRC-MD-042",
       "title": "Modern Academic and Cultural Institutions of the Toronto–Simcoe Corridor: Institutional Histories",
-      "authors": ["The Canadian Encyclopedia", "Institutional Archives"],
+      "authors": [
+        "The Canadian Encyclopedia",
+        "Institutional Archives"
+      ],
       "year": 2024,
       "publisher": "Historica Canada",
       "source_type": "reference_encyclopedia",
@@ -509,7 +617,12 @@
     {
       "id": "SRC-MD-043",
       "title": "Urban Growth Centres and Transit-Oriented Communities: VMC, Markham Centre, Bridge/High Tech Stations, and Innisfil Orbit",
-      "authors": ["Infrastructure Ontario", "City of Vaughan", "City of Markham", "Town of Innisfil"],
+      "authors": [
+        "Infrastructure Ontario",
+        "City of Vaughan",
+        "City of Markham",
+        "Town of Innisfil"
+      ],
       "year": 2025,
       "publisher": "Infrastructure Ontario / Municipal Planning Departments",
       "source_type": "government_official",
@@ -521,7 +634,11 @@
     {
       "id": "SRC-MD-044",
       "title": "Pickering Airport Expropriation Records (1972–1973) and People or Planes / Land Over Landings Archive",
-      "authors": ["Government of Canada", "People or Planes", "Land Over Landings"],
+      "authors": [
+        "Government of Canada",
+        "People or Planes",
+        "Land Over Landings"
+      ],
       "year": 2025,
       "publisher": "Library and Archives Canada / Community Heritage Archive",
       "source_type": "primary_archive",
@@ -533,7 +650,9 @@
     {
       "id": "SRC-MD-045",
       "title": "Protecting the rain barrel: Discourses and the roles of science in a suburban environmental controversy",
-      "authors": ["Stephen Bocking"],
+      "authors": [
+        "Stephen Bocking"
+      ],
       "year": 2005,
       "publisher": "Environmental Politics, Vol. 14, No. 5, pp. 611–628",
       "source_type": "peer_reviewed",
@@ -545,19 +664,24 @@
     {
       "id": "SRC-MD-046",
       "title": "The Jews of Toronto: A History to 1937",
-      "authors": ["Stephen A. Speisman"],
+      "authors": [
+        "Stephen A. Speisman"
+      ],
       "year": 1979,
       "publisher": "McClelland & Stewart",
       "source_type": "academic_monograph",
       "tier": "tier2_scholarly",
       "url": null,
-      "identifier": "ISBN 0-7710-8217-7",
+      "identifier": "ISBN 978-0-7710-8217-7",
       "notes": "Foundational archival monograph documenting Toronto's early Jewish settlement from the 1830s through St. John's Ward and Kensington Market/Spadina Avenue up to 1937."
     },
     {
       "id": "SRC-MD-047",
       "title": "Settlement Patterns of Toronto's Chinese Immigrants: Convergence or Divergence?",
-      "authors": ["Lucia Lo", "Shuguang Wang"],
+      "authors": [
+        "Lucia Lo",
+        "Shuguang Wang"
+      ],
       "year": 1997,
       "publisher": "The Canadian Journal of Regional Science, Vol. 20, Nos. 1–2, pp. 49–72",
       "source_type": "peer_reviewed",
@@ -569,7 +693,9 @@
     {
       "id": "SRC-MD-048",
       "title": "Immigration Regulations, Part I, amended (Points System)",
-      "authors": ["Government of Canada"],
+      "authors": [
+        "Government of Canada"
+      ],
       "year": 1967,
       "publisher": "Queen's Printer for Canada (Canada Gazette, Part II)",
       "source_type": "treaty_legal",
@@ -581,7 +707,10 @@
     {
       "id": "SRC-MD-049",
       "title": "Announcement of Implementation of Policy of Multiculturalism within Bilingual Framework",
-      "authors": ["Pierre Elliott Trudeau", "House of Commons of Canada"],
+      "authors": [
+        "Pierre Elliott Trudeau",
+        "House of Commons of Canada"
+      ],
       "year": 1971,
       "publisher": "House of Commons Debates, 28th Parliament, 3rd Session, Vol. 8, pp. 8545–8548",
       "source_type": "treaty_legal",
@@ -589,6 +718,20 @@
       "url": null,
       "identifier": "Hansard 28-3, Vol. 8, p. 8545 (Oct. 8, 1971)",
       "notes": "Prime Minister Pierre Elliott Trudeau's October 8, 1971 parliamentary statement responding to Volume 4 of the Royal Commission on Bilingualism and Biculturalism, formally adopting multiculturalism within a bilingual framework as official Canadian policy (later codified in the 1988 Canadian Multiculturalism Act)."
+    },
+    {
+      "id": "SRC-MD-050",
+      "title": "YZD (Downsview Airport Lands) Framework Plan and Aviation Decommissioning Record",
+      "authors": [
+        "Northcrest Developments"
+      ],
+      "year": 2024,
+      "publisher": "Northcrest Developments (PSP Investments)",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://www.yzd.ca/",
+      "identifier": "CYZD-NORTHCREST-2024",
+      "notes": "Master-plan and redevelopment documentation for the 370-acre former Downsview Airport (CYZD) site in North York following Bombardier's final March 23, 2024 Global 7500 departure, April 2024 operational closure, and NAV CANADA's May 16, 2024 airspace decommissioning, transforming the historic de Havilland airfield into the multi-decade YZD urban district."
     }
   ]
 }

@@ -352,6 +352,7 @@
       ],
       "entity_ids": [
         "ENT-CL-041",
+        "ENT-IE-041",
         "ENT-IN-037"
       ],
       "confidence": "verified",
@@ -639,6 +640,38 @@
       ]
     },
     {
+      "id": "EVT-EL-021",
+      "title": "Toronto Stock Exchange Launches World's First Computer Assisted Trading System (CATS)",
+      "era": "modern_corridor",
+      "date_start": "1977",
+      "date_end": null,
+      "date_display": "1977",
+      "date_precision": "year",
+      "sort_year": 1977,
+      "summary": "Under president J. Pearce Bunting, the Toronto Stock Exchange introduced CATS in 1977—the world's first automated computer-assisted equities trading platform—modernizing order matching far ahead of peer international exchanges.",
+      "significance": "Paired financial agglomeration with computing innovation, reinforcing Bay Street's technological lead over Montreal and global peers.",
+      "themes": [
+        "trade",
+        "infrastructure",
+        "industry"
+      ],
+      "place_names": [
+        "Toronto",
+        "Bay Street"
+      ],
+      "place_ids": [
+        "PLC-MN-001"
+      ],
+      "entity_ids": [
+        "ENT-CL-042"
+      ],
+      "confidence": "verified",
+      "source_ids": [
+        "SRC-EL-025",
+        "SRC-EL-026"
+      ]
+    },
+    {
       "id": "EVT-EL-020",
       "title": "de Havilland Canada Regional Turboprop Era: Dash 7 (1975), Dash 8 (1983), and Q400 (1998)",
       "era": "modern_corridor",
@@ -669,38 +702,6 @@
       "source_ids": [
         "SRC-EL-016",
         "SRC-EL-029"
-      ]
-    },
-    {
-      "id": "EVT-EL-021",
-      "title": "Toronto Stock Exchange Launches World's First Computer Assisted Trading System (CATS)",
-      "era": "modern_corridor",
-      "date_start": "1977",
-      "date_end": null,
-      "date_display": "1977",
-      "date_precision": "year",
-      "sort_year": 1977,
-      "summary": "Under president J. Pearce Bunting, the Toronto Stock Exchange introduced CATS in 1977—the world's first automated computer-assisted equities trading platform—modernizing order matching far ahead of peer international exchanges.",
-      "significance": "Paired financial agglomeration with computing innovation, reinforcing Bay Street's technological lead over Montreal and global peers.",
-      "themes": [
-        "trade",
-        "infrastructure",
-        "industry"
-      ],
-      "place_names": [
-        "Toronto",
-        "Bay Street"
-      ],
-      "place_ids": [
-        "PLC-MN-001"
-      ],
-      "entity_ids": [
-        "ENT-CL-042"
-      ],
-      "confidence": "verified",
-      "source_ids": [
-        "SRC-EL-025",
-        "SRC-EL-026"
       ]
     },
     {
@@ -929,7 +930,9 @@
         "PLC-MN-020",
         "PLC-MN-021"
       ],
-      "entity_ids": [],
+      "entity_ids": [
+        "ENT-IE-041"
+      ],
       "confidence": "verified",
       "source_ids": [
         "SRC-EL-007",

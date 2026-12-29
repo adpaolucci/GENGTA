@@ -1021,6 +1021,404 @@
       "url": "https://laws-lois.justice.gc.ca/eng/acts/i-20.8/page-1.html",
       "identifier": "S.C. 2005, c. 52 (Bill C-331)",
       "notes": "Federal statute formally acknowledging Canada's 1914-1920 First National Internment Operations under the War Measures Act (8,579 internees, predominantly Ukrainian and Austro-Hungarian civilians) and leading to the May 9, 2008 settlement signed at Toronto's Stanley Barracks establishing the $10 million Canadian First World War Internment Recognition Fund."
+    },
+    {
+      "id": "SRC-OD-081",
+      "title": "Ontario Data Catalogue",
+      "authors": [
+        "Government of Ontario"
+      ],
+      "year": 2026,
+      "publisher": "Government of Ontario (CKAN v3, Open Government Licence – Ontario)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://data.ontario.ca/",
+      "identifier": "Ontario Data Catalogue (CKAN v3, OGL-Ontario-1.0)",
+      "notes": "Official provincial CKAN v3 open-data portal distributing authoritative Ontario ministries' tabular, fiscal, environmental, demographic, health, and infrastructure datasets under the Open Government Licence – Ontario."
+    },
+    {
+      "id": "SRC-OD-082",
+      "title": "City of Toronto Heritage Register (Open Data Dataset)",
+      "authors": [
+        "City of Toronto — Heritage Planning"
+      ],
+      "year": 2026,
+      "publisher": "City of Toronto Open Data (Open Government Licence – Toronto)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://open.toronto.ca/dataset/heritage-register/",
+      "identifier": "Toronto Open Data: heritage-register",
+      "notes": "Authoritative City of Toronto open dataset inventorying Part IV designated, Part V Heritage Conservation District, and listed cultural heritage properties under the Ontario Heritage Act across all Toronto districts."
+    },
+    {
+      "id": "SRC-OD-083",
+      "title": "City of Toronto Archives — Historical Aerial Photographs (1947-1992)",
+      "authors": [
+        "City of Toronto Archives"
+      ],
+      "year": "1947-1992",
+      "publisher": "City of Toronto Archives (Fonds 220, Series 12)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": "https://www.toronto.ca/city-government/accountability-operations-customer-service/access-city-information-or-records/city-of-toronto-archives/whats-online/maps/aerial-photographs/",
+      "identifier": "CTA Online Historical Aerial Photographs Index (28 Survey Years, 1947-1992)",
+      "notes": "Public online index and browseable archive of vertical aircraft aerial photography documenting Toronto's post-war urban growth, river valleys, ravines, and waterfront changes across 28 survey years from 1947 through 1992."
+    },
+    {
+      "id": "SRC-OD-084",
+      "title": "Ontario Provincial Digital Elevation Model (PDEM)",
+      "authors": [
+        "Ontario Ministry of Natural Resources",
+        "Geospatial Ontario"
+      ],
+      "year": 2026,
+      "publisher": "Ontario GeoHub (Open Government Licence – Ontario)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://geohub.lio.gov.on.ca/maps/mnrf::provincial-digital-elevation-model-pdem/about",
+      "identifier": "Ontario GeoHub PDEM (CGVD28 & CGVD2013)",
+      "notes": "Seamless province-wide ground elevation DEM compiled from best-available Ontario sources, distributed in North and South packages for both CGVD28 and CGVD2013 vertical datums alongside an ArcGIS ImageServer web service."
+    },
+    {
+      "id": "SRC-OD-085",
+      "title": "Ontario DRAPE 2024 Orthophotography (1 km Tile Index)",
+      "authors": [
+        "Ontario Ministry of Natural Resources",
+        "Geospatial Ontario"
+      ],
+      "year": 2024,
+      "publisher": "Ontario GeoHub (Land Information Ontario)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://geohub.lio.gov.on.ca/datasets/d49b109033394c3fb880061f78ec7e5b/about",
+      "identifier": "Ontario GeoHub DRAPE 2024 (d49b109033394c3fb880061f78ec7e5b)",
+      "notes": "Digital Raster Acquisition Project Eastern Ontario (DRAPE) 2024 1 km tile index on Ontario GeoHub enabling discovery of high-resolution leaf-off aerial orthophotography bordering the eastern corridor flank."
+    },
+    {
+      "id": "SRC-OD-086",
+      "title": "Ontario SWOOP 2025 Orthophotography (1 km Tile Index)",
+      "authors": [
+        "Ontario Ministry of Natural Resources",
+        "Geospatial Ontario"
+      ],
+      "year": 2025,
+      "publisher": "Ontario GeoHub (Land Information Ontario)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://geohub.lio.gov.on.ca/datasets/2235d025068245148dd7b5a5956e4f53/about",
+      "identifier": "Ontario GeoHub SWOOP 2025 (2235d025068245148dd7b5a5956e4f53)",
+      "notes": "South Western Ontario Orthophotography Project (SWOOP) 2025 1 km tile index on Ontario GeoHub enabling discovery of leaf-off high-resolution aerial imagery adjoining the western Peel and Simcoe flanks."
+    },
+    {
+      "id": "SRC-OD-087",
+      "title": "Digital Archive Ontario (Toronto Public Library)",
+      "authors": [
+        "Toronto Public Library"
+      ],
+      "year": 2026,
+      "publisher": "Toronto Public Library (digitalarchiveontario.ca)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": "https://www.digitalarchiveontario.ca/",
+      "identifier": "TPL Digital Archive Ontario",
+      "notes": "Free worldwide public digital archive of Toronto Public Library's Baldwin Collection and historical holdings, hosting tens of thousands of digitized photographs, fire insurance atlases, early York maps, rare books, postcards, and manuscripts."
+    },
+    {
+      "id": "SRC-OD-088",
+      "title": "Thomas Fisher Canadiana Collection (Internet Archive)",
+      "authors": [
+        "Thomas Fisher Rare Book Library (University of Toronto)",
+        "Internet Archive"
+      ],
+      "year": 2026,
+      "publisher": "University of Toronto Libraries / Internet Archive",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": "https://archive.org/details/thomasfishercanadiana",
+      "identifier": "Internet Archive: thomasfishercanadiana",
+      "notes": "Open-access digitized corpus of early Canadian rare books, colonial travelogues, Upper Canada pamphlets, statutes, and historical imprints from the University of Toronto's Thomas Fisher Rare Book Library."
+    },
+    {
+      "id": "SRC-OD-089",
+      "title": "Internet Archive — Toronto Digitization Collection",
+      "authors": [
+        "Internet Archive",
+        "Toronto Partner Libraries"
+      ],
+      "year": 2026,
+      "publisher": "Internet Archive (archive.org/details/toronto)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": "https://archive.org/details/toronto",
+      "identifier": "Internet Archive: toronto",
+      "notes": "Massive open-access digitization collection contributed by Toronto-area research libraries preserving historical city directories, county histories, sessional papers, municipal reports, and Canadiana monographs."
+    },
+    {
+      "id": "SRC-OD-090",
+      "title": "Royal Ontario Museum Online Collections",
+      "authors": [
+        "Royal Ontario Museum"
+      ],
+      "year": 2026,
+      "publisher": "Royal Ontario Museum (collections.rom.on.ca)",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://collections.rom.on.ca/",
+      "identifier": "ROM Online Collections Portal",
+      "notes": "Digitized public collections portal of Toronto's Royal Ontario Museum presenting natural-history specimens, Ontario archaeological artifacts, world cultures, and Canadian historical art and material culture."
+    },
+    {
+      "id": "SRC-OD-091",
+      "title": "Art Gallery of Ontario (AGO) Collection",
+      "authors": [
+        "Art Gallery of Ontario"
+      ],
+      "year": 2026,
+      "publisher": "Art Gallery of Ontario (ago.ca/collection)",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://ago.ca/collection",
+      "identifier": "AGO Online Collection Portal",
+      "notes": "Public collection portal of the Art Gallery of Ontario in Toronto providing open discovery of historical Canadian paintings, Indigenous art, photography, and architectural/visual records of Toronto and Ontario."
+    },
+    {
+      "id": "SRC-OD-092",
+      "title": "OurDigitalWorld Open Cultural Heritage Network",
+      "authors": [
+        "OurDigitalWorld"
+      ],
+      "year": 2026,
+      "publisher": "OurDigitalWorld (ourdigitalworld.org)",
+      "source_type": "museum_heritage",
+      "tier": "tier3_official",
+      "url": "https://ourdigitalworld.org/",
+      "identifier": "OurDigitalWorld / VITA Digital Collections Hub",
+      "notes": "Canadian non-profit heritage network powering open-access local newspaper digitization (including Newmarket, Markham, Aurora, and Simcoe weeklies), local museum collections, and the VITA Digital Toolkit across Ontario libraries and archives."
+    },
+    {
+      "id": "SRC-OD-093",
+      "title": "OCUL (Ontario Council of University Libraries) and Scholars Portal Infrastructure",
+      "authors": [
+        "Ontario Council of University Libraries (OCUL)"
+      ],
+      "year": 2026,
+      "publisher": "Ontario Council of University Libraries (ocul.on.ca)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": "https://ocul.on.ca/",
+      "identifier": "OCUL / Scholars Portal / Borealis / Scholaris",
+      "notes": "Consortium of Ontario's university libraries operating Scholars Portal (including Scholars GeoPortal, Historical Topographic Map Digitization Project, Scholars Portal Journals), Borealis Dataverse hosting, and Scholaris institutional repositories."
+    },
+    {
+      "id": "SRC-OD-094",
+      "title": "Canadiana & Héritage Digitized Archives (CRKN)",
+      "authors": [
+        "Canadian Research Knowledge Network (CRKN)"
+      ],
+      "year": 2026,
+      "publisher": "Canadian Research Knowledge Network (canadiana.ca)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": "https://www.canadiana.ca/",
+      "identifier": "CRKN Canadiana.ca & Héritage Digital Archive",
+      "notes": "Open-access national digital preservation portal maintained by CRKN providing full-page access to early Canadian books, pamphlets, periodicals, colonial statutes, maps, and LAC archival microfilm collections (Héritage)."
+    },
+    {
+      "id": "SRC-OD-095",
+      "title": "Library and Archives Canada — Collection Search Portal",
+      "authors": [
+        "Library and Archives Canada"
+      ],
+      "year": 2026,
+      "publisher": "Government of Canada (canada.ca/en/library-archives/services/collection-search.html)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": "https://www.canada.ca/en/library-archives/services/collection-search.html",
+      "identifier": "LAC Collection Search Discovery Portal",
+      "notes": "Canonical Government of Canada discovery portal for searching Library and Archives Canada's digitized and physical holdings, spanning published monographs, textual fonds (RG 10 Indian Affairs, Upper Canada Land Petitions), historical maps, photographs, and federal archival records."
+    },
+    {
+      "id": "SRC-OD-096",
+      "title": "Toronto Through Time (1793-2026)",
+      "authors": [
+        "Andreas Duess"
+      ],
+      "year": 2026,
+      "publisher": "torontothroughtime.com (MIT Licence)",
+      "source_type": "museum_heritage",
+      "tier": "tier4_reference",
+      "url": "https://torontothroughtime.com/",
+      "identifier": "Toronto Through Time Interactive 3D Map (MIT)",
+      "notes": "Open-source interactive 3D historical web map tracking Toronto from 1793 to 2026 with over 100,000 dated buildings, computer-extracted lost buildings from Goad's fire insurance plans (1880-1924), evolving Lake Ontario shorelines, ~26,000 geocoded archive/Wikimedia photos, and historical aerial overlays."
+    },
+    {
+      "id": "SRC-OD-097",
+      "title": "Historical Maps of Toronto (Curated Map Index)",
+      "authors": [
+        "Nathan Ng"
+      ],
+      "year": 2026,
+      "publisher": "oldtorontomaps.blogspot.com",
+      "source_type": "museum_heritage",
+      "tier": "tier4_reference",
+      "url": "https://oldtorontomaps.blogspot.com/p/index-of-maps.html",
+      "identifier": "Historical Maps of Toronto (Nathan Ng Index)",
+      "notes": "Widely cited public index of high-resolution historical maps of York and Toronto from 1787 through 1902+ (including Mann, Bouchette, Aitken, Phillpotts, Cane 1842, Boulton 1858, annexation plates, and bird's-eye views), foundational to historical GIS and 3D modeling."
+    },
+    {
+      "id": "SRC-OD-098",
+      "title": "Canadian Soil Information Service (CanSIS)",
+      "authors": [
+        "Agriculture and Agri-Food Canada"
+      ],
+      "year": 2026,
+      "publisher": "Government of Canada (Open Government Licence – Canada)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://sis.agr.gc.ca/cansis/",
+      "identifier": "AAFC CanSIS (Ontario Soil Surveys & SLC)",
+      "notes": "Authoritative federal online repository hosting digitized county soil-survey monographs and spatial maps—including the Ontario Soil Survey reports for York (No. 19, Cashel Clay), Peel (No. 18), Ontario (No. 23), and Simcoe (No. 29)—alongside Soil Landscapes of Canada."
+    },
+    {
+      "id": "SRC-OD-099",
+      "title": "National Centre for Truth and Reconciliation (NCTR) Archives",
+      "authors": [
+        "National Centre for Truth and Reconciliation"
+      ],
+      "year": 2026,
+      "publisher": "University of Manitoba (archives.nctr.ca)",
+      "source_type": "primary_archive",
+      "tier": "tier1_primary",
+      "url": "https://archives.nctr.ca/",
+      "identifier": "NCTR Public Archival Portal",
+      "notes": "Public archival portal preserving millions of records, photographs, institutional reports, and Survivor statements gathered by the Truth and Reconciliation Commission of Canada, documenting residential schools and colonial assimilation policies affecting Ontario First Nations."
+    },
+    {
+      "id": "SRC-OD-100",
+      "title": "Aboriginal Lands of Canada Legislative Boundaries",
+      "authors": [
+        "Natural Resources Canada"
+      ],
+      "year": 2026,
+      "publisher": "Open Government Portal — Government of Canada (OGL-Canada)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://open.canada.ca/data/en/dataset/522b07b9-78e2-4819-b736-ad9208eb1067",
+      "identifier": "Open Canada UUID 522b07b9-78e2-4819-b736-ad9208eb1067",
+      "notes": "Federal geospatial dataset delineating official legislative boundaries for Indian reserves (including Georgina Island 33, Rama 32, Scugog 34, New Credit 40A, Christian Island 30, Curve Lake 35, Alderville, and Hiawatha) and comprehensive land-claim settlement lands."
+    },
+    {
+      "id": "SRC-OD-101",
+      "title": "Algonquian Linguistics Atlas",
+      "authors": [
+        "Carleton University",
+        "Algonquian Community Partners"
+      ],
+      "year": 2026,
+      "publisher": "Carleton University (atlas-ling.ca)",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": "https://atlas-ling.ca/",
+      "identifier": "Algonquian Linguistics Atlas (Carleton University)",
+      "notes": "Interactive scholarly linguistic atlas and hub linking community-authored multimedia dictionaries, conversation guides, and dialect maps across Algonquian languages including Anishinaabemowin (Ojibwe), Cree, Innu, Naskapi, and Blackfoot."
+    },
+    {
+      "id": "SRC-OD-102",
+      "title": "Federal Heritage Designations Open Dataset (Parks Canada)",
+      "authors": [
+        "Parks Canada"
+      ],
+      "year": 2026,
+      "publisher": "Open Government Portal — Government of Canada (OGL-Canada)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://open.canada.ca/data/en/dataset/49d5ba7d-d860-40d9-9183-892979e4acbe",
+      "identifier": "Open Canada UUID 49d5ba7d-d860-40d9-9183-892979e4acbe",
+      "notes": "Machine-readable federal open dataset cataloguing National Historic Sites of Canada, heritage railway stations, federal heritage buildings, and historical persons/events administered by Parks Canada for spatial heritage mapping."
+    },
+    {
+      "id": "SRC-OD-103",
+      "title": "National Hydro Network (NHN) — GeoBase Series",
+      "authors": [
+        "Natural Resources Canada (GeoBase)"
+      ],
+      "year": 2026,
+      "publisher": "Open Government Portal — Government of Canada (OGL-Canada)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://open.canada.ca/data/en/dataset/a4b190fe-e090-4e6d-881e-b87956c07977",
+      "identifier": "Open Canada UUID a4b190fe-e090-4e6d-881e-b87956c07977",
+      "notes": "Foundational federal vector hydrography dataset describing Canada's inland surface waters—lakes, reservoirs, rivers, streams, canals, islands, and hydrographic barriers—organized by watershed work units at 1:50,000 scale or better."
+    },
+    {
+      "id": "SRC-OD-104",
+      "title": "National Railway Network (NRWN) — GeoBase Series",
+      "authors": [
+        "Natural Resources Canada"
+      ],
+      "year": 2026,
+      "publisher": "Open Government Portal — Government of Canada (OGL-Canada)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://open.canada.ca/data/en/dataset/ac26807e-a1e8-49fa-87bf-451175a859b8",
+      "identifier": "Open Canada UUID ac26807e-a1e8-49fa-87bf-451175a859b8",
+      "notes": "Federal GeoBase vector rail dataset recording track segments, grade crossings, stations, junctions, operating railways, and subdivision identifiers across the CN, CPKC, Metrolinx, and VIA corridors between Toronto and Lake Simcoe."
+    },
+    {
+      "id": "SRC-OD-105",
+      "title": "Topographic Data of Canada — CanVec Series",
+      "authors": [
+        "Natural Resources Canada"
+      ],
+      "year": 2026,
+      "publisher": "Open Government Portal — Government of Canada (OGL-Canada)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://open.canada.ca/data/en/dataset/8ba2aa2a-7bb9-4448-b4d7-f164409fe056",
+      "identifier": "Open Canada UUID 8ba2aa2a-7bb9-4448-b4d7-f164409fe056",
+      "notes": "Multi-scale federal vector topographic reference product integrating hydrography, transportation, elevation contours, land cover, administrative boundaries, and official toponymy across southern Ontario and Canada."
+    },
+    {
+      "id": "SRC-OD-106",
+      "title": "Historical Flood Events (HFE) Open Geospatial Inventory",
+      "authors": [
+        "Natural Resources Canada (Flood Hazard Identification and Mapping Program)"
+      ],
+      "year": 2026,
+      "publisher": "Open Government Portal — Government of Canada (OGL-Canada)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://open.canada.ca/data/en/dataset/fe83a604-aa5a-4e46-903c-685f8b0cc33c",
+      "identifier": "Open Canada UUID fe83a604-aa5a-4e46-903c-685f8b0cc33c",
+      "notes": "Open geospatial inventory of documented historical flood events across Canada maintained by NRCan to support watershed flood-risk analysis, historical validation (including Hurricane Hazel and the July 2013 Toronto storm), and climate adaptation."
+    },
+    {
+      "id": "SRC-OD-107",
+      "title": "ECCC Historical Climate Data & Canadian Climate Normals",
+      "authors": [
+        "Environment and Climate Change Canada"
+      ],
+      "year": 2026,
+      "publisher": "Government of Canada (climate.weather.gc.ca, OGL-Canada)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://climate.weather.gc.ca",
+      "identifier": "ECCC Historical Climate Data / Normals (1991-2020) / AHCCD",
+      "notes": "Official federal meteorological archive serving hourly, daily, and monthly station observations (including Toronto's unbroken instrumental record since 1840 and Pearson Airport), 1991-2020 Climate Normals, and Adjusted and Homogenized Canadian Climate Data (AHCCD)."
+    },
+    {
+      "id": "SRC-OD-108",
+      "title": "TSB Rail Occurrence Open Data (1983-Present)",
+      "authors": [
+        "Transportation Safety Board of Canada"
+      ],
+      "year": 2026,
+      "publisher": "Open Government Portal — Government of Canada (OGL-Canada)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://open.canada.ca/data/en/dataset/4f8d9b0d-c4af-4be2-b751-3f5a403993ff",
+      "identifier": "Open Canada UUID 4f8d9b0d-c4af-4be2-b751-3f5a403993ff",
+      "notes": "Transportation Safety Board of Canada open dataset recording reported Canadian railway accidents, derailments, crossings, and dangerous-goods incidents from January 1983 to present alongside annual safety summaries."
     }
   ]
 }

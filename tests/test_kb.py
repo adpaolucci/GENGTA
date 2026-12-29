@@ -928,8 +928,11 @@ console.log("JS_HELPERS_OK");
             # Required top-level web files & zero external CDN URLs
             for rel in (
                 "index.html",
+                "404.html",
                 "favicon.svg",
                 "og-card.svg",
+                "manifest.webmanifest",
+                "llms.txt",
                 "robots.txt",
                 "sitemap.xml",
                 "_headers",
@@ -942,6 +945,7 @@ console.log("JS_HELPERS_OK");
                 "downloads/bibliography.bib",
                 "downloads/GENGTA-Chronology-Almanac.md",
                 "downloads/gengta-offline.html",
+                "downloads/SHA256SUMS.txt",
             ):
                 p = web_dir / rel
                 self.assertTrue(p.is_file(), f"Missing web asset: {rel}")
@@ -949,9 +953,16 @@ console.log("JS_HELPERS_OK");
             for dom in ("timeline", "places", "treaties", "archaeology", "entities", "demographics", "disputes", "sources"):
                 self.assertTrue((web_dir / "downloads" / "csv" / f"{dom}.csv").is_file())
 
-            # Verify index.html: zero inline <script>, zero external CDN stylesheet/script/preload links
+            # Verify index.html: zero executable inline <script> (only non-executable application/ld+json allowed),
+            # zero external CDN stylesheet/script/preload links
             index_html = (web_dir / "index.html").read_text(encoding="utf-8")
-            self.assertIsNone(re.search(r"<script(?![^>]*\bsrc=)[^>]*>", index_html, re.I))
+            inline_scripts = re.findall(r"<script(?![^>]*\bsrc=)([^>]*)>(.*?)</script>", index_html, re.I | re.S)
+            self.assertEqual(len(inline_scripts), 1, "Expected exactly one JSON-LD inline script block")
+            self.assertIn('type="application/ld+json"', inline_scripts[0][0])
+            json_ld = json.loads(inline_scripts[0][1])
+            graph_types = {node.get("@type") for node in json_ld.get("@graph", [])}
+            self.assertEqual(graph_types, {"WebSite", "Dataset"})
+
             self.assertIsNone(re.search(r'<script[^>]+src\s*=\s*["\']https?://', index_html, re.I))
             self.assertIsNone(
                 re.search(
@@ -970,32 +981,84 @@ console.log("JS_HELPERS_OK");
                 'scope="col"',
                 'src="/assets/theme-init.js"',
                 'src="/assets/app.js"',
+                'rel="manifest" href="/manifest.webmanifest"',
                 "https://gengta.eyeeh.ca/",
             ):
                 self.assertIn(marker, index_html, f"Missing index.html marker: {marker}")
 
-            # Verify styles.css has color-scheme, light-dark, prefers-reduced-motion, print
+            # Verify 404.html, llms.txt, manifest.webmanifest, and SHA256SUMS.txt
+            html_404 = (web_dir / "404.html").read_text(encoding="utf-8")
+            self.assertIn("Page Not Found", html_404)
+            self.assertIn('/#search', html_404)
+            self.assertIsNone(re.search(r"<script(?![^>]*\bsrc=)[^>]*>", html_404, re.I))
+
+            llms_txt = (web_dir / "llms.txt").read_text(encoding="utf-8")
+            self.assertIn("https://gengta.eyeeh.ca/data/core.json", llms_txt)
+            self.assertIn("https://gengta.eyeeh.ca/downloads/SHA256SUMS.txt", llms_txt)
+
+            manifest_web = json.loads((web_dir / "manifest.webmanifest").read_text(encoding="utf-8"))
+            self.assertEqual(manifest_web["short_name"], "GENGTA")
+
+            sha_lines = [ln for ln in (web_dir / "downloads" / "SHA256SUMS.txt").read_text(encoding="utf-8").splitlines() if ln.strip()]
+            self.assertEqual(len(sha_lines), 13, "Expected 5 primary + 8 CSV checksums")
+            for ln in sha_lines:
+                digest, rel_name = ln.split("  ", 1)
+                self.assertRegex(digest, r"^[0-9a-f]{64}$")
+                self.assertTrue((web_dir / "downloads" / rel_name).is_file())
+
+            # Verify styles.css has color-scheme, light-dark, WCAG 2.2 AA tokens, mobile & print rules
             css = (web_dir / "assets" / "styles.css").read_text(encoding="utf-8")
-            for c_marker in ("color-scheme: light dark", "light-dark(", "prefers-reduced-motion", "@media print", ":focus-visible"):
+            for c_marker in (
+                "color-scheme: light dark",
+                "light-dark(",
+                "--focus-ring:",
+                "--control-border:",
+                "--map-water-label:",
+                ".chapters-layout > *",
+                "prefers-reduced-motion",
+                "@media print",
+                ":focus-visible",
+            ):
                 self.assertIn(c_marker, css)
 
-            # Verify _headers strict CSP script-src 'self', robots.txt, sitemap.xml
+            # Verify app.js supports AbortController, complete deep-links, presets & human labels
+            app_js = (web_dir / "assets" / "app.js").read_text(encoding="utf-8")
+            for a_marker in (
+                "AbortController",
+                "DEM_PRESETS",
+                "PLACE_TYPE_LABELS",
+                'head === "event"',
+                'head === "source"',
+                'head === "dispute"',
+                'head === "archaeology"',
+            ):
+                self.assertIn(a_marker, app_js)
+
+            # Verify _headers strict CSP, single-value Cache-Control (not under /*), and ! CSP detach
             headers_txt = (web_dir / "_headers").read_text(encoding="utf-8")
             self.assertIn("script-src 'self'", headers_txt)
             self.assertIn("X-Content-Type-Options: nosniff", headers_txt)
             self.assertIn("X-Frame-Options: DENY", headers_txt)
+            self.assertIn("! Content-Security-Policy", headers_txt)
+            wildcard_block = headers_txt.split("\n\n", 1)[0]
+            self.assertNotIn("Cache-Control:", wildcard_block, "Cache-Control must not be in /* to prevent Cloudflare header doubling")
             self.assertIn("https://gengta.eyeeh.ca/sitemap.xml", (web_dir / "robots.txt").read_text(encoding="utf-8"))
-            self.assertIn("<loc>https://gengta.eyeeh.ca/</loc>", (web_dir / "sitemap.xml").read_text(encoding="utf-8"))
+            sitemap_xml = (web_dir / "sitemap.xml").read_text(encoding="utf-8")
+            self.assertIn("<loc>https://gengta.eyeeh.ca/</loc>", sitemap_xml)
+            self.assertIn("<loc>https://gengta.eyeeh.ca/llms.txt</loc>", sitemap_xml)
 
-            # Verify core.json & lazy chapter JSON files
+            # Verify core.json & lazy chapter JSON files (strictly zero <h1> inside embedded chapter HTML)
             core = json.loads((web_dir / "data" / "core.json").read_text(encoding="utf-8"))
             self.assertEqual(len(core["docs"]), 2)
+            self.assertIn("doc_inline_citations", core["manifest"]["counts"])
+            self.assertIn("structured_records", core["manifest"]["counts"])
             for doc in core["docs"]:
                 ch_path = web_dir / "data" / "chapters" / f"{doc['slug']}.json"
                 self.assertTrue(ch_path.is_file(), f"Missing lazy chapter JSON: {doc['slug']}")
                 ch_data = json.loads(ch_path.read_text(encoding="utf-8"))
                 self.assertIn("html", ch_data)
                 self.assertIn("cite-chip", ch_data["html"])
+                self.assertNotIn("<h1>", ch_data["html"], "Chapter HTML must demote headings to preserve one <h1> per view")
 
             # Verify GeoJSON download excludes ARC-*
             gj = (web_dir / "downloads" / "places.geojson").read_text(encoding="utf-8")
@@ -1097,6 +1160,31 @@ console.log("JS_HELPERS_OK");
             # 5. _safe_embed_json rejects NaN via allow_nan=False
             with self.assertRaises(ValueError):
                 build_site._safe_embed_json({"x": float("nan")})
+
+    def test_markdown_punctuation_section_anchors_and_wrangler_config(self) -> None:
+        sample = (
+            "# Volume Title\n\n"
+            "## 1.1 Pioneer Crossroads\n\n"
+            "Langstaff opened in 1912 [SRC-GEO-001] , closed in 1958 [SRC-TRT-001] .\n\n"
+            "| Col A | Col B |\n"
+            "| --- | --- |\n"
+            "| One | Two |\n"
+        )
+        rendered = build_site.render_markdown_to_html(sample, heading_offset=1)
+        self.assertIn("<h2>Volume Title</h2>", rendered)
+        self.assertNotIn("<h1>", rendered)
+        self.assertIn('<h3 id="sec-1-1-pioneer-crossroads">', rendered)
+        self.assertIn('data-sec-id="sec-1-1-pioneer-crossroads"', rendered)
+        self.assertIn("</span>,", rendered)
+        self.assertIn("</span>.", rendered)
+        self.assertNotIn("</span> ,", rendered)
+        self.assertNotIn("</span> .", rendered)
+        self.assertIn('<div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table class="md-table">', rendered)
+
+        # Verify live wrangler.jsonc enforces 404-page and html_handling=none
+        wrangler_txt = (REPO_ROOT / "wrangler.jsonc").read_text(encoding="utf-8")
+        self.assertIn('"not_found_handling": "404-page"', wrangler_txt)
+        self.assertIn('"html_handling": "none"', wrangler_txt)
 
 
 if __name__ == "__main__":

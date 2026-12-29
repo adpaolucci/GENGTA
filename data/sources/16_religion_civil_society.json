@@ -5,7 +5,9 @@
     {
       "id": "SRC-RF-001",
       "title": "A Profusion of Spires: Religion in Nineteenth-Century Ontario",
-      "authors": ["John Webster Grant"],
+      "authors": [
+        "John Webster Grant"
+      ],
       "year": 1988,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
@@ -17,7 +19,9 @@
     {
       "id": "SRC-RF-002",
       "title": "Two Worlds: The Protestant Culture of Nineteenth-Century Ontario",
-      "authors": ["William Westfall"],
+      "authors": [
+        "William Westfall"
+      ],
       "year": 1989,
       "publisher": "McGill-Queen's University Press",
       "source_type": "academic_monograph",
@@ -29,7 +33,9 @@
     {
       "id": "SRC-RF-003",
       "title": "In His Name: The Anglican Experience in Upper Canada, 1791-1854",
-      "authors": ["Curtis Fahey"],
+      "authors": [
+        "Curtis Fahey"
+      ],
       "year": 1991,
       "publisher": "Carleton University Press",
       "source_type": "academic_monograph",
@@ -41,7 +47,9 @@
     {
       "id": "SRC-RF-004",
       "title": "A Church with the Soul of a Nation: Making and Remaking the United Church of Canada",
-      "authors": ["Phyllis D. Airhart"],
+      "authors": [
+        "Phyllis D. Airhart"
+      ],
       "year": 2013,
       "publisher": "McGill-Queen's University Press",
       "source_type": "academic_monograph",
@@ -53,7 +61,9 @@
     {
       "id": "SRC-RF-005",
       "title": "The Waning of the Green: Catholics, the Irish, and Identity in Toronto, 1887-1922",
-      "authors": ["Mark G. McGowan"],
+      "authors": [
+        "Mark G. McGowan"
+      ],
       "year": 1999,
       "publisher": "McGill-Queen's University Press",
       "source_type": "academic_monograph",
@@ -63,21 +73,11 @@
       "notes": "Authoritative social history of Roman Catholic parishes, separate schools, charitable institutions, and civic integration in late-nineteenth and early-twentieth-century Toronto."
     },
     {
-      "id": "SRC-RF-006",
-      "title": "Sacred Feathers: The Reverend Peter Jones (Kahkewaquonaby) and the Mississauga Indians (2nd ed.)",
-      "authors": ["Donald B. Smith"],
-      "year": 2013,
-      "publisher": "University of Toronto Press",
-      "source_type": "academic_monograph",
-      "tier": "tier2_scholarly",
-      "url": null,
-      "identifier": "ISBN 978-1-4426-1563-2",
-      "notes": "Definitive biography of Mississauga chief and Methodist minister Peter Jones (1802-1856), documenting Indigenous Christian syncretism, Ojibwe hymnody, and the Credit River Mission village."
-    },
-    {
       "id": "SRC-RF-007",
       "title": "Mennonites in Canada, 1786-1920: The History of a Separate People",
-      "authors": ["Frank H. Epp"],
+      "authors": [
+        "Frank H. Epp"
+      ],
       "year": 1974,
       "publisher": "Macmillan of Canada",
       "source_type": "academic_monograph",
@@ -89,7 +89,9 @@
     {
       "id": "SRC-RF-008",
       "title": "The Brethren in Christ in Canada: Two Hundred Years of Tradition and Change",
-      "authors": ["E. Morris Sider"],
+      "authors": [
+        "E. Morris Sider"
+      ],
       "year": 1988,
       "publisher": "Evangel Press / Canadian Conference of the Brethren in Christ Church",
       "source_type": "academic_monograph",
@@ -99,33 +101,12 @@
       "notes": "Comprehensive history of the Brethren in Christ (Tunkers / River Brethren) in Ontario, documenting York Region congregations including Heise Hill (Gormley, roots 1808)."
     },
     {
-      "id": "SRC-RF-009",
-      "title": "The Jews of Toronto: A History to 1937",
-      "authors": ["Stephen A. Speisman"],
-      "year": 1979,
-      "publisher": "McClelland & Stewart",
-      "source_type": "academic_monograph",
-      "tier": "tier2_scholarly",
-      "url": null,
-      "identifier": "ISBN 978-0-7710-8217-7",
-      "notes": "Foundational history of Toronto Jewry (1979 hardcover ISBN 978-0-7710-8217-7; 1987 paperback ISBN 978-0-7710-8219-1) from the 1856 founding of the Toronto Hebrew Congregation (Holy Blossom) through the Kensington Market immigrant era (Kiever, Anshei Minsk) to the 1937-1938 northward shift."
-    },
-    {
-      "id": "SRC-RF-010",
-      "title": "Canada's Jews: A People's Journey",
-      "authors": ["Gerald Tulchinsky"],
-      "year": 2008,
-      "publisher": "University of Toronto Press",
-      "source_type": "academic_monograph",
-      "tier": "tier2_scholarly",
-      "url": null,
-      "identifier": "ISBN 978-0-8020-9386-8",
-      "notes": "Comprehensive national synthesis tracing Toronto's postwar Jewish corridor northward along Bathurst Street into North York, Thornhill, and Vaughan and the founding of Beth Tzedec (1955)."
-    },
-    {
       "id": "SRC-RF-011",
       "title": "Religion and Ethnicity in Canada",
-      "authors": ["Paul Bramadat", "David Seljak (eds.)"],
+      "authors": [
+        "Paul Bramadat",
+        "David Seljak (eds.)"
+      ],
       "year": 2009,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
@@ -137,7 +118,9 @@
     {
       "id": "SRC-RF-012",
       "title": "An Act to make better provision for the appropriation of Moneys arising from the Lands heretofore known as the Clergy Reserves, by rendering them available for Municipal purposes (Clergy Reserves Secularization Act)",
-      "authors": ["Parliament of the Province of Canada"],
+      "authors": [
+        "Parliament of the Province of Canada"
+      ],
       "year": 1854,
       "publisher": "Queen's Printer (Quebec)",
       "source_type": "treaty_legal",
@@ -149,7 +132,9 @@
     {
       "id": "SRC-RF-013",
       "title": "The United Church of Canada Act",
-      "authors": ["Parliament of Canada"],
+      "authors": [
+        "Parliament of Canada"
+      ],
       "year": 1924,
       "publisher": "King's Printer (Ottawa)",
       "source_type": "treaty_legal",
@@ -161,7 +146,9 @@
     {
       "id": "SRC-RF-014",
       "title": "2021 Census of Population — Table 98-10-0354-01: Religion by gender and age, Census divisions",
-      "authors": ["Statistics Canada"],
+      "authors": [
+        "Statistics Canada"
+      ],
       "year": 2023,
       "publisher": "Statistics Canada",
       "source_type": "government_official",
@@ -171,45 +158,11 @@
       "notes": "Official federal census release (released June 21, 2023, following initial October 26, 2022 religion release Table 98-10-0342-01) reporting religious affiliation and secular/no-religion distributions across the City of Toronto, Peel Region, York Region, Durham Region, Simcoe County, and the Toronto CMA."
     },
     {
-      "id": "SRC-RF-015",
-      "title": "Bones of the Ancestors: The Archaeology and Osteobiography of the Moatfield Ossuary",
-      "authors": ["Ronald F. Williamson", "Susan Pfeiffer (eds.)"],
-      "year": 2003,
-      "publisher": "Canadian Museum of Civilization",
-      "source_type": "archaeological_report",
-      "tier": "tier2_scholarly",
-      "url": null,
-      "identifier": "Mercury Series Archaeology Paper 163; ISBN 0-660-19077-X",
-      "notes": "Comprehensive archaeological study of the ancestral Wendat Feast of the Dead ossuary (at least 87 individuals, c. 1280-1320 CE) uncovered along the East Don River valley in North York in 1997 and reburied in December 1997 with Six Nations Council consent."
-    },
-    {
-      "id": "SRC-RF-016",
-      "title": "The Tabor Hill Ossuaries: A Study in Iroquois Demography",
-      "authors": ["C. S. Churcher", "Walter A. Kenyon"],
-      "year": 1960,
-      "publisher": "Human Biology",
-      "source_type": "peer_reviewed",
-      "tier": "tier2_scholarly",
-      "url": null,
-      "identifier": "Human Biology 32(3): 249-273",
-      "notes": "Peer-reviewed osteological study of the ancestral Wendat Tabor Hill burial mound in Scarborough (uncovered August 17, 1956, containing 523 individuals across two burial pits and preserved as a protected cemetery)."
-    },
-    {
-      "id": "SRC-RF-017",
-      "title": "Thonnakona: Repatriation and Reburial of 1,760 Huron-Wendat Ancestors in Kleinburg, Ontario (September 14, 2013)",
-      "authors": ["Nation huronne-wendat (Huron-Wendat Nation)"],
-      "year": 2013,
-      "publisher": "Nation huronne-wendat / University of Toronto",
-      "source_type": "primary_archive",
-      "tier": "tier1_primary",
-      "url": null,
-      "identifier": "Thonnakona Reburial Ceremony (September 14, 2013)",
-      "notes": "Ceremonial and heritage documentation of North America's largest repatriation and reburial of Indigenous ancestral remains at the Kleinburg ossuary site in Vaughan."
-    },
-    {
       "id": "SRC-RF-018",
       "title": "St. James Cathedral Architectural and Historical Commemoration Record (1807-1874)",
-      "authors": ["Heritage Toronto"],
+      "authors": [
+        "Heritage Toronto"
+      ],
       "year": 2024,
       "publisher": "Heritage Toronto",
       "source_type": "museum_heritage",
@@ -221,7 +174,9 @@
     {
       "id": "SRC-RF-019",
       "title": "History of St. Thomas Anglican Church, Shanty Bay (1838-1842)",
-      "authors": ["St. Thomas Anglican Church, Shanty Bay"],
+      "authors": [
+        "St. Thomas Anglican Church, Shanty Bay"
+      ],
       "year": 2024,
       "publisher": "St. Thomas Anglican Church",
       "source_type": "museum_heritage",
@@ -233,7 +188,9 @@
     {
       "id": "SRC-RF-020",
       "title": "History of Metropolitan United Church, Toronto (1818-1925)",
-      "authors": ["Metropolitan United Church"],
+      "authors": [
+        "Metropolitan United Church"
+      ],
       "year": 2024,
       "publisher": "Metropolitan United Church",
       "source_type": "museum_heritage",
@@ -245,19 +202,23 @@
     {
       "id": "SRC-RF-021",
       "title": "History of St. Andrew's Presbyterian Church, Scarborough (Bendale, Founded 1818)",
-      "authors": ["St. Andrew's Presbyterian Church, Scarborough"],
+      "authors": [
+        "St. Andrew's Presbyterian Church, Scarborough"
+      ],
       "year": 2024,
       "publisher": "St. Andrew's Presbyterian Church",
       "source_type": "museum_heritage",
       "tier": "tier3_official",
-      "url": "https://standrewsscarborough.com/",
+      "url": null,
       "identifier": "St. Andrew's Bendale (David Thomson land gift, 1818)",
       "notes": "Congregational record of Toronto's oldest continuous Presbyterian congregation, founded in 1818 on land donated by pioneer Scarborough settler David Thomson."
     },
     {
       "id": "SRC-RF-022",
       "title": "Historical Archives of the Roman Catholic Archdiocese of Toronto",
-      "authors": ["Roman Catholic Archdiocese of Toronto"],
+      "authors": [
+        "Roman Catholic Archdiocese of Toronto"
+      ],
       "year": 2024,
       "publisher": "Archdiocese of Toronto",
       "source_type": "museum_heritage",
@@ -269,7 +230,9 @@
     {
       "id": "SRC-RF-023",
       "title": "Martyrs' Shrine, Midland: National Shrine to the Canadian Martyrs (Consecrated June 25, 1926)",
-      "authors": ["Martyrs' Shrine (Society of Jesus in Canada)"],
+      "authors": [
+        "Martyrs' Shrine (Society of Jesus in Canada)"
+      ],
       "year": 2024,
       "publisher": "Martyrs' Shrine",
       "source_type": "museum_heritage",
@@ -281,7 +244,9 @@
     {
       "id": "SRC-RF-024",
       "title": "Marylake Shrine of Our Lady of Grace and Augustinian Monastery, King City (1964)",
-      "authors": ["Order of St. Augustine (Marylake)"],
+      "authors": [
+        "Order of St. Augustine (Marylake)"
+      ],
       "year": 2024,
       "publisher": "Marylake Shrine of Our Lady of Grace",
       "source_type": "museum_heritage",
@@ -293,7 +258,9 @@
     {
       "id": "SRC-RF-025",
       "title": "Mennonite Historical Society of Ontario: York Region Anabaptist Archival Collections",
-      "authors": ["Mennonite Historical Society of Ontario"],
+      "authors": [
+        "Mennonite Historical Society of Ontario"
+      ],
       "year": 2024,
       "publisher": "Mennonite Historical Society of Ontario",
       "source_type": "museum_heritage",
@@ -305,7 +272,9 @@
     {
       "id": "SRC-RF-026",
       "title": "Grant African Methodist Episcopal Church, Toronto: Congregational Heritage (Roots 1833)",
-      "authors": ["Grant African Methodist Episcopal Church"],
+      "authors": [
+        "Grant African Methodist Episcopal Church"
+      ],
       "year": 2024,
       "publisher": "Grant AME Church",
       "source_type": "museum_heritage",
@@ -317,7 +286,10 @@
     {
       "id": "SRC-RF-027",
       "title": "Directory of Federal Heritage Designations: Ontario Faith and Underground Railroad Commemorations",
-      "authors": ["Parks Canada", "Historic Sites and Monuments Board of Canada"],
+      "authors": [
+        "Parks Canada",
+        "Historic Sites and Monuments Board of Canada"
+      ],
       "year": 2024,
       "publisher": "Parks Canada Agency, Government of Canada",
       "source_type": "government_official",
@@ -329,7 +301,9 @@
     {
       "id": "SRC-RF-028",
       "title": "Holy Blossom Temple Congregational Archives (1856-1938)",
-      "authors": ["Holy Blossom Temple"],
+      "authors": [
+        "Holy Blossom Temple"
+      ],
       "year": 2024,
       "publisher": "Holy Blossom Temple",
       "source_type": "museum_heritage",
@@ -341,19 +315,23 @@
     {
       "id": "SRC-RF-029",
       "title": "St. George's Greek Orthodox Church at 115 Bond Street, Toronto (1937)",
-      "authors": ["St. George's Greek Orthodox Church"],
+      "authors": [
+        "St. George's Greek Orthodox Church"
+      ],
       "year": 2024,
       "publisher": "St. George's Greek Orthodox Church",
       "source_type": "museum_heritage",
       "tier": "tier3_official",
-      "url": "https://www.stgeorgestoronto.org/",
+      "url": null,
       "identifier": "115 Bond Street (1897 Holy Blossom acquired by Greek Orthodox parish in 1937)",
       "notes": "Parish archive documenting Toronto's oldest Greek Orthodox church occupying the historic 1897 Bond Street sanctuary adorned with Byzantine iconography."
     },
     {
       "id": "SRC-RF-030",
       "title": "Cham Shan Temple (Buddhist Association of Canada) Founding History, Thornhill (1973)",
-      "authors": ["Buddhist Association of Canada (Cham Shan Temple)"],
+      "authors": [
+        "Buddhist Association of Canada (Cham Shan Temple)"
+      ],
       "year": 2024,
       "publisher": "Cham Shan Temple",
       "source_type": "museum_heritage",
@@ -365,7 +343,9 @@
     {
       "id": "SRC-RF-031",
       "title": "Fo Guang Shan Temple of Toronto: Mississauga Founding and Consecration (1994-1997)",
-      "authors": ["Fo Guang Shan Temple of Toronto"],
+      "authors": [
+        "Fo Guang Shan Temple of Toronto"
+      ],
       "year": 2024,
       "publisher": "Fo Guang Shan Temple of Toronto",
       "source_type": "museum_heritage",
@@ -377,7 +357,9 @@
     {
       "id": "SRC-RF-032",
       "title": "Ontario Khalsa Darbar (Dixie Gurdwara) Historical Record, Mississauga (1978-1989)",
-      "authors": ["Ontario Khalsa Darbar"],
+      "authors": [
+        "Ontario Khalsa Darbar"
+      ],
       "year": 2024,
       "publisher": "Ontario Khalsa Darbar",
       "source_type": "museum_heritage",
@@ -389,7 +371,9 @@
     {
       "id": "SRC-RF-033",
       "title": "BAPS Shri Swaminarayan Mandir, Toronto: Inauguration and Stone Architecture Record (July 22, 2007)",
-      "authors": ["BAPS Swaminarayan Sanstha"],
+      "authors": [
+        "BAPS Swaminarayan Sanstha"
+      ],
       "year": 2024,
       "publisher": "BAPS Swaminarayan Sanstha",
       "source_type": "museum_heritage",
@@ -401,7 +385,9 @@
     {
       "id": "SRC-RF-034",
       "title": "Aga Khan Museum and Ismaili Centre Toronto: Architectural and Inaugural Dossier (September 12, 2014)",
-      "authors": ["Aga Khan Trust for Culture"],
+      "authors": [
+        "Aga Khan Trust for Culture"
+      ],
       "year": 2014,
       "publisher": "Aga Khan Trust for Culture",
       "source_type": "museum_heritage",
@@ -413,7 +399,9 @@
     {
       "id": "SRC-RF-035",
       "title": "St. Mark's Coptic Orthodox Church (Scarborough and Markham): First Coptic Parish in North America (Founded 1964)",
-      "authors": ["St. Mark's Coptic Orthodox Church, Toronto"],
+      "authors": [
+        "St. Mark's Coptic Orthodox Church, Toronto"
+      ],
       "year": 2024,
       "publisher": "St. Mark's Coptic Orthodox Church",
       "source_type": "museum_heritage",
@@ -425,7 +413,9 @@
     {
       "id": "SRC-RF-036",
       "title": "Annunciation of the Virgin Mary Greek Orthodox Cathedral (Panagia): Parish Founding Record (1961)",
-      "authors": ["Greek Community of Toronto (Panagia Cathedral)"],
+      "authors": [
+        "Greek Community of Toronto (Panagia Cathedral)"
+      ],
       "year": 2024,
       "publisher": "Greek Community of Toronto",
       "source_type": "museum_heritage",
@@ -437,7 +427,10 @@
     {
       "id": "SRC-RF-037",
       "title": "Dictionary of Canadian Biography: Ontario Religious Leaders and Founders",
-      "authors": ["University of Toronto", "Universite Laval"],
+      "authors": [
+        "University of Toronto",
+        "Universite Laval"
+      ],
       "year": 2024,
       "publisher": "University of Toronto Press / Les Presses de l'Universite Laval",
       "source_type": "reference_encyclopedia",
@@ -449,7 +442,9 @@
     {
       "id": "SRC-RF-038",
       "title": "2021 Census Backgrounder: Religion and Ethnocultural Diversity in the City of Toronto",
-      "authors": ["City of Toronto, Social Policy, Analysis and Research"],
+      "authors": [
+        "City of Toronto, Social Policy, Analysis and Research"
+      ],
       "year": 2022,
       "publisher": "City of Toronto",
       "source_type": "government_official",
@@ -461,7 +456,9 @@
     {
       "id": "SRC-RF-039",
       "title": "The Canadian Encyclopedia: Ontario Religious History and Pluralism Entries",
-      "authors": ["Historica Canada"],
+      "authors": [
+        "Historica Canada"
+      ],
       "year": 2024,
       "publisher": "Historica Canada",
       "source_type": "reference_encyclopedia",
@@ -473,7 +470,9 @@
     {
       "id": "SRC-RF-040",
       "title": "Of Toronto the Good: A Social Study. The Queen City of Canada as It Is",
-      "authors": ["Christopher St. George Clark"],
+      "authors": [
+        "Christopher St. George Clark"
+      ],
       "year": 1898,
       "publisher": "The Toronto Publishing Company (Montreal)",
       "source_type": "primary_archive",
@@ -483,21 +482,11 @@
       "notes": "Primary late-Victorian urban expose documenting the striking gap between Toronto's Sabbatarian 'Toronto the Good' public persona and its working-class taverns, gambling, and vice districts."
     },
     {
-      "id": "SRC-RF-041",
-      "title": "The Constitutional Act, 1791 (An Act to repeal certain Parts of an Act, passed in the fourteenth Year of His Majesty's Reign, intituled, An Act for making more effectual Provision for the Government of the Province of Quebec)",
-      "authors": ["Parliament of Great Britain"],
-      "year": 1791,
-      "publisher": "King's Printer (London)",
-      "source_type": "treaty_legal",
-      "tier": "tier1_primary",
-      "url": null,
-      "identifier": "31 Geo. III, c. 31 (Clergy Reserves sections 36-42)",
-      "notes": "Imperial constitutional statute dividing Quebec into Upper and Lower Canada and reserving one-seventh of all Crown land grants for the support of a 'Protestant clergy'."
-    },
-    {
       "id": "SRC-RF-042",
       "title": "An Act respecting the Lord's Day (Lord's Day Act)",
-      "authors": ["Parliament of Canada"],
+      "authors": [
+        "Parliament of Canada"
+      ],
       "year": 1906,
       "publisher": "King's Printer (Ottawa)",
       "source_type": "treaty_legal",
@@ -509,7 +498,10 @@
     {
       "id": "SRC-RF-043",
       "title": "Canadian Charter of Rights and Freedoms (Part I of the Constitution Act, 1982)",
-      "authors": ["Parliament of Canada", "Parliament of the United Kingdom"],
+      "authors": [
+        "Parliament of Canada",
+        "Parliament of the United Kingdom"
+      ],
       "year": 1982,
       "publisher": "Queen's Printer (Ottawa)",
       "source_type": "treaty_legal",
@@ -521,7 +513,9 @@
     {
       "id": "SRC-RF-044",
       "title": "R. v. Big M Drug Mart Ltd.",
-      "authors": ["Supreme Court of Canada"],
+      "authors": [
+        "Supreme Court of Canada"
+      ],
       "year": 1985,
       "publisher": "Supreme Court Reports",
       "source_type": "treaty_legal",
@@ -533,7 +527,9 @@
     {
       "id": "SRC-RF-045",
       "title": "R. v. Edwards Books and Art Ltd.",
-      "authors": ["Supreme Court of Canada"],
+      "authors": [
+        "Supreme Court of Canada"
+      ],
       "year": 1986,
       "publisher": "Supreme Court Reports",
       "source_type": "treaty_legal",
@@ -545,7 +541,9 @@
     {
       "id": "SRC-RF-046",
       "title": "Piety and Nationalism: Lay Voluntary Associations and the Creation of an Irish-Catholic Community in Toronto, 1850-1895",
-      "authors": ["Brian P. Clarke"],
+      "authors": [
+        "Brian P. Clarke"
+      ],
       "year": 1993,
       "publisher": "McGill-Queen's University Press",
       "source_type": "academic_monograph",
@@ -557,7 +555,10 @@
     {
       "id": "SRC-RF-047",
       "title": "The Sash Canada Wore: A Historical Geography of the Orange Order in Canada",
-      "authors": ["Cecil J. Houston", "William J. Smyth"],
+      "authors": [
+        "Cecil J. Houston",
+        "William J. Smyth"
+      ],
       "year": 1980,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
@@ -569,7 +570,9 @@
     {
       "id": "SRC-RF-048",
       "title": "The Social Passion: Religion and Social Reform in Canada, 1914-28",
-      "authors": ["Richard Allen"],
+      "authors": [
+        "Richard Allen"
+      ],
       "year": 1971,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
@@ -581,7 +584,9 @@
     {
       "id": "SRC-RF-049",
       "title": "The Age of Light, Soap, and Water: Moral Reform in English Canada, 1885-1925",
-      "authors": ["Mariana Valverde"],
+      "authors": [
+        "Mariana Valverde"
+      ],
       "year": 1991,
       "publisher": "McClelland & Stewart",
       "source_type": "academic_monograph",
@@ -593,7 +598,9 @@
     {
       "id": "SRC-RF-050",
       "title": "Toronto Buddhist Church Historical Archive: Jodo Shinshu Buddhism and Japanese Canadian Resettlement (1945-2005)",
-      "authors": ["Toronto Buddhist Church"],
+      "authors": [
+        "Toronto Buddhist Church"
+      ],
       "year": 2024,
       "publisher": "Toronto Buddhist Church",
       "source_type": "museum_heritage",

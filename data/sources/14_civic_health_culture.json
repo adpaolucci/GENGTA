@@ -5,7 +5,9 @@
     {
       "id": "SRC-CH-001",
       "title": "A Darkened House: Cholera in Nineteenth-Century Canada",
-      "authors": ["Geoffrey Bilson"],
+      "authors": [
+        "Geoffrey Bilson"
+      ],
       "year": 1980,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
@@ -17,7 +19,9 @@
     {
       "id": "SRC-CH-002",
       "title": "Activists and Advocates: Toronto's Health Department, 1883–1983",
-      "authors": ["Heather MacDougall"],
+      "authors": [
+        "Heather MacDougall"
+      ],
       "year": 1990,
       "publisher": "Dundurn Press",
       "source_type": "academic_monograph",
@@ -29,7 +33,10 @@
     {
       "id": "SRC-CH-003",
       "title": "This Is Public Health: A Canadian History",
-      "authors": ["Christopher Rutty", "Sue C. Sullivan"],
+      "authors": [
+        "Christopher Rutty",
+        "Sue C. Sullivan"
+      ],
       "year": 2010,
       "publisher": "Canadian Public Health Association",
       "source_type": "academic_monograph",
@@ -41,7 +48,13 @@
     {
       "id": "SRC-CH-004",
       "title": "Pancreatic Extracts in the Treatment of Diabetes Mellitus",
-      "authors": ["F. G. Banting", "C. H. Best", "J. B. Collip", "W. R. Campbell", "A. A. Fletcher"],
+      "authors": [
+        "F. G. Banting",
+        "C. H. Best",
+        "J. B. Collip",
+        "W. R. Campbell",
+        "A. A. Fletcher"
+      ],
       "year": 1922,
       "publisher": "Canadian Medical Association Journal, Vol. 12, No. 3, pp. 141–146",
       "source_type": "peer_reviewed",
@@ -53,7 +66,9 @@
     {
       "id": "SRC-CH-005",
       "title": "The Discovery of Insulin",
-      "authors": ["Michael Bliss"],
+      "authors": [
+        "Michael Bliss"
+      ],
       "year": 1982,
       "publisher": "McClelland & Stewart",
       "source_type": "academic_monograph",
@@ -65,7 +80,11 @@
     {
       "id": "SRC-CH-006",
       "title": "Nutrition of Animal Cells in Tissue Culture. I. Initial Studies on a Synthetic Medium",
-      "authors": ["Joseph F. Morgan", "Helen J. Morton", "Raymond C. Parker"],
+      "authors": [
+        "Joseph F. Morgan",
+        "Helen J. Morton",
+        "Raymond C. Parker"
+      ],
       "year": 1950,
       "publisher": "Proceedings of the Society for Experimental Biology and Medicine, Vol. 73, No. 1, pp. 1–8",
       "source_type": "peer_reviewed",
@@ -77,19 +96,24 @@
     {
       "id": "SRC-CH-007",
       "title": "Connaught Medical Research Laboratories, Dr. Leone Farrell, and the Toronto Method of Polio Vaccine Production",
-      "authors": ["Christopher J. Rutty"],
+      "authors": [
+        "Christopher J. Rutty"
+      ],
       "year": 2024,
-      "publisher": "Health Heritage Research Services",
+      "publisher": "University of Toronto (Connaught Fund)",
       "source_type": "museum_heritage",
       "tier": "tier2_scholarly",
-      "url": "https://www.healthheritageresearch.com/",
-      "identifier": "HHRS-CONNAUGHT-POLIO",
-      "notes": "Historical documentation of Dr. John G. FitzGerald's 1914 Antitoxin Laboratory, Col. Albert Gooderham's 1917 Dufferin & Steeles farm endowment, Dr. Leone Farrell's 1953 deep-culture rocking-bottle 'Toronto Method', and Connaught's pivotal production of the 1954–1955 Salk polio vaccine."
+      "url": "https://connaught.research.utoronto.ca/history/",
+      "identifier": "UTORONTO-CONNAUGHT-HIST",
+      "notes": "Historical documentation by University of Toronto medical historian Christopher J. Rutty tracing Dr. John G. FitzGerald's 1914 Antitoxin Laboratory, Col. Albert Gooderham's 1917 Dufferin & Steeles farm endowment, Dr. Leone Farrell's 1953 deep-culture rocking-bottle 'Toronto Method', and Connaught's pivotal production of the 1954–1955 Salk polio vaccine."
     },
     {
       "id": "SRC-CH-008",
       "title": "Sanofi Toronto Connaught Campus Biomanufacturing Expansions",
-      "authors": ["Government of Ontario Newsroom", "Sanofi Canada"],
+      "authors": [
+        "Government of Ontario Newsroom",
+        "Sanofi Canada"
+      ],
       "year": 2024,
       "publisher": "Government of Ontario",
       "source_type": "government_official",
@@ -101,7 +125,10 @@
     {
       "id": "SRC-CH-009",
       "title": "Spring of Fear: Final Report of the SARS Commission",
-      "authors": ["Archie Campbell", "The SARS Commission"],
+      "authors": [
+        "Archie Campbell",
+        "The SARS Commission"
+      ],
       "year": 2006,
       "publisher": "Government of Ontario",
       "source_type": "government_official",
@@ -113,7 +140,9 @@
     {
       "id": "SRC-CH-010",
       "title": "COVID-19 Epidemiological Surveillance, Outbreak Chronology, and Immunization Milestones in Ontario (2020–2023)",
-      "authors": ["Public Health Ontario"],
+      "authors": [
+        "Public Health Ontario"
+      ],
       "year": 2023,
       "publisher": "Ontario Agency for Health Protection and Promotion (Public Health Ontario)",
       "source_type": "government_official",
@@ -125,7 +154,9 @@
     {
       "id": "SRC-CH-011",
       "title": "An Act for the better establishment and maintenance of Common Schools in Upper Canada (Common School Act, 1846)",
-      "authors": ["Parliament of the Province of Canada"],
+      "authors": [
+        "Parliament of the Province of Canada"
+      ],
       "year": 1846,
       "publisher": "Queen's Printer",
       "source_type": "treaty_legal",
@@ -137,7 +168,9 @@
     {
       "id": "SRC-CH-012",
       "title": "An Act for the better establishment and maintenance of Common Schools in Upper Canada (Common School Act, 1850)",
-      "authors": ["Parliament of the Province of Canada"],
+      "authors": [
+        "Parliament of the Province of Canada"
+      ],
       "year": 1850,
       "publisher": "Queen's Printer",
       "source_type": "treaty_legal",
@@ -149,7 +182,9 @@
     {
       "id": "SRC-CH-013",
       "title": "Building the Educational State: Canada West, 1836–1871",
-      "authors": ["Bruce Curtis"],
+      "authors": [
+        "Bruce Curtis"
+      ],
       "year": 1988,
       "publisher": "Falmer Press / Althouse Press",
       "source_type": "academic_monograph",
@@ -161,7 +196,9 @@
     {
       "id": "SRC-CH-014",
       "title": "Report on a System of Public Elementary Instruction for Upper Canada",
-      "authors": ["Egerton Ryerson"],
+      "authors": [
+        "Egerton Ryerson"
+      ],
       "year": 1847,
       "publisher": "Lovell and Gibson (Montreal)",
       "source_type": "primary_archive",
@@ -173,7 +210,9 @@
     {
       "id": "SRC-CH-015",
       "title": "Canada's Residential Schools: The History, Part 1: Origins to 1939 (Final Report of the Truth and Reconciliation Commission of Canada, Vol. 1)",
-      "authors": ["Truth and Reconciliation Commission of Canada"],
+      "authors": [
+        "Truth and Reconciliation Commission of Canada"
+      ],
       "year": 2015,
       "publisher": "McGill-Queen's University Press",
       "source_type": "government_official",
@@ -185,7 +224,10 @@
     {
       "id": "SRC-CH-016",
       "title": "McLean v. Canada (Federal Indian Day Schools Class Action Settlement Approval)",
-      "authors": ["Michael L. Phelan", "Federal Court of Canada"],
+      "authors": [
+        "Michael L. Phelan",
+        "Federal Court of Canada"
+      ],
       "year": 2019,
       "publisher": "Federal Court of Canada",
       "source_type": "treaty_legal",
@@ -197,7 +239,9 @@
     {
       "id": "SRC-CH-017",
       "title": "Ontario Corridor Indigenous School Records: Schedule K Federal Indian Day Schools and NCTR Residential School Archives",
-      "authors": ["National Centre for Truth and Reconciliation"],
+      "authors": [
+        "National Centre for Truth and Reconciliation"
+      ],
       "year": 2024,
       "publisher": "University of Manitoba / National Centre for Truth and Reconciliation",
       "source_type": "primary_archive",
@@ -209,7 +253,9 @@
     {
       "id": "SRC-CH-018",
       "title": "An Act to amend the Charter of the University established at Toronto by His late Majesty King George the Fourth (University Act, 1849)",
-      "authors": ["Parliament of the Province of Canada"],
+      "authors": [
+        "Parliament of the Province of Canada"
+      ],
       "year": 1849,
       "publisher": "Queen's Printer",
       "source_type": "treaty_legal",
@@ -221,7 +267,9 @@
     {
       "id": "SRC-CH-019",
       "title": "The University of Toronto: A History",
-      "authors": ["Martin L. Friedland"],
+      "authors": [
+        "Martin L. Friedland"
+      ],
       "year": 2002,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
@@ -233,7 +281,9 @@
     {
       "id": "SRC-CH-020",
       "title": "Someone to Teach Them: York and the Great University Explosion, 1960–1973",
-      "authors": ["John T. Saywell"],
+      "authors": [
+        "John T. Saywell"
+      ],
       "year": 2008,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
@@ -245,7 +295,9 @@
     {
       "id": "SRC-CH-021",
       "title": "The Department of Education Amendment Act, 1965 (Bill 153)",
-      "authors": ["Legislative Assembly of Ontario"],
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
       "year": 1965,
       "publisher": "Queen's Printer for Ontario",
       "source_type": "treaty_legal",
@@ -257,7 +309,9 @@
     {
       "id": "SRC-CH-022",
       "title": "University of Ontario Institute of Technology Act, 2002",
-      "authors": ["Legislative Assembly of Ontario"],
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
       "year": 2002,
       "publisher": "Queen's Printer for Ontario",
       "source_type": "treaty_legal",
@@ -269,7 +323,9 @@
     {
       "id": "SRC-CH-023",
       "title": "Strengthening Post-secondary Institutions and Students Act, 2022 (Bill 26)",
-      "authors": ["Legislative Assembly of Ontario"],
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
       "year": 2022,
       "publisher": "King's Printer for Ontario",
       "source_type": "treaty_legal",
@@ -281,7 +337,9 @@
     {
       "id": "SRC-CH-024",
       "title": "Toronto Metropolitan University Institutional History and Brampton School of Medicine Launch Records",
-      "authors": ["Toronto Metropolitan University"],
+      "authors": [
+        "Toronto Metropolitan University"
+      ],
       "year": 2025,
       "publisher": "Toronto Metropolitan University",
       "source_type": "government_official",
@@ -293,7 +351,9 @@
     {
       "id": "SRC-CH-025",
       "title": "Institutional History of OCAD University (1876–2010)",
-      "authors": ["OCAD University"],
+      "authors": [
+        "OCAD University"
+      ],
       "year": 2024,
       "publisher": "OCAD University",
       "source_type": "museum_heritage",
@@ -305,7 +365,9 @@
     {
       "id": "SRC-CH-026",
       "title": "Becoming Modern in Toronto: The Industrial Exhibition and the Shaping of a Late Victorian Culture",
-      "authors": ["Keith Walden"],
+      "authors": [
+        "Keith Walden"
+      ],
       "year": 1997,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
@@ -317,7 +379,9 @@
     {
       "id": "SRC-CH-027",
       "title": "Intimate Grandeur: One Hundred Years at Massey Hall",
-      "authors": ["William Kilbourn"],
+      "authors": [
+        "William Kilbourn"
+      ],
       "year": 1993,
       "publisher": "Stoddart Publishing",
       "source_type": "academic_monograph",
@@ -329,7 +393,9 @@
     {
       "id": "SRC-CH-028",
       "title": "Art Gallery of Ontario Institutional Archive and Timeline (1900–2024)",
-      "authors": ["Art Gallery of Ontario"],
+      "authors": [
+        "Art Gallery of Ontario"
+      ],
       "year": 2024,
       "publisher": "Art Gallery of Ontario",
       "source_type": "museum_heritage",
@@ -341,7 +407,9 @@
     {
       "id": "SRC-CH-029",
       "title": "The Royal Ontario Museum Act, 1912",
-      "authors": ["Legislative Assembly of Ontario"],
+      "authors": [
+        "Legislative Assembly of Ontario"
+      ],
       "year": 1912,
       "publisher": "King's Printer for Ontario",
       "source_type": "treaty_legal",
@@ -353,7 +421,9 @@
     {
       "id": "SRC-CH-030",
       "title": "The Museum Makers: The Story of the Royal Ontario Museum",
-      "authors": ["Lovat Dickson"],
+      "authors": [
+        "Lovat Dickson"
+      ],
       "year": 1986,
       "publisher": "Royal Ontario Museum",
       "source_type": "academic_monograph",
@@ -365,7 +435,9 @@
     {
       "id": "SRC-CH-031",
       "title": "The Group of Seven: Art for a Nation",
-      "authors": ["Charles C. Hill"],
+      "authors": [
+        "Charles C. Hill"
+      ],
       "year": 1995,
       "publisher": "National Gallery of Canada / McClelland & Stewart",
       "source_type": "academic_monograph",
@@ -377,7 +449,9 @@
     {
       "id": "SRC-CH-032",
       "title": "Begins with the Oboe: A History of the Toronto Symphony Orchestra",
-      "authors": ["Richard S. Warren"],
+      "authors": [
+        "Richard S. Warren"
+      ],
       "year": 2002,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
@@ -389,7 +463,9 @@
     {
       "id": "SRC-CH-033",
       "title": "The Canadian Broadcasting Act, 1936",
-      "authors": ["Parliament of Canada"],
+      "authors": [
+        "Parliament of Canada"
+      ],
       "year": 1936,
       "publisher": "King's Printer for Canada",
       "source_type": "treaty_legal",
@@ -401,7 +477,9 @@
     {
       "id": "SRC-CH-034",
       "title": "When Television Was Young: Primetime Canada, 1952–1967",
-      "authors": ["Paul Rutherford"],
+      "authors": [
+        "Paul Rutherford"
+      ],
       "year": 1990,
       "publisher": "University of Toronto Press",
       "source_type": "academic_monograph",
@@ -413,7 +491,9 @@
     {
       "id": "SRC-CH-035",
       "title": "Toronto International Film Festival Institutional History (1976–2026)",
-      "authors": ["Toronto International Film Festival"],
+      "authors": [
+        "Toronto International Film Festival"
+      ],
       "year": 2024,
       "publisher": "Toronto International Film Festival",
       "source_type": "museum_heritage",
@@ -425,7 +505,9 @@
     {
       "id": "SRC-CH-036",
       "title": "City of Toronto Cultural & Civic Landmarks Archive: Maple Leaf Gardens and Massey Hall Restoration",
-      "authors": ["City of Toronto"],
+      "authors": [
+        "City of Toronto"
+      ],
       "year": 2024,
       "publisher": "City of Toronto",
       "source_type": "government_official",
@@ -437,7 +519,9 @@
     {
       "id": "SRC-CH-037",
       "title": "Report of Dr. Ryerson on Industrial Schools (May 26, 1847 Letter to George Vardon)",
-      "authors": ["Egerton Ryerson"],
+      "authors": [
+        "Egerton Ryerson"
+      ],
       "year": 1847,
       "publisher": "Department of Indian Affairs (reprinted 1898 in Statistics Respecting Indian Schools)",
       "source_type": "primary_archive",
@@ -449,7 +533,9 @@
     {
       "id": "SRC-CH-038",
       "title": "Scarborough Academy of Medicine and Integrated Health (SAMIH) Institutional Overview",
-      "authors": ["University of Toronto Scarborough"],
+      "authors": [
+        "University of Toronto Scarborough"
+      ],
       "year": 2025,
       "publisher": "University of Toronto Scarborough",
       "source_type": "government_official",
@@ -461,7 +547,9 @@
     {
       "id": "SRC-CH-039",
       "title": "History of Ontario's Colleges of Applied Arts and Technology (1965–2025)",
-      "authors": ["Colleges Ontario"],
+      "authors": [
+        "Colleges Ontario"
+      ],
       "year": 2024,
       "publisher": "Colleges Ontario",
       "source_type": "reference_encyclopedia",
@@ -473,7 +561,9 @@
     {
       "id": "SRC-CH-040",
       "title": "SkyDome (Rogers Centre), McMichael Canadian Art Collection, and Lake Simcoe Recreational Heritage Profiles",
-      "authors": ["The Canadian Encyclopedia"],
+      "authors": [
+        "The Canadian Encyclopedia"
+      ],
       "year": 2024,
       "publisher": "Historica Canada",
       "source_type": "reference_encyclopedia",
@@ -481,6 +571,63 @@
       "url": "https://www.thecanadianencyclopedia.ca/",
       "identifier": "TCE-CORRIDOR-REC",
       "notes": "Covers the June 3, 1989 opening of SkyDome (renamed Rogers Centre in 2005), McMichael Canadian Art Collection in Kleinburg (1965), Canada's Wonderland in Vaughan (1981), and Lake Simcoe's cottage and winter ice-fishing economy."
+    },
+    {
+      "id": "SRC-CH-042",
+      "title": "Caribana: The Greatest Celebration",
+      "authors": [
+        "Cecil Foster"
+      ],
+      "year": 1995,
+      "publisher": "Ballantine Books",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-0-345-39816-1",
+      "notes": "Historical account (with photography by Chris Schwarz) tracing Toronto's Caribana festival (now Toronto Caribbean Carnival) from its inaugural August 5, 1967 Canadian Centennial launch by the Caribbean Cultural Committee to its emergence as North America's largest Caribbean street carnival."
+    },
+    {
+      "id": "SRC-CH-043",
+      "title": "Kensington Market National Historic Site of Canada",
+      "authors": [
+        "Parks Canada",
+        "Historic Sites and Monuments Board of Canada"
+      ],
+      "year": 2006,
+      "publisher": "Parks Canada (Directory of Federal Heritage Designations)",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.pc.gc.ca/apps/dfhd/default_eng.aspx",
+      "identifier": "HSMBC-KENSINGTON-2006",
+      "notes": "Official federal designation record (designated November 27, 2006) recognizing Kensington Market (bounded roughly by College, Spadina, Dundas West, and Bathurst) as a living microcosm of Canada's successive 19th- and 20th-century urban immigrant waves."
+    },
+    {
+      "id": "SRC-CH-044",
+      "title": "The Chinese in Toronto from 1878: From Outside to Inside the Circle",
+      "authors": [
+        "Arlene Chan"
+      ],
+      "year": 2011,
+      "publisher": "Dundurn Press",
+      "source_type": "academic_monograph",
+      "tier": "tier2_scholarly",
+      "url": null,
+      "identifier": "ISBN 978-1-55488-979-2",
+      "notes": "Comprehensive social history of Toronto's Chinese-Canadian community from 1878 through the 1958–1965 expropriation and demolition of Old Chinatown along Elizabeth Street for New City Hall, the relocation to Spadina and Dundas, and subsequent suburban growth across Agincourt, Markham, and Richmond Hill."
+    },
+    {
+      "id": "SRC-CH-045",
+      "title": "Little Jamaica/Oakwood Vaughan Cultural Heritage Resource Assessment",
+      "authors": [
+        "City of Toronto"
+      ],
+      "year": 2022,
+      "publisher": "City of Toronto Planning and Heritage Preservation",
+      "source_type": "government_official",
+      "tier": "tier3_official",
+      "url": "https://www.toronto.ca/city-government/planning-development/heritage-preservation/little-jamaica-oakwood-vaughan-cultural-heritage-resource-assessment/",
+      "identifier": "TORONTO-LJ-CHRA-2022",
+      "notes": "Municipal cultural heritage assessment and Cultural Districts Program documentation for Little Jamaica along Eglinton Avenue West (Keele to Marlee/Oakwood), chronicling Jamaican and Caribbean migration, Reggae Lane's recording legacy, Line 5 LRT construction disruption, and 2021–2024 cultural-district protection initiatives."
     }
   ]
 }

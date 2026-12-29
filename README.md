@@ -1,6 +1,9 @@
 # GENGTA — Historical Reference & Knowledge Base for the Lake Ontario–Lake Simcoe Corridor
 
-**GENGTA** (*Greater & Historic Ontario–Simcoe Corridor Knowledge Base*) is an offline, source-cited historical encyclopedia, gazetteer, structured knowledge graph, and interactive atlas for the lands and waters between **Lake Ontario** and **Lake Simcoe** in south-central Ontario, spanning deep Precambrian time (~1.3–1.0 Ga) through **2026**.
+**GENGTA** (*Greater & Historic Ontario–Simcoe Corridor Knowledge Base*) is an offline-capable, source-cited historical encyclopedia, gazetteer, structured knowledge graph, and interactive atlas for the lands and waters between **Lake Ontario** and **Lake Simcoe** in south-central Ontario, spanning deep Precambrian time (~1.3–1.0 Ga) through **2026**.
+
+- **Live Public Atlas & Open Data Portal**: [https://gengta.eyeeh.ca](https://gengta.eyeeh.ca)
+- **Canonical SHA-256 Git Repository**: [https://github.com/adpaolucci/GENGTA](https://github.com/adpaolucci/GENGTA)
 
 Every factual claim across GENGTA's **22 narrative volumes** and **1,693 structured records** is cryptographically versioned in a native **SHA-256 Git repository** and traced to **632 independently verified bibliographic sources** with automated schema, coordinate-ethics, referential-integrity, and Markdown-hygiene enforcement.
 
@@ -76,7 +79,7 @@ The GENGTA corridor encompasses the physiographic land bridge, moraine divide, w
 
 - [METHODOLOGY.md](METHODOLOGY.md) — Source tiers, radiocarbon & geological chronology, archaeological site-protection ethics, Indigenous protocols, and verification workflow.
 - [CITATIONS.md](CITATIONS.md) — Canonical `[SRC-...]` traceability, Markdown currency escaping rules, and SHA-256 commit citation format.
-- [CHANGELOG.md](CHANGELOG.md) — Multi-wave build history, adversarial verification log, cross-era graph enrichment, and v1.0.0–v1.1.0 release summaries.
+- [CHANGELOG.md](CHANGELOG.md) — Multi-wave build history, adversarial verification log, cross-era graph enrichment, and v1.0.0–v1.2.0 release summaries.
 - Draft 2020-12 JSON Schemas (`data/schemas/`):
   [source.schema.json](data/schemas/source.schema.json) |
   [event.schema.json](data/schemas/event.schema.json) |
@@ -102,7 +105,8 @@ GENGTA/
 ├── README.md                 # Publication overview, verified inventory & CLI quickstart
 ├── METHODOLOGY.md            # Evidentiary tiers, dating conventions & site-protection ethics
 ├── CITATIONS.md              # [SRC-...] traceability & repository citation standards
-├── CHANGELOG.md              # v1.0.0–v1.1.0 multi-wave construction & verification record
+├── CHANGELOG.md              # v1.0.0–v1.2.0 multi-wave construction & release record
+├── wrangler.jsonc            # Cloudflare Workers Static Assets config (gengta.eyeeh.ca)
 ├── data/
 │   ├── schemas/              # 8 JSON Schema Draft 2020-12 definitions
 │   ├── sources/              # 17 bibliographic shards (01–17; 632 sources, SRC-*-NNN)
@@ -123,14 +127,16 @@ GENGTA/
 │   ├── build_db.py           # Normalized SQLite + FTS5 compiler & unified JSON exporter
 │   ├── query_kb.py           # Diacritic-aware CLI search and structured query interface
 │   ├── export_kb.py          # Reproducible GeoJSON, BibTeX, RFC 4180 CSV & Almanac exporter
-│   └── build_site.py         # Standalone offline zero-CDN Explorer v2 HTML generator
+│   ├── build_site.py         # Standalone offline zero-CDN Explorer v2 HTML generator
+│   └── build_web.py          # Multi-asset public website builder for dist/web/ (gengta.eyeeh.ca)
 ├── tests/
 │   └── test_kb.py            # stdlib unittest + Bun JS runtime verification suite
 └── dist/                     # Reproducible local build artifacts (gitignored)
     ├── gengta.sqlite         # Normalized SQLite database with unicode61 FTS5 index
     ├── compiled/             # Merged unified JSON tables + manifest.json
     ├── exports/              # places.geojson, bibliography.bib, csv/*.csv, Almanac .md
-    └── site/index.html       # Self-contained offline Explorer v2 web atlas
+    ├── site/index.html       # Self-contained offline Explorer v2 web atlas
+    └── web/                  # Production multi-asset site deployed to https://gengta.eyeeh.ca
 ```
 
 ---
@@ -217,7 +223,26 @@ Generates a single-file, zero-CDN, responsive HTML web atlas at `dist/site/index
 
 Open `dist/site/index.html` directly in any modern browser—no web server or internet connection required.
 
-### 6. Run the Automated Test Suite
+### 6. Build & Deploy the Public Multi-Asset Website (`dist/web/` -> `https://gengta.eyeeh.ca`)
+
+```powershell
+python scripts/build_web.py
+# Or build both offline HTML and multi-asset web directory in one step:
+python scripts/build_site.py --web-dir dist/web
+```
+
+Generates `dist/web/` with zero external CDNs or inline scripts (`script-src 'self'` CSP in `_headers`), split fast-load JSON (`data/core.json` + 22 lazy-loaded `data/chapters/<slug>.json` volumes), shareable URL hash deep-links (`#map`, `#chapters/<slug>`, `#themes/<slug>`, `#place/<id>`, `#entity/<id>`, `#treaty/<id>`, `#downloads`, `#search?q=...`), native Light/Dark/System color-scheme support, WCAG AA `<dialog closedby="any">` / ARIA tablist accessibility, and direct downloads under `/downloads/` (SQLite, GeoJSON, BibTeX, Almanac, 8 CSVs, and standalone offline HTML).
+
+Deploy to Cloudflare Workers Static Assets (`wrangler.jsonc`):
+
+```powershell
+Remove-Item Env:CLOUDFLARE_API_TOKEN -ErrorAction SilentlyContinue
+Remove-Item Env:CLOUDFLARE_ACCOUNT_ID -ErrorAction SilentlyContinue
+bun x wrangler deploy --dry-run
+bun x wrangler deploy
+```
+
+### 7. Run the Automated Test Suite
 
 ```powershell
 python -m unittest discover -s tests -v
@@ -227,4 +252,4 @@ python -m unittest discover -s tests -v
 
 ## Build Artifact Policy
 
-Generated outputs under `dist/` (`dist/gengta.sqlite`, `dist/compiled/`, `dist/exports/`, and `dist/site/index.html`) are excluded via `.gitignore` and reproduced deterministically from tracked `data/` shards and `docs/` volumes, keeping SHA-256 Git history pure text, lightweight, and human-auditable.
+Generated outputs under `dist/` (`dist/gengta.sqlite`, `dist/compiled/`, `dist/exports/`, `dist/site/index.html`, and `dist/web/`) are excluded via `.gitignore` and reproduced deterministically from tracked `data/` shards and `docs/` volumes, keeping SHA-256 Git history pure text, lightweight, and human-auditable.

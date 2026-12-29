@@ -28,6 +28,7 @@ if str(SCRIPTS_DIR) not in sys.path:
 import audit_corpus  # noqa: E402
 import build_db  # noqa: E402
 import build_site  # noqa: E402
+import build_web  # noqa: E402
 import export_kb  # noqa: E402
 import query_kb  # noqa: E402
 import validate_kb  # noqa: E402
@@ -912,6 +913,104 @@ console.log("JS_HELPERS_OK");
             # Ensure no unescaped $ currency traps in generated Almanac
             _, _, traps = validate_kb._scan_markdown_file(almanac_path, check_citations=False)
             self.assertEqual(traps, [], f"Unescaped $ trap in Almanac: {traps}")
+
+    def test_build_web_multi_asset_downloads_security_and_js(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = _create_synthetic_repo(Path(tmp) / "gengta_web")
+            web_dir = root / "dist" / "web"
+
+            summary = build_web.build_web(root, web_dir=web_dir)
+            self.assertEqual(summary["chapters_written"], 2)
+            self.assertEqual(summary["downloads_primary"], 5)
+            self.assertEqual(summary["downloads_csv"], 8)
+            self.assertLess(summary["max_asset"]["size_bytes"], build_web.CF_MAX_ASSET_BYTES)
+
+            # Required top-level web files & zero external CDN URLs
+            for rel in (
+                "index.html",
+                "favicon.svg",
+                "og-card.svg",
+                "robots.txt",
+                "sitemap.xml",
+                "_headers",
+                "assets/theme-init.js",
+                "assets/styles.css",
+                "assets/app.js",
+                "data/core.json",
+                "downloads/gengta.sqlite",
+                "downloads/places.geojson",
+                "downloads/bibliography.bib",
+                "downloads/GENGTA-Chronology-Almanac.md",
+                "downloads/gengta-offline.html",
+            ):
+                p = web_dir / rel
+                self.assertTrue(p.is_file(), f"Missing web asset: {rel}")
+
+            for dom in ("timeline", "places", "treaties", "archaeology", "entities", "demographics", "disputes", "sources"):
+                self.assertTrue((web_dir / "downloads" / "csv" / f"{dom}.csv").is_file())
+
+            # Verify index.html: zero inline <script>, zero external CDN stylesheet/script/preload links
+            index_html = (web_dir / "index.html").read_text(encoding="utf-8")
+            self.assertIsNone(re.search(r"<script(?![^>]*\bsrc=)[^>]*>", index_html, re.I))
+            self.assertIsNone(re.search(r'<script[^>]+src\s*=\s*["\']https?://', index_html, re.I))
+            self.assertIsNone(
+                re.search(
+                    r'<link[^>]+rel\s*=\s*["\'](?:stylesheet|preload|modulepreload|icon|preconnect)["\'][^>]+href\s*=\s*["\']https?://',
+                    index_html,
+                    re.I,
+                )
+            )
+            for marker in (
+                'name="color-scheme" content="light dark"',
+                'class="skip-link visually-hidden"',
+                'id="main-content"',
+                'role="tablist"',
+                'closedby="any"',
+                'id="panel-downloads"',
+                'scope="col"',
+                'src="/assets/theme-init.js"',
+                'src="/assets/app.js"',
+                "https://gengta.eyeeh.ca/",
+            ):
+                self.assertIn(marker, index_html, f"Missing index.html marker: {marker}")
+
+            # Verify styles.css has color-scheme, light-dark, prefers-reduced-motion, print
+            css = (web_dir / "assets" / "styles.css").read_text(encoding="utf-8")
+            for c_marker in ("color-scheme: light dark", "light-dark(", "prefers-reduced-motion", "@media print", ":focus-visible"):
+                self.assertIn(c_marker, css)
+
+            # Verify _headers strict CSP script-src 'self', robots.txt, sitemap.xml
+            headers_txt = (web_dir / "_headers").read_text(encoding="utf-8")
+            self.assertIn("script-src 'self'", headers_txt)
+            self.assertIn("X-Content-Type-Options: nosniff", headers_txt)
+            self.assertIn("X-Frame-Options: DENY", headers_txt)
+            self.assertIn("https://gengta.eyeeh.ca/sitemap.xml", (web_dir / "robots.txt").read_text(encoding="utf-8"))
+            self.assertIn("<loc>https://gengta.eyeeh.ca/</loc>", (web_dir / "sitemap.xml").read_text(encoding="utf-8"))
+
+            # Verify core.json & lazy chapter JSON files
+            core = json.loads((web_dir / "data" / "core.json").read_text(encoding="utf-8"))
+            self.assertEqual(len(core["docs"]), 2)
+            for doc in core["docs"]:
+                ch_path = web_dir / "data" / "chapters" / f"{doc['slug']}.json"
+                self.assertTrue(ch_path.is_file(), f"Missing lazy chapter JSON: {doc['slug']}")
+                ch_data = json.loads(ch_path.read_text(encoding="utf-8"))
+                self.assertIn("html", ch_data)
+                self.assertIn("cite-chip", ch_data["html"])
+
+            # Verify GeoJSON download excludes ARC-*
+            gj = (web_dir / "downloads" / "places.geojson").read_text(encoding="utf-8")
+            self.assertNotIn("ARC-001", gj)
+
+            # Verify assets/app.js and assets/theme-init.js bundle cleanly with bun
+            if shutil.which("bun"):
+                for js_rel in ("assets/app.js", "assets/theme-init.js"):
+                    res = subprocess.run(
+                        ["bun", "build", str(web_dir / js_rel), "--outdir", str(web_dir.parent / "bun_web_check")],
+                        capture_output=True,
+                        text=True,
+                        check=False,
+                    )
+                    self.assertEqual(res.returncode, 0, f"bun build failed on {js_rel}: {res.stdout}\n{res.stderr}")
 
     def test_regression_nan_url_scheme_arch_coords_and_md_bom(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

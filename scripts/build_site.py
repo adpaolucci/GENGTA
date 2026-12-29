@@ -2829,6 +2829,12 @@ def main(argv: list[str] | None = None) -> int:
         default=None,
         help="Output HTML file path (default: dist/site/index.html).",
     )
+    parser.add_argument(
+        "--web-dir",
+        type=Path,
+        default=None,
+        help="Optional directory to also build the multi-asset public website (e.g., dist/web).",
+    )
     parser.add_argument("--quiet", action="store_true", help="Suppress summary output.")
     args = parser.parse_args(argv)
 
@@ -2836,6 +2842,15 @@ def main(argv: list[str] | None = None) -> int:
     if not args.quiet:
         size_kb = out_path.stat().st_size / 1024.0
         print(f"Built offline GENGTA explorer: {out_path} ({size_kb:.1f} KiB)")
+    if args.web_dir is not None:
+        from build_web import build_web  # noqa: E402
+
+        summary = build_web(args.root, web_dir=args.web_dir)
+        if not args.quiet:
+            print(
+                f"Built multi-asset GENGTA web site: {summary['web_dir']} "
+                f"({summary['total_files']} files, {summary['chapters_written']} lazy chapters)"
+            )
     return 0
 
 

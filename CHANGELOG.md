@@ -2,6 +2,19 @@
 
 All notable construction waves, adversarial verification audits, tooling milestones, and release changes to **GENGTA** (*Historical Reference & Knowledge Base for the Lake Ontario–Lake Simcoe Corridor*) are documented here.
 
+## [1.2.0] — 2026-12-29
+
+### Public Website (`https://gengta.eyeeh.ca`) & Canonical SHA-256 GitHub Release
+
+- **Canonical SHA-256 GitHub Repository**: Published native SHA-256 `main` and annotated `v1.1.0` / `v1.2.0` releases to `https://github.com/adpaolucci/GENGTA`.
+- **Production Multi-Asset Web Builder (`scripts/build_web.py` & `scripts/build_site.py --web-dir`)**: Generates a zero-CDN, split-asset public web atlas in `dist/web/` while preserving the standalone offline single-file explorer (`dist/site/index.html`):
+  - **Split Assets & Fast LCP**: External `assets/theme-init.js`, `assets/styles.css`, `assets/app.js`, `favicon.svg`, `og-card.svg`, `data/core.json`, and 22 lazy-loaded `data/chapters/<slug>.json` volumes with in-memory caching.
+  - **Modern Web Accessibility & Native Controls**: `<meta name="color-scheme" content="light dark">` + CSS `light-dark()` + Light/Dark/System theme switcher (FOUC-free via non-inline `theme-init.js`, cross-tab `storage` sync), native `<dialog closedby="any">` modals with backdrop-click fallback and focus restoration, skip-to-main-content link, semantic `<search>`/`<nav>`/`<main>`/`<aside>` landmarks, ARIA tablist Arrow/Home/End keyboard navigation, responsive `<th scope="col">` tables with captions, `prefers-reduced-motion`, coarse-pointer targets, and `@media print` stylesheet.
+  - **Shareable Deep-Link URL Hash Routing**: Supports `#overview`, `#map`, `#timeline`, `#chapters/<slug>`, `#themes/<slug>`, `#place/<id>`, `#entity/<id>`, `#treaty/<id>`, `#downloads`, and `#search?q=...`.
+  - **Open Data & Downloads Portal (`/downloads/`)**: Bundles `gengta.sqlite`, `places.geojson` (232 WGS84 points, `ARC-*` excluded), `bibliography.bib` (632 BibTeX entries), `GENGTA-Chronology-Almanac.md`, all 8 RFC 4180 CSVs, and `gengta-offline.html` with live file sizes, SHA-256 provenance links, and Chicago/BibTeX citation templates.
+  - **Production Security & Deployment (`wrangler.jsonc`, `_headers`, `robots.txt`, `sitemap.xml`)**: Strict `script-src 'self'` CSP (zero inline `<script>` tags in `index.html`), `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy`, `Permissions-Policy`, 25 MiB per-asset Cloudflare limit enforcement, and Cloudflare Workers Static Assets deployment to `https://gengta.eyeeh.ca`.
+- **Expanded Automated Test Suite (`tests/test_kb.py`)**: Added full end-to-end verification for `dist/web/` multi-asset builds, lazy chapter JSONs, `_headers`, `robots.txt`, `sitemap.xml`, `downloads/` parity, zero inline scripts / zero external CDNs, `<dialog closedby="any">` / `color-scheme` / skip-link presence, and `bun build` verification of `assets/app.js` and `assets/theme-init.js`.
+
 ## [1.1.0] — 2026-12-29
 
 ### Wave 5: Civic Law, Politics, Policing, Faith Communities & Biographical Expansion

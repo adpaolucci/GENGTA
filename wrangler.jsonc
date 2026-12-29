@@ -1,0 +1,21 @@
+{
+  // Cloudflare Workers Static Assets configuration for https://gengta.eyeeh.ca
+  "name": "gengta",
+  "compatibility_date": "2026-12-29",
+  "assets": {
+    "directory": "./dist/web",
+    "not_found_handling": "single-page-application"
+  },
+  "routes": [
+    {
+      "pattern": "gengta.eyeeh.ca",
+      "custom_domain": true
+    }
+  ],
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  }
+}

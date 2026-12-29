@@ -83,15 +83,15 @@ def _make_og_card_svg(manifest: dict[str, Any]) -> str:
   <text x="82" y="302" font-family="Georgia,serif" font-size="28" fill="#d9e7f2">Lake Ontario&#x2013;Lake Simcoe Corridor</text>
   <text x="82" y="352" font-family="sans-serif" font-size="21" fill="#b7cfdf">Precambrian Deep Time (~1.3 Ga) through 2026 &#x2022; SHA-256 Verified</text>
   <g transform="translate(82, 412)" font-family="sans-serif">
-    <rect x="0" y="0" width="210" height="84" rx="10" fill="#ffffff" fill-opacity="0.1"/>
-    <text x="18" y="42" font-size="30" font-weight="700" fill="#ffffff">{c['doc_chapters']:,} Volumes</text>
-    <text x="18" y="68" font-size="15" fill="#cbd9e6">{c['doc_words']:,} words</text>
-    <rect x="228" y="0" width="210" height="84" rx="10" fill="#ffffff" fill-opacity="0.1"/>
-    <text x="246" y="42" font-size="30" font-weight="700" fill="#ffffff">{c['sources']:,} Sources</text>
-    <text x="246" y="68" font-size="15" fill="#cbd9e6">Verified citations</text>
-    <rect x="456" y="0" width="248" height="84" rx="10" fill="#ffffff" fill-opacity="0.1"/>
-    <text x="474" y="42" font-size="30" font-weight="700" fill="#ffffff">{c['events']:,} Events &amp; {c['places']:,} Places</text>
-    <text x="474" y="68" font-size="15" fill="#cbd9e6">Open GeoJSON, SQLite, CSV &amp; BibTeX</text>
+    <rect x="0" y="0" width="204" height="84" rx="10" fill="#ffffff" fill-opacity="0.1"/>
+    <text x="16" y="40" font-size="26" font-weight="700" fill="#ffffff">{c['doc_chapters']:,} Volumes</text>
+    <text x="16" y="66" font-size="14" fill="#cbd9e6">{c['doc_words']:,} words</text>
+    <rect x="220" y="0" width="204" height="84" rx="10" fill="#ffffff" fill-opacity="0.1"/>
+    <text x="236" y="40" font-size="26" font-weight="700" fill="#ffffff">{c['sources']:,} Sources</text>
+    <text x="236" y="66" font-size="14" fill="#cbd9e6">Verified citations</text>
+    <rect x="440" y="0" width="286" height="84" rx="10" fill="#ffffff" fill-opacity="0.1"/>
+    <text x="456" y="39" font-size="19.5" font-weight="700" fill="#ffffff">{c['events']:,} Events &amp; {c['places']:,} Places</text>
+    <text x="456" y="66" font-size="14" fill="#cbd9e6">Open SQLite, GeoJSON, CSV &amp; BibTeX</text>
   </g>
 </svg>
 """
